@@ -161,3 +161,40 @@ class EndToEnd(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Features(unittest.TestCase):
+    def test_projection_and_defense(self):
+        import random
+        import features as F
+        tmp = tempfile.mkdtemp()
+        c = F.BoxCache(tmp, M.LEAGUES["NBA"])
+        keys = ["minutes", "points", "fieldGoalsMade-fieldGoalsAttempted", "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+                "freeThrowsMade-freeThrowsAttempted", "rebounds", "assists", "turnovers", "steals", "blocks",
+                "offensiveRebounds", "defensiveRebounds", "fouls", "plusMinus"]
+
+        def summ(date, roster):
+            pl = []
+            for team, players in roster.items():
+                ath = [{"athlete": {"id": n, "displayName": n, "position": {"abbreviation": pos}}, "didNotPlay": mins == 0,
+                        "stats": [str(mins), str(pts), "5-10", "2-5", "1-1", "6", "4", "1", "1", "0", "1", "5", "2", "+3"] if mins else []}
+                       for n, pos, mins, pts in players]
+                pl.append({"team": {"abbreviation": team, "id": team}, "statistics": [{"keys": keys, "athletes": ath}]})
+            return {"header": {"competitions": [{"date": date, "competitors": [
+                {"homeAway": "home", "team": {"abbreviation": "ATL"}}, {"homeAway": "away", "team": {"abbreviation": "BOS"}}]}]},
+                "boxscore": {"players": pl}}
+
+        random.seed(1)
+        for d in range(1, 13):
+            g = c._compact(str(d), summ(f"2026-11-{d:02d}T23:00Z", {
+                "BOS": [("Tatum", "F", 36, random.randint(18, 34)), ("Brown", "G", 34, 22), ("White", "G", 30, 14)],
+                "ATL": [("Young", "G", 35, 25), ("Johnson", "F", 33, 20)]}))
+            c.games[g["id"]] = g
+        ft = F.Features(c, "2026-11-20T08:00Z")
+        self.assertEqual(ft.player_team_pos("Tatum"), ("BOS", "F"))
+        self.assertAlmostEqual(ft.vacated_share("BOS", ["Brown"], "min"), 0.34)
+        base = F.project(ft, "Tatum", "KXNBAPTS", 24.5, "ATL")
+        bumped = F.project(ft, "Tatum", "KXNBAPTS", 24.5, "ATL", vacated=0.3)
+        self.assertGreater(bumped["p"], base["p"])
+        self.assertIsNone(F.project(F.Features(c, "2026-11-02T08:00Z"), "Tatum", "KXNBAPTS", 24.5, "ATL"))
+        shutil.rmtree(tmp)

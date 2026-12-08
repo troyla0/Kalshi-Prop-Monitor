@@ -8,6 +8,8 @@ Watches Kalshi's NFL and NBA player prop markets and flags props where a model o
 
 - **[EDGES.md](EDGES.md)**: current edges for games that haven't started, biggest first.
 - **[MOVES.md](MOVES.md)**: line moves of 4+ points between snapshots in the last 48 hours.
+- **[NEWS.md](NEWS.md)**: injury status changes and whether the Kalshi line has caught up yet.
+- **[BACKTEST2.md](BACKTEST2.md)**: test of the minutes / positional-defense / vacated-usage model.
 - `data/snapshots.csv`: every snapshot row (open in Google Sheets or Excel).
 - `data/moves.csv`: every logged move.
 
@@ -46,6 +48,14 @@ their recent per-game average clears any of these bars:
 
 Change the bars with `star_thresholds`, or list exact names in `watchlist` to track only those players.
 An edge also needs at least 8 games of history (`min_games`) to be flagged.
+
+## Extra context (not used for flags)
+
+Each snapshot row also shows a projection built from box scores in `data/box/`: per-minute (NBA) or
+per-target/carry/attempt (NFL) rates × projected minutes or opportunities, the opponent's defense against
+the player's position, and the share of team minutes/opportunities left by teammates who are out. In the
+backtest these did **not** beat Kalshi's price (see BACKTEST2.md), so they are shown for context and don't
+drive the edge flags.
 
 ## Settings (`config.json`)
 

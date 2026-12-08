@@ -78,7 +78,7 @@ SNAP_COLS = [
     "run_time_pt", "league", "game", "start_pt", "hrs_to_start", "snapshot", "player", "team", "opp",
     "prop", "line", "yes_bid_c", "yes_ask_c", "no_ask_c", "last_c", "volume",
     "implied_pct", "american_odds", "games_used", "hit_rate_pct", "avg", "adj_avg",
-    "defense_factor", "weather", "weather_factor", "injury_status", "star_teammates_out",
+    "defense_factor", "proj_avg", "def_vs_pos", "vacated_pct", "weather", "weather_factor", "injury_status", "star_teammates_out",
     "model_raw_pct", "true_pct", "edge_yes", "edge_no", "best_side", "flag", "move_vs_prev", "prev_snapshot", "ticker",
 ]
 MOVE_COLS = ["run_time_pt", "league", "game", "start_pt", "player", "prop", "from", "to",
@@ -608,6 +608,17 @@ def snapshot_game(G, ctx, state, moves):
         vals = stat_values(info, p["d"], cfg["games_sample"]) if info else []
         model = true_prob(vals, p["line"], adj, p["d"]["poisson"])
         raw = model["p"] * 100 * inj["own"] if model else None
+        # Context only (backtest: these did not beat the market, so they don't drive "true %"):
+        # projected average from minutes/opportunities, defense vs position, usage vacated by teammates out.
+        pj, vac = None, 0.0
+        series = m["ticker"].split("-")[0]
+        if ctx.get("feats") and series in F.SERIES_STAT:
+            ft = ctx["feats"]
+            vk = "min" if ctx["lg"] == "NBA" else F.SERIES_STAT[series][1]
+            regs = ft.team_regulars(team, vk, min_share=0.12 if ctx["lg"] == "NBA" else 0.15)
+            outs = [n for n in regs if re.search(r"^out$|injured reserve|doubtful", ctx["inj"].get(norm(n), ""), re.I)]
+            vac = ft.vacated_share(team, outs, vk)
+            pj = F.project(ft, p["player"], series, p["line"], opp, vacated=vac, own_factor=inj["own"] or 1)
 
         yb, ya, na, lp = price(m, "yes_bid"), price(m, "yes_ask"), price(m, "no_ask"), price(m, "last_price")
         vol = float(m.get("volume_fp") or m.get("volume") or 0)
@@ -659,6 +670,7 @@ def snapshot_game(G, ctx, state, moves):
             r1(imp), american(imp / 100) if imp is not None else "", len(vals),
             r1(model["hit"] * 100) if model else "", round(model["mean"], 2) if model else "",
             round(model["adj_mean"], 2) if model else "", round(dF, 3),
+            round(pj["mean"], 2) if pj else "", pj["def_txt"] if pj else "", round(vac * 100, 1),
             wx["text"] if wx else ("n/a" if L["outdoor"] else "Indoor"), round(wF, 3),
             inj["status"] or "Active", ", ".join(inj["mates_out"]),
             r1(raw), r1(tp), r1(ey), r1(en), best, flag, move if move is not None else "", pv["s"] if pv else "", m["ticker"],
@@ -776,6 +788,15 @@ def write_moves_md(path_csv, path_md, now, keep_hours=48):
 # Main
 # ------------------------------------------------------------------------------------------------
 
+def _lazy_modules():
+    global F, NEWS
+    import features as F  # noqa: F811
+    import news as NEWS  # noqa: F811
+
+
+F = NEWS = None
+
+
 def load_config():
     with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
         cfg = json.load(f)
@@ -807,6 +828,7 @@ def main():
                     help="score every game starting within HOURS and write PREVIEW.md only (no snapshot history touched)")
     args = ap.parse_args()
 
+    _lazy_modules()
     cfg = load_config()
     now = datetime.now(timezone.utc)
     state_path = os.path.join(ROOT, "state.json")
@@ -853,6 +875,19 @@ def main():
             G.update(hrs=hrs, bucket=bucket, key=key)
             due.append(G)
         log(f"{lg}: {len(by_game)} games with props, {len(due)} due for a snapshot")
+        feats = None
+        if not args.preview or due:
+            try:
+                bc = F.BoxCache(ROOT, L)
+                bc.update(now)
+                feats = F.Features(bc, now.strftime("%Y-%m-%dT%H:%MZ"))
+            except Exception as e:  # features are context; never block the snapshot
+                log(f"{lg}: box score features unavailable: {e}")
+        if not args.preview:
+            try:
+                NEWS.track(lg, L, by_game, feats, now, state, cfg)
+            except Exception as e:
+                log(f"{lg}: news tracking failed: {e}")
         if not due:
             continue
 
@@ -862,7 +897,8 @@ def main():
                 p = parse_market(it["m"])
                 if p:
                     stars.setdefault(resolve_team(p["code"], G["game"]), {})[norm(p["player"])] = p["player"]
-        ctx = {"L": L, "lg": lg, "cfg": cfg, "now": now, "def": defense_factors(L), "inj": injuries(L), "stars": stars}
+        ctx = {"L": L, "lg": lg, "cfg": cfg, "now": now, "def": defense_factors(L), "inj": injuries(L), "stars": stars,
+               "feats": feats}
         for G in due:
             rows = snapshot_game(G, ctx, json.loads(json.dumps(state)) if args.preview else state,
                                  [] if args.preview else moves)
@@ -892,6 +928,7 @@ def main():
     append_csv(os.path.join(ROOT, "data", "moves.csv"), MOVE_COLS, moves)
     write_edges_md(os.path.join(ROOT, "data", "snapshots.csv"), os.path.join(ROOT, "EDGES.md"), now)
     write_moves_md(os.path.join(ROOT, "data", "moves.csv"), os.path.join(ROOT, "MOVES.md"), now)
+    NEWS.write_md(state, os.path.join(ROOT, "NEWS.md"), now, cfg)
 
     cutoff = now.timestamp() - 3 * 86400
     state["done"] = {k: v for k, v in state["done"].items() if v >= cutoff}

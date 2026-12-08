@@ -41,6 +41,6 @@ jobs:
           git add -A data state.json
           # only commit when a snapshot was actually taken (keeps history clean)
           if git diff --cached --quiet; then echo "No new snapshots"; exit 0; fi
-          git add -A EDGES.md MOVES.md
+          git add -A EDGES.md MOVES.md NEWS.md
           git commit -q -m "Snapshot $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M') PT"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
