@@ -1,5 +1,5 @@
 {
-  "leagues": ["NFL", "NBA"],
+  "leagues": ["NFL", "NBA", "NHL"],
   "snapshot_hours": [12, 6, 3, 1],
   "model_weight": 0.33,
   "edge_threshold_pts": 3,
@@ -13,7 +13,8 @@
   "watchlist": [],
   "star_thresholds": {
     "NBA": {"points": 20, "totalRebounds": 10, "assists": 7},
-    "NFL": {"passingYards": 220, "rushingYards": 65, "receivingYards": 60, "rushingTouchdowns+receivingTouchdowns": 0.6}
+    "NFL": {"passingYards": 220, "rushingYards": 65, "receivingYards": 60, "rushingTouchdowns+receivingTouchdowns": 0.6},
+    "NHL": {"points": 0.9, "goals": 0.4}
   },
   "series_override": {}
 }

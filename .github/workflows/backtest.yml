@@ -9,6 +9,12 @@ on:
       days:
         description: "Settled props from the last N days"
         default: "14"
+      leagues:
+        description: "Leagues (blank = all in config.json)"
+        default: ""
+      tag:
+        description: "Report name suffix (blank = BACKTEST.md)"
+        default: ""
       hours_before:
         description: "Price the bet this many hours before start"
         default: "1"
@@ -25,13 +31,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python backtest.py --days "${{ inputs.days || '14' }}" --hours-before "${{ inputs.hours_before || '1' }}"
+      - run: python backtest.py --days "${{ inputs.days || '14' }}" --hours-before "${{ inputs.hours_before || '1' }}" --leagues "${{ inputs.leagues }}" --tag "${{ inputs.tag }}"
       - name: Commit report
         run: |
           git config user.name "prop-monitor-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p data/backtests && cp BACKTEST.md "data/backtests/$(date -u +%Y-%m-%d).md"
-          git add BACKTEST.md data/backtest.csv data/backtests
+          mkdir -p data/backtests && [ -z "${{ inputs.tag }}" ] && cp BACKTEST.md "data/backtests/$(date -u +%Y-%m-%d).md" || true
+          git add BACKTEST*.md data/backtest*.csv data/backtests
           git diff --cached --quiet && exit 0
           git commit -q -m "Backtest $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M') PT"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

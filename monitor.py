@@ -57,6 +57,14 @@ LEAGUES = {
             (r"touchdown|\btds?\b", ["rushingTouchdowns", "receivingTouchdowns"], "td", True),
         ],
     },
+    "NHL": {
+        "sport": "hockey", "league": "nhl", "prefix": "KXNHL", "outdoor": False, "teammate_bump": 0.04,
+        "props": [
+            (r"assist", ["assists"], "reg", True),
+            (r"goal", ["goals"], "reg", True),
+            (r"point", ["points"], "reg", True),
+        ],
+    },
     "NBA": {
         "sport": "basketball", "league": "nba", "prefix": "KXNBA", "outdoor": False, "teammate_bump": 0.05,
         "props": [
@@ -218,6 +226,7 @@ def prop_def(L, text):
 DEFAULT_SERIES = {
     "NFL": ["KXNFLPASSYDS", "KXNFLPASSTDS", "KXNFLRSHYDS", "KXNFLRECYDS", "KXNFLREC", "KXNFLANYTD"],
     "NBA": ["KXNBAPTS", "KXNBAREB", "KXNBAAST", "KXNBA3PT"],
+    "NHL": ["KXNHLPTS", "KXNHLGOAL", "KXNHLANYGOAL", "KXNHLAST"],
 }
 
 
@@ -264,6 +273,11 @@ def parse_market(m):
         mm = re.match(r"^(.*?)\s+(\d+(\.\d+)?\+.*)$", m["yes_sub_title"])
         if mm:
             name, prop = mm.group(1).strip(), mm.group(2)
+    if not name and m.get("floor_strike") is not None:
+        # e.g. anytime goalscorer markets titled just "Connor McDavid" or "Connor McDavid to score"
+        cand = re.sub(r"\s*(to score.*|anytime.*|scores?.*|goal.*|\?)$", "", (m.get("yes_sub_title") or text).strip(), flags=re.I)
+        if cand and len(cand.split()) >= 2 and not re.search(r"\d", cand):
+            name, prop = cand, prop if prop != text else "1+ goals"
     if not name:
         return None
     line = m.get("floor_strike")
@@ -818,6 +832,7 @@ def load_config():
         "NBA": {"points": 20, "totalRebounds": 10, "assists": 7},
         "NFL": {"passingYards": 220, "rushingYards": 65, "receivingYards": 60,
                 "rushingTouchdowns+receivingTouchdowns": 0.6},
+        "NHL": {"points": 0.9, "goals": 0.4},
     })
     return cfg
 
@@ -878,7 +893,7 @@ def main():
             due.append(G)
         log(f"{lg}: {len(by_game)} games with props, {len(due)} due for a snapshot")
         feats = None
-        if not args.preview or due:
+        if (not args.preview or due) and lg in ("NFL", "NBA"):
             try:
                 bc = F.BoxCache(ROOT, L)
                 bc.update(now)

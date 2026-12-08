@@ -93,13 +93,16 @@ def main():
     ap.add_argument("--days", type=int, default=21)
     ap.add_argument("--hours-before", type=float, default=1)
     ap.add_argument("--max-markets", type=int, default=1500)
+    ap.add_argument("--leagues", default="", help="comma list, e.g. NHL (default: config leagues)")
+    ap.add_argument("--tag", default="", help="write BACKTEST_<tag>.md and data/backtest_<tag>.csv instead")
     args = ap.parse_args()
     cfg = M.load_config()
     now = datetime.now(timezone.utc)
     since = now - timedelta(days=args.days)
     rows = []
 
-    for lg in [x.upper() for x in cfg["leagues"] if x.upper() in M.LEAGUES]:
+    leagues = [x.strip().upper() for x in (args.leagues.split(",") if args.leagues else cfg["leagues"])]
+    for lg in [x for x in leagues if x in M.LEAGUES]:
         L = M.LEAGUES[lg]
         markets = []
         for s in M.DEFAULT_SERIES[lg]:
@@ -167,12 +170,13 @@ def main():
         M.log(f"{lg}: {sum(1 for r in rows if r['league'] == lg)} props scored")
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
-    with open(os.path.join(ROOT, "data", "backtest.csv"), "w", newline="") as f:
+    suffix = f"_{args.tag}" if args.tag else ""
+    with open(os.path.join(ROOT, "data", f"backtest{suffix}.csv"), "w", newline="") as f:
         if rows:
             w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
             w.writeheader()
             w.writerows(rows)
-    report(rows, args, cfg)
+    report(rows, args, cfg, suffix)
 
 
 # ------------------------------------------------------------------------------------------------
@@ -245,12 +249,12 @@ def brier(rows, key):
     return sum((r[key] - r["result"]) ** 2 for r in rows) / len(rows)
 
 
-def report(rows, args, cfg):
+def report(rows, args, cfg, suffix=""):
     out = [f"# Backtest\n\nRun {datetime.now(M.PT):%Y-%m-%d %H:%M} PT. Settled star props from the last {args.days} days, "
            f"priced at the Kalshi ask about {args.hours_before:g}h before start.\n\n"]
     if not rows:
         out.append("_No props could be scored._\n")
-        open(os.path.join(ROOT, "BACKTEST.md"), "w").writelines(out)
+        open(os.path.join(ROOT, f"BACKTEST{suffix}.md"), "w").writelines(out)
         return
     for r in rows:
         r["mid"] = (r["yes_bid"] + r["yes_ask"]) / 2
@@ -308,12 +312,45 @@ def report(rows, args, cfg):
     for name, fn in rules:
         out.append(f"| {name} " + fmt(summarize(fn())) + "\n")
 
+    out.append("\n## Parlays of favorites\n\nEach leg = the favored side of a prop, bought at the ask, from different games on the same day. "
+               "Parlay price = product of leg prices. 4,000 random parlays per row.\n\n"
+               "| Leg prices | Legs | Hit rate | Parlay price | Win per $1 staked | ROI before fees |\n|---|---|---|---|---|---|\n")
+    favs = defaultdict(list)
+    for r in rows:
+        if r["yes_ask"] >= 1 - r["yes_bid"]:
+            favs[r["date"]].append((r["game"], r["yes_ask"], r["result"] == 1))
+        else:
+            favs[r["date"]].append((r["game"], 1 - r["yes_bid"], r["result"] == 0))
+    rnd = random.Random(3)
+    for lo, hi in ((0.90, 0.96), (0.93, 0.99), (0.96, 0.995)):
+        for k in (1, 2, 3, 4):
+            trials = []
+            days = list(favs)
+            for _ in range(4000 if k > 1 else 1):
+                if k == 1:
+                    trials = [(p, w) for d in days for _, p, w in favs[d] if lo <= p < hi]
+                    break
+                d = rnd.choice(days)
+                pool = {}
+                for g, p, w in rnd.sample(favs[d], len(favs[d])):
+                    if lo <= p < hi:
+                        pool.setdefault(g, (p, w))
+                if len(pool) < k:
+                    continue
+                legs = rnd.sample(list(pool.values()), k)
+                trials.append((math.prod(p for p, _ in legs), all(w for _, w in legs)))
+            if trials:
+                n = len(trials)
+                ap = sum(p for p, _ in trials) / n
+                prof = sum((1 - p) if w else -p for p, w in trials)
+                out.append(f"| {lo * 100:.0f}-{hi * 100:.1f}¢ | {k} | {sum(w for _, w in trials) / n * 100:.1f}% | {ap * 100:.1f}¢ | "
+                           f"${(1 - ap) / ap:.2f} | {prof / sum(p for p, _ in trials) * 100:+.1f}% |\n")
     out.append("\n## Caveats\n\n- Defense factor uses today's standings (look-ahead). Star status uses current averages.\n"
                "- No historical injury or weather data, so those adjustments are off here.\n"
                "- Prices are the hourly candle close, not the exact order book. Real fills can be worse.\n"
                "- Fee estimate uses Kalshi's taker formula (7% × price × (1 − price)), rounded up per contract.\n"
                "- Bets on the same player and game are correlated, so the effective sample is smaller than the bet count.\n")
-    open(os.path.join(ROOT, "BACKTEST.md"), "w").writelines(out)
+    open(os.path.join(ROOT, f"BACKTEST{suffix}.md"), "w").writelines(out)
     M.log("backtest written")
 
 
