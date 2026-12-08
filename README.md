@@ -31,8 +31,12 @@ adds last season if this season is thin), then adjusts the player's average for:
 The final number is half the adjusted hit rate and half a statistical model around the adjusted
 average (normal curve for yards/points, Poisson for touchdowns).
 
-**Edge** = true % minus implied %, checked for both YES (over) and NO (under). It's flagged when the
-edge is at least 5 points and the price is between 5¢ and 95¢.
+**Edge** = true % minus implied %, checked for both YES (over) and NO (under). True % is one third
+model, two thirds Kalshi price. It's flagged when the edge is 3 to 15 points and the price is between
+5¢ and 95¢, keeping only the best line per player, stat and game.
+
+**Backtest**: runs every Monday on the latest 14 days of settled props and saves a copy under
+`data/backtests/`. So far the rules have **not** shown a reliable profit. Treat flags as a watch list.
 
 **Stars**: Kalshi lists props for role players too, so by default a player counts as a star when
 their recent per-game average clears any of these bars:
@@ -49,7 +53,9 @@ An edge also needs at least 8 games of history (`min_games`) to be flagged.
 |---|---|---|
 | `leagues` | `["NFL","NBA"]` | Leagues to watch |
 | `snapshot_hours` | `[12,6,3,1]` | Hours before start to snapshot |
-| `edge_threshold_pts` | `5` | Minimum edge to flag |
+| `model_weight` | `0.33` | How much the model counts vs the Kalshi price when computing true % (backtest: the market alone was more accurate) |
+| `edge_threshold_pts` | `3` | Minimum edge to flag |
+| `edge_max_pts` | `15` | Edges bigger than this are marked "likely model error" instead of flagged |
 | `move_threshold_pts` | `4` | Minimum move to log |
 | `min_price_cents` / `max_price_cents` | `5` / `95` | Ignore long shots and near-locks |
 | `min_volume` | `0` | Ignore thinly traded markets |

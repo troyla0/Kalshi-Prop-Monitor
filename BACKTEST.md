@@ -1,6 +1,6 @@
 # Backtest
 
-Run 2026-12-07 22:18 PT. Settled star props from the last 14 days, priced at the Kalshi ask about 1h before start.
+Run 2026-12-07 22:23 PT. Settled star props from the last 14 days, priced at the Kalshi ask about 1h before start.
 
 **2713 props scored** (1316 NFL, 1397 NBA). YES won 41.7% of the time.
 
@@ -24,8 +24,17 @@ Run 2026-12-07 22:18 PT. Settled star props from the last 14 days, priced at the
 | 70-80 | 254 | 76.0% | 71.4% |
 | 80-90 | 241 | 83.4% | 81.5% |
 | 90-100 | 166 | 90.4% | 87.3% |
+## Current live rules
 
-## What the live monitor would have flagged
+Model weight 0.33, edge 3-15 pts, one bet per player/stat/game. Split in two halves to show whether results hold up.
+
+| Period | Bets | Hit rate | Avg price | Model said | ROI | ROI after fees |
+|---|---|---|---|---|---|---|
+| All | 302 | 45.7% | 43.3¢ | 48.3% | +5.5% | +1.3% |
+| Before 2026-12-01 | 145 | 49.0% | 42.2¢ | 47.3% | +16.0% | +11.7% |
+| 2026-12-01 on | 157 | 42.7% | 44.3¢ | 49.2% | -3.7% | -7.9% |
+
+## Old rules (raw model, edge ≥ X, no cap)
 
 | Edge ≥ | Bets | Hit rate | Avg price | Model said | ROI | ROI after fees |
 |---|---|---|---|---|---|---|

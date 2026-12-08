@@ -79,7 +79,7 @@ SNAP_COLS = [
     "prop", "line", "yes_bid_c", "yes_ask_c", "no_ask_c", "last_c", "volume",
     "implied_pct", "american_odds", "games_used", "hit_rate_pct", "avg", "adj_avg",
     "defense_factor", "weather", "weather_factor", "injury_status", "star_teammates_out",
-    "true_pct", "edge_yes", "edge_no", "best_side", "flag", "move_vs_prev", "prev_snapshot", "ticker",
+    "model_raw_pct", "true_pct", "edge_yes", "edge_no", "best_side", "flag", "move_vs_prev", "prev_snapshot", "ticker",
 ]
 MOVE_COLS = ["run_time_pt", "league", "game", "start_pt", "player", "prop", "from", "to",
              "implied_before", "implied_now", "move_pts", "true_pct_now", "read", "ticker"]
@@ -607,11 +607,15 @@ def snapshot_game(G, ctx, state, moves):
 
         vals = stat_values(info, p["d"], cfg["games_sample"]) if info else []
         model = true_prob(vals, p["line"], adj, p["d"]["poisson"])
-        tp = model["p"] * 100 * inj["own"] if model else None
+        raw = model["p"] * 100 * inj["own"] if model else None
 
         yb, ya, na, lp = price(m, "yes_bid"), price(m, "yes_ask"), price(m, "no_ask"), price(m, "last_price")
         vol = float(m.get("volume_fp") or m.get("volume") or 0)
         imp = ya * 100 if ya is not None else None
+        # Backtest: Kalshi's price beat the raw model, so "true %" leans on the market and uses the model as a nudge.
+        mid = ((yb if yb is not None else ya) + ya) / 2 * 100 if ya is not None else None
+        w = cfg["model_weight"]
+        tp = (w * raw + (1 - w) * mid) if raw is not None and mid is not None else raw
         nimp = na * 100 if na is not None else None
         ey = tp - imp if tp is not None and imp is not None else None
         en = (100 - tp) - nimp if tp is not None and nimp is not None else None
@@ -626,7 +630,8 @@ def snapshot_game(G, ctx, state, moves):
         be = ey if best.startswith("YES") else en if best.startswith("NO") else None
         if (be is not None and be >= thr and vol >= cfg["min_volume"] and inj["status"] != "Out"
                 and len(vals) >= cfg["min_games"]):
-            flag = "EDGE"
+            # Backtest: the biggest disagreements with the market were mostly model errors.
+            flag = "EDGE" if be <= cfg["edge_max_pts"] else "CHECK: too big, likely model error"
         if inj["status"] == "Out":
             flag = "PLAYER OUT"
         if not info:
@@ -656,8 +661,22 @@ def snapshot_game(G, ctx, state, moves):
             round(model["adj_mean"], 2) if model else "", round(dF, 3),
             wx["text"] if wx else ("n/a" if L["outdoor"] else "Indoor"), round(wF, 3),
             inj["status"] or "Active", ", ".join(inj["mates_out"]),
-            r1(tp), r1(ey), r1(en), best, flag, move if move is not None else "", pv["s"] if pv else "", m["ticker"],
+            r1(raw), r1(tp), r1(ey), r1(en), best, flag, move if move is not None else "", pv["s"] if pv else "", m["ticker"],
         ])))
+
+    # One flag per player per stat per game: lines on the same stat win or lose together.
+    best_by = {}
+    for r in rows:
+        if r["flag"] != "EDGE":
+            continue
+        k = (r["player"], r["ticker"].split("-")[0])
+        e = max(x for x in (r["edge_yes"], r["edge_no"]) if x is not None)
+        if k not in best_by or e > best_by[k][0]:
+            best_by[k] = (e, r)
+    keep = {id(v[1]) for v in best_by.values()}
+    for r in rows:
+        if r["flag"] == "EDGE" and id(r) not in keep:
+            r["flag"] = "same player/stat (weaker line)"
 
     state["prev"][prev_key] = {"ts": ctx["now"].timestamp(), "start": game["start"].timestamp(), "m": nxt}
     rows.sort(key=lambda r: -max(r["edge_yes"] if r["edge_yes"] is not None else -99,
@@ -704,7 +723,8 @@ def write_edges_md(path_snap, path_md, now):
     out = [f"# {title}\n",
            f"Updated {fmt_pt(now)} PT. Games that have not started yet. Monitoring only, no orders are placed.\n",
            "Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. "
-           "Hit rate = how often that side won in the player's recent games.\n"]
+           "Hit rate = how often that side won in the player's recent games.\n\n"
+           "> **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.\n"]
     if not live:
         out.append("\n_No edges above the threshold right now._\n")
     else:
@@ -761,7 +781,9 @@ def load_config():
         cfg = json.load(f)
     cfg.setdefault("leagues", ["NFL", "NBA"])
     cfg.setdefault("snapshot_hours", [12, 6, 3, 1])
-    cfg.setdefault("edge_threshold_pts", 5)
+    cfg.setdefault("edge_threshold_pts", 3)
+    cfg.setdefault("edge_max_pts", 15)
+    cfg.setdefault("model_weight", 0.33)
     cfg.setdefault("move_threshold_pts", 4)
     cfg.setdefault("min_price_cents", 5)
     cfg.setdefault("max_price_cents", 95)

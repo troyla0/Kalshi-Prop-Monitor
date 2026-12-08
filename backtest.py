@@ -197,6 +197,30 @@ def picks(rows, cfg, edge_min=5, lo=0.05, hi=0.95, min_games=None):
     return out
 
 
+def live_picks(rows, cfg):
+    """Exactly the live monitor's current rules: blend with market, edge window, one per player/stat/game."""
+    w, out = cfg["model_weight"], {}
+    for r in rows:
+        if r["games"] < cfg["min_games"]:
+            continue
+        p = w * r["model_yes"] + (1 - w) * r["mid"]
+        lo, hi = cfg["min_price_cents"] / 100, cfg["max_price_cents"] / 100
+        c = []
+        if lo <= r["yes_ask"] <= hi:
+            c.append(("YES", p - r["yes_ask"], r["yes_ask"], p, r["result"] == 1))
+        if lo <= r["no_ask"] <= hi:
+            c.append(("NO", (1 - p) - r["no_ask"], r["no_ask"], 1 - p, r["result"] == 0))
+        if not c:
+            continue
+        side, edge, price, model, won = max(c, key=lambda x: x[1])
+        if not (cfg["edge_threshold_pts"] <= edge * 100 <= cfg["edge_max_pts"]):
+            continue
+        k = (r["player"], r["game"], r["kind"])
+        if k not in out or edge > out[k]["edge"]:
+            out[k] = {**r, "side": side, "edge": edge, "price": price, "model": model, "won": won}
+    return list(out.values())
+
+
 def summarize(ps):
     n = len(ps)
     if not n:
@@ -246,7 +270,17 @@ def report(rows, args, cfg):
             out.append(f"| {lo}-{lo + 10} | {len(b)} | {sum(r['result'] for r in b) / len(b) * 100:.1f}% | "
                        f"{sum(r['mid'] for r in b) / len(b) * 100:.1f}% |\n")
 
-    out.append("\n## What the live monitor would have flagged\n\n" + H.replace("| Bets", "| Edge ≥ | Bets").replace("|---|", "|---|---|", 1))
+    lp = live_picks(rows, cfg)
+    dates = sorted({r["date"] for r in rows})
+    half = dates[len(dates) // 2] if dates else ""
+    out.append("## Current live rules\n\n"
+               f"Model weight {cfg['model_weight']}, edge {cfg['edge_threshold_pts']}-{cfg['edge_max_pts']} pts, "
+               "one bet per player/stat/game. Split in two halves to show whether results hold up.\n\n"
+               + H.replace("| Bets", "| Period | Bets").replace("|---|", "|---|---|", 1))
+    out.append("| All " + fmt(summarize(lp)) + "\n")
+    out.append(f"| Before {half} " + fmt(summarize([p for p in lp if p["date"] < half])) + "\n")
+    out.append(f"| {half} on " + fmt(summarize([p for p in lp if p["date"] >= half])) + "\n")
+    out.append("\n## Old rules (raw model, edge ≥ X, no cap)\n\n" + H.replace("| Bets", "| Edge ≥ | Bets").replace("|---|", "|---|---|", 1))
     for e in (5, 10, 15, 20):
         out.append(f"| {e} pts " + fmt(summarize(picks(rows, cfg, e))) + "\n")
 
