@@ -68,13 +68,6 @@ LEAGUES = {
     },
 }
 
-# Series titles that are not single-game player props.
-EXCLUDE_SERIES = re.compile(
-    r"total|series|season|draft|mvp|wins|winner|coach|award|champion|team|game|spread|ladder|escalator|"
-    r"protected|leader|most|first|rookie|defensive player|all-pro|all-star|parlay|combo|\+",
-    re.I,
-)
-
 TEAM_ALIASES = {
     "WSH": ["WAS"], "WAS": ["WSH"], "JAX": ["JAC"], "LAR": ["LA"], "GS": ["GSW"], "NY": ["NYK"], "SA": ["SAS"],
     "NO": ["NOP", "NOR"], "UTAH": ["UTA"], "PHX": ["PHO"], "BKN": ["BRK"], "LV": ["LVR"], "NE": ["NWE"],
@@ -221,19 +214,18 @@ def prop_def(L, text):
     return None
 
 
+# Standard single-game over/under player prop series on Kalshi (checked Dec 2026).
+DEFAULT_SERIES = {
+    "NFL": ["KXNFLPASSYDS", "KXNFLPASSTDS", "KXNFLRSHYDS", "KXNFLRECYDS", "KXNFLREC", "KXNFLANYTD"],
+    "NBA": ["KXNBAPTS", "KXNBAREB", "KXNBAAST", "KXNBA3PT"],
+}
+
+
 def prop_series(lg, cfg):
-    L = LEAGUES[lg]
-    override = [s.strip() for s in cfg.get("series_override", {}).get(lg, []) if s.strip()]
+    wanted = [s.strip() for s in (cfg.get("series_override", {}).get(lg) or DEFAULT_SERIES[lg]) if s.strip()]
     data = get_json(f"{KALSHI}/series?category=Sports") or {}
-    out = []
-    for s in data.get("series", []):
-        t, title = s.get("ticker", ""), s.get("title", "")
-        if override:
-            if t in override:
-                out.append((t, title))
-            continue
-        if t.startswith(L["prefix"]) and not EXCLUDE_SERIES.search(title) and prop_def(L, title):
-            out.append((t, title))
+    titles = {s.get("ticker"): s.get("title", "") for s in data.get("series", [])}
+    out = [(t, titles.get(t, "")) for t in wanted if t in titles or not titles]
     log(f"{lg} prop series: {', '.join(t for t, _ in out) or 'none'}")
     return out
 
@@ -248,6 +240,9 @@ def open_markets(lg, cfg):
             if cursor:
                 q["cursor"] = cursor
             d = get_json(f"{KALSHI}/markets?{urllib.parse.urlencode(q)}") or {}
+            if not cursor and d.get("markets") and os.environ.get("DEBUG"):
+                for m in d["markets"][:2]:
+                    log(f"  sample {ticker}: {m.get('event_ticker')} | {m.get('title')} | {m.get('yes_sub_title')} | strike {m.get('floor_strike')} | ask {m.get('yes_ask_dollars')}")
             for m in d.get("markets", []):
                 pd = prop_def(L, f"{m.get('yes_sub_title', '')} {m.get('title', '')}") or prop_def(L, title)
                 if pd:
@@ -309,11 +304,11 @@ def price(m, field):
 # ------------------------------------------------------------------------------------------------
 
 def espn_games(L, now):
-    d0 = (now - timedelta(days=1)).astimezone(ET).strftime("%Y%m%d")
-    d1 = (now + timedelta(days=3)).astimezone(ET).strftime("%Y%m%d")
-    j = get_json(f"https://site.api.espn.com/apis/site/v2/sports/{L['sport']}/{L['league']}/scoreboard?limit=300&dates={d0}-{d1}") or {}
+    days = [(now + timedelta(days=i)).astimezone(ET).strftime("%Y%m%d") for i in range(-1, 3)]
+    pages = get_many([f"https://site.api.espn.com/apis/site/v2/sports/{L['sport']}/{L['league']}/scoreboard?dates={d}" for d in days])
+    events = {e["id"]: e for j in pages if j for e in j.get("events", [])}
     games = []
-    for e in j.get("events", []):
+    for e in events.values():
         c = (e.get("competitions") or [{}])[0]
         home = away = ""
         for t in c.get("competitors", []):
