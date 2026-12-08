@@ -703,7 +703,8 @@ def write_edges_md(path_snap, path_md, now):
     title = "Preview (not part of the 12/6/3/1h history)" if "PREVIEW" in path_md else "Current edges"
     out = [f"# {title}\n",
            f"Updated {fmt_pt(now)} PT. Games that have not started yet. Monitoring only, no orders are placed.\n",
-           "Implied % is the Kalshi ask for the side shown. True % is the model. Edge = model minus market, in percentage points.\n"]
+           "Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. "
+           "Hit rate = how often that side won in the player's recent games.\n"]
     if not live:
         out.append("\n_No edges above the threshold right now._\n")
     else:
@@ -715,9 +716,10 @@ def write_edges_md(path_snap, path_md, now):
             model = r["true_pct"] if yes else (f"{100 - float(r['true_pct']):.1f}" if r["true_pct"] else "")
             edge = r["edge_yes"] if yes else r["edge_no"]
             odds = r["american_odds"] if yes else (american(float(r["no_ask_c"]) / 100) if r["no_ask_c"] else "")
+            hr = r["hit_rate_pct"] if yes or not r["hit_rate_pct"] else f"{100 - float(r['hit_rate_pct']):.1f}"
             inj = r["injury_status"] + (f" (out: {r['star_teammates_out']})" if r["star_teammates_out"] else "")
             out.append(f"| {r['start_pt'][5:]} | {r['snapshot']} | {r['game']} | {r['player']} | {r['prop']} | {r['best_side']} | "
-                       f"{kal}% | {odds} | {model}% | **+{edge}** | {r['hit_rate_pct']}% of {r['games_used']} | "
+                       f"{kal}% | {odds} | {model}% | **+{edge}** | {hr}% of {r['games_used']} | "
                        f"{r['defense_factor']} | {r['weather']} | {inj} |\n")
     with open(path_md, "w", encoding="utf-8") as f:
         f.writelines(out)
