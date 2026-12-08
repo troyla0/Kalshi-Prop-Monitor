@@ -1,0 +1,36 @@
+name: Preview edges now
+
+# Manual only: scores every game starting within the chosen number of hours and writes PREVIEW.md.
+# Does not touch the 12h/6h/3h/1h snapshot history.
+on:
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: "Score games starting within this many hours"
+        default: "36"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prop-monitor
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python monitor.py --preview "${{ inputs.hours }}"
+      - name: Commit preview
+        run: |
+          git config user.name "prop-monitor-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add PREVIEW.md
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Preview $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M') PT"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

@@ -568,7 +568,7 @@ def snapshot_game(G, ctx, state, moves):
     prev_key = f"{ctx['lg']}:{game['id']}"
     prev = state["prev"].get(prev_key, {}).get("m", {})
     nxt = {}
-    run_t, start_s, label = fmt_pt(ctx["now"]), fmt_pt(game["start"]), f"{G['bucket']}h"
+    run_t, start_s, label = fmt_pt(ctx["now"]), fmt_pt(game["start"]), f"{G['bucket']}h".replace("-h", "")
     thr, lo, hi = cfg["edge_threshold_pts"], cfg["min_price_cents"], cfg["max_price_cents"]
     rows = []
 
@@ -679,7 +679,8 @@ def write_edges_md(path_snap, path_md, now):
         if st > now and r["flag"] == "EDGE":
             live.append(r)
     live.sort(key=best_edge, reverse=True)
-    out = [f"# Current edges\n",
+    title = "Preview (not part of the 12/6/3/1h history)" if "PREVIEW" in path_md else "Current edges"
+    out = [f"# {title}\n",
            f"Updated {fmt_pt(now)} PT. Games that have not started yet. Monitoring only, no orders are placed.\n",
            "Implied % is the Kalshi ask for the side shown. True % is the model. Edge = model minus market, in percentage points.\n"]
     if not live:
@@ -751,6 +752,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true",
                     help="snapshot every game in the window now, without marking the window as taken")
+    ap.add_argument("--preview", type=float, default=0, metavar="HOURS",
+                    help="score every game starting within HOURS and write PREVIEW.md only (no snapshot history touched)")
     args = ap.parse_args()
 
     cfg = load_config()
@@ -784,6 +787,11 @@ def main():
         due = []
         for gid, G in by_game.items():
             hrs = (G["game"]["start"] - now).total_seconds() / 3600
+            if args.preview:
+                if 0 < hrs <= args.preview:
+                    G.update(hrs=hrs, bucket="preview-", key="")
+                    due.append(G)
+                continue
             if hrs <= 0 or hrs > hours[-1]:
                 continue
             bucket = next(h for h in hours if hrs <= h)
@@ -804,12 +812,26 @@ def main():
                     stars.setdefault(resolve_team(p["code"], G["game"]), {})[norm(p["player"])] = p["player"]
         ctx = {"L": L, "lg": lg, "cfg": cfg, "now": now, "def": defense_factors(L), "inj": injuries(L), "stars": stars}
         for G in due:
-            rows = snapshot_game(G, ctx, state, moves)
+            rows = snapshot_game(G, ctx, json.loads(json.dumps(state)) if args.preview else state,
+                                 [] if args.preview else moves)
             all_rows += rows
-            if not args.force:
+            if not args.force and not args.preview:
                 state["done"][G["key"]] = now.timestamp()
             edges = sum(1 for r in rows if r["flag"] == "EDGE")
             log(f"{lg} {G['game']['name']}: {G['bucket']}h snapshot, {len(rows)} props, {edges} edges")
+
+    if args.preview:
+        tmp = os.path.join(ROOT, "data", ".preview.csv")
+        os.makedirs(os.path.dirname(tmp), exist_ok=True)
+        if os.path.exists(tmp):
+            os.remove(tmp)
+        append_csv(tmp, SNAP_COLS, all_rows)
+        write_edges_md(tmp, os.path.join(ROOT, "PREVIEW.md"), now)
+        os.remove(tmp) if os.path.exists(tmp) else None
+        flagged = sum(1 for r in all_rows if r["flag"] == "EDGE")
+        nostats = sum(1 for r in all_rows if r["flag"] == "NO STATS")
+        log(f"preview: {len(all_rows)} props scored, {flagged} edges, {nostats} without stats")
+        return 0
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     append_csv(os.path.join(ROOT, "data", "snapshots.csv"), SNAP_COLS, all_rows)

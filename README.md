@@ -53,6 +53,11 @@ names). To narrow it, add names to `watchlist` in `config.json`.
 
 Edit the file on GitHub (pencil icon) and commit. The next run uses it.
 
+## Preview any time
+
+Actions tab → **Preview edges now** → **Run workflow** scores every game in the next 36 hours (or
+the hours you enter) and writes **[PREVIEW.md](PREVIEW.md)**, without touching the snapshot history.
+
 ## Test run
 
 Actions tab → **Prop monitor** → **Run workflow**, tick *force* to snapshot every game starting in
