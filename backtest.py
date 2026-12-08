@@ -92,7 +92,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=21)
     ap.add_argument("--hours-before", type=float, default=1)
-    ap.add_argument("--max-markets", type=int, default=6000)
+    ap.add_argument("--max-markets", type=int, default=1500)
     args = ap.parse_args()
     cfg = M.load_config()
     now = datetime.now(timezone.utc)
@@ -134,8 +134,13 @@ def main():
         ts = [int((p["g"]["start"] - timedelta(hours=args.hours_before)).timestamp()) for p in items]
         # fetch candles with modest concurrency to respect rate limits
         from concurrent.futures import ThreadPoolExecutor
-        with ThreadPoolExecutor(max_workers=6) as ex:
-            prices = list(ex.map(lambda a: candle_price(*a), [(p["series"], p["m"]["ticker"], t) for p, t in zip(items, ts)]))
+        t0 = time.time()
+        jobs = [(p["series"], p["m"]["ticker"], t) for p, t in zip(items, ts)]
+        prices = []
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            for i in range(0, len(jobs), 200):
+                prices += list(ex.map(lambda a: candle_price(*a), jobs[i:i + 200]))
+                M.log(f"{lg}: priced {len(prices)}/{len(jobs)} ({sum(1 for x in prices if x)} with prices) in {time.time() - t0:.0f}s")
 
         for p, pr in zip(items, prices):
             if not pr:

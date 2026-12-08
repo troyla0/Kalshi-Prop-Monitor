@@ -5,7 +5,7 @@ on:
     inputs:
       days:
         description: "Settled props from the last N days"
-        default: "21"
+        default: "14"
       hours_before:
         description: "Price the bet this many hours before start"
         default: "1"
@@ -16,7 +16,7 @@ permissions:
 jobs:
   backtest:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
