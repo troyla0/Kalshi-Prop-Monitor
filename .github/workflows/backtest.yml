@@ -15,6 +15,9 @@ on:
       tag:
         description: "Report name suffix (blank = BACKTEST.md)"
         default: ""
+      max_markets:
+        description: "Max props to price per league"
+        default: "1500"
       hours_before:
         description: "Price the bet this many hours before start"
         default: "1"
@@ -25,13 +28,15 @@ permissions:
 jobs:
   backtest:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python backtest.py --days "${{ inputs.days || '14' }}" --hours-before "${{ inputs.hours_before || '1' }}" --leagues "${{ inputs.leagues }}" --tag "${{ inputs.tag }}"
+      - env:
+          SAMPLE_SEED: ${{ inputs.tag && '11' || '7' }}
+        run: python backtest.py --days "${{ inputs.days || '14' }}" --hours-before "${{ inputs.hours_before || '1' }}" --leagues "${{ inputs.leagues }}" --max-markets "${{ inputs.max_markets || '1500' }}" --tag "${{ inputs.tag }}"
       - name: Commit report
         run: |
           git config user.name "prop-monitor-bot"

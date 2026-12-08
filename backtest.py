@@ -129,7 +129,7 @@ def main():
         stars = {n for n, info in logs.items()
                  if M.is_star(info, cfg["star_thresholds"].get(lg, {}), cfg["games_sample"])}
         items = [p for p in items if M.norm(p["player"]) in stars]
-        random.seed(7)
+        random.seed(int(os.environ.get("SAMPLE_SEED", "7")))
         if len(items) > args.max_markets:
             items = random.sample(items, args.max_markets)
         M.log(f"{lg}: {len(items)} star props to price")
