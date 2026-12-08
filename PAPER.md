@@ -1,6 +1,6 @@
 # Paper trading (pretend money, no real bets)
 
-Updated 2026-12-08 07:10 PT.
+Updated 2026-12-08 09:58 PT.
 
 **Rule being tested:** buy YES on every NHL star prop at the 1-hour snapshot, $10 each, at the Kalshi ask, fees included. NFL and NBA are logged with the same rule for comparison. Bets settle from Kalshi's result after the game.
 
