@@ -433,6 +433,17 @@ def stat_values(info, pd, n):
     return vals
 
 
+def is_star(info, thresholds, n):
+    """Star = recent per-game average at or above any threshold, e.g. NBA 20+ points or NFL 60+ receiving yards."""
+    if not info or not info.get("rows"):
+        return False
+    for stat, minimum in thresholds.items():
+        vals = stat_values(info, {"stats": stat.split("+")}, n)
+        if len(vals) >= 3 and sum(vals) / len(vals) >= minimum:
+            return True
+    return False
+
+
 def defense_factors(L):
     """Opponent points allowed per game vs league average (dampened, clamped 0.85-1.15)."""
     j = get_json(f"https://site.api.espn.com/apis/v2/sports/{L['sport']}/{L['league']}/standings")
@@ -564,6 +575,13 @@ def snapshot_game(G, ctx, state, moves):
         return []
 
     logs = player_logs(L, [p["player"] for p in items])
+    if not watch:  # no watchlist: keep only players whose recent averages make them a star
+        keep = {n for n, info in logs.items() if is_star(info, cfg["star_thresholds"].get(ctx["lg"], {}), cfg["games_sample"])}
+        dropped = {p["player"] for p in items if norm(p["player"]) not in keep}
+        items = [p for p in items if norm(p["player"]) in keep]
+        ctx.setdefault("non_stars", set()).update(dropped)
+        if not items:
+            return []
     wx = weather(game) if L["outdoor"] else None
     prev_key = f"{ctx['lg']}:{game['id']}"
     prev = state["prev"].get(prev_key, {}).get("m", {})
@@ -606,12 +624,15 @@ def snapshot_game(G, ctx, state, moves):
         elif no_ok:
             best = "NO (under)"
         be = ey if best.startswith("YES") else en if best.startswith("NO") else None
-        if be is not None and be >= thr and vol >= cfg["min_volume"] and inj["status"] != "Out" and len(vals) >= 4:
+        if (be is not None and be >= thr and vol >= cfg["min_volume"] and inj["status"] != "Out"
+                and len(vals) >= cfg["min_games"]):
             flag = "EDGE"
         if inj["status"] == "Out":
             flag = "PLAYER OUT"
         if not info:
             flag = flag or "NO STATS"
+        elif len(vals) < cfg["min_games"]:
+            flag = flag or "SMALL SAMPLE"
 
         pv, move = prev.get(m["ticker"]), None
         if pv and imp is not None:
@@ -690,7 +711,7 @@ def write_edges_md(path_snap, path_md, now):
                    "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
         for r in live:
             yes = r["best_side"].startswith("YES")
-            kal = r["implied_pct"] if yes else (r["no_ask_c"] or "")
+            kal = r["implied_pct"] if yes else (f"{float(r['no_ask_c']):.1f}" if r["no_ask_c"] else "")
             model = r["true_pct"] if yes else (f"{100 - float(r['true_pct']):.1f}" if r["true_pct"] else "")
             edge = r["edge_yes"] if yes else r["edge_no"]
             odds = r["american_odds"] if yes else (american(float(r["no_ask_c"]) / 100) if r["no_ask_c"] else "")
@@ -745,6 +766,12 @@ def load_config():
     cfg.setdefault("min_volume", 0)
     cfg.setdefault("games_sample", 15)
     cfg.setdefault("watchlist", [])
+    cfg.setdefault("min_games", 8)
+    cfg.setdefault("star_thresholds", {
+        "NBA": {"points": 20, "totalRebounds": 10, "assists": 7},
+        "NFL": {"passingYards": 220, "rushingYards": 65, "receivingYards": 60,
+                "rushingTouchdowns+receivingTouchdowns": 0.6},
+    })
     return cfg
 
 
@@ -765,6 +792,7 @@ def main():
             state.update(json.load(f))
     hours = sorted(h for h in cfg["snapshot_hours"] if h > 0)
     all_rows, moves = [], []
+    ctx_non_stars = set()
 
     for lg in [x.upper() for x in cfg["leagues"] if x.upper() in LEAGUES]:
         L = LEAGUES[lg]
@@ -818,7 +846,8 @@ def main():
             if not args.force and not args.preview:
                 state["done"][G["key"]] = now.timestamp()
             edges = sum(1 for r in rows if r["flag"] == "EDGE")
-            log(f"{lg} {G['game']['name']}: {G['bucket']}h snapshot, {len(rows)} props, {edges} edges")
+            log(f"{lg} {G['game']['name']}: {G['bucket']}h snapshot, {len(rows)} star props, {edges} edges")
+        ctx_non_stars |= ctx.get("non_stars", set())
 
     if args.preview:
         tmp = os.path.join(ROOT, "data", ".preview.csv")
@@ -830,6 +859,7 @@ def main():
         os.remove(tmp) if os.path.exists(tmp) else None
         flagged = sum(1 for r in all_rows if r["flag"] == "EDGE")
         nostats = sum(1 for r in all_rows if r["flag"] == "NO STATS")
+        log(f"preview: skipped non-stars: {len(ctx_non_stars)}")
         log(f"preview: {len(all_rows)} props scored, {flagged} edges, {nostats} without stats")
         return 0
 

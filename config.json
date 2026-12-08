@@ -7,6 +7,11 @@
   "max_price_cents": 95,
   "min_volume": 0,
   "games_sample": 15,
+  "min_games": 8,
   "watchlist": [],
+  "star_thresholds": {
+    "NBA": {"points": 20, "totalRebounds": 10, "assists": 7},
+    "NFL": {"passingYards": 220, "rushingYards": 65, "receivingYards": 60, "rushingTouchdowns+receivingTouchdowns": 0.6}
+  },
   "series_override": {}
 }

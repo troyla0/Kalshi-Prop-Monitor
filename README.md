@@ -34,8 +34,14 @@ average (normal curve for yards/points, Poisson for touchdowns).
 **Edge** = true % minus implied %, checked for both YES (over) and NO (under). It's flagged when the
 edge is at least 5 points and the price is between 5¢ and 95¢.
 
-**Stars**: by default, every player Kalshi lists a prop for (Kalshi only lists props for the bigger
-names). To narrow it, add names to `watchlist` in `config.json`.
+**Stars**: Kalshi lists props for role players too, so by default a player counts as a star when
+their recent per-game average clears any of these bars:
+
+- NBA: 20+ points, 10+ rebounds, or 7+ assists
+- NFL: 220+ passing yards, 65+ rushing yards, 60+ receiving yards, or 0.6+ touchdowns
+
+Change the bars with `star_thresholds`, or list exact names in `watchlist` to track only those players.
+An edge also needs at least 8 games of history (`min_games`) to be flagged.
 
 ## Settings (`config.json`)
 
@@ -48,7 +54,9 @@ names). To narrow it, add names to `watchlist` in `config.json`.
 | `min_price_cents` / `max_price_cents` | `5` / `95` | Ignore long shots and near-locks |
 | `min_volume` | `0` | Ignore thinly traded markets |
 | `games_sample` | `15` | Recent games used for the hit rate |
-| `watchlist` | `[]` | Player names to limit to (empty = all) |
+| `watchlist` | `[]` | Exact player names to track instead of the star bars |
+| `star_thresholds` | see above | Per-game averages that make a player a star |
+| `min_games` | `8` | Games of history needed before flagging an edge |
 | `series_override` | `{}` | Pin exact Kalshi series tickers per league, e.g. `{"NBA": ["KXNBAPTS"]}` |
 
 Edit the file on GitHub (pencil icon) and commit. The next run uses it.
