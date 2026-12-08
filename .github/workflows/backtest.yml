@@ -1,0 +1,33 @@
+name: Backtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Settled props from the last N days"
+        default: "21"
+      hours_before:
+        description: "Price the bet this many hours before start"
+        default: "1"
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python backtest.py --days "${{ inputs.days }}" --hours-before "${{ inputs.hours_before }}"
+      - name: Commit report
+        run: |
+          git config user.name "prop-monitor-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add BACKTEST.md data/backtest.csv
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Backtest $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M') PT"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
