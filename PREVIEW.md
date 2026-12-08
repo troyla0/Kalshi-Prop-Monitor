@@ -1,5 +1,5 @@
 # Preview (not part of the 12/6/3/1h history)
-Updated 2026-12-07 22:35 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-07 22:38 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
