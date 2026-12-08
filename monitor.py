@@ -740,8 +740,8 @@ def write_edges_md(path_snap, path_md, now):
     if not live:
         out.append("\n_No edges above the threshold right now._\n")
     else:
-        out.append("\n| Start (PT) | Snap | Game | Player | Prop | Side | Kalshi | Odds | Model | Edge | Hit rate | Def | Weather | Injury |\n"
-                   "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
+        out.append("\n| Start (PT) | Snap | Game | Player | Prop | Side | Kalshi | Odds | Model | Edge | Hit rate | Proj avg | Defense vs position | Weather | Injury |\n"
+                   "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
         for r in live:
             yes = r["best_side"].startswith("YES")
             kal = r["implied_pct"] if yes else (f"{float(r['no_ask_c']):.1f}" if r["no_ask_c"] else "")
@@ -750,9 +750,11 @@ def write_edges_md(path_snap, path_md, now):
             odds = r["american_odds"] if yes else (american(float(r["no_ask_c"]) / 100) if r["no_ask_c"] else "")
             hr = r["hit_rate_pct"] if yes or not r["hit_rate_pct"] else f"{100 - float(r['hit_rate_pct']):.1f}"
             inj = r["injury_status"] + (f" (out: {r['star_teammates_out']})" if r["star_teammates_out"] else "")
+            if r.get("vacated_pct") not in (None, "", "0.0", 0.0):
+                inj += f", {r['vacated_pct']}% of team usage out"
             out.append(f"| {r['start_pt'][5:]} | {r['snapshot']} | {r['game']} | {r['player']} | {r['prop']} | {r['best_side']} | "
                        f"{kal}% | {odds} | {model}% | **+{edge}** | {hr}% of {r['games_used']} | "
-                       f"{r['defense_factor']} | {r['weather']} | {inj} |\n")
+                       f"{r.get('proj_avg', '')} | {r.get('def_vs_pos') or r['defense_factor']} | {r['weather']} | {inj} |\n")
     with open(path_md, "w", encoding="utf-8") as f:
         f.writelines(out)
 
