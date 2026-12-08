@@ -1,0 +1,12 @@
+{
+  "leagues": ["NFL", "NBA"],
+  "snapshot_hours": [12, 6, 3, 1],
+  "edge_threshold_pts": 5,
+  "move_threshold_pts": 4,
+  "min_price_cents": 5,
+  "max_price_cents": 95,
+  "min_volume": 0,
+  "games_sample": 15,
+  "watchlist": [],
+  "series_override": {}
+}

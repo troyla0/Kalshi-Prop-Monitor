@@ -1,0 +1,163 @@
+"""Offline tests: no network. Run with  python -m unittest discover -s tests"""
+import json
+import os
+import shutil
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import monitor as M  # noqa: E402
+
+
+class Math(unittest.TestCase):
+    def test_user_formula_roundtrip(self):
+        # +150 -> 100/(150+100)*100 = 40%
+        self.assertAlmostEqual(M.implied_from_american(150), 40.0)
+        self.assertEqual(M.american(0.40), "+150")
+        self.assertEqual(M.american(0.60), "-150")
+        self.assertAlmostEqual(M.implied_from_american(-150), 60.0)
+
+    def test_true_prob_direction(self):
+        vals = [80, 95, 60, 110, 72, 88, 101, 66, 93, 79]
+        base = M.true_prob(vals, 89.5, 1.0)
+        tough = M.true_prob(vals, 89.5, 0.9)
+        soft = M.true_prob(vals, 89.5, 1.1)
+        self.assertTrue(tough["p"] < base["p"] < soft["p"])
+        self.assertAlmostEqual(base["hit"], 0.4)
+
+    def test_poisson_td(self):
+        r = M.true_prob([1, 0, 1, 2, 0, 1, 0, 1], 0.5, 1.0, poisson=True)
+        self.assertTrue(0.5 < r["p"] < 0.75)
+
+
+class Parsing(unittest.TestCase):
+    def test_parse_market(self):
+        m = {"title": "Josh Cuevas: 50+ receiving yards", "floor_strike": 49.5,
+             "ticker": "KXNFLRECYDS-26OCT25CINBAL-BALJCUEVAS85-50"}
+        p = M.parse_market(m)
+        self.assertEqual((p["player"], p["line"], p["code"]), ("Josh Cuevas", 49.5, "BALJCUEVAS85"))
+        g = {"home": "BAL", "away": "CIN"}
+        self.assertEqual(M.resolve_team(p["code"], g), "BAL")
+        self.assertEqual(M.resolve_team("GBCWATSON9", {"home": "GB", "away": "DAL"}), "GB")
+        self.assertEqual(M.resolve_team("GSWSCURRY30", {"home": "GS", "away": "LAL"}), "GS")
+
+    def test_parse_market_no_strike(self):
+        p = M.parse_market({"title": "LeBron James: 25+ points", "ticker": "KXNBAPTS-26DEC08LALBOS-LALLJAMES23-25"})
+        self.assertEqual(p["line"], 24.5)
+
+    def test_match_game(self):
+        start = datetime(2026, 10, 25, 17, 0, tzinfo=timezone.utc)
+        g = {"id": "1", "home": "BAL", "away": "CIN", "et_date": "26OCT25", "start": start}
+        self.assertIs(M.match_game("KXNFLRECYDS-26OCT25CINBAL", [g]), g)
+        w = {"id": "2", "home": "WSH", "away": "DAL", "et_date": "26OCT25", "start": start}
+        self.assertIs(M.match_game("KXNFLRECYDS-26OCT25DALWAS", [w]), w)
+        self.assertIsNone(M.match_game("KXNFLRECYDS-26OCT26CINBAL", [g]))
+
+    def test_gamelog(self):
+        j = {"names": ["points", "totalRebounds", "assists", "threePointFieldGoalsMade-threePointFieldGoalsAttempted"],
+             "events": {"a": {"gameDate": "2026-12-01"}, "b": {"gameDate": "2026-12-03"}, "c": {"gameDate": "2026-10-01"}},
+             "seasonTypes": [
+                 {"displayName": "2026-27 Regular Season", "categories": [{"events": [
+                     {"eventId": "a", "stats": ["30", "8", "5", "4-9"]},
+                     {"eventId": "b", "stats": ["22", "10", "7", "2-6"]}]}]},
+                 {"displayName": "2026-27 Preseason", "categories": [{"events": [
+                     {"eventId": "c", "stats": ["10", "2", "1", "0-2"]}]}]}]}
+        p = M.parse_gamelog(j)
+        self.assertEqual(len(p["rows"]), 2)
+        self.assertEqual(M.stat_values(p, {"stats": ["threePointFieldGoalsMade"]}, 10), [2.0, 4.0])
+        self.assertEqual(M.stat_values(p, {"stats": ["points"]}, 10), [22.0, 30.0])
+
+
+class EndToEnd(unittest.TestCase):
+    """Full run against canned API responses, checks windows, edges and moves."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        with open(os.path.join(self.tmp, "config.json"), "w") as f:
+            json.dump({"leagues": ["NFL"]}, f)
+        self.root = M.ROOT
+        M.ROOT = self.tmp
+        self.now = datetime.now(timezone.utc)
+        self.start = (self.now + timedelta(hours=5, minutes=50)).replace(second=0, microsecond=0)
+        self.ask = 0.40
+
+    def tearDown(self):
+        M.ROOT = self.root
+        shutil.rmtree(self.tmp)
+
+    def fake(self, url):
+        et = self.start.astimezone(M.ET).strftime("%y%b%d").upper()
+        if "/series?" in url:
+            return {"series": [{"ticker": "KXNFLRECYDS", "title": "Pro Football Receiving Yards"},
+                               {"ticker": "KXNFLWINS", "title": "Pro football exact wins"}]}
+        if "/markets?" in url:
+            return {"markets": [{
+                "ticker": f"KXNFLRECYDS-{et}DALGB-GBCWATSON9-70", "event_ticker": f"KXNFLRECYDS-{et}DALGB",
+                "title": "Christian Watson: 70+ receiving yards", "floor_strike": 69.5,
+                "yes_bid_dollars": f"{self.ask - 0.01:.2f}", "yes_ask_dollars": f"{self.ask:.2f}",
+                "no_ask_dollars": f"{1 - self.ask + 0.01:.2f}", "last_price_dollars": f"{self.ask:.2f}", "volume_fp": "1200.00"}],
+                "cursor": ""}
+        if "scoreboard" in url:
+            return {"events": [{"id": "999", "date": self.start.strftime("%Y-%m-%dT%H:%MZ"), "competitions": [{
+                "competitors": [{"homeAway": "home", "team": {"abbreviation": "GB"}},
+                                {"homeAway": "away", "team": {"abbreviation": "DAL"}}],
+                "venue": {"indoor": False, "address": {"city": "Green Bay", "state": "WI"}}}]}]}
+        if "/search?" in url and "espn" in url:
+            return {"items": [{"id": "1", "type": "player", "league": "nfl", "displayName": "Christian Watson",
+                               "teamRelationships": [{"core": {"abbreviation": "GB"}}]}]}
+        if "gamelog" in url:
+            yds = [88, 72, 95, 40, 110, 76, 81, 64, 102, 70]
+            return {"names": ["receptions", "receivingYards"],
+                    "events": {str(i): {"gameDate": f"2026-11-{10 + i:02d}"} for i in range(len(yds))},
+                    "seasonTypes": [{"displayName": "Regular Season", "categories": [{"events": [
+                        {"eventId": str(i), "stats": ["5", str(y)]} for i, y in enumerate(yds)]}]}]}
+        if "standings" in url:
+            return {"children": [{"standings": {"entries": [
+                {"team": {"abbreviation": "DAL"}, "stats": [{"name": "pointsAgainst", "value": 330}, {"name": "gamesPlayed", "value": 12}]},
+                {"team": {"abbreviation": "GB"}, "stats": [{"name": "pointsAgainst", "value": 230}, {"name": "gamesPlayed", "value": 12}]}]}}]}
+        if "injuries" in url:
+            return {"injuries": []}
+        if "geocoding" in url:
+            return {"results": [{"latitude": 44.5, "longitude": -88.0, "admin1": "Wisconsin"}]}
+        if "open-meteo.com/v1/forecast" in url:
+            hh = self.start.strftime("%Y-%m-%dT%H:00")
+            return {"hourly": {"time": [hh], "temperature_2m": [28], "precipitation": [0.0],
+                               "wind_speed_10m": [8], "wind_gusts_10m": [14]}}
+        raise AssertionError("unexpected url " + url)
+
+    def run_once(self):
+        M._cache.clear()
+        orig = M.get_json
+        M.get_json = lambda url, retries=2: self.fake(url)
+        try:
+            sys.argv = ["monitor.py"]
+            M.main()
+        finally:
+            M.get_json = orig
+
+    def test_windows_edges_moves(self):
+        self.run_once()
+        snaps = open(os.path.join(self.tmp, "data", "snapshots.csv")).read().splitlines()
+        self.assertEqual(len(snaps), 2)  # header + 1 prop, 6h window
+        self.assertIn(",6h,", snaps[1])
+        self.assertIn("EDGE", snaps[1])  # ~80% hit rate vs 40c ask, soft DAL defense
+        self.assertIn("Christian Watson", open(os.path.join(self.tmp, "EDGES.md")).read())
+
+        self.run_once()  # same window again: nothing new
+        self.assertEqual(len(open(os.path.join(self.tmp, "data", "snapshots.csv")).read().splitlines()), 2)
+
+        self.start = self.now + timedelta(hours=2, minutes=50)  # now inside the 3h window, price moved
+        self.ask = 0.55
+        self.run_once()
+        rows = open(os.path.join(self.tmp, "data", "snapshots.csv")).read().splitlines()
+        self.assertEqual(len(rows), 3)
+        self.assertIn(",3h,", rows[2])
+        moves = open(os.path.join(self.tmp, "MOVES.md")).read()
+        self.assertIn("6h → 3h", moves)
+        self.assertIn("+15.0", moves)
+
+
+if __name__ == "__main__":
+    unittest.main()

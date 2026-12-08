@@ -1,0 +1,44 @@
+name: Prop monitor
+
+on:
+  schedule:
+    # Every 30 minutes. Each game gets one snapshot as it enters the 12h, 6h, 3h and 1h windows.
+    # (GitHub can start scheduled runs a few minutes late.)
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Snapshot every game starting within 12 hours right now (test run)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prop-monitor
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline tests
+        run: python -m unittest discover -s tests -q
+      - name: Snapshot props
+        run: python monitor.py ${{ inputs.force && '--force' || '' }}
+      - name: Commit results
+        run: |
+          git config user.name "prop-monitor-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data state.json
+          # only commit when a snapshot was actually taken (keeps history clean)
+          if git diff --cached --quiet; then echo "No new snapshots"; exit 0; fi
+          git add -A EDGES.md MOVES.md
+          git commit -q -m "Snapshot $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M') PT"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

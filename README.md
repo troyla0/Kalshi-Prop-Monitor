@@ -1,1 +1,68 @@
-# Kalshi-Prop-Monitor
+# Kalshi star player prop monitor
+
+Watches Kalshi's NFL and NBA player prop markets and flags props where a model of the player's
+"true" chance beats the price Kalshi is charging. It runs by itself on GitHub's servers every
+30 minutes. Nothing runs on your computer. **It only monitors and recommends. It never places bets.**
+
+## Where to look
+
+- **[EDGES.md](EDGES.md)**: current edges for games that haven't started, biggest first.
+- **[MOVES.md](MOVES.md)**: line moves of 4+ points between snapshots in the last 48 hours.
+- `data/snapshots.csv`: every snapshot row (open in Google Sheets or Excel).
+- `data/moves.csv`: every logged move.
+
+## How it works
+
+For each game with props, it takes one snapshot when the game is **12h, 6h, 3h and 1h** from start.
+
+**Implied probability** is the Kalshi price. A YES contract that costs 40¢ means the market says 40%.
+The equivalent American odds are shown too (40% = +150, and 100 / (150 + 100) × 100 = 40%).
+
+**True probability** starts from the player's recent hit rate on that exact line (last 15 games;
+adds last season if this season is thin), then adjusts the player's average for:
+
+| Factor | Source | Effect |
+|---|---|---|
+| Matchup | Opponent points allowed per game vs league average (ESPN standings) | ×0.85 to ×1.15 |
+| Weather (outdoor NFL) | Open-Meteo forecast at kickoff | Wind 15+ mph ×0.94 and 20+ ×0.88 on passing/receiving; rain ×0.95; ≤20°F ×0.96; rushing gets a small bump |
+| Player's injury status | ESPN injury report | Out = skipped, Doubtful ×0.5, Questionable ×0.9 |
+| Star teammate ruled out | ESPN injury report | +4% (NFL) / +5% (NBA) usage bump per star out |
+
+The final number is half the adjusted hit rate and half a statistical model around the adjusted
+average (normal curve for yards/points, Poisson for touchdowns).
+
+**Edge** = true % minus implied %, checked for both YES (over) and NO (under). It's flagged when the
+edge is at least 5 points and the price is between 5¢ and 95¢.
+
+**Stars**: by default, every player Kalshi lists a prop for (Kalshi only lists props for the bigger
+names). To narrow it, add names to `watchlist` in `config.json`.
+
+## Settings (`config.json`)
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `leagues` | `["NFL","NBA"]` | Leagues to watch |
+| `snapshot_hours` | `[12,6,3,1]` | Hours before start to snapshot |
+| `edge_threshold_pts` | `5` | Minimum edge to flag |
+| `move_threshold_pts` | `4` | Minimum move to log |
+| `min_price_cents` / `max_price_cents` | `5` / `95` | Ignore long shots and near-locks |
+| `min_volume` | `0` | Ignore thinly traded markets |
+| `games_sample` | `15` | Recent games used for the hit rate |
+| `watchlist` | `[]` | Player names to limit to (empty = all) |
+| `series_override` | `{}` | Pin exact Kalshi series tickers per league, e.g. `{"NBA": ["KXNBAPTS"]}` |
+
+Edit the file on GitHub (pencil icon) and commit. The next run uses it.
+
+## Test run
+
+Actions tab → **Prop monitor** → **Run workflow**, tick *force* to snapshot every game starting in
+the next 12 hours right away.
+
+## Limits to keep in mind
+
+- The defense adjustment uses points allowed, not position-specific defense (e.g. yards allowed to WRs).
+- Injury news can land after a snapshot. Check the 1h snapshot before acting.
+- The model is a starting point, not a guarantee. Past hit rates don't guarantee future results.
+- GitHub can start scheduled runs a few minutes late, and pauses schedules on repos with no activity
+  for 60 days (this repo commits on its own, so that shouldn't happen during the season).
+- Private repos get 2,000 free Actions minutes a month; a 30-minute schedule uses about 1,450.
