@@ -805,12 +805,13 @@ def write_moves_md(path_csv, path_md, now, keep_hours=48):
 # ------------------------------------------------------------------------------------------------
 
 def _lazy_modules():
-    global F, NEWS
+    global F, NEWS, PAPER
     import features as F  # noqa: F811
     import news as NEWS  # noqa: F811
+    import paper as PAPER  # noqa: F811
 
 
-F = NEWS = None
+F = NEWS = PAPER = None
 
 
 def load_config():
@@ -946,6 +947,15 @@ def main():
     write_edges_md(os.path.join(ROOT, "data", "snapshots.csv"), os.path.join(ROOT, "EDGES.md"), now)
     write_moves_md(os.path.join(ROOT, "data", "moves.csv"), os.path.join(ROOT, "MOVES.md"), now)
     NEWS.write_md(state, os.path.join(ROOT, "NEWS.md"), now, cfg)
+    if not args.force:
+        try:
+            ledger = PAPER.load(ROOT)
+            PAPER.place(ledger, all_rows, now)
+            PAPER.settle(ledger, now)
+            PAPER.save(ROOT, ledger)
+            PAPER.write_md(ledger, os.path.join(ROOT, "PAPER.md"), now)
+        except Exception as e:  # paper trading must never block snapshots
+            log(f"paper trading failed: {e}")
 
     cutoff = now.timestamp() - 3 * 86400
     state["done"] = {k: v for k, v in state["done"].items() if v >= cutoff}

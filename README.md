@@ -8,6 +8,7 @@ Watches Kalshi's NFL and NBA player prop markets and flags props where a model o
 
 - **[EDGES.md](EDGES.md)**: current edges for games that haven't started, biggest first.
 - **[MOVES.md](MOVES.md)**: line moves of 4+ points between snapshots in the last 48 hours.
+- **[PAPER.md](PAPER.md)**: paper trading (pretend $10 bets) of the best pattern found so far: YES on NHL star props at the 1-hour snapshot, with NFL/NBA logged for comparison.
 - **[NEWS.md](NEWS.md)**: injury status changes and whether the Kalshi line has caught up yet.
 - **[BACKTEST2.md](BACKTEST2.md)**: test of the minutes / positional-defense / vacated-usage model.
 - `data/snapshots.csv`: every snapshot row (open in Google Sheets or Excel).

@@ -1,5 +1,6 @@
 """Offline tests: no network. Run with  python -m unittest discover -s tests"""
 import json
+import math
 import os
 import shutil
 import sys
@@ -197,4 +198,38 @@ class Features(unittest.TestCase):
         bumped = F.project(ft, "Tatum", "KXNBAPTS", 24.5, "ATL", vacated=0.3)
         self.assertGreater(bumped["p"], base["p"])
         self.assertIsNone(F.project(F.Features(c, "2026-11-02T08:00Z"), "Tatum", "KXNBAPTS", 24.5, "ATL"))
+        shutil.rmtree(tmp)
+
+
+class Paper(unittest.TestCase):
+    def test_place_settle_report(self):
+        import paper as P
+        now = datetime(2026, 12, 9, 2, 0, tzinfo=timezone.utc)
+        rows = [{"snapshot": "1h", "league": "NHL", "yes_ask_c": 20, "flag": "", "start_pt": "2026-12-08 19:00",
+                 "game": "EDM @ VAN", "player": "Connor McDavid", "prop": "1+ goals", "ticker": "KXNHLGOAL-26DEC08EDMVAN-EDMCMCDAVID97-1"},
+                {"snapshot": "1h", "league": "NHL", "yes_ask_c": 40, "flag": "", "start_pt": "2026-12-08 19:00",
+                 "game": "EDM @ VAN", "player": "Leon Draisaitl", "prop": "2+ points", "ticker": "KXNHLPTS-26DEC08EDMVAN-EDMLDRAISAITL29-2"},
+                {"snapshot": "3h", "league": "NHL", "yes_ask_c": 40, "flag": "", "start_pt": "2026-12-08 19:00",
+                 "game": "EDM @ VAN", "player": "X Y", "prop": "1+ points", "ticker": "KXNHLPTS-X-1"}]
+        ledger = []
+        self.assertEqual(P.place(ledger, rows, now), 2)
+        self.assertEqual(P.place(ledger, rows, now), 0)   # no duplicates
+        self.assertAlmostEqual(ledger[0]["contracts"], 50)
+        self.assertEqual(ledger[0]["fee"], 0.56)  # 7% x 50 x 0.2 x 0.8 = $0.56
+        orig = M.get_many
+        M.get_many = lambda urls, workers=8: [{"market": {"result": "yes", "status": "finalized"}},
+                                              {"market": {"result": "no", "status": "finalized"}}]
+        try:
+            later = now + timedelta(hours=6)
+            self.assertEqual(P.settle(ledger, later), 2)
+        finally:
+            M.get_many = orig
+        self.assertEqual(ledger[0]["status"], "won")
+        self.assertAlmostEqual(ledger[0]["pnl"], 50 - 10 - ledger[0]["fee"], places=2)
+        self.assertEqual(ledger[1]["pnl"], round(-10 - ledger[1]["fee"], 2))
+        tmp = tempfile.mkdtemp()
+        P.write_md(ledger, os.path.join(tmp, "PAPER.md"), later)
+        txt = open(os.path.join(tmp, "PAPER.md")).read()
+        self.assertIn("NHL_YES", txt)
+        self.assertIn("Connor McDavid", txt)
         shutil.rmtree(tmp)
