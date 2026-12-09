@@ -54,7 +54,8 @@ class Parsing(unittest.TestCase):
         self.assertIs(M.match_game("KXNFLRECYDS-26OCT25CINBAL", [g]), g)
         w = {"id": "2", "home": "WSH", "away": "DAL", "et_date": "26OCT25", "start": start}
         self.assertIs(M.match_game("KXNFLRECYDS-26OCT25DALWAS", [w]), w)
-        self.assertIsNone(M.match_game("KXNFLRECYDS-26OCT26CINBAL", [g]))
+        self.assertIs(M.match_game("KXNFLRECYDS-26OCT26CINBAL", [g]), g)   # 1-day slip allowed
+        self.assertIsNone(M.match_game("KXNFLRECYDS-26OCT28CINBAL", [g]))
 
     def test_gamelog(self):
         j = {"names": ["points", "totalRebounds", "assists", "threePointFieldGoalsMade-threePointFieldGoalsAttempted"],
@@ -82,6 +83,7 @@ class EndToEnd(unittest.TestCase):
         M.ROOT = self.tmp
         self.now = datetime.now(timezone.utc)
         self.start = (self.now + timedelta(hours=5, minutes=50)).replace(second=0, microsecond=0)
+        self.et = self.start.astimezone(M.ET).strftime("%y%b%d").upper()   # Kalshi's ticker date stays fixed
         self.ask = 0.40
 
     def tearDown(self):
@@ -89,7 +91,7 @@ class EndToEnd(unittest.TestCase):
         shutil.rmtree(self.tmp)
 
     def fake(self, url):
-        et = self.start.astimezone(M.ET).strftime("%y%b%d").upper()
+        et = self.et
         if "/series?" in url:
             return {"series": [{"ticker": "KXNFLRECYDS", "title": "Pro Football Receiving Yards"},
                                {"ticker": "KXNFLWINS", "title": "Pro football exact wins"}]}

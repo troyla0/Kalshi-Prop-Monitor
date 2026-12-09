@@ -350,16 +350,24 @@ def match_game(event_ticker, games):
     if not m:
         return None
     date, teams = m.groups()
+    try:
+        d0 = datetime.strptime(date, "%y%b%d")
+    except ValueError:
+        return None
+    best = None
     for g in games:
-        if g["et_date"] != date:
+        try:
+            gap = abs((datetime.strptime(g["et_date"], "%y%b%d") - d0).days)
+        except ValueError:
+            continue
+        if gap > 1:   # allow a 1-day slip (late games / time zones); prefer the exact date
             continue
         aa = [g["away"]] + TEAM_ALIASES.get(g["away"], [])
         hh = [g["home"]] + TEAM_ALIASES.get(g["home"], [])
-        for a in aa:
-            for h in hh:
-                if teams in (a + h, h + a):
-                    return g
-    return None
+        if any(teams in (a + h, h + a) for a in aa for h in hh):
+            if best is None or gap < best[0]:
+                best = (gap, g)
+    return best[1] if best else None
 
 
 def parse_gamelog(j):
@@ -884,9 +892,12 @@ def main():
                     G.update(hrs=hrs, bucket="preview-", key="")
                     due.append(G)
                 continue
-            if hrs <= 0 or hrs > hours[-1]:
+            # GitHub can run the schedule late or skip runs, so each window has some slack:
+            # the 1h snapshot is taken anywhere up to 1.5h out, 3h up to 4.5h, 6h up to 9h, 12h up to 13h.
+            limit = lambda h: h + 1 if h == hours[-1] else h * 1.5
+            if hrs <= 0 or hrs > limit(hours[-1]):
                 continue
-            bucket = next(h for h in hours if hrs <= h)
+            bucket = next(h for h in hours if hrs <= limit(h))
             key = f"{lg}:{gid}:{bucket}"
             if not args.force and key in state["done"]:
                 continue
