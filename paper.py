@@ -19,7 +19,7 @@ from datetime import datetime, timedelta
 
 import monitor as M
 
-STAKE = 10.0
+TO_WIN = 10.0   # each bet is sized so a win nets about $10 after Kalshi's fee
 STRATEGIES = {"NHL": "NHL_YES", "NFL": "NFL_YES", "NBA": "NBA_YES"}
 PRIMARY = "NHL_YES"
 
@@ -42,6 +42,14 @@ def fee(contracts, price):
     return math.ceil(0.07 * contracts * price * (1 - price) * 100 - 1e-9) / 100
 
 
+def size(price, to_win=TO_WIN):
+    """Smallest whole number of contracts whose win, after the taker fee, is at least `to_win`."""
+    c = max(1, math.ceil(to_win / ((1 - price) * (1 - 0.07 * price))))
+    while c * (1 - price) - fee(c, price) < to_win:
+        c += 1
+    return c
+
+
 def place(ledger, rows, now):
     """rows: snapshot rows from monitor. Bets every 1h-snapshot star prop with a YES ask between 3c and 97c."""
     have = {b["ticker"] for b in ledger}
@@ -56,11 +64,11 @@ def place(ledger, rows, now):
         if r.get("flag") == "PLAYER OUT":
             continue
         price = float(ask) / 100
-        contracts = STAKE / price
+        contracts = size(price)
         ledger.append({
             "strategy": strat, "placed": now.isoformat(), "start_pt": r["start_pt"], "league": r["league"],
             "game": r["game"], "player": r["player"], "prop": r["prop"], "series": r["ticker"].split("-")[0],
-            "ticker": r["ticker"], "price": price, "contracts": round(contracts, 4), "stake": STAKE,
+            "ticker": r["ticker"], "price": price, "contracts": contracts, "stake": round(contracts * price, 2),
             "fee": fee(contracts, price), "status": "open",
         })
         have.add(r["ticker"])
@@ -90,7 +98,7 @@ def settle(ledger, now):
         m = (j or {}).get("market") or {}
         result = m.get("result")
         if result == "yes":
-            b["status"], b["payout"] = "won", round(b["contracts"], 2)
+            b["status"], b["payout"] = "won", float(b["contracts"])
         elif result == "no":
             b["status"], b["payout"] = "lost", 0.0
         elif m.get("status") in ("settled", "finalized") or (now - datetime.fromisoformat(b["placed"]) > timedelta(days=4)):
@@ -126,8 +134,8 @@ def _row(label, s):
 def write_md(ledger, path, now):
     H = "| | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |\n|---|---|---|---|---|---|---|---|\n"
     out = [f"# Paper trading (pretend money, no real bets)\n\nUpdated {M.fmt_pt(now)} PT.\n\n"
-           f"**Rule being tested:** buy YES on every NHL star prop at the 1-hour snapshot, ${STAKE:.0f} each, at the Kalshi ask, "
-           "fees included. NFL and NBA are logged with the same rule for comparison. Bets settle from Kalshi's result after the game.\n\n"
+           f"**Rule being tested:** buy YES on every NHL star prop at the 1-hour snapshot, at the Kalshi ask, sized so each win "
+           f"nets about ${TO_WIN:.0f} after Kalshi's fee (whole contracts). Each loss costs the stake plus fee. NFL and NBA are logged with the same rule for comparison. Bets settle from Kalshi's result after the game.\n\n"
            "Judge it on **games**, not bets: props in the same game win or lose together. Give it at least 300 NHL games "
            "(about 4 weeks) before trusting it either way.\n\n## By strategy\n\n" + H]
     for strat in [PRIMARY] + [s for s in STRATEGIES.values() if s != PRIMARY]:
@@ -148,8 +156,9 @@ def write_md(ledger, path, now):
 
     done = sorted([b for b in nhl if b["status"] in ("won", "lost", "void")], key=lambda b: b.get("settled", ""), reverse=True)[:25]
     if done:
-        out.append("\n## Latest settled NHL bets\n\n| Game start (PT) | Game | Player | Prop | Price | Result | P/L |\n|---|---|---|---|---|---|---|\n")
+        out.append("\n## Latest settled NHL bets\n\n| Game start (PT) | Game | Player | Prop | Price | Contracts | Stake | Result | P/L |\n|---|---|---|---|---|---|---|---|---|\n")
         for b in done:
             out.append(f"| {b['start_pt'][5:]} | {b['game']} | {b['player']} | {b['prop']} | {b['price'] * 100:.0f}¢ | "
+                       f"{b['contracts']} | ${b['stake']:.2f} | "
                        f"{b['status']} | {b.get('pnl', 0):+.2f} |\n")
     open(path, "w").writelines(out)

@@ -216,8 +216,8 @@ class Paper(unittest.TestCase):
         ledger = []
         self.assertEqual(P.place(ledger, rows, now), 2)
         self.assertEqual(P.place(ledger, rows, now), 0)   # no duplicates
-        self.assertAlmostEqual(ledger[0]["contracts"], 50)
-        self.assertEqual(ledger[0]["fee"], 0.56)  # 7% x 50 x 0.2 x 0.8 = $0.56
+        self.assertEqual(ledger[0]["contracts"], P.size(0.2))
+        self.assertGreaterEqual(ledger[0]["contracts"] * 0.8 - ledger[0]["fee"], 10)
         orig = M.get_many
         M.get_many = lambda urls, workers=8: [{"market": {"result": "yes", "status": "finalized"}},
                                               {"market": {"result": "no", "status": "finalized"}}]
@@ -227,8 +227,8 @@ class Paper(unittest.TestCase):
         finally:
             M.get_many = orig
         self.assertEqual(ledger[0]["status"], "won")
-        self.assertAlmostEqual(ledger[0]["pnl"], 50 - 10 - ledger[0]["fee"], places=2)
-        self.assertEqual(ledger[1]["pnl"], round(-10 - ledger[1]["fee"], 2))
+        self.assertAlmostEqual(ledger[0]["pnl"], ledger[0]["contracts"] - ledger[0]["stake"] - ledger[0]["fee"], places=2)
+        self.assertEqual(ledger[1]["pnl"], round(-ledger[1]["stake"] - ledger[1]["fee"], 2))
         tmp = tempfile.mkdtemp()
         P.write_md(ledger, os.path.join(tmp, "PAPER.md"), later)
         txt = open(os.path.join(tmp, "PAPER.md")).read()
