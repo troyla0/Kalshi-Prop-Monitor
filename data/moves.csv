@@ -131,3 +131,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-08 13:28,NBA,BOS @ ATL,2026-12-08 16:00,Nickeil Alexander-Walker,20+ points,6h,3h,51.0,47.0,-4.0,44.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC08BOSATL-ATLNALEXANDERWALKER7-20
 2026-12-08 13:28,NHL,SEA @ SJ,2026-12-08 19:00,Macklin Celebrini,4+ points,12h,6h,11.0,7.0,-4.0,6.8,Market moving toward model (edge shrinking),KXNHLPTS-26DEC08SEASJ-SJMCELEBRINI71-4
 2026-12-08 13:28,NHL,SEA @ SJ,2026-12-08 19:00,Macklin Celebrini,3+ points,12h,6h,23.0,19.0,-4.0,19.1,Market moving toward model (edge shrinking),KXNHLPTS-26DEC08SEASJ-SJMCELEBRINI71-3
+2026-12-09 14:44,NHL,SJ @ LA,2026-12-09 18:30,Artemi Panarin,1+ points,6h,3h,70.0,74.0,4.0,73.2,Market moving toward model (edge shrinking),KXNHLPTS-26DEC09SJLA-LAAPANARIN10-1

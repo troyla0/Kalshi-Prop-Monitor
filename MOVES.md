@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-09 13:14 PT.
+Updated 2026-12-09 14:44 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-09 14:44 | SJ @ LA | Artemi Panarin | 1+ points | 6h → 3h | 70.0 → 74.0 | +4.0 | 73.2 | Market moving toward model (edge shrinking) |
 | 12-08 13:28 | SEA @ SJ | Macklin Celebrini | 3+ points | 12h → 6h | 23.0 → 19.0 | -4.0 | 19.1 | Market moving toward model (edge shrinking) |
 | 12-08 13:28 | SEA @ SJ | Macklin Celebrini | 4+ points | 12h → 6h | 11.0 → 7.0 | -4.0 | 6.8 | Market moving toward model (edge shrinking) |
 | 12-08 13:28 | BOS @ ATL | Nickeil Alexander-Walker | 20+ points | 6h → 3h | 51.0 → 47.0 | -4.0 | 44.9 | Market moving toward model (edge shrinking) |
