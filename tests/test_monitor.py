@@ -235,3 +235,27 @@ class Paper(unittest.TestCase):
         self.assertIn("NHL_YES", txt)
         self.assertIn("Connor McDavid", txt)
         shutil.rmtree(tmp)
+
+
+class Tracker(unittest.TestCase):
+    def test_queue_picks(self):
+        import tracker as T
+        now = datetime(2026, 12, 9, 2, 0, tzinfo=timezone.utc)
+        base = {"snapshot": "1h", "league": "NHL", "start_pt": "2026-12-08 19:00", "game": "EDM @ VAN",
+                "games_used": "15", "line": "1.5", "weather": "Indoor"}
+        rows = [dict(base, player="A B", prop="2+ assists", yes_ask_c="8", no_ask_c="93", true_pct="6.4",
+                     hit_rate_pct="0", flag="", best_side="NO (under)", ticker="KXNHLAST-26DEC08EDMVAN-EDMAB1-2"),
+                dict(base, player="C D", prop="1+ goals", yes_ask_c="36", no_ask_c="66", true_pct="41",
+                     hit_rate_pct="50", flag="EDGE", best_side="YES (over)", ticker="KXNHLGOAL-26DEC08EDMVAN-EDMCD2-1"),
+                dict(base, player="E F", prop="1+ points", yes_ask_c="97", no_ask_c="4", true_pct="99",
+                     hit_rate_pct="100", flag="", best_side="", ticker="KXNHLPTS-26DEC08EDMVAN-EDMEF3-1")]
+        q = []
+        self.assertEqual(T.queue(q, rows, now), 2)
+        self.assertEqual(T.queue(q, rows, now), 0)   # no duplicates
+        safe = q[0]
+        self.assertEqual(safe["kind"], "SAFEST")
+        self.assertEqual(safe["row"][4], "A B Under 1.5 Assists (No on 2+)")
+        self.assertEqual(safe["row"][6], "-1329")
+        self.assertEqual(len(safe["row"]), 22)
+        self.assertEqual(q[1]["row"][4], "C D 1+ Goals")
+        self.assertEqual(T.american(0.36), "+178")

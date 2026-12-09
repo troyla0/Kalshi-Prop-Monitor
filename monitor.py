@@ -967,6 +967,14 @@ def main():
             PAPER.write_md(ledger, os.path.join(ROOT, "PAPER.md"), now)
         except Exception as e:  # paper trading must never block snapshots
             log(f"paper trading failed: {e}")
+        try:
+            import tracker as TR
+            q = TR.load(ROOT)
+            TR.queue(q, all_rows, now)
+            TR.settle(q, now)
+            TR.save(ROOT, q)
+        except Exception as e:  # the tracker queue must never block snapshots
+            log(f"tracker queue failed: {e}")
 
     cutoff = now.timestamp() - 3 * 86400
     state["done"] = {k: v for k, v in state["done"].items() if v >= cutoff}

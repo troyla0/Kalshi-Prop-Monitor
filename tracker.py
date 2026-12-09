@@ -1,0 +1,165 @@
+"""
+Bet Tracker queue: the picks the monitor identifies, ready to copy into the Google Sheet "Bet Tracker" (Bet Log tab).
+
+At each game's 1-hour snapshot the monitor queues:
+  SAFEST - the single safest bet in the game: a side priced 80-95c whose model probability is at least 85% and
+           no more than 1 point below the price (Kalshi's price is usually the better estimate, so we only take
+           favorites the model agrees with).
+  EDGE   - every prop the monitor flagged EDGE (model 3-15 points above the price). Backtests show these are mostly
+           model error; they are logged so the tracker can show how they actually do.
+After the game, Kalshi's own market result fills in Win / Loss / Void.
+
+Nothing here places an order. Queue: data/tracker_queue.json. Each entry's `row` is Bet Log columns A-V.
+The sync into Google Sheets is done by a scheduled Claude task that reads this file; it dedupes on column V
+(the Kalshi market link) and fills in column Q (Result).
+"""
+import json
+import os
+from datetime import datetime, timedelta
+
+import monitor as M
+import paper as P
+
+MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 80, 95, 85, 1
+
+
+def _path(root):
+    return os.path.join(root, "data", "tracker_queue.json")
+
+
+def load(root):
+    p = _path(root)
+    return json.load(open(p)) if os.path.exists(p) else []
+
+
+def save(root, q):
+    os.makedirs(os.path.join(root, "data"), exist_ok=True)
+    json.dump(q, open(_path(root), "w"), indent=1)
+
+
+def american(p):
+    """p is a probability 0-1. Favorites get negative odds."""
+    if p >= 0.5:
+        return f"-{round(p / (1 - p) * 100)}"
+    return f"+{round((1 - p) / p * 100)}"
+
+
+def _f(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def sides(r):
+    """Yield (side, price_c, model_pct, hit_pct) for both sides of a snapshot row that have a price and a model."""
+    tp, hr = _f(r.get("true_pct")), _f(r.get("hit_rate_pct"))
+    for side, ask in (("YES", _f(r.get("yes_ask_c"))), ("NO", _f(r.get("no_ask_c")))):
+        if ask is None or tp is None or not 0 < ask < 100:
+            continue
+        m = tp if side == "YES" else 100 - tp
+        h = None if hr is None else (hr if side == "YES" else 100 - hr)
+        yield side, ask, m, h
+
+
+def safest(rows):
+    best = None
+    for r in rows:
+        if r.get("flag") in ("PLAYER OUT", "NO STATS"):
+            continue
+        for side, ask, m, h in sides(r):
+            if MIN_PRICE <= ask <= MAX_PRICE and m >= MIN_MODEL and m >= ask - MAX_BELOW_PRICE:
+                if best is None or m > best[3]:
+                    best = (r, side, ask, m, h)
+    return best
+
+
+def _entry(r, side, ask, m, h, kind, rank):
+    p = ask / 100
+    c = P.size(p)
+    stake = round(c * p, 2)
+    fee = P.fee(c, p)
+    stat = r["prop"].split(" ", 1)[1].title() if " " in r["prop"] else r["prop"]
+    if side == "YES":
+        sel, ou = f"{r['player']} {r['prop'].split(' ', 1)[0]} {stat}", "Over"
+    else:
+        sel, ou = f"{r['player']} Under {r['line']} {stat} (No on {r['prop'].split(' ', 1)[0]})", "Under"
+    st = datetime.strptime(r["start_pt"], "%Y-%m-%d %H:%M")
+    games = r.get("games_used") or "?"
+    hits = "" if h is None else f"; this side hit in {round(h / 100 * float(games)) if games != '?' else '?'} of last {games} games"
+    why = ("Safest bet in the game: favorite the model agrees with." if kind == "SAFEST"
+           else "Model EDGE flag. Backtests show most model edges are model error, so treat as a test.")
+    note = (f"Kalshi API monitor ({kind}), 1h before start (game {st.strftime('%b %-d %-I:%M %p')} PT). "
+            f"{side} ask {ask:.0f}¢ (implied {ask:.0f}%); model {m:.1f}%{hits}. Edge {m - ask:+.1f} pts. {why} "
+            f"To net $10 after fees: {c} contracts, ${stake:.2f} stake + ${fee:.2f} fee. Auto-added; not placed.")
+    weather = r.get("weather") or ""
+    weather = "INDOOR" if weather.lower() in ("indoor", "") and r["league"] != "NFL" else weather
+    link = f"https://kalshi.com/markets/{r['ticker'].split('-')[0].lower()}#{r['ticker']}-{side}"
+    row = [st.strftime("%m/%d/%Y"), r["league"], r["game"], stat, sel, ou, american(p), "Kalshi API", "Kalshi API",
+           "", str(rank), "Not Placed", "Kalshi", "", "", "", "Pending", "", "", note, weather, link]
+    return {"key": f"{r['ticker']}|{side}", "ticker": r["ticker"], "side": side, "kind": kind,
+            "start_pt": r["start_pt"], "added": None, "result": "Pending", "row": row}
+
+
+def queue(q, rows, now):
+    """rows: this run's snapshot rows. Queues picks from games that just took their 1h snapshot."""
+    have = {e["key"] for e in q}
+    by_game = {}
+    for r in rows:
+        if r.get("snapshot") == "1h":
+            by_game.setdefault((r["league"], r["game"], r["start_pt"]), []).append(r)
+    n = 0
+    for (lg, game, start), rs in sorted(by_game.items(), key=lambda kv: kv[0][2]):
+        picks = []
+        s = safest(rs)
+        if s:
+            picks.append((*s, "SAFEST"))
+        for r in rs:
+            if r.get("flag") == "EDGE":
+                side = "YES" if (r.get("best_side") or "").startswith("YES") else "NO"
+                for sd, ask, m, h in sides(r):
+                    if sd == side:
+                        picks.append((r, sd, ask, m, h, "EDGE"))
+        day = start[:10]
+        for r, side, ask, m, h, kind in picks:
+            key = f"{r['ticker']}|{side}"
+            if key in have:
+                continue
+            rank = 1 + sum(1 for e in q if e["start_pt"][:10] == day)
+            e = _entry(r, side, ask, m, h, kind, rank)
+            e["added"] = now.isoformat()
+            q.append(e)
+            have.add(key)
+            n += 1
+    if n:
+        M.log(f"tracker: queued {n} picks for the Bet Tracker")
+    return n
+
+
+def settle(q, now):
+    due = []
+    for e in q:
+        if e["result"] != "Pending":
+            continue
+        st = datetime.strptime(e["start_pt"], "%Y-%m-%d %H:%M").replace(tzinfo=M.PT)
+        if now - st >= timedelta(hours=3):
+            due.append(e)
+    if not due:
+        return 0
+    res = M.get_many([f"{M.KALSHI}/markets/{e['ticker']}" for e in due], workers=6)
+    n = 0
+    for e, j in zip(due, res):
+        m = (j or {}).get("market") or {}
+        r = m.get("result")
+        if r in ("yes", "no"):
+            e["result"] = "Win" if r == e["side"].lower() else "Loss"
+        elif m.get("status") in ("settled", "finalized") or now - datetime.fromisoformat(e["added"]) > timedelta(days=4):
+            e["result"] = "Void"
+        else:
+            continue
+        e["row"][16] = e["result"]
+        e["settled"] = now.isoformat()
+        n += 1
+    if n:
+        M.log(f"tracker: graded {n} picks")
+    return n
