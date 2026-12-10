@@ -6,7 +6,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-09 16:00",
   "added": "2026-12-09T22:44:09.817592+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/09/2026",
    "NHL",
@@ -24,13 +24,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 1h before start (game Dec 9 4:00 PM PT). NO ask 95\u00a2 (implied 95%); model 94.2%; this side hit in 15 of last 15 games. Edge -0.8 pts. Safest bet in the game: favorite the model agrees with. To net $10 after fees: 215 contracts, $204.25 stake + $0.72 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlpts#KXNHLPTS-26DEC09DETNJ-DETLRAYMOND23-3-NO"
-  ]
+  ],
+  "settled": "2026-12-10T04:19:08.673093+00:00"
  },
  {
   "key": "KXNHLGOAL-26DEC09DETNJ-NJCBROWN16-1|YES",
@@ -39,7 +40,7 @@
   "kind": "EDGE",
   "start_pt": "2026-12-09 16:00",
   "added": "2026-12-09T22:44:09.817592+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/09/2026",
    "NHL",
@@ -57,13 +58,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (EDGE), 1h before start (game Dec 9 4:00 PM PT). YES ask 28\u00a2 (implied 28%); model 36.0%; this side hit in 9 of last 15 games. Edge +8.0 pts. Model EDGE flag. Backtests show most model edges are model error, so treat as a test. To net $10 after fees: 15 contracts, $4.20 stake + $0.22 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlgoal#KXNHLGOAL-26DEC09DETNJ-NJCBROWN16-1-YES"
-  ]
+  ],
+  "settled": "2026-12-10T04:19:08.673093+00:00"
  },
  {
   "key": "KXNHLAST-26DEC09DETNJ-NJAGRITSYUK81-1|YES",
@@ -72,7 +74,7 @@
   "kind": "EDGE",
   "start_pt": "2026-12-09 16:00",
   "added": "2026-12-09T22:44:09.817592+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/09/2026",
    "NHL",
@@ -90,13 +92,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (EDGE), 1h before start (game Dec 9 4:00 PM PT). YES ask 36\u00a2 (implied 36%); model 42.4%; this side hit in 9 of last 15 games. Edge +6.4 pts. Model EDGE flag. Backtests show most model edges are model error, so treat as a test. To net $10 after fees: 17 contracts, $6.12 stake + $0.28 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlast#KXNHLAST-26DEC09DETNJ-NJAGRITSYUK81-1-YES"
-  ]
+  ],
+  "settled": "2026-12-10T04:19:08.673093+00:00"
  },
  {
   "key": "KXNHLGOAL-26DEC09DETNJ-NJTMEIER28-1|YES",
@@ -105,7 +108,7 @@
   "kind": "EDGE",
   "start_pt": "2026-12-09 16:00",
   "added": "2026-12-09T22:44:09.817592+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/09/2026",
    "NHL",
@@ -123,13 +126,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (EDGE), 1h before start (game Dec 9 4:00 PM PT). YES ask 33\u00a2 (implied 33%); model 39.3%; this side hit in 9 of last 15 games. Edge +6.3 pts. Model EDGE flag. Backtests show most model edges are model error, so treat as a test. To net $10 after fees: 16 contracts, $5.28 stake + $0.25 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlgoal#KXNHLGOAL-26DEC09DETNJ-NJTMEIER28-1-YES"
-  ]
+  ],
+  "settled": "2026-12-10T04:19:08.673093+00:00"
  },
  {
   "key": "KXNHLPTS-26DEC09DETNJ-NJAGRITSYUK81-1|YES",
@@ -138,7 +142,7 @@
   "kind": "EDGE",
   "start_pt": "2026-12-09 16:00",
   "added": "2026-12-09T22:44:09.817592+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/09/2026",
    "NHL",
@@ -156,13 +160,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (EDGE), 1h before start (game Dec 9 4:00 PM PT). YES ask 52\u00a2 (implied 52%); model 55.4%; this side hit in 10 of last 15 games. Edge +3.4 pts. Model EDGE flag. Backtests show most model edges are model error, so treat as a test. To net $10 after fees: 22 contracts, $11.44 stake + $0.39 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlpts#KXNHLPTS-26DEC09DETNJ-NJAGRITSYUK81-1-YES"
-  ]
+  ],
+  "settled": "2026-12-10T04:19:08.673093+00:00"
  },
  {
   "key": "KXNHLAST-26DEC09DETNJ-NJNHISCHIER13-1|YES",
@@ -171,7 +176,7 @@
   "kind": "EDGE",
   "start_pt": "2026-12-09 16:00",
   "added": "2026-12-09T22:44:09.817592+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/09/2026",
    "NHL",
@@ -189,13 +194,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (EDGE), 1h before start (game Dec 9 4:00 PM PT). YES ask 45\u00a2 (implied 45%); model 48.4%; this side hit in 9 of last 15 games. Edge +3.4 pts. Model EDGE flag. Backtests show most model edges are model error, so treat as a test. To net $10 after fees: 19 contracts, $8.55 stake + $0.33 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlast#KXNHLAST-26DEC09DETNJ-NJNHISCHIER13-1-YES"
-  ]
+  ],
+  "settled": "2026-12-10T04:19:08.673093+00:00"
  },
  {
   "key": "KXNHLPTS-26DEC09DETNJ-NJNHISCHIER13-1|YES",
@@ -204,7 +210,7 @@
   "kind": "EDGE",
   "start_pt": "2026-12-09 16:00",
   "added": "2026-12-09T22:44:09.817592+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/09/2026",
    "NHL",
@@ -222,13 +228,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (EDGE), 1h before start (game Dec 9 4:00 PM PT). YES ask 63\u00a2 (implied 63%); model 66.1%; this side hit in 12 of last 15 games. Edge +3.1 pts. Model EDGE flag. Backtests show most model edges are model error, so treat as a test. To net $10 after fees: 29 contracts, $18.27 stake + $0.48 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlpts#KXNHLPTS-26DEC09DETNJ-NJNHISCHIER13-1-YES"
-  ]
+  ],
+  "settled": "2026-12-10T04:19:08.673093+00:00"
  },
  {
   "key": "KXNHLGOAL-26DEC09DETNJ-DETLRAYMOND23-1|YES",
@@ -237,7 +244,7 @@
   "kind": "EDGE",
   "start_pt": "2026-12-09 16:00",
   "added": "2026-12-09T22:44:09.817592+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/09/2026",
    "NHL",
@@ -255,13 +262,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (EDGE), 1h before start (game Dec 9 4:00 PM PT). YES ask 26\u00a2 (implied 26%); model 29.0%; this side hit in 6 of last 15 games. Edge +3.0 pts. Model EDGE flag. Backtests show most model edges are model error, so treat as a test. To net $10 after fees: 14 contracts, $3.64 stake + $0.19 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlgoal#KXNHLGOAL-26DEC09DETNJ-DETLRAYMOND23-1-YES"
-  ]
+  ],
+  "settled": "2026-12-10T04:19:08.673093+00:00"
  },
  {
   "key": "KXNHLPTS-26DEC09TORDAL-DALJROBERTSON21-2|YES",
@@ -270,7 +278,7 @@
   "kind": "EDGE",
   "start_pt": "2026-12-09 16:30",
   "added": "2026-12-10T00:12:01.295651+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/09/2026",
    "NHL",
@@ -288,13 +296,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (EDGE), 1h before start (game Dec 9 4:30 PM PT). YES ask 36\u00a2 (implied 36%); model 40.3%; this side hit in 8 of last 15 games. Edge +4.3 pts. Model EDGE flag. Backtests show most model edges are model error, so treat as a test. To net $10 after fees: 17 contracts, $6.12 stake + $0.28 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlpts#KXNHLPTS-26DEC09TORDAL-DALJROBERTSON21-2-YES"
-  ]
+  ],
+  "settled": "2026-12-10T04:19:08.673093+00:00"
  },
  {
   "key": "KXNHLPTS-26DEC09TORDAL-DALWJOHNSTON53-1|YES",
@@ -303,7 +312,7 @@
   "kind": "EDGE",
   "start_pt": "2026-12-09 16:30",
   "added": "2026-12-10T00:12:01.295651+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/09/2026",
    "NHL",
@@ -321,13 +330,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (EDGE), 1h before start (game Dec 9 4:30 PM PT). YES ask 67\u00a2 (implied 67%); model 70.2%; this side hit in 13 of last 15 games. Edge +3.2 pts. Model EDGE flag. Backtests show most model edges are model error, so treat as a test. To net $10 after fees: 32 contracts, $21.44 stake + $0.50 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlpts#KXNHLPTS-26DEC09TORDAL-DALWJOHNSTON53-1-YES"
-  ]
+  ],
+  "settled": "2026-12-10T04:19:08.673093+00:00"
  },
  {
   "key": "KXNHLGOAL-26DEC09SJLA-LAAPANARIN10-2|NO",
