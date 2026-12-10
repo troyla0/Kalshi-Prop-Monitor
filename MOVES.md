@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-10 13:27 PT.
+Updated 2026-12-10 14:52 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -21,8 +21,3 @@ Updated 2026-12-10 13:27 PT.
 | 12-10 08:44 | CLE @ MIA | Donovan Mitchell | 6+ rebounds | 12h → 6h | 33.0 → 29.0 | -4.0 | 27.6 | Market moving toward model (edge shrinking) |
 | 12-10 08:44 | CHI @ ORL | Norman Powell | 2+ rebounds | 12h → 6h | 71.0 → 67.0 | -4.0 | 71.2 | Market moving away from model (edge growing) |
 | 12-09 14:44 | SJ @ LA | Artemi Panarin | 1+ points | 6h → 3h | 70.0 → 74.0 | +4.0 | 73.2 | Market moving toward model (edge shrinking) |
-| 12-08 13:28 | SEA @ SJ | Macklin Celebrini | 3+ points | 12h → 6h | 23.0 → 19.0 | -4.0 | 19.1 | Market moving toward model (edge shrinking) |
-| 12-08 13:28 | SEA @ SJ | Macklin Celebrini | 4+ points | 12h → 6h | 11.0 → 7.0 | -4.0 | 6.8 | Market moving toward model (edge shrinking) |
-| 12-08 13:28 | BOS @ ATL | Nickeil Alexander-Walker | 20+ points | 6h → 3h | 51.0 → 47.0 | -4.0 | 44.9 | Market moving toward model (edge shrinking) |
-| 12-08 13:28 | SA @ MEM | Stephon Castle | 15+ points | 12h → 6h | 64.0 → 60.0 | -4.0 | 62.0 | Market moving away from model (edge growing) |
-| 12-08 13:28 | SA @ MEM | Stephon Castle | 20+ points | 12h → 6h | 35.0 → 31.0 | -4.0 | 33.1 | Market moving away from model (edge growing) |
