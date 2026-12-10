@@ -141,3 +141,10 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-10 08:44,NHL,CHI @ WPG,2026-12-10 16:00,Kyle Connor,4+ points,12h,6h,11.0,7.0,-4.0,5.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC10CHIWPG-WPGKCONNOR81-4
 2026-12-10 08:44,NHL,CHI @ WPG,2026-12-10 16:00,Mark Scheifele,2+ assists,12h,6h,25.0,21.0,-4.0,21.0,Market moving toward model (edge shrinking),KXNHLAST-26DEC10CHIWPG-WPGMSCHEIFELE55-2
 2026-12-10 08:44,NHL,BOS @ TB,2026-12-10 16:00,Morgan Geekie,1+ assists,12h,6h,40.0,36.0,-4.0,39.3,Market moving away from model (edge growing),KXNHLAST-26DEC10BOSTB-BOSMGEEKIE39-1
+2026-12-10 10:32,NBA,MIN @ SAC,2026-12-10 19:00,Domantas Sabonis,12+ rebounds,12h,6h,52.0,48.0,-4.0,47.9,Market moving toward model (edge shrinking),KXNBAREB-26DEC10MINSAC-SACDSABONIS11-12
+2026-12-10 10:32,NBA,UTAH @ LAL,2026-12-10 19:00,Keyonte George,20+ points,12h,6h,53.0,48.0,-5.0,50.5,Market moving away from model (edge growing),KXNBAPTS-26DEC10UTALAL-UTAKGEORGE3-20
+2026-12-10 10:32,NBA,UTAH @ LAL,2026-12-10 19:00,Walker Kessler,15+ points,12h,6h,44.0,40.0,-4.0,37.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC10UTALAL-LALWKESSLER14-15
+2026-12-10 10:32,NBA,UTAH @ LAL,2026-12-10 19:00,Austin Reaves,30+ points,12h,6h,51.0,47.0,-4.0,36.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC10UTALAL-LALAREAVES15-30
+2026-12-10 10:32,NBA,UTAH @ LAL,2026-12-10 19:00,Austin Reaves,8+ assists,12h,6h,34.0,28.0,-6.0,19.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC10UTALAL-LALAREAVES15-8
+2026-12-10 10:32,NBA,UTAH @ LAL,2026-12-10 19:00,Austin Reaves,6+ assists,12h,6h,63.0,54.0,-9.0,43.1,Market moving toward model (edge shrinking),KXNBAAST-26DEC10UTALAL-LALAREAVES15-6
+2026-12-10 10:32,NBA,UTAH @ LAL,2026-12-10 19:00,Austin Reaves,4+ assists,12h,6h,88.0,83.0,-5.0,78.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC10UTALAL-LALAREAVES15-4

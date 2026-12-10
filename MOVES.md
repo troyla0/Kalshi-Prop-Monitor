@@ -1,8 +1,15 @@
 # Line moves (last 48h)
-Updated 2026-12-10 08:44 PT.
+Updated 2026-12-10 10:32 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-10 10:32 | UTAH @ LAL | Austin Reaves | 4+ assists | 12h → 6h | 88.0 → 83.0 | -5.0 | 78.7 | Market moving toward model (edge shrinking) |
+| 12-10 10:32 | UTAH @ LAL | Austin Reaves | 6+ assists | 12h → 6h | 63.0 → 54.0 | -9.0 | 43.1 | Market moving toward model (edge shrinking) |
+| 12-10 10:32 | UTAH @ LAL | Austin Reaves | 8+ assists | 12h → 6h | 34.0 → 28.0 | -6.0 | 19.9 | Market moving toward model (edge shrinking) |
+| 12-10 10:32 | UTAH @ LAL | Austin Reaves | 30+ points | 12h → 6h | 51.0 → 47.0 | -4.0 | 36.6 | Market moving toward model (edge shrinking) |
+| 12-10 10:32 | UTAH @ LAL | Walker Kessler | 15+ points | 12h → 6h | 44.0 → 40.0 | -4.0 | 37.2 | Market moving toward model (edge shrinking) |
+| 12-10 10:32 | UTAH @ LAL | Keyonte George | 20+ points | 12h → 6h | 53.0 → 48.0 | -5.0 | 50.5 | Market moving away from model (edge growing) |
+| 12-10 10:32 | MIN @ SAC | Domantas Sabonis | 12+ rebounds | 12h → 6h | 52.0 → 48.0 | -4.0 | 47.9 | Market moving toward model (edge shrinking) |
 | 12-10 08:44 | BOS @ TB | Morgan Geekie | 1+ assists | 12h → 6h | 40.0 → 36.0 | -4.0 | 39.3 | Market moving away from model (edge growing) |
 | 12-10 08:44 | CHI @ WPG | Mark Scheifele | 2+ assists | 12h → 6h | 25.0 → 21.0 | -4.0 | 21.0 | Market moving toward model (edge shrinking) |
 | 12-10 08:44 | CHI @ WPG | Kyle Connor | 4+ points | 12h → 6h | 11.0 → 7.0 | -4.0 | 5.6 | Market moving toward model (edge shrinking) |
