@@ -21,7 +21,7 @@ import monitor as M
 import paper as P
 
 MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 80, 95, 85, 1
-PICK_SNAPSHOTS = ("3h", "1h")   # pick at the 3h snapshot so it reaches the sheet before the game; 1h is a fallback
+PICK_SNAPSHOTS = ("12h", "6h", "3h", "1h")   # pick at the morning (12h) snapshot so picks are in the sheet by morning; later snapshots are fallbacks
 LOG_EDGES = False   # Dec 11: user asked to log only the safest bet per game (edges went 54-92 on Dec 10)
 
 
