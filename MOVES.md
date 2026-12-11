@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-11 10:52 PT.
+Updated 2026-12-11 12:33 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-11 12:33 | NYI @ CAR | Andrei Svechnikov | 1+ assists | 6h → 3h | 48.0 → 41.0 | -7.0 | 37.3 | Market moving toward model (edge shrinking) |
+| 12-11 12:33 | SA @ BOS | Stephon Castle | 15+ points | 6h → 3h | 68.0 → 63.0 | -5.0 | 63.6 | Market moving toward model (edge shrinking) |
+| 12-11 12:33 | SA @ BOS | Stephon Castle | 20+ points | 6h → 3h | 40.0 → 36.0 | -4.0 | 36.1 | Market moving toward model (edge shrinking) |
 | 12-11 10:52 | LA @ SJ | Macklin Celebrini | 4+ points | 12h → 6h | 16.0 → 8.0 | -8.0 | 6.7 | Market moving toward model (edge shrinking) |
 | 12-11 09:36 | SA @ BOS | Jayson Tatum | 1+ threes | 12h → 6h | 96.0 → 92.0 | -4.0 | 91.1 | Market moving toward model (edge shrinking) |
 | 12-11 09:36 | SA @ BOS | Victor Wembanyama | 1+ threes | 12h → 6h | 92.0 → 88.0 | -4.0 | 86.7 | Market moving toward model (edge shrinking) |
