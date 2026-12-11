@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-11 09:36 PT.
+Updated 2026-12-11 10:52 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-11 10:52 | LA @ SJ | Macklin Celebrini | 4+ points | 12h → 6h | 16.0 → 8.0 | -8.0 | 6.7 | Market moving toward model (edge shrinking) |
 | 12-11 09:36 | SA @ BOS | Jayson Tatum | 1+ threes | 12h → 6h | 96.0 → 92.0 | -4.0 | 91.1 | Market moving toward model (edge shrinking) |
 | 12-11 09:36 | SA @ BOS | Victor Wembanyama | 1+ threes | 12h → 6h | 92.0 → 88.0 | -4.0 | 86.7 | Market moving toward model (edge shrinking) |
 | 12-11 09:36 | SA @ BOS | Jayson Tatum | 4+ rebounds | 12h → 6h | 95.0 → 90.0 | -5.0 | 90.5 | Market moving toward model (edge shrinking) |
