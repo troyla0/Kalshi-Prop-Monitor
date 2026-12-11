@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-11 12:33 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-11 13:42 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -8,44 +8,44 @@ Updated 2026-12-11 12:33 PT. Status changes in the last 48h for star prop player
 |---|---|---|---|---|---|---|---|---|
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 54% | 55% | +1 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 88% | 89% | +1 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 18% | 20% | +2 | **NOT PRICED YET** |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 53% | 54% | +1 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 76% | 74% | -2 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 8+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 78% | 80% | +2 | **NOT PRICED YET** |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 40% | -2 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 67% | 65% | -2 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 92% | 88% | -4 | priced in |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 25+ points | over ↓ | 22% | 15% | -7 | priced in |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 20+ points | over ↓ | 42% | 34% | -8 | priced in |
+| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 25+ points | over ↓ | 22% | 14% | -8 | priced in |
+| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 20+ points | over ↓ | 42% | 31% | -11 | priced in |
 | 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 15+ points | over ↓ | 69% | 61% | -8 | priced in |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 10+ points | over ↓ | 90% | 86% | -4 | priced in |
+| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 10+ points | over ↓ | 90% | 84% | -6 | priced in |
 | 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 8+ rebounds | over ↓ | 15% | 12% | -3 | priced in |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 6+ rebounds | over ↓ | 37% | 33% | -4 | priced in |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 4+ rebounds | over ↓ | 69% | 67% | -2 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 6+ rebounds | over ↓ | 37% | 32% | -5 | priced in |
+| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 4+ rebounds | over ↓ | 69% | 64% | -5 | priced in |
 | 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 2+ rebounds | over ↓ | 96% | 92% | -4 | priced in |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 8+ assists | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 6+ assists | over ↓ | 25% | 23% | -2 | **NOT PRICED YET** |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 4+ assists | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 8+ assists | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 6+ assists | over ↓ | 25% | 22% | -3 | priced in |
+| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 4+ assists | over ↓ | 58% | 55% | -3 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 2+ assists | over ↓ | 93% | 89% | -4 | priced in |
 | 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 5+ threes | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 4+ threes | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 4+ threes | over ↓ | 10% | 7% | -3 | **NOT PRICED YET** |
 | 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 3+ threes | over ↓ | 23% | 19% | -4 | priced in |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 2+ threes | over ↓ | 45% | 43% | -2 | **NOT PRICED YET** |
+| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 2+ threes | over ↓ | 45% | 42% | -3 | priced in |
 | 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 1+ threes | over ↓ | 81% | 74% | -7 | priced in |
 | 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 2+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 1+ points | over ↓ | 38% | 39% | +1 | **NOT PRICED YET** |
+| 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 1+ points | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
 | 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 2+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 1+ goals | over ↓ | 15% | 17% | +2 | **NOT PRICED YET** |
-| 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 2+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 2+ assists | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 1+ assists | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
 | 12-11 05:43 | CGY @ PHI | Porter Martone (PHI, prop): Active → Day-To-Day | Porter Martone 2+ points | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-11 05:43 | CGY @ PHI | Porter Martone (PHI, prop): Active → Day-To-Day | Porter Martone 1+ points | over ↓ | 43% | 45% | +2 | **NOT PRICED YET** |
