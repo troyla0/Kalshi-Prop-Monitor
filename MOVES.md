@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-11 07:41 PT.
+Updated 2026-12-11 09:36 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-11 09:36 | SA @ BOS | Jayson Tatum | 1+ threes | 12h → 6h | 96.0 → 92.0 | -4.0 | 91.1 | Market moving toward model (edge shrinking) |
+| 12-11 09:36 | SA @ BOS | Victor Wembanyama | 1+ threes | 12h → 6h | 92.0 → 88.0 | -4.0 | 86.7 | Market moving toward model (edge shrinking) |
+| 12-11 09:36 | SA @ BOS | Jayson Tatum | 4+ rebounds | 12h → 6h | 95.0 → 90.0 | -5.0 | 90.5 | Market moving toward model (edge shrinking) |
 | 12-11 07:41 | NYI @ CAR | Sebastian Aho | 1+ points | 12h → 6h | 69.0 → 73.0 | +4.0 | 71.4 | Market moving toward model (edge shrinking) |
 | 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 8+ rebounds | 3h → 1h | 85.0 → 81.0 | -4.0 | 80.3 | Market moving toward model (edge shrinking) |
 | 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 10+ rebounds | 3h → 1h | 69.0 → 64.0 | -5.0 | 66.5 | Market moving toward model (edge shrinking) |
