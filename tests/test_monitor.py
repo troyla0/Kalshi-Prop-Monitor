@@ -250,8 +250,11 @@ class Tracker(unittest.TestCase):
                 dict(base, player="E F", prop="1+ points", yes_ask_c="97", no_ask_c="4", true_pct="99",
                      hit_rate_pct="100", flag="", best_side="", ticker="KXNHLPTS-26DEC08EDMVAN-EDMEF3-1")]
         q = []
-        self.assertEqual(T.queue(q, rows, now), 2)
+        self.assertEqual(T.queue(q, rows, now), 1)   # safest only; edge flags are not logged
         self.assertEqual(T.queue(q, rows, now), 0)   # no duplicates
+        T.LOG_EDGES = True
+        self.assertEqual(T.queue(q, rows, now), 1)
+        T.LOG_EDGES = False
         safe = q[0]
         self.assertEqual(safe["kind"], "SAFEST")
         self.assertEqual(safe["row"][4], "A B Under 1.5 Assists (No on 2+)")

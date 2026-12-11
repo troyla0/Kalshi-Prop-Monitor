@@ -21,6 +21,7 @@ import monitor as M
 import paper as P
 
 MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 80, 95, 85, 1
+LOG_EDGES = False   # Dec 11: user asked to log only the safest bet per game (edges went 54-92 on Dec 10)
 
 
 def _path(root):
@@ -114,7 +115,7 @@ def queue(q, rows, now):
         s = safest(rs)
         if s:
             picks.append((*s, "SAFEST"))
-        for r in rs:
+        for r in (rs if LOG_EDGES else []):
             if r.get("flag") == "EDGE":
                 side = "YES" if (r.get("best_side") or "").startswith("YES") else "NO"
                 for sd, ask, m, h in sides(r):
