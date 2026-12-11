@@ -168,3 +168,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-10 18:23,NBA,MIN @ SAC,2026-12-10 19:00,Domantas Sabonis,12+ rebounds,3h,1h,48.0,42.0,-6.0,43.9,Market moving toward model (edge shrinking),KXNBAREB-26DEC10MINSAC-SACDSABONIS11-12
 2026-12-10 18:23,NBA,MIN @ SAC,2026-12-10 19:00,Domantas Sabonis,10+ rebounds,3h,1h,69.0,64.0,-5.0,66.5,Market moving toward model (edge shrinking),KXNBAREB-26DEC10MINSAC-SACDSABONIS11-10
 2026-12-10 18:23,NBA,MIN @ SAC,2026-12-10 19:00,Domantas Sabonis,8+ rebounds,3h,1h,85.0,81.0,-4.0,80.3,Market moving toward model (edge shrinking),KXNBAREB-26DEC10MINSAC-SACDSABONIS11-8
+2026-12-11 07:41,NHL,NYI @ CAR,2026-12-11 16:00,Sebastian Aho,1+ points,12h,6h,69.0,73.0,4.0,71.4,Market moving toward model (edge shrinking),KXNHLPTS-26DEC11NYICAR-CARSAHO20-1

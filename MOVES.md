@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-11 05:43 PT.
+Updated 2026-12-11 07:41 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-11 07:41 | NYI @ CAR | Sebastian Aho | 1+ points | 12h → 6h | 69.0 → 73.0 | +4.0 | 71.4 | Market moving toward model (edge shrinking) |
 | 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 8+ rebounds | 3h → 1h | 85.0 → 81.0 | -4.0 | 80.3 | Market moving toward model (edge shrinking) |
 | 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 10+ rebounds | 3h → 1h | 69.0 → 64.0 | -5.0 | 66.5 | Market moving toward model (edge shrinking) |
 | 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 12+ rebounds | 3h → 1h | 48.0 → 42.0 | -6.0 | 43.9 | Market moving toward model (edge shrinking) |
