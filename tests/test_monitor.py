@@ -262,3 +262,17 @@ class Tracker(unittest.TestCase):
         self.assertEqual(len(safe["row"]), 22)
         self.assertEqual(q[1]["row"][4], "C D 1+ Goals")
         self.assertEqual(T.american(0.36), "+178")
+
+    def test_one_safest_per_game_across_snapshots(self):
+        import tracker as T
+        now = datetime(2026, 12, 9, 0, 0, tzinfo=timezone.utc)
+        base = {"league": "NHL", "start_pt": "2026-12-08 19:00", "game": "EDM @ VAN", "games_used": "15",
+                "line": "1.5", "weather": "Indoor", "flag": "", "best_side": "", "hit_rate_pct": "0"}
+        r3 = dict(base, snapshot="3h", player="A B", prop="2+ assists", yes_ask_c="8", no_ask_c="93", true_pct="6.4",
+                  ticker="KXNHLAST-26DEC08EDMVAN-EDMAB1-2")
+        r1 = dict(base, snapshot="1h", player="G H", prop="2+ goals", yes_ask_c="6", no_ask_c="94", true_pct="5.0",
+                  ticker="KXNHLGOAL-26DEC08EDMVAN-EDMGH4-2")
+        q = []
+        self.assertEqual(T.queue(q, [r3], now), 1)
+        self.assertIn("3h before start", q[0]["row"][19])
+        self.assertEqual(T.queue(q, [r1], now), 0)   # game already has its safest bet

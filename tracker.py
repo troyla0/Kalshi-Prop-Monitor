@@ -21,6 +21,7 @@ import monitor as M
 import paper as P
 
 MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 80, 95, 85, 1
+PICK_SNAPSHOTS = ("3h", "1h")   # pick at the 3h snapshot so it reaches the sheet before the game; 1h is a fallback
 LOG_EDGES = False   # Dec 11: user asked to log only the safest bet per game (edges went 54-92 on Dec 10)
 
 
@@ -90,7 +91,7 @@ def _entry(r, side, ask, m, h, kind, rank):
     hits = "" if h is None else f"; this side hit in {round(h / 100 * float(games)) if games != '?' else '?'} of last {games} games"
     why = ("Safest bet in the game: favorite the model agrees with." if kind == "SAFEST"
            else "Model EDGE flag. Backtests show most model edges are model error, so treat as a test.")
-    note = (f"Kalshi API monitor ({kind}), 1h before start (game {st.strftime('%b %-d %-I:%M %p')} PT). "
+    note = (f"Kalshi API monitor ({kind}), {r['snapshot']} before start (game {st.strftime('%b %-d %-I:%M %p')} PT). "
             f"{side} ask {ask:.0f}¢ (implied {ask:.0f}%); model {m:.1f}%{hits}. Edge {m - ask:+.1f} pts. {why} "
             f"To net $10 after fees: {c} contracts, ${stake:.2f} stake + ${fee:.2f} fee. Auto-added; not placed.")
     weather = r.get("weather") or ""
@@ -107,12 +108,14 @@ def queue(q, rows, now):
     have = {e["key"] for e in q}
     by_game = {}
     for r in rows:
-        if r.get("snapshot") == "1h":
+        if r.get("snapshot") in PICK_SNAPSHOTS:
             by_game.setdefault((r["league"], r["game"], r["start_pt"]), []).append(r)
     n = 0
     for (lg, game, start), rs in sorted(by_game.items(), key=lambda kv: kv[0][2]):
         picks = []
         s = safest(rs)
+        if any(e["kind"] == "SAFEST" and e["row"][2] == game and e["start_pt"] == start for e in q):
+            s = None   # one safest bet per game: already picked at an earlier snapshot
         if s:
             picks.append((*s, "SAFEST"))
         for r in (rs if LOG_EDGES else []):
