@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-11 13:42 PT.
+Updated 2026-12-11 15:14 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-11 15:14 | NYI @ CAR | Sebastian Aho | 2+ points | 3h → 1h | 39.0 → 43.0 | +4.0 | 42.7 | Market moving toward model (edge shrinking) |
 | 12-11 12:33 | NYI @ CAR | Andrei Svechnikov | 1+ assists | 6h → 3h | 48.0 → 41.0 | -7.0 | 37.3 | Market moving toward model (edge shrinking) |
 | 12-11 12:33 | SA @ BOS | Stephon Castle | 15+ points | 6h → 3h | 68.0 → 63.0 | -5.0 | 63.6 | Market moving toward model (edge shrinking) |
 | 12-11 12:33 | SA @ BOS | Stephon Castle | 20+ points | 6h → 3h | 40.0 → 36.0 | -4.0 | 36.1 | Market moving toward model (edge shrinking) |
@@ -47,4 +48,3 @@ Updated 2026-12-11 13:42 PT.
 | 12-10 08:44 | CLE @ MIA | Donovan Mitchell | 4+ rebounds | 12h → 6h | 66.0 → 62.0 | -4.0 | 63.4 | Market moving toward model (edge shrinking) |
 | 12-10 08:44 | CLE @ MIA | Donovan Mitchell | 6+ rebounds | 12h → 6h | 33.0 → 29.0 | -4.0 | 27.6 | Market moving toward model (edge shrinking) |
 | 12-10 08:44 | CHI @ ORL | Norman Powell | 2+ rebounds | 12h → 6h | 71.0 → 67.0 | -4.0 | 71.2 | Market moving away from model (edge growing) |
-| 12-09 14:44 | SJ @ LA | Artemi Panarin | 1+ points | 6h → 3h | 70.0 → 74.0 | +4.0 | 73.2 | Market moving toward model (edge shrinking) |

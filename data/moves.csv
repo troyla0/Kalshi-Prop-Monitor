@@ -176,3 +176,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-11 12:33,NBA,SA @ BOS,2026-12-11 17:00,Stephon Castle,20+ points,6h,3h,40.0,36.0,-4.0,36.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC11SASBOS-SASSCASTLE5-20
 2026-12-11 12:33,NBA,SA @ BOS,2026-12-11 17:00,Stephon Castle,15+ points,6h,3h,68.0,63.0,-5.0,63.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC11SASBOS-SASSCASTLE5-15
 2026-12-11 12:33,NHL,NYI @ CAR,2026-12-11 16:00,Andrei Svechnikov,1+ assists,6h,3h,48.0,41.0,-7.0,37.3,Market moving toward model (edge shrinking),KXNHLAST-26DEC11NYICAR-CARASVECHNIKOV37-1
+2026-12-11 15:14,NHL,NYI @ CAR,2026-12-11 16:00,Sebastian Aho,2+ points,3h,1h,39.0,43.0,4.0,42.7,Market moving toward model (edge shrinking),KXNHLPTS-26DEC11NYICAR-CARSAHO20-2

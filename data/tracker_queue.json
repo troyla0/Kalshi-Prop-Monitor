@@ -844,5 +844,38 @@
    "INDOOR",
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC11SASBOS-BOSJTATUM0-15-YES"
   ]
+ },
+ {
+  "key": "KXNHLPTS-26DEC11LASJ-SJISTENBERG41-3|NO",
+  "ticker": "KXNHLPTS-26DEC11LASJ-SJISTENBERG41-3",
+  "side": "NO",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-11 19:00",
+  "added": "2026-12-11T23:14:12.408809+00:00",
+  "result": "Pending",
+  "row": [
+   "12/11/2026",
+   "NHL",
+   "LA @ SJ",
+   "Points",
+   "Ivar Stenberg Under 2.5 Points (No on 3+)",
+   "Under",
+   "-1900",
+   "Kalshi API",
+   "Kalshi API",
+   "",
+   "5",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 3h before start (game Dec 11 7:00 PM PT). NO ask 95\u00a2 (implied 95%); model 94.4%; this side hit in 15 of last 15 games. Edge -0.6 pts. Safest bet in the game: favorite the model agrees with. To net $10 after fees: 215 contracts, $204.25 stake + $0.72 fee. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnhlpts#KXNHLPTS-26DEC11LASJ-SJISTENBERG41-3-NO"
+  ]
  }
 ]
