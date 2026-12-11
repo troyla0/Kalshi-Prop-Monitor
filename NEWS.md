@@ -1,11 +1,22 @@
 # Injury news vs line moves
 
-Updated 2026-12-11 00:35 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-11 05:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 2+ points | over ↓ | 11% | 11% | +0 | just seen |
+| 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 1+ points | over ↓ | 38% | 38% | +0 | just seen |
+| 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 2+ goals | over ↓ | 2% | 2% | +0 | just seen |
+| 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 1+ goals | over ↓ | 15% | 15% | +0 | just seen |
+| 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 2+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-11 05:43 | NYI @ CAR | William Carrier (CAR, prop): Active → Day-To-Day | William Carrier 1+ assists | over ↓ | 27% | 27% | +0 | just seen |
+| 12-11 05:43 | CGY @ PHI | Porter Martone (PHI, prop): Active → Day-To-Day | Porter Martone 2+ points | over ↓ | 15% | 15% | +0 | just seen |
+| 12-11 05:43 | CGY @ PHI | Porter Martone (PHI, prop): Active → Day-To-Day | Porter Martone 1+ points | over ↓ | 43% | 43% | +0 | just seen |
+| 12-11 05:43 | CGY @ PHI | Porter Martone (PHI, prop): Active → Day-To-Day | Porter Martone 2+ goals | over ↓ | 5% | 5% | +0 | just seen |
+| 12-11 05:43 | CGY @ PHI | Porter Martone (PHI, prop): Active → Day-To-Day | Porter Martone 1+ goals | over ↓ | 26% | 26% | +0 | just seen |
+| 12-11 05:43 | CGY @ PHI | Porter Martone (PHI, prop): Active → Day-To-Day | Porter Martone 1+ assists | over ↓ | 25% | 25% | +0 | just seen |
 | 12-10 18:23 | UTAH @ LAL | Lauri Markkanen (UTAH, prop): Out → Active | Brice Sensabaugh 20+ points | over ↓ | 11% | 11% | +0 | game started |
 | 12-10 18:23 | UTAH @ LAL | Lauri Markkanen (UTAH, prop): Out → Active | Brice Sensabaugh 15+ points | over ↓ | 31% | 31% | +0 | game started |
 | 12-10 18:23 | UTAH @ LAL | Lauri Markkanen (UTAH, prop): Out → Active | Brice Sensabaugh 10+ points | over ↓ | 62% | 62% | +0 | game started |
