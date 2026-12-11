@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2026-12-10 16:14 PT.
+Updated 2026-12-10 18:23 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 8+ rebounds | 3h → 1h | 85.0 → 81.0 | -4.0 | 80.3 | Market moving toward model (edge shrinking) |
+| 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 10+ rebounds | 3h → 1h | 69.0 → 64.0 | -5.0 | 66.5 | Market moving toward model (edge shrinking) |
+| 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 12+ rebounds | 3h → 1h | 48.0 → 42.0 | -6.0 | 43.9 | Market moving toward model (edge shrinking) |
+| 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 14+ rebounds | 3h → 1h | 31.0 → 27.0 | -4.0 | 27.9 | Market moving toward model (edge shrinking) |
+| 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 16+ rebounds | 3h → 1h | 18.0 → 14.0 | -4.0 | 15.8 | Market moving toward model (edge shrinking) |
+| 12-10 18:23 | HOU @ LAC | Kevin Durant | 2+ threes | 3h → 1h | 53.0 → 49.0 | -4.0 | 50.8 | Market moving toward model (edge shrinking) |
 | 12-10 16:14 | TOR @ MIL | RJ Barrett | 4+ rebounds | 3h → 1h | 73.0 → 69.0 | -4.0 | 71.2 | Market moving away from model (edge growing) |
 | 12-10 16:14 | TOR @ MIL | RJ Barrett | 6+ rebounds | 3h → 1h | 41.0 → 35.0 | -6.0 | 41.9 | Market moving away from model (edge growing) |
 | 12-10 16:14 | TOR @ MIL | RJ Barrett | 15+ points | 3h → 1h | 62.0 → 58.0 | -4.0 | 65.8 | Market moving away from model (edge growing) |
