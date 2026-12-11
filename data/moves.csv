@@ -149,3 +149,16 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-10 10:32,NBA,UTAH @ LAL,2026-12-10 19:00,Austin Reaves,6+ assists,12h,6h,63.0,54.0,-9.0,43.1,Market moving toward model (edge shrinking),KXNBAAST-26DEC10UTALAL-LALAREAVES15-6
 2026-12-10 10:32,NBA,UTAH @ LAL,2026-12-10 19:00,Austin Reaves,4+ assists,12h,6h,88.0,83.0,-5.0,78.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC10UTALAL-LALAREAVES15-4
 2026-12-10 12:06,NBA,IND @ WSH,2026-12-10 16:00,Trae Young,8+ assists,6h,3h,60.0,64.0,4.0,63.0,Market moving toward model (edge shrinking),KXNBAAST-26DEC10INDWAS-WASTYOUNG3-8
+2026-12-10 16:14,NBA,HOU @ LAC,2026-12-10 19:30,Alperen Sengun,3+ threes,6h,3h,12.0,6.0,-6.0,6.0,Market moving toward model (edge shrinking),KXNBA3PT-26DEC10HOULAC-HOUASENGUN28-3
+2026-12-10 16:14,NBA,HOU @ LAC,2026-12-10 19:30,Alperen Sengun,2+ threes,6h,3h,25.0,18.0,-7.0,17.5,Market moving toward model (edge shrinking),KXNBA3PT-26DEC10HOULAC-HOUASENGUN28-2
+2026-12-10 16:14,NBA,CLE @ MIA,2026-12-10 16:30,Bam Adebayo,30+ points,3h,1h,14.0,10.0,-4.0,12.1,Market moving away from model (edge growing),KXNBAPTS-26DEC10CLEMIA-MIABADEBAYO13-30
+2026-12-10 16:14,NBA,CLE @ MIA,2026-12-10 16:30,Bam Adebayo,25+ points,3h,1h,30.0,23.0,-7.0,26.6,Market moving away from model (edge growing),KXNBAPTS-26DEC10CLEMIA-MIABADEBAYO13-25
+2026-12-10 16:14,NBA,CLE @ MIA,2026-12-10 16:30,Bam Adebayo,20+ points,3h,1h,53.0,47.0,-6.0,50.1,Market moving away from model (edge growing),KXNBAPTS-26DEC10CLEMIA-MIABADEBAYO13-20
+2026-12-10 16:14,NBA,CLE @ MIA,2026-12-10 16:30,Bam Adebayo,15+ points,3h,1h,78.0,72.0,-6.0,73.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC10CLEMIA-MIABADEBAYO13-15
+2026-12-10 16:14,NBA,CLE @ MIA,2026-12-10 16:30,Bam Adebayo,14+ rebounds,3h,1h,16.0,12.0,-4.0,12.8,Market moving toward model (edge shrinking),KXNBAREB-26DEC10CLEMIA-MIABADEBAYO13-14
+2026-12-10 16:14,NBA,CLE @ MIA,2026-12-10 16:30,Bam Adebayo,12+ rebounds,3h,1h,31.0,26.0,-5.0,25.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC10CLEMIA-MIABADEBAYO13-12
+2026-12-10 16:14,NBA,CLE @ MIA,2026-12-10 16:30,Davion Mitchell,10+ assists,3h,1h,41.0,37.0,-4.0,39.6,Market moving away from model (edge growing),KXNBAAST-26DEC10CLEMIA-MIADMITCHELL2-10
+2026-12-10 16:14,NBA,CLE @ MIA,2026-12-10 16:30,Giannis Antetokounmpo,1+ threes,3h,1h,48.0,43.0,-5.0,44.5,Market moving toward model (edge shrinking),KXNBA3PT-26DEC10CLEMIA-MIAGANTETOKOUNMPO7-1
+2026-12-10 16:14,NBA,TOR @ MIL,2026-12-10 17:00,RJ Barrett,15+ points,3h,1h,62.0,58.0,-4.0,65.8,Market moving away from model (edge growing),KXNBAPTS-26DEC10TORMIL-TORRBARRETT9-15
+2026-12-10 16:14,NBA,TOR @ MIL,2026-12-10 17:00,RJ Barrett,6+ rebounds,3h,1h,41.0,35.0,-6.0,41.9,Market moving away from model (edge growing),KXNBAREB-26DEC10TORMIL-TORRBARRETT9-6
+2026-12-10 16:14,NBA,TOR @ MIL,2026-12-10 17:00,RJ Barrett,4+ rebounds,3h,1h,73.0,69.0,-4.0,71.2,Market moving away from model (edge growing),KXNBAREB-26DEC10TORMIL-TORRBARRETT9-4

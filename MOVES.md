@@ -1,8 +1,21 @@
 # Line moves (last 48h)
-Updated 2026-12-10 14:52 PT.
+Updated 2026-12-10 16:14 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-10 16:14 | TOR @ MIL | RJ Barrett | 4+ rebounds | 3h → 1h | 73.0 → 69.0 | -4.0 | 71.2 | Market moving away from model (edge growing) |
+| 12-10 16:14 | TOR @ MIL | RJ Barrett | 6+ rebounds | 3h → 1h | 41.0 → 35.0 | -6.0 | 41.9 | Market moving away from model (edge growing) |
+| 12-10 16:14 | TOR @ MIL | RJ Barrett | 15+ points | 3h → 1h | 62.0 → 58.0 | -4.0 | 65.8 | Market moving away from model (edge growing) |
+| 12-10 16:14 | CLE @ MIA | Giannis Antetokounmpo | 1+ threes | 3h → 1h | 48.0 → 43.0 | -5.0 | 44.5 | Market moving toward model (edge shrinking) |
+| 12-10 16:14 | CLE @ MIA | Davion Mitchell | 10+ assists | 3h → 1h | 41.0 → 37.0 | -4.0 | 39.6 | Market moving away from model (edge growing) |
+| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 12+ rebounds | 3h → 1h | 31.0 → 26.0 | -5.0 | 25.2 | Market moving toward model (edge shrinking) |
+| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 14+ rebounds | 3h → 1h | 16.0 → 12.0 | -4.0 | 12.8 | Market moving toward model (edge shrinking) |
+| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 15+ points | 3h → 1h | 78.0 → 72.0 | -6.0 | 73.1 | Market moving toward model (edge shrinking) |
+| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 20+ points | 3h → 1h | 53.0 → 47.0 | -6.0 | 50.1 | Market moving away from model (edge growing) |
+| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 25+ points | 3h → 1h | 30.0 → 23.0 | -7.0 | 26.6 | Market moving away from model (edge growing) |
+| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 30+ points | 3h → 1h | 14.0 → 10.0 | -4.0 | 12.1 | Market moving away from model (edge growing) |
+| 12-10 16:14 | HOU @ LAC | Alperen Sengun | 2+ threes | 6h → 3h | 25.0 → 18.0 | -7.0 | 17.5 | Market moving toward model (edge shrinking) |
+| 12-10 16:14 | HOU @ LAC | Alperen Sengun | 3+ threes | 6h → 3h | 12.0 → 6.0 | -6.0 | 6.0 | Market moving toward model (edge shrinking) |
 | 12-10 12:06 | IND @ WSH | Trae Young | 8+ assists | 6h → 3h | 60.0 → 64.0 | +4.0 | 63.0 | Market moving toward model (edge shrinking) |
 | 12-10 10:32 | UTAH @ LAL | Austin Reaves | 4+ assists | 12h → 6h | 88.0 → 83.0 | -5.0 | 78.7 | Market moving toward model (edge shrinking) |
 | 12-10 10:32 | UTAH @ LAL | Austin Reaves | 6+ assists | 12h → 6h | 63.0 → 54.0 | -9.0 | 43.1 | Market moving toward model (edge shrinking) |
