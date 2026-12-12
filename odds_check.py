@@ -39,7 +39,20 @@ if O.sgo_key():
             books = sorted({k for o in props for k in (o.get("byBookmaker") or {})})
             print(f"  {names[0]} @ {names[1]} starts {(ev.get('status') or {}).get('startsAt')}: {len(props)} player odds, "
                   f"{alts} alt lines, books {books}, stats {stats[:12]}")
-            if props:
+            series = "KXNHLPTS" if lg == "NHL" else "KXNBAPTS"
+            stat = O.SGO_STAT[series]
+            seen = 0
+            for o in props:
+                if o.get("statID") == stat and o.get("sideID") == "over" and seen < 3:
+                    nm = O._sgo_player_name(ev, o.get("playerID"))
+                    for b in (o.get("byBookmaker") or {}).values():
+                        ln = b.get("overUnder") if isinstance(b, dict) else None
+                        if ln:
+                            p, n = O.sgo_over_pct(ev, series, nm, ln)
+                            print(f"   {series} {nm} over {ln}: book {p and round(p, 1)}% from {n} books")
+                            seen += 1
+                            break
+            if False:
                 o = props[0]
                 pid = o.get("playerID")
                 print("   sample:", o.get("statID"), O._sgo_player_name(ev, pid), json.dumps(next(iter((o.get("byBookmaker") or {}).values()), {}))[:300])
