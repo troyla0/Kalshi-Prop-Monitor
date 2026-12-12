@@ -234,7 +234,7 @@ def preview_md(rows, path, now):
             picks.append((lg, game, start, s))
         out.append("")
     out[4:4] = ["## Picks", ""] + [
-        f"- {lg} {game} {start[11:]} PT: {s[0]['player']} {s[0]['prop'] if s[1] == 'YES' else 'under ' + s[0]['line'] + ' (' + s[0]['prop'] + ' NO)'}"
+        f"- {lg} {game} {start[11:]} PT: {s[0]['player']} {s[0]['prop'] if s[1] == 'YES' else f"under {s[0]['line']} ({s[0]['prop']} NO)"}"
         f" at {s[2]:.0f}c, model {s[3]:.1f}%, " + (f"books {s[5][0]:.1f}% ({s[5][1]} books)" if s[5] else "no book line (model only)")
         for lg, game, start, s in picks] + [""]
     open(path, "w").write("\n".join(out))
