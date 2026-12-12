@@ -720,7 +720,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-11 16:00",
   "added": "2026-12-11T20:33:11.709910+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/11/2026",
    "NHL",
@@ -738,13 +738,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 3h before start (game Dec 11 4:00 PM PT). NO ask 92\u00a2 (implied 92%); model 92.2%; this side hit in 15 of last 15 games. Edge +0.2 pts. Safest bet in the game: favorite the model agrees with. To net $10 after fees: 134 contracts, $123.28 stake + $0.70 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlpts#KXNHLPTS-26DEC11NYRDET-DETLRAYMOND23-3-NO"
-  ]
+  ],
+  "settled": "2026-12-12T04:07:01.775399+00:00"
  },
  {
   "key": "KXNHLPTS-26DEC11NYICAR-CARJBLAKE53-3|NO",
@@ -753,7 +754,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-11 16:00",
   "added": "2026-12-11T20:33:11.709910+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/11/2026",
    "NHL",
@@ -771,13 +772,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 3h before start (game Dec 11 4:00 PM PT). NO ask 92\u00a2 (implied 92%); model 92.2%; this side hit in 15 of last 15 games. Edge +0.2 pts. Safest bet in the game: favorite the model agrees with. To net $10 after fees: 134 contracts, $123.28 stake + $0.70 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlpts#KXNHLPTS-26DEC11NYICAR-CARJBLAKE53-3-NO"
-  ]
+  ],
+  "settled": "2026-12-12T04:07:01.775399+00:00"
  },
  {
   "key": "KXNHLGOAL-26DEC11CGYPHI-PHITKONECNY11-2|NO",
@@ -786,7 +788,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-11 16:00",
   "added": "2026-12-11T20:33:11.709910+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/11/2026",
    "NHL",
@@ -804,13 +806,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 3h before start (game Dec 11 4:00 PM PT). NO ask 95\u00a2 (implied 95%); model 94.2%; this side hit in 15 of last 15 games. Edge -0.8 pts. Safest bet in the game: favorite the model agrees with. To net $10 after fees: 215 contracts, $204.25 stake + $0.72 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlgoal#KXNHLGOAL-26DEC11CGYPHI-PHITKONECNY11-2-NO"
-  ]
+  ],
+  "settled": "2026-12-12T04:07:01.775399+00:00"
  },
  {
   "key": "KXNBAPTS-26DEC11SASBOS-BOSJTATUM0-15|YES",
@@ -819,7 +822,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-11 17:00",
   "added": "2026-12-11T20:33:11.709910+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/11/2026",
    "NBA",
@@ -837,13 +840,14 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 3h before start (game Dec 11 5:00 PM PT). YES ask 92\u00a2 (implied 92%); model 92.6%; this side hit in 15 of last 15 games. Edge +0.6 pts. Safest bet in the game: favorite the model agrees with. To net $10 after fees: 134 contracts, $123.28 stake + $0.70 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC11SASBOS-BOSJTATUM0-15-YES"
-  ]
+  ],
+  "settled": "2026-12-12T04:07:01.775399+00:00"
  },
  {
   "key": "KXNHLPTS-26DEC11LASJ-SJISTENBERG41-3|NO",
