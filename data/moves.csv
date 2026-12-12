@@ -240,3 +240,6 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-12 08:24,NBA,GS @ CLE,2026-12-12 17:00,Stephen Curry,30+ points,12h,6h,32.0,37.0,5.0,40.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC12GSWCLE-GSWSCURRY30-30
 2026-12-12 08:24,NBA,GS @ CLE,2026-12-12 17:00,Stephen Curry,25+ points,12h,6h,52.0,57.0,5.0,60.4,Market moving toward model (edge shrinking),KXNBAPTS-26DEC12GSWCLE-GSWSCURRY30-25
 2026-12-12 08:24,NHL,PIT @ TB,2026-12-12 12:30,Jake Guentzel,1+ points,6h,3h,71.0,66.0,-5.0,67.8,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12PITTB-TBJGUENTZEL59-1
+2026-12-12 08:40,NBA,NY @ MIA,2026-12-12 17:30,Karl-Anthony Towns,14+ rebounds,12h,6h,40.0,36.0,-4.0,36.3,Market moving toward model (edge shrinking),KXNBAREB-26DEC12NYKMIA-NYKKTOWNS32-14
+2026-12-12 08:40,NBA,NY @ MIA,2026-12-12 17:30,Karl-Anthony Towns,12+ rebounds,12h,6h,59.0,55.0,-4.0,58.7,Market moving away from model (edge growing),KXNBAREB-26DEC12NYKMIA-NYKKTOWNS32-12
+2026-12-12 08:40,NBA,NY @ MIA,2026-12-12 17:30,Giannis Antetokounmpo,4+ assists,12h,6h,81.0,77.0,-4.0,75.1,Market moving toward model (edge shrinking),KXNBAAST-26DEC12NYKMIA-MIAGANTETOKOUNMPO7-4
