@@ -256,3 +256,8 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-12 11:22,NHL,WPG @ MIN,2026-12-12 12:30,Morgan Barron,1+ points,3h,1h,36.0,30.0,-6.0,35.7,Market moving away from model (edge growing),KXNHLPTS-26DEC12WPGMIN-WPGMBARRON36-1
 2026-12-12 11:22,NHL,WPG @ MIN,2026-12-12 12:30,Bobby Brink,1+ assists,3h,1h,28.0,24.0,-4.0,22.3,Market moving toward model (edge shrinking),KXNHLAST-26DEC12WPGMIN-MINBBRINK10-1
 2026-12-12 11:22,NHL,WPG @ MIN,2026-12-12 12:30,Morgan Barron,1+ assists,3h,1h,21.0,17.0,-4.0,17.3,Market moving toward model (edge shrinking),KXNHLAST-26DEC12WPGMIN-WPGMBARRON36-1
+2026-12-12 12:43,NBA,CHA @ WSH,2026-12-12 16:00,Moussa Diabaté,5+ points,6h,3h,89.0,85.0,-4.0,87.3,Market moving away from model (edge growing),KXNBAPTS-26DEC12CHAWAS-CHAMDIABATE14-5
+2026-12-12 12:43,NBA,CHA @ WSH,2026-12-12 16:00,Moussa Diabaté,10+ points,6h,3h,54.0,50.0,-4.0,53.3,Market moving away from model (edge growing),KXNBAPTS-26DEC12CHAWAS-CHAMDIABATE14-10
+2026-12-12 12:43,NBA,CHA @ WSH,2026-12-12 16:00,Anthony Davis,1+ threes,6h,3h,47.0,43.0,-4.0,42.4,Market moving toward model (edge shrinking),KXNBA3PT-26DEC12CHAWAS-WASADAVIS23-1
+2026-12-12 12:43,NBA,GS @ CLE,2026-12-12 17:00,Stephen Curry,6+ assists,6h,3h,33.0,37.0,4.0,36.2,Market moving toward model (edge shrinking),KXNBAAST-26DEC12GSWCLE-GSWSCURRY30-6
+2026-12-12 12:43,NBA,GS @ CLE,2026-12-12 17:00,Stephen Curry,4+ assists,6h,3h,65.0,71.0,6.0,66.4,Market moving away from model (edge growing),KXNBAAST-26DEC12GSWCLE-GSWSCURRY30-4

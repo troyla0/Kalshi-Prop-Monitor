@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-12 11:22 PT.
+Updated 2026-12-12 12:43 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-12 12:43 | GS @ CLE | Stephen Curry | 4+ assists | 6h → 3h | 65.0 → 71.0 | +6.0 | 66.4 | Market moving away from model (edge growing) |
+| 12-12 12:43 | GS @ CLE | Stephen Curry | 6+ assists | 6h → 3h | 33.0 → 37.0 | +4.0 | 36.2 | Market moving toward model (edge shrinking) |
+| 12-12 12:43 | CHA @ WSH | Anthony Davis | 1+ threes | 6h → 3h | 47.0 → 43.0 | -4.0 | 42.4 | Market moving toward model (edge shrinking) |
+| 12-12 12:43 | CHA @ WSH | Moussa Diabaté | 10+ points | 6h → 3h | 54.0 → 50.0 | -4.0 | 53.3 | Market moving away from model (edge growing) |
+| 12-12 12:43 | CHA @ WSH | Moussa Diabaté | 5+ points | 6h → 3h | 89.0 → 85.0 | -4.0 | 87.3 | Market moving away from model (edge growing) |
 | 12-12 11:22 | WPG @ MIN | Morgan Barron | 1+ assists | 3h → 1h | 21.0 → 17.0 | -4.0 | 17.3 | Market moving toward model (edge shrinking) |
 | 12-12 11:22 | WPG @ MIN | Bobby Brink | 1+ assists | 3h → 1h | 28.0 → 24.0 | -4.0 | 22.3 | Market moving toward model (edge shrinking) |
 | 12-12 11:22 | WPG @ MIN | Morgan Barron | 1+ points | 3h → 1h | 36.0 → 30.0 | -6.0 | 35.7 | Market moving away from model (edge growing) |
@@ -110,4 +115,3 @@ Updated 2026-12-12 11:22 PT.
 | 12-10 16:14 | CLE @ MIA | Bam Adebayo | 30+ points | 3h → 1h | 14.0 → 10.0 | -4.0 | 12.1 | Market moving away from model (edge growing) |
 | 12-10 16:14 | HOU @ LAC | Alperen Sengun | 2+ threes | 6h → 3h | 25.0 → 18.0 | -7.0 | 17.5 | Market moving toward model (edge shrinking) |
 | 12-10 16:14 | HOU @ LAC | Alperen Sengun | 3+ threes | 6h → 3h | 12.0 → 6.0 | -6.0 | 6.0 | Market moving toward model (edge shrinking) |
-| 12-10 12:06 | IND @ WSH | Trae Young | 8+ assists | 6h → 3h | 60.0 → 64.0 | +4.0 | 63.0 | Market moving toward model (edge shrinking) |
