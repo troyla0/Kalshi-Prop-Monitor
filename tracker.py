@@ -2,7 +2,7 @@
 Bet Tracker queue: the picks the monitor identifies, ready to copy into the Google Sheet "Bet Tracker" (Bet Log tab).
 
 At each game's first pick snapshot (12h, with 6h/3h/1h as fallbacks) the monitor queues:
-  SAFEST - the single safest bet in the game: a side priced 80-95c whose model probability is at least 85% and
+  SAFEST - every qualifying bet in the game (one per player per stat; until Dec 12 only the single best): a side priced 80-95c whose model probability is at least 85% and
            no more than 1 point below the price (Kalshi's price is usually the better estimate, so we only take
            favorites the model agrees with). Since Dec 11 the sportsbooks must agree too: the no-vig book
            consensus (odds.py) must be >= 85% and >= the price - 1, and the highest book % wins. If no book prices
@@ -93,6 +93,23 @@ def safest(rows, books=None):
     return (*max(cs, key=lambda c: c[3]), None) if cs else None
 
 
+def qualifying(rows, books=None):
+    """Every side that passes the model rule AND the sportsbook check, best line per player per stat
+    (lines on the same stat win or lose together), highest book % first. Same tuple shape as safest().
+    With no book prices for any candidate: just the single best model-only pick, as before."""
+    cs = candidates(rows)
+    books = books or {}
+    if not any((c[0]["ticker"], c[1]) in books for c in cs):
+        s = safest(rows, books)
+        return [s] if s else []
+    ok = [c + (books[(c[0]["ticker"], c[1])],) for c in cs if (c[0]["ticker"], c[1]) in books]
+    ok = [c for c in ok if c[5][0] >= MIN_MODEL and c[5][0] >= c[2] - MAX_BELOW_PRICE]
+    best = {}
+    for c in sorted(ok, key=lambda c: (-c[5][0], -c[3])):
+        best.setdefault((c[0]["player"], c[0]["ticker"].split("-")[0]), c)
+    return list(best.values())
+
+
 def _entry(r, side, ask, m, h, kind, rank, book=None):
     p = ask / 100
     c = P.size(p)
@@ -146,13 +163,17 @@ def queue(q, rows, now):
     n = 0
     for (lg, game, start), rs in sorted(by_game.items(), key=lambda kv: kv[0][2]):
         picks = []
-        s = None
-        if not any(e["kind"] == "SAFEST" and e["row"][2] == game and e["start_pt"] == start for e in q):
-            cs = candidates(rs)   # one safest bet per game: skip games already picked at an earlier snapshot
-            books = odds_lookup(lg, game, start, [(c[0], c[1]) for c in cs]) if cs else {}
-            s = safest(rs, books)
-        if s:
-            picks.append((*s, "SAFEST"))
+        # Every qualifying bet in the game (Dec 12: user asked for multiple per game, not one). Rechecked at each
+        # pick snapshot so bets that qualify later are added; one bet per player per stat per game.
+        taken = {(e["ticker"].split("-")[0], e["ticker"].split("-")[2]) for e in q   # (stat series, player code)
+                 if e["kind"] == "SAFEST" and e["start_pt"] == start and e["row"][2] == game}
+        cs = [c for c in candidates(rs) if (c[0]["ticker"].split("-")[0], c[0]["ticker"].split("-")[2]) not in taken]
+        if cs:
+            books = odds_lookup(lg, game, start, [(c[0], c[1]) for c in cs])
+            got = qualifying([c[0] for c in cs], books)
+            if not any(b for *_, b in got) and taken:
+                got = []   # model-only fallback is for games with no pick at all
+            picks += [(*g, "SAFEST") for g in got]
         for r in (rs if LOG_EDGES else []):
             if r.get("flag") == "EDGE":
                 side = "YES" if (r.get("best_side") or "").startswith("YES") else "NO"
@@ -213,12 +234,12 @@ def preview_md(rows, path, now):
         by_game.setdefault((r["league"], r["game"], r["start_pt"]), []).append(r)
     out = [f"# Safest picks preview ({now.astimezone(M.PT).strftime('%b %-d %-I:%M %p')} PT)", "",
            "Rule: Kalshi side priced 80-95c, model >= 85% and >= price - 1, and the sportsbooks' no-vig % >= 85 and "
-           ">= price - 1. Highest book % wins. Prices move; the morning run makes the official picks.", ""]
+           ">= price - 1. Every qualifying bet is a pick, best line per player per stat. Prices move; the morning run makes the official picks.", ""]
     picks = []
     for (lg, game, start), rs in sorted(by_game.items(), key=lambda kv: kv[0][2]):
         cs = candidates(rs)
         books = odds_lookup(lg, game, start, [(c[0], c[1]) for c in cs]) if cs else {}
-        s = safest(rs, books)
+        got = qualifying(rs, books)
         out.append(f"## {lg} {game} ({start[5:]} PT)")
         if not cs:
             out += ["No candidate (nothing priced 80-95c that the model agrees with).", ""]
@@ -228,10 +249,9 @@ def preview_md(rows, path, now):
             sel = f"{r['player']} {r['prop']}" if side == "YES" else f"{r['player']} under {r['line']} ({r['prop']} NO)"
             bt = f"books {b[0]:.1f}% ({b[1]})" if b else "no book line"
             ok = b and b[0] >= MIN_MODEL and b[0] >= ask - MAX_BELOW_PRICE
-            mark = "PICK" if s and s[0] is r and s[1] == side else ("pass" if ok else ("reject" if b else "-"))
+            mark = "PICK" if any(g[0] is r and g[1] == side for g in got) else ("pass, same player/stat" if ok else ("reject" if b else "-"))
             out.append(f"- {mark}: {sel}, {side} {ask:.0f}c, model {m:.1f}%, {bt}")
-        if s:
-            picks.append((lg, game, start, s))
+        picks += [(lg, game, start, g) for g in got]
         out.append("")
     out[4:4] = ["## Picks", ""] + [
         f"- {lg} {game} {start[11:]} PT: {s[0]['player']} {s[0]['prop'] if s[1] == 'YES' else f"under {s[0]['line']} ({s[0]['prop']} NO)"}"

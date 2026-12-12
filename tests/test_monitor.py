@@ -218,6 +218,17 @@ class SportsbookOdds(unittest.TestCase):
         self.assertEqual(q[0]["row"][4], "J K Under 2.5 Points (No on 3+)")
         self.assertIn("Sportsbooks agree: 95.0% no-vig across 4 books", q[0]["row"][19])
         self.assertEqual(q[0]["book_pct"], 95.0)
+        # multiple per game: both pass the books -> both logged, best first; a rerun adds nothing
+        both = {(a["ticker"], "NO"): (94.0, 3), (j["ticker"], "NO"): (95.0, 4)}
+        T.odds_lookup = lambda lg, g, st, c: {k: v for k, v in both.items() if k in {(r["ticker"], sd) for r, sd in c}}
+        try:
+            q = []
+            when = datetime(2026, 12, 8, 15, 0, tzinfo=timezone.utc)
+            self.assertEqual(T.queue(q, [a, j], when), 2)
+            self.assertEqual(T.queue(q, [a, j], when), 0)
+        finally:
+            T.odds_lookup = orig
+        self.assertEqual([e["row"][4].split(" ")[0] for e in q], ["J", "A"])
 
     def test_sportsgameodds_parse(self):
         import odds as O
