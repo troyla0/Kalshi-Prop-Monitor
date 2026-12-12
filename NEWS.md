@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-12 12:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-12 14:18 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -23,9 +23,9 @@ Updated 2026-12-12 12:43 PT. Status changes in the last 48h for star prop player
 | 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 3+ threes | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
 | 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 2+ threes | over ↓ | 49% | 48% | -1 | **NOT PRICED YET** |
 | 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 1+ threes | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
-| 12-12 11:22 | UTA @ CHI | Tyler Bertuzzi (CHI, prop): Active → Day-To-Day | Tyler Bertuzzi 2+ goals | over ↓ | 98% | 6% | -92 | priced in |
+| 12-12 11:22 | UTA @ CHI | Tyler Bertuzzi (CHI, prop): Active → Day-To-Day | Tyler Bertuzzi 2+ goals | over ↓ | 98% | 5% | -93 | priced in |
 | 12-12 11:22 | UTA @ CHI | Tyler Bertuzzi (CHI, prop): Active → Day-To-Day | Tyler Bertuzzi 1+ goals | over ↓ | 99% | 26% | -73 | priced in |
-| 12-12 10:06 | VGK @ TOR | Tomas Hertl (VGK, prop): Active → Day-To-Day | Tomas Hertl 2+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-12 10:06 | VGK @ TOR | Tomas Hertl (VGK, prop): Active → Day-To-Day | Tomas Hertl 2+ goals | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-12 10:06 | VGK @ TOR | Tomas Hertl (VGK, prop): Active → Day-To-Day | Tomas Hertl 1+ goals | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
 | 12-12 04:12 | EDM @ OTT | Connor Murphy (EDM, prop): Active → Day-To-Day | Connor Murphy 1+ goals | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-12 01:28 | PIT @ TB | Trevor van Riemsdyk (PIT, prop): Active → Day-To-Day | Trevor van Riemsdyk 1+ goals | over ↓ | 5% | 5% | +0 | game started |

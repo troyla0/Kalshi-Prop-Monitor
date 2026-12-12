@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-12 12:43 PT.
+Updated 2026-12-12 14:18 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-12 14:18 | NY @ MIA | Davion Mitchell | 2+ rebounds | 6h → 3h | 67.0 → 71.0 | +4.0 | 74.4 | Market moving toward model (edge shrinking) |
 | 12-12 12:43 | GS @ CLE | Stephen Curry | 4+ assists | 6h → 3h | 65.0 → 71.0 | +6.0 | 66.4 | Market moving away from model (edge growing) |
 | 12-12 12:43 | GS @ CLE | Stephen Curry | 6+ assists | 6h → 3h | 33.0 → 37.0 | +4.0 | 36.2 | Market moving toward model (edge shrinking) |
 | 12-12 12:43 | CHA @ WSH | Anthony Davis | 1+ threes | 6h → 3h | 47.0 → 43.0 | -4.0 | 42.4 | Market moving toward model (edge shrinking) |
