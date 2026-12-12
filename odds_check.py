@@ -1,11 +1,20 @@
 """Live check of the sportsbook odds key: pulls up to 3 upcoming NBA and NHL games and reports what matched.
 Uses at most 6 SportsGameOdds objects. Never prints the key."""
-import json, os, urllib.parse, urllib.request
+import json, os, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 import monitor as M
 import odds as O
 
-print("SGO_API_KEY set:", bool(O.sgo_key()), "| ODDS_API_KEY set:", bool(O.key()))
+k = O.sgo_key()
+print("SGO key present:", bool(k), "length", len(k), "| ODDS_API_KEY present:", bool(O.key()))
+for how in ("header", "query"):
+    u = f"{O.SGO_BASE}/events?leagueID=NBA&limit=1" + (f"&apiKey={urllib.parse.quote(k)}" if how == "query" else "")
+    h = dict(M.UA, **({"x-api-key": k} if how == "header" else {}))
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=30) as r:
+            print(how, "auth: HTTP", r.status)
+    except urllib.error.HTTPError as e:
+        print(how, "auth: HTTP", e.code, e.read().decode()[:300].replace(k, "***") if k else "")
 if O.sgo_key():
     now = datetime.now(timezone.utc)
     for lg in ("NBA", "NHL"):
