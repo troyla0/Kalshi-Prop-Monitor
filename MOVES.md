@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-12 07:09 PT.
+Updated 2026-12-12 08:24 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-12 08:24 | PIT @ TB | Jake Guentzel | 1+ points | 6h → 3h | 71.0 → 66.0 | -5.0 | 67.8 | Market moving toward model (edge shrinking) |
+| 12-12 08:24 | GS @ CLE | Stephen Curry | 25+ points | 12h → 6h | 52.0 → 57.0 | +5.0 | 60.4 | Market moving toward model (edge shrinking) |
+| 12-12 08:24 | GS @ CLE | Stephen Curry | 30+ points | 12h → 6h | 32.0 → 37.0 | +5.0 | 40.6 | Market moving toward model (edge shrinking) |
+| 12-12 08:24 | GS @ CLE | Donovan Mitchell | 25+ points | 12h → 6h | 51.0 → 46.0 | -5.0 | 50.2 | Market moving away from model (edge growing) |
+| 12-12 08:24 | GS @ CLE | Donovan Mitchell | 30+ points | 12h → 6h | 29.0 → 25.0 | -4.0 | 27.8 | Market moving away from model (edge growing) |
 | 12-12 07:09 | ANA @ BUF | Stian Solberg | 1+ assists | 12h → 6h | 37.0 → 27.0 | -10.0 | 34.0 | Market moving away from model (edge growing) |
 | 12-12 07:09 | ANA @ BUF | Stian Solberg | 2+ assists | 12h → 6h | 98.0 → 5.0 | -93.0 | 6.9 | Market moving toward model (edge shrinking) |
 | 12-12 07:09 | ANA @ BUF | Jack Quinn | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 10.6 | Market moving toward model (edge shrinking) |

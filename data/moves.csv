@@ -235,3 +235,8 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Jack Quinn,2+ assists,12h,6h,14.0,10.0,-4.0,10.6,Market moving toward model (edge shrinking),KXNHLAST-26DEC12ANABUF-BUFJQUINN22-2
 2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Stian Solberg,2+ assists,12h,6h,98.0,5.0,-93.0,6.9,Market moving toward model (edge shrinking),KXNHLAST-26DEC12ANABUF-ANASSOLBERG50-2
 2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Stian Solberg,1+ assists,12h,6h,37.0,27.0,-10.0,34.0,Market moving away from model (edge growing),KXNHLAST-26DEC12ANABUF-ANASSOLBERG50-1
+2026-12-12 08:24,NBA,GS @ CLE,2026-12-12 17:00,Donovan Mitchell,30+ points,12h,6h,29.0,25.0,-4.0,27.8,Market moving away from model (edge growing),KXNBAPTS-26DEC12GSWCLE-CLEDMITCHELL45-30
+2026-12-12 08:24,NBA,GS @ CLE,2026-12-12 17:00,Donovan Mitchell,25+ points,12h,6h,51.0,46.0,-5.0,50.2,Market moving away from model (edge growing),KXNBAPTS-26DEC12GSWCLE-CLEDMITCHELL45-25
+2026-12-12 08:24,NBA,GS @ CLE,2026-12-12 17:00,Stephen Curry,30+ points,12h,6h,32.0,37.0,5.0,40.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC12GSWCLE-GSWSCURRY30-30
+2026-12-12 08:24,NBA,GS @ CLE,2026-12-12 17:00,Stephen Curry,25+ points,12h,6h,52.0,57.0,5.0,60.4,Market moving toward model (edge shrinking),KXNBAPTS-26DEC12GSWCLE-GSWSCURRY30-25
+2026-12-12 08:24,NHL,PIT @ TB,2026-12-12 12:30,Jake Guentzel,1+ points,6h,3h,71.0,66.0,-5.0,67.8,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12PITTB-TBJGUENTZEL59-1

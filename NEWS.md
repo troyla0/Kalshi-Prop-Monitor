@@ -1,13 +1,13 @@
 # Injury news vs line moves
 
-Updated 2026-12-12 07:09 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-12 08:24 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
 | 12-12 04:12 | EDM @ OTT | Connor Murphy (EDM, prop): Active → Day-To-Day | Connor Murphy 1+ goals | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-12 01:28 | PIT @ TB | Trevor van Riemsdyk (PIT, prop): Active → Day-To-Day | Trevor van Riemsdyk 1+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-12 01:28 | PIT @ TB | Trevor van Riemsdyk (PIT, prop): Active → Day-To-Day | Trevor van Riemsdyk 1+ goals | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-12 01:28 | WPG @ MIN | Mario Ferraro (WPG, prop): Active → Day-To-Day | Mario Ferraro 1+ goals | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-11 23:23 | NJ @ BOS | Nikita Zadorov (BOS, prop): Active → Day-To-Day | Nikita Zadorov 1+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-11 23:23 | MTL @ CBJ | Alexandre Texier (MTL, prop): Active → Day-To-Day | Alexandre Texier 2+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
