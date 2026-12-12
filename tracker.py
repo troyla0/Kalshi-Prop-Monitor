@@ -1,10 +1,12 @@
 """
 Bet Tracker queue: the picks the monitor identifies, ready to copy into the Google Sheet "Bet Tracker" (Bet Log tab).
 
-At each game's 1-hour snapshot the monitor queues:
+At each game's first pick snapshot (12h, with 6h/3h/1h as fallbacks) the monitor queues:
   SAFEST - the single safest bet in the game: a side priced 80-95c whose model probability is at least 85% and
            no more than 1 point below the price (Kalshi's price is usually the better estimate, so we only take
-           favorites the model agrees with).
+           favorites the model agrees with). Since Dec 11 the sportsbooks must agree too: the no-vig book
+           consensus (odds.py) must be >= 85% and >= the price - 1, and the highest book % wins. If no book prices
+           any candidate, the model-only pick is logged and labeled as such.
   EDGE   - every prop the monitor flagged EDGE (model 3-15 points above the price). Backtests show these are mostly
            model error; they are logged so the tracker can show how they actually do.
 After the game, Kalshi's own market result fills in Win / Loss / Void.
@@ -64,19 +66,34 @@ def sides(r):
         yield side, ask, m, h
 
 
-def safest(rows):
-    best = None
+def candidates(rows):
+    """Every side that passes the model rule: priced 80-95c, model >= 85% and no more than 1 pt below the price."""
+    out = []
     for r in rows:
         if r.get("flag") in ("PLAYER OUT", "NO STATS"):
             continue
         for side, ask, m, h in sides(r):
             if MIN_PRICE <= ask <= MAX_PRICE and m >= MIN_MODEL and m >= ask - MAX_BELOW_PRICE:
-                if best is None or m > best[3]:
-                    best = (r, side, ask, m, h)
-    return best
+                out.append((r, side, ask, m, h))
+    return out
 
 
-def _entry(r, side, ask, m, h, kind, rank):
+def safest(rows, books=None):
+    """The game's safest bet. books: {(ticker, side): (book_pct, n_books)} from odds.book_pct.
+    With sportsbook odds: only sides the books confirm (book % >= 85 and >= price - 1), highest book % first.
+    If the books price none of the candidates (or there is no odds key), fall back to the highest model %.
+    Returns (row, side, ask, model, hit, book) where book is (pct, n) or None."""
+    cs = candidates(rows)
+    books = books or {}
+    priced = [c for c in cs if (c[0]["ticker"], c[1]) in books]
+    if priced:
+        ok = [c + (books[(c[0]["ticker"], c[1])],) for c in priced]
+        ok = [c for c in ok if c[5][0] >= MIN_MODEL and c[5][0] >= c[2] - MAX_BELOW_PRICE]
+        return max(ok, key=lambda c: (c[5][0], c[3])) if ok else None
+    return (*max(cs, key=lambda c: c[3]), None) if cs else None
+
+
+def _entry(r, side, ask, m, h, kind, rank, book=None):
     p = ask / 100
     c = P.size(p)
     stake = round(c * p, 2)
@@ -89,7 +106,14 @@ def _entry(r, side, ask, m, h, kind, rank):
     st = datetime.strptime(r["start_pt"], "%Y-%m-%d %H:%M")
     games = r.get("games_used") or "?"
     hits = "" if h is None else f"; this side hit in {round(h / 100 * float(games)) if games != '?' else '?'} of last {games} games"
-    why = ("Safest bet in the game: favorite the model agrees with." if kind == "SAFEST"
+    if kind == "SAFEST" and book:
+        why = (f"Sportsbooks agree: {book[0]:.1f}% no-vig across {book[1]} book{'s' if book[1] != 1 else ''} "
+               f"({book[0] - ask:+.1f} pts vs Kalshi). Safest bet in the game.")
+    elif kind == "SAFEST":
+        why = "No sportsbook line found for this prop; model-only pick. Safest bet in the game: favorite the model agrees with."
+    else:
+        why = None
+    why = why or ("Safest bet in the game: favorite the model agrees with." if kind == "SAFEST"
            else "Model EDGE flag. Backtests show most model edges are model error, so treat as a test.")
     note = (f"Kalshi API monitor ({kind}), {r['snapshot']} before start (game {st.strftime('%b %-d %-I:%M %p')} PT). "
             f"{side} ask {ask:.0f}¢ (implied {ask:.0f}%); model {m:.1f}%{hits}. Edge {m - ask:+.1f} pts. {why} "
@@ -103,6 +127,15 @@ def _entry(r, side, ask, m, h, kind, rank):
             "start_pt": r["start_pt"], "added": None, "result": "Pending", "row": row}
 
 
+def odds_lookup(lg, game, start, cands):
+    try:
+        import odds
+        return odds.book_pct(lg, game, start, cands)
+    except Exception as ex:   # sportsbook odds are a cross-check; never let them stop the tracker
+        M.log(f"tracker: odds lookup failed for {game}: {ex}")
+        return {}
+
+
 def queue(q, rows, now):
     """rows: this run's snapshot rows. Queues picks from games that just took their 1h snapshot."""
     have = {e["key"] for e in q}
@@ -113,9 +146,11 @@ def queue(q, rows, now):
     n = 0
     for (lg, game, start), rs in sorted(by_game.items(), key=lambda kv: kv[0][2]):
         picks = []
-        s = safest(rs)
-        if any(e["kind"] == "SAFEST" and e["row"][2] == game and e["start_pt"] == start for e in q):
-            s = None   # one safest bet per game: already picked at an earlier snapshot
+        s = None
+        if not any(e["kind"] == "SAFEST" and e["row"][2] == game and e["start_pt"] == start for e in q):
+            cs = candidates(rs)   # one safest bet per game: skip games already picked at an earlier snapshot
+            books = odds_lookup(lg, game, start, [(c[0], c[1]) for c in cs]) if cs else {}
+            s = safest(rs, books)
         if s:
             picks.append((*s, "SAFEST"))
         for r in (rs if LOG_EDGES else []):
@@ -123,14 +158,16 @@ def queue(q, rows, now):
                 side = "YES" if (r.get("best_side") or "").startswith("YES") else "NO"
                 for sd, ask, m, h in sides(r):
                     if sd == side:
-                        picks.append((r, sd, ask, m, h, "EDGE"))
+                        picks.append((r, sd, ask, m, h, None, "EDGE"))
         day = start[:10]
-        for r, side, ask, m, h, kind in picks:
+        for r, side, ask, m, h, book, kind in picks:
             key = f"{r['ticker']}|{side}"
             if key in have:
                 continue
             rank = 1 + sum(1 for e in q if e["start_pt"][:10] == day)
-            e = _entry(r, side, ask, m, h, kind, rank)
+            e = _entry(r, side, ask, m, h, kind, rank, book)
+            if book:
+                e["book_pct"], e["books"] = round(book[0], 1), book[1]
             e["added"] = now.isoformat()
             q.append(e)
             have.add(key)

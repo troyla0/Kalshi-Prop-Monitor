@@ -162,6 +162,68 @@ class EndToEnd(unittest.TestCase):
         self.assertIn("+15.0", moves)
 
 
+
+class SportsbookOdds(unittest.TestCase):
+    DATA = {"bookmakers": [
+        {"key": "draftkings", "markets": [
+            {"key": "player_assists_alternate", "outcomes": [
+                {"name": "Over", "description": "A B", "point": 1.5, "price": 900},
+                {"name": "Under", "description": "A B", "point": 1.5, "price": -2000}]},
+            {"key": "player_points_alternate", "outcomes": [
+                {"name": "Over", "description": "J K", "point": 2.5, "price": 400}]}]},
+        {"key": "fanduel", "markets": [
+            {"key": "player_assists_alternate", "outcomes": [
+                {"name": "Over", "description": "A B", "point": 1.5, "price": 1000},
+                {"name": "Under", "description": "A B", "point": 1.5, "price": -2500}]}]},
+        {"key": "betmgm", "markets": [
+            {"key": "player_goal_scorer_anytime", "outcomes": [
+                {"name": "Yes", "description": "C D", "price": 150}]}]}]}
+
+    def test_no_vig_consensus(self):
+        import odds as O
+        p, n = O.book_over_pct(self.DATA, "KXNHLAST", "A B", "1.5")
+        self.assertEqual(n, 2)
+        self.assertAlmostEqual(p, 9.07, delta=0.01)   # two-sided, vig removed (median of 9.50 and 8.64)
+        p, n = O.book_over_pct(self.DATA, "KXNHLPTS", "J K", "2.5")
+        self.assertAlmostEqual(p, 20 / 1.05, delta=0.01)   # one-sided Over: assumed margin removed
+        p, n = O.book_over_pct(self.DATA, "KXNHLANYGOAL", "C D", "0.5")
+        self.assertAlmostEqual(p, 40 / 1.05, delta=0.01)
+        self.assertEqual(O.book_over_pct(self.DATA, "KXNHLAST", "A B", "2.5"), (None, 0))
+
+    def test_books_drive_safest(self):
+        import tracker as T
+        base = {"snapshot": "12h", "league": "NHL", "start_pt": "2026-12-08 19:00", "game": "EDM @ VAN",
+                "games_used": "15", "weather": "Indoor", "flag": "", "best_side": "", "hit_rate_pct": "0"}
+        a = dict(base, player="A B", prop="2+ assists", line="1.5", yes_ask_c="8", no_ask_c="93", true_pct="5",
+                 ticker="KXNHLAST-26DEC08EDMVAN-EDMAB1-2")   # model 95% NO
+        j = dict(base, player="J K", prop="3+ points", line="2.5", yes_ask_c="10", no_ask_c="91", true_pct="8",
+                 ticker="KXNHLPTS-26DEC08EDMVAN-EDMJK5-3")   # model 92% NO
+        # no odds: model-only pick (highest model)
+        self.assertEqual(T.safest([a, j])[0]["player"], "A B")
+        self.assertIsNone(T.safest([a, j])[5])
+        # books say A B under is only 90% (< 93c - 1) and J K under 95%: J K wins
+        books = {(a["ticker"], "NO"): (90.0, 3), (j["ticker"], "NO"): (95.0, 4)}
+        s = T.safest([a, j], books)
+        self.assertEqual((s[0]["player"], s[5]), ("J K", (95.0, 4)))
+        # books price a candidate but disagree with all of them: no pick
+        self.assertIsNone(T.safest([a, j], {(a["ticker"], "NO"): (88.0, 2)}))
+        # end to end through queue() with a stubbed odds lookup
+        orig = T.odds_lookup
+        T.odds_lookup = lambda lg, g, st, c: books
+        try:
+            q = []
+            T.queue(q, [a, j], datetime(2026, 12, 8, 15, 0, tzinfo=timezone.utc))
+        finally:
+            T.odds_lookup = orig
+        self.assertEqual(q[0]["row"][4], "J K Under 2.5 Points (No on 3+)")
+        self.assertIn("Sportsbooks agree: 95.0% no-vig across 4 books", q[0]["row"][19])
+        self.assertEqual(q[0]["book_pct"], 95.0)
+
+    def test_no_key_means_no_calls(self):
+        import odds as O
+        os.environ.pop("ODDS_API_KEY", None)
+        self.assertEqual(O.book_pct("NHL", "EDM @ VAN", "2026-12-08 19:00", [({"ticker": "X"}, "NO")]), {})
+
 if __name__ == "__main__":
     unittest.main()
 
