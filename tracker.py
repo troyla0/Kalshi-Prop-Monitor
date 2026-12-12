@@ -211,7 +211,7 @@ def preview_md(rows, path, now):
     by_game = {}
     for r in rows:
         by_game.setdefault((r["league"], r["game"], r["start_pt"]), []).append(r)
-    out = [f"# Safest picks preview ({now.strftime('%b %-d %-I:%M %p')} PT)", "",
+    out = [f"# Safest picks preview ({now.astimezone(M.PT).strftime('%b %-d %-I:%M %p')} PT)", "",
            "Rule: Kalshi side priced 80-95c, model >= 85% and >= price - 1, and the sportsbooks' no-vig % >= 85 and "
            ">= price - 1. Highest book % wins. Prices move; the morning run makes the official picks.", ""]
     picks = []
