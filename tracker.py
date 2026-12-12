@@ -138,7 +138,7 @@ def _entry(r, side, ask, m, h, kind, rank, book=None):
     weather = r.get("weather") or ""
     weather = "INDOOR" if weather.lower() in ("indoor", "") and r["league"] != "NFL" else weather
     link = f"https://kalshi.com/markets/{r['ticker'].split('-')[0].lower()}#{r['ticker']}-{side}"
-    row = [st.strftime("%m/%d/%Y"), r["league"], r["game"], stat, sel, ou, american(p), "Kalshi API", "Kalshi API",
+    row = [st.strftime("%m/%d/%Y"), r["league"], r["game"], stat, sel, ou, american(p), "Kalshi API", "Sportsbook API",
            "", str(rank), "Not Placed", "Kalshi", "", "", "", "Pending", "", "", note, weather, link]
     return {"key": f"{r['ticker']}|{side}", "ticker": r["ticker"], "side": side, "kind": kind,
             "start_pt": r["start_pt"], "added": None, "result": "Pending", "row": row}
