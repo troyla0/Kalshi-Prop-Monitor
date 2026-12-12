@@ -219,9 +219,40 @@ class SportsbookOdds(unittest.TestCase):
         self.assertIn("Sportsbooks agree: 95.0% no-vig across 4 books", q[0]["row"][19])
         self.assertEqual(q[0]["book_pct"], 95.0)
 
+    def test_sportsgameodds_parse(self):
+        import odds as O
+        ev = {"eventID": "e1", "teams": {"home": {"names": {"long": "Vancouver Canucks"}},
+                                         "away": {"names": {"long": "Edmonton Oilers"}}},
+              "players": {"AB_1_NHL": {"name": "A B"}},
+              "odds": {
+                  "goals+assists-AB_1_NHL-game-ou-over": {
+                      "statID": "goals+assists", "statEntityID": "AB_1_NHL", "playerID": "AB_1_NHL", "periodID": "game",
+                      "betTypeID": "ou", "sideID": "over",
+                      "byBookmaker": {"draftkings": {"odds": "-150", "overUnder": "0.5", "available": True,
+                                                     "altLines": [{"odds": "+400", "overUnder": "2.5", "available": True}]},
+                                      "fanduel": {"odds": "+450", "overUnder": "2.5", "available": True}}},
+                  "goals+assists-AB_1_NHL-game-ou-under": {
+                      "statID": "goals+assists", "statEntityID": "AB_1_NHL", "playerID": "AB_1_NHL", "periodID": "game",
+                      "betTypeID": "ou", "sideID": "under",
+                      "byBookmaker": {"fanduel": {"odds": "-700", "overUnder": "2.5", "available": True}}},
+                  "points-AB_1_NHL-game-ou-over": {   # SGO NHL "points" = goals: must not count as points
+                      "statID": "points", "statEntityID": "AB_1_NHL", "playerID": "AB_1_NHL", "periodID": "game",
+                      "betTypeID": "ou", "sideID": "over",
+                      "byBookmaker": {"draftkings": {"odds": "+900", "overUnder": "2.5", "available": True}}}}}
+        O._nick["NHL"] = {"EDM": "oilers", "VAN": "canucks"}
+        self.assertIs(O.sgo_find_event([ev], "NHL", "EDM @ VAN"), ev)
+        self.assertIsNone(O.sgo_find_event([ev], "NHL", "VAN @ EDM"))
+        p, n = O.sgo_over_pct(ev, "KXNHLPTS", "A B", "2.5")
+        self.assertEqual(n, 2)   # DK alt line (one-sided) + FD two-sided
+        dk, fd = 20 / 1.05, (1 / 5.5) / (1 / 5.5 + 0.875)
+        self.assertAlmostEqual(p, (dk / 100 + fd) / 2 * 100, delta=0.01)
+        p, n = O.sgo_over_pct(ev, "KXNHLGOAL", "A B", "2.5")
+        self.assertAlmostEqual(p, 10 / 1.05, delta=0.01)
+
     def test_no_key_means_no_calls(self):
         import odds as O
         os.environ.pop("ODDS_API_KEY", None)
+        os.environ.pop("SGO_API_KEY", None)
         self.assertEqual(O.book_pct("NHL", "EDM @ VAN", "2026-12-08 19:00", [({"ticker": "X"}, "NO")]), {})
 
 if __name__ == "__main__":

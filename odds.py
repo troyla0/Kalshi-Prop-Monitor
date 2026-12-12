@@ -5,7 +5,8 @@ For a Kalshi prop "N+" (line N-0.5) we look up each US book's Over/Under at the 
 markets), remove the vig, and take the median across books as the "book %". The safest-pick rule then only takes
 a Kalshi side when the books agree it is at least as likely as Kalshi's price says (see tracker.py).
 
-Needs the ODDS_API_KEY secret. Without it every lookup returns None and picks fall back to the model-only rule.
+Providers: SportsGameOdds (SGO_API_KEY secret; free plan) is used when its key is set, else The Odds API
+(ODDS_API_KEY). With neither key every lookup returns nothing and picks fall back to the model-only rule.
 Credits: The Odds API charges (markets returned x regions) per event call. We call only for games we are about to
 pick, only for the stats of the candidate props, once per game per run. The events list call is free.
 """
@@ -16,7 +17,7 @@ import statistics
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 import monitor as M
 
@@ -144,12 +145,150 @@ def book_over_pct(data, series, player, line):
                     over = p if over is None else max(over, p)
                 elif name in ("under", "no"):
                     under = p if under is None else max(under, p)
-        if over is not None and under is not None:
-            fair.append(over / (over + under))
-        elif over is not None:
-            fair.append(over / ONE_SIDED_VIG)
-        elif under is not None:
-            fair.append(1 - under / ONE_SIDED_VIG)
+        _fair(fair, over, under)
+    if not fair:
+        return None, 0
+    return statistics.median(fair) * 100, len(fair)
+
+
+def _fair(fair, over, under):
+    if over is not None and under is not None:
+        fair.append(over / (over + under))
+    elif over is not None:
+        fair.append(over / ONE_SIDED_VIG)
+    elif under is not None:
+        fair.append(1 - under / ONE_SIDED_VIG)
+
+
+# ------------------------------------------------------------------------------------------------
+# SportsGameOdds (free plan: 2,500 objects a month; one event with all its odds = one object)
+# ------------------------------------------------------------------------------------------------
+SGO_BASE = "https://api.sportsgameodds.com/v2"
+SGO_MONTHLY_OBJECTS = int(os.environ.get("SGO_MONTHLY_OBJECTS", "2400"))
+# Kalshi series -> SGO statIDs. NHL trap: SGO's NHL "points" means goals and "goals+assists" means points.
+SGO_STAT = {
+    "KXNBAPTS": "points", "KXNBAREB": "rebounds", "KXNBAAST": "assists", "KXNBA3PT": "threePointersMade",
+    "KXNHLPTS": "goals+assists", "KXNHLGOAL": "points", "KXNHLANYGOAL": "points", "KXNHLAST": "assists",
+    "KXNFLPASSYDS": "passing_yards", "KXNFLPASSTDS": "passing_touchdowns", "KXNFLRSHYDS": "rushing_yards",
+    "KXNFLRECYDS": "receiving_yards", "KXNFLREC": "receiving_receptions", "KXNFLANYTD": "touchdowns",
+}
+_sgo = {}
+sgo_usage = {"objects": 0}
+
+
+def sgo_key():
+    return os.environ.get("SGO_API_KEY", "").strip()
+
+
+def _usage_path():
+    return os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "sgo_usage.json")
+
+
+def _usage(now_month):
+    try:
+        u = json.load(open(_usage_path()))
+    except Exception:
+        u = {}
+    return u if u.get("month") == now_month else {"month": now_month, "objects": 0}
+
+
+def _spend(n):
+    month = datetime.now(M.PT).strftime("%Y-%m")
+    u = _usage(month)
+    u["objects"] += n
+    sgo_usage["objects"] += n
+    os.makedirs(os.path.dirname(_usage_path()), exist_ok=True)
+    json.dump(u, open(_usage_path(), "w"))
+
+
+def sgo_events(lg, start_pt):
+    """Events in `lg` starting at start_pt (+/- 5 min), with all lines incl. alternates. Cached per run."""
+    k = (lg, start_pt)
+    if k in _sgo:
+        return _sgo[k]
+    month = datetime.now(M.PT).strftime("%Y-%m")
+    if _usage(month)["objects"] >= SGO_MONTHLY_OBJECTS:
+        M.log(f"sportsgameodds: monthly budget of {SGO_MONTHLY_OBJECTS} objects used; skipping")
+        _sgo[k] = []
+        return []
+    st = datetime.strptime(start_pt, "%Y-%m-%d %H:%M").replace(tzinfo=M.PT).astimezone(timezone.utc)
+    lo = (st - timedelta(minutes=5)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    hi = (st + timedelta(minutes=5)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    params = {"leagueID": lg, "oddsAvailable": "true", "includeAltLines": "true", "startsAfter": lo,
+              "startsBefore": hi, "limit": 20}
+    url = f"{SGO_BASE}/events?{urllib.parse.urlencode(params)}"
+    out = []
+    try:
+        req = urllib.request.Request(url, headers=dict(M.UA, **{"x-api-key": sgo_key()}))
+        with urllib.request.urlopen(req, timeout=30) as r:
+            out = (json.loads(r.read().decode("utf-8")) or {}).get("data") or []
+    except urllib.error.HTTPError as e:
+        M.log(f"sportsgameodds: HTTP {e.code} for {lg} {start_pt}")
+    except Exception as e:
+        M.log(f"sportsgameodds: {lg} {start_pt} failed: {e}")
+    if out:
+        _spend(len(out))
+    _sgo[k] = out
+    return out
+
+
+def _sgo_player_name(ev, pid):
+    p = (ev.get("players") or {}).get(pid) or {}
+    nm = p.get("name") or (p.get("names") or {}).get("display")
+    if nm:
+        return nm
+    parts = [x for x in (pid or "").split("_") if x]
+    while parts and (parts[-1].isdigit() or parts[-1] in ("NBA", "NHL", "NFL")):
+        parts.pop()
+    return " ".join(parts)
+
+
+def sgo_find_event(evs, lg, game):
+    away, home = [s.strip() for s in game.split("@")]
+    for ev in evs:
+        t = ev.get("teams") or {}
+        hn = ((t.get("home") or {}).get("names") or {}).get("long") or ""
+        an = ((t.get("away") or {}).get("names") or {}).get("long") or ""
+        if _team_ok(home, hn, lg) and _team_ok(away, an, lg):
+            return ev
+    return None
+
+
+def sgo_over_pct(ev, series, player, line):
+    """Median no-vig probability across books that the player goes OVER `line`. (pct, n_books)."""
+    stat = SGO_STAT.get(series)
+    pn = M.norm(player)
+    per_book = {}
+    for oid, odd in (ev or {}).get("odds", {}).items():
+        parts = oid.split("-")
+        st, ent, per, bet, side = (odd.get("statID"), odd.get("statEntityID"), odd.get("periodID"),
+                                   odd.get("betTypeID"), odd.get("sideID"))
+        if not st and len(parts) >= 5:
+            st, ent, per, bet, side = parts[0], "-".join(parts[1:-3]), parts[-3], parts[-2], parts[-1]
+        if st != stat or per != "game" or bet not in ("ou", "yn"):
+            continue
+        if M.norm(_sgo_player_name(ev, odd.get("playerID") or ent)) != pn:
+            continue
+        over_side = side in ("over", "yes")
+        for book, bm in (odd.get("byBookmaker") or {}).items():
+            if not isinstance(bm, dict):
+                continue
+            for q in [bm] + [a for a in (bm.get("altLines") or []) if isinstance(a, dict)]:
+                if q.get("available", bm.get("available", True)) is False or q.get("odds") in (None, ""):
+                    continue
+                ln = 0.5 if bet == "yn" else q.get("overUnder", bm.get("overUnder") if q is bm else None)
+                try:
+                    if ln is None or abs(float(ln) - float(line)) > 1e-6:
+                        continue
+                    p = implied(q["odds"])
+                except (TypeError, ValueError):
+                    continue
+                d = per_book.setdefault(book, {"over": None, "under": None})
+                k = "over" if over_side else "under"
+                d[k] = p if d[k] is None else max(d[k], p)
+    fair = []
+    for d in per_book.values():
+        _fair(fair, d["over"], d["under"])
     if not fair:
         return None, 0
     return statistics.median(fair) * 100, len(fair)
@@ -158,7 +297,20 @@ def book_over_pct(data, series, player, line):
 def book_pct(lg, game, start_pt, candidates):
     """candidates: [(row, side)]. Returns {(ticker, side): (pct for that side, n_books)} for those the books price.
     Empty dict when there's no API key or no event match."""
-    if not key() or not candidates:
+    if not candidates:
+        return {}
+    if sgo_key():
+        ev = sgo_find_event(sgo_events(lg, start_pt), lg, game)
+        if not ev:
+            M.log(f"sportsgameodds: no event for {lg} {game} {start_pt}")
+            return {}
+        out = {}
+        for r, side in candidates:
+            p, n = sgo_over_pct(ev, r["ticker"].split("-")[0], r["player"], r["line"])
+            if p is not None:
+                out[(r["ticker"], side)] = (p if side == "YES" else 100 - p, n)
+        return out
+    if not key():
         return {}
     eid = find_event(lg, game, start_pt)
     if not eid:

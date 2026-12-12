@@ -976,6 +976,8 @@ def main():
             import odds as OD
             if OD.credits["used"]:
                 log(f"odds api: {OD.credits['used']} credits used this run, {OD.credits['remaining']} left")
+            if OD.sgo_usage["objects"]:
+                log(f"sportsgameodds: {OD.sgo_usage['objects']} objects used this run")
         except Exception as e:  # the tracker queue must never block snapshots
             log(f"tracker queue failed: {e}")
 
