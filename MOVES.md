@@ -1,8 +1,16 @@
 # Line moves (last 48h)
-Updated 2026-12-12 08:40 PT.
+Updated 2026-12-12 10:06 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-12 10:06 | NSH @ SEA | Ryan O'Reilly | 2+ assists | 12h → 6h | 20.0 → 16.0 | -4.0 | 16.9 | Market moving toward model (edge shrinking) |
+| 12-12 10:06 | NSH @ SEA | Steven Stamkos | 2+ assists | 12h → 6h | 17.0 → 11.0 | -6.0 | 11.3 | Market moving toward model (edge shrinking) |
+| 12-12 10:06 | VAN @ LA | Alex Laferriere | 1+ assists | 12h → 6h | 48.0 → 44.0 | -4.0 | 42.5 | Market moving toward model (edge shrinking) |
+| 12-12 10:06 | VAN @ LA | Alex Laferriere | 2+ assists | 12h → 6h | 17.0 → 12.0 | -5.0 | 12.7 | Market moving toward model (edge shrinking) |
+| 12-12 10:06 | VAN @ LA | Artemi Panarin | 2+ assists | 12h → 6h | 25.0 → 21.0 | -4.0 | 21.9 | Market moving toward model (edge shrinking) |
+| 12-12 10:06 | VAN @ LA | Brock Boeser | 1+ goals | 12h → 6h | 33.0 → 27.0 | -6.0 | 20.8 | Market moving toward model (edge shrinking) |
+| 12-12 10:06 | ATL @ POR | Donovan Clingan | 5+ threes | 12h → 6h | 6.0 → 2.0 | -4.0 | 2.0 | Market moving toward model (edge shrinking) |
+| 12-12 10:06 | ATL @ POR | Donovan Clingan | 2+ assists | 12h → 6h | 72.0 → 67.0 | -5.0 | 71.5 | Market moving away from model (edge growing) |
 | 12-12 08:40 | NY @ MIA | Giannis Antetokounmpo | 4+ assists | 12h → 6h | 81.0 → 77.0 | -4.0 | 75.1 | Market moving toward model (edge shrinking) |
 | 12-12 08:40 | NY @ MIA | Karl-Anthony Towns | 12+ rebounds | 12h → 6h | 59.0 → 55.0 | -4.0 | 58.7 | Market moving away from model (edge growing) |
 | 12-12 08:40 | NY @ MIA | Karl-Anthony Towns | 14+ rebounds | 12h → 6h | 40.0 → 36.0 | -4.0 | 36.3 | Market moving toward model (edge shrinking) |
@@ -105,12 +113,3 @@ Updated 2026-12-12 08:40 PT.
 | 12-10 10:32 | UTAH @ LAL | Walker Kessler | 15+ points | 12h → 6h | 44.0 → 40.0 | -4.0 | 37.2 | Market moving toward model (edge shrinking) |
 | 12-10 10:32 | UTAH @ LAL | Keyonte George | 20+ points | 12h → 6h | 53.0 → 48.0 | -5.0 | 50.5 | Market moving away from model (edge growing) |
 | 12-10 10:32 | MIN @ SAC | Domantas Sabonis | 12+ rebounds | 12h → 6h | 52.0 → 48.0 | -4.0 | 47.9 | Market moving toward model (edge shrinking) |
-| 12-10 08:44 | BOS @ TB | Morgan Geekie | 1+ assists | 12h → 6h | 40.0 → 36.0 | -4.0 | 39.3 | Market moving away from model (edge growing) |
-| 12-10 08:44 | CHI @ WPG | Mark Scheifele | 2+ assists | 12h → 6h | 25.0 → 21.0 | -4.0 | 21.0 | Market moving toward model (edge shrinking) |
-| 12-10 08:44 | CHI @ WPG | Kyle Connor | 4+ points | 12h → 6h | 11.0 → 7.0 | -4.0 | 5.6 | Market moving toward model (edge shrinking) |
-| 12-10 08:44 | VGK @ OTT | Jack Eichel | 2+ assists | 12h → 6h | 20.0 → 16.0 | -4.0 | 17.3 | Market moving toward model (edge shrinking) |
-| 12-10 08:44 | MIN @ CBJ | Kirill Kaprizov | 2+ assists | 12h → 6h | 19.0 → 15.0 | -4.0 | 21.4 | Market moving away from model (edge growing) |
-| 12-10 08:44 | EDM @ BUF | Connor McDavid | 2+ points | 12h → 6h | 48.0 → 52.0 | +4.0 | 49.8 | Market moving away from model (edge growing) |
-| 12-10 08:44 | CLE @ MIA | Donovan Mitchell | 4+ rebounds | 12h → 6h | 66.0 → 62.0 | -4.0 | 63.4 | Market moving toward model (edge shrinking) |
-| 12-10 08:44 | CLE @ MIA | Donovan Mitchell | 6+ rebounds | 12h → 6h | 33.0 → 29.0 | -4.0 | 27.6 | Market moving toward model (edge shrinking) |
-| 12-10 08:44 | CHI @ ORL | Norman Powell | 2+ rebounds | 12h → 6h | 71.0 → 67.0 | -4.0 | 71.2 | Market moving away from model (edge growing) |

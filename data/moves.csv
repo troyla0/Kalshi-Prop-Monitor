@@ -243,3 +243,11 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-12 08:40,NBA,NY @ MIA,2026-12-12 17:30,Karl-Anthony Towns,14+ rebounds,12h,6h,40.0,36.0,-4.0,36.3,Market moving toward model (edge shrinking),KXNBAREB-26DEC12NYKMIA-NYKKTOWNS32-14
 2026-12-12 08:40,NBA,NY @ MIA,2026-12-12 17:30,Karl-Anthony Towns,12+ rebounds,12h,6h,59.0,55.0,-4.0,58.7,Market moving away from model (edge growing),KXNBAREB-26DEC12NYKMIA-NYKKTOWNS32-12
 2026-12-12 08:40,NBA,NY @ MIA,2026-12-12 17:30,Giannis Antetokounmpo,4+ assists,12h,6h,81.0,77.0,-4.0,75.1,Market moving toward model (edge shrinking),KXNBAAST-26DEC12NYKMIA-MIAGANTETOKOUNMPO7-4
+2026-12-12 10:06,NBA,ATL @ POR,2026-12-12 19:00,Donovan Clingan,2+ assists,12h,6h,72.0,67.0,-5.0,71.5,Market moving away from model (edge growing),KXNBAAST-26DEC12ATLPOR-PORDCLINGAN23-2
+2026-12-12 10:06,NBA,ATL @ POR,2026-12-12 19:00,Donovan Clingan,5+ threes,12h,6h,6.0,2.0,-4.0,2.0,Market moving toward model (edge shrinking),KXNBA3PT-26DEC12ATLPOR-PORDCLINGAN23-5
+2026-12-12 10:06,NHL,VAN @ LA,2026-12-12 19:00,Brock Boeser,1+ goals,12h,6h,33.0,27.0,-6.0,20.8,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC12VANLA-VANBBOESER6-1
+2026-12-12 10:06,NHL,VAN @ LA,2026-12-12 19:00,Artemi Panarin,2+ assists,12h,6h,25.0,21.0,-4.0,21.9,Market moving toward model (edge shrinking),KXNHLAST-26DEC12VANLA-LAAPANARIN10-2
+2026-12-12 10:06,NHL,VAN @ LA,2026-12-12 19:00,Alex Laferriere,2+ assists,12h,6h,17.0,12.0,-5.0,12.7,Market moving toward model (edge shrinking),KXNHLAST-26DEC12VANLA-LAALAFERRIERE14-2
+2026-12-12 10:06,NHL,VAN @ LA,2026-12-12 19:00,Alex Laferriere,1+ assists,12h,6h,48.0,44.0,-4.0,42.5,Market moving toward model (edge shrinking),KXNHLAST-26DEC12VANLA-LAALAFERRIERE14-1
+2026-12-12 10:06,NHL,NSH @ SEA,2026-12-12 19:00,Steven Stamkos,2+ assists,12h,6h,17.0,11.0,-6.0,11.3,Market moving toward model (edge shrinking),KXNHLAST-26DEC12NSHSEA-NSHSSTAMKOS91-2
+2026-12-12 10:06,NHL,NSH @ SEA,2026-12-12 19:00,Ryan O'Reilly,2+ assists,12h,6h,20.0,16.0,-4.0,16.9,Market moving toward model (edge shrinking),KXNHLAST-26DEC12NSHSEA-NSHROREILLY90-2
