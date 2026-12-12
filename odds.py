@@ -251,7 +251,11 @@ def sgo_find_event(evs, lg, game):
         an = ((t.get("away") or {}).get("names") or {}).get("long") or ""
         if _team_ok(home, hn, lg) and _team_ok(away, an, lg):
             return ev
-    return None
+    # A renamed or relocated team (e.g. Utah) can miss the nickname match: accept the one event at this start
+    # time where the other team matches.
+    one = [ev for ev in evs if any(_team_ok(code, (((ev.get("teams") or {}).get(side) or {}).get("names") or {}).get("long") or "", lg)
+                                   for code, side in ((home, "home"), (away, "away")))]
+    return one[0] if len(one) == 1 else None
 
 
 def sgo_over_pct(ev, series, player, line):

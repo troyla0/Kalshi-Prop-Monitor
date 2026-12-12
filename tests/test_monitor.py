@@ -242,6 +242,7 @@ class SportsbookOdds(unittest.TestCase):
         O._nick["NHL"] = {"EDM": "oilers", "VAN": "canucks"}
         self.assertIs(O.sgo_find_event([ev], "NHL", "EDM @ VAN"), ev)
         self.assertIsNone(O.sgo_find_event([ev], "NHL", "VAN @ EDM"))
+        self.assertIs(O.sgo_find_event([ev], "NHL", "UTA @ VAN"), ev)   # unknown away nickname, home matches
         p, n = O.sgo_over_pct(ev, "KXNHLPTS", "A B", "2.5")
         self.assertEqual(n, 2)   # DK alt line (one-sided) + FD two-sided
         dk, fd = 20 / 1.05, (1 / 5.5) / (1 / 5.5 + 0.875)
