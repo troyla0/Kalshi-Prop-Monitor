@@ -1,8 +1,62 @@
 # Line moves (last 48h)
-Updated 2026-12-12 05:57 PT.
+Updated 2026-12-12 07:09 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-12 07:09 | ANA @ BUF | Stian Solberg | 1+ assists | 12h → 6h | 37.0 → 27.0 | -10.0 | 34.0 | Market moving away from model (edge growing) |
+| 12-12 07:09 | ANA @ BUF | Stian Solberg | 2+ assists | 12h → 6h | 98.0 → 5.0 | -93.0 | 6.9 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | ANA @ BUF | Jack Quinn | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 10.6 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | ANA @ BUF | Tage Thompson | 1+ assists | 12h → 6h | 51.0 → 47.0 | -4.0 | 43.1 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | ANA @ BUF | Tage Thompson | 2+ assists | 12h → 6h | 19.0 → 13.0 | -6.0 | 11.3 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | ANA @ BUF | Cutter Gauthier | 1+ points | 12h → 6h | 72.0 → 66.0 | -6.0 | 66.3 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | ANA @ BUF | Stian Solberg | 1+ points | 12h → 6h | 42.0 → 37.0 | -5.0 | 44.0 | Market moving away from model (edge growing) |
+| 12-12 07:09 | ANA @ BUF | Stian Solberg | 2+ points | 12h → 6h | 98.0 → 9.0 | -89.0 | 14.4 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | ANA @ BUF | Tage Thompson | 1+ points | 12h → 6h | 77.0 → 70.0 | -7.0 | 66.8 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | ANA @ BUF | Tage Thompson | 4+ points | 12h → 6h | 98.0 → 7.0 | -91.0 | 4.4 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | ANA @ BUF | Zach Benson | 1+ points | 12h → 6h | 71.0 → 63.0 | -8.0 | 63.5 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Vasily Podkolzin | 1+ assists | 12h → 6h | 33.0 → 29.0 | -4.0 | 28.8 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Michael Amadio | 1+ assists | 12h → 6h | 41.0 → 27.0 | -14.0 | 26.6 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Michael Amadio | 2+ assists | 12h → 6h | 98.0 → 6.0 | -92.0 | 4.9 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Tim Stutzle | 2+ assists | 12h → 6h | 22.0 → 14.0 | -8.0 | 11.4 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Connor McDavid | 1+ points | 12h → 6h | 83.0 → 77.0 | -6.0 | 77.6 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Connor McDavid | 4+ points | 12h → 6h | 97.0 → 10.0 | -87.0 | 7.4 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Leon Draisaitl | 1+ points | 12h → 6h | 77.0 → 72.0 | -5.0 | 72.8 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Leon Draisaitl | 4+ points | 12h → 6h | 98.0 → 8.0 | -90.0 | 5.8 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Vasily Podkolzin | 1+ points | 12h → 6h | 51.0 → 47.0 | -4.0 | 49.4 | Market moving away from model (edge growing) |
+| 12-12 07:09 | EDM @ OTT | Dylan Cozens | 2+ points | 12h → 6h | 23.0 → 19.0 | -4.0 | 18.4 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Michael Amadio | 1+ points | 12h → 6h | 50.0 → 42.0 | -8.0 | 42.0 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Michael Amadio | 2+ points | 12h → 6h | 98.0 → 13.0 | -85.0 | 14.6 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Tim Stutzle | 1+ points | 12h → 6h | 73.0 → 66.0 | -7.0 | 64.2 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | EDM @ OTT | Tim Stutzle | 2+ points | 12h → 6h | 38.0 → 30.0 | -8.0 | 28.5 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | FLA @ DET | Brady Tkachuk | 1+ assists | 12h → 6h | 43.0 → 38.0 | -5.0 | 35.8 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | FLA @ DET | Sam Bennett | 1+ assists | 12h → 6h | 35.0 → 29.0 | -6.0 | 31.0 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | FLA @ DET | Sam Bennett | 2+ assists | 12h → 6h | 10.0 → 6.0 | -4.0 | 4.7 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | FLA @ DET | Matthew Tkachuk | 1+ goals | 12h → 6h | 32.0 → 28.0 | -4.0 | 25.9 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | FLA @ DET | Brady Tkachuk | 1+ points | 12h → 6h | 66.0 → 61.0 | -5.0 | 57.1 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | FLA @ DET | Matthew Tkachuk | 2+ points | 12h → 6h | 33.0 → 27.0 | -6.0 | 25.1 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | FLA @ DET | Sam Bennett | 2+ points | 12h → 6h | 98.0 → 18.0 | -80.0 | 18.3 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | UTA @ CHI | Frank Nazar | 2+ assists | 12h → 6h | 13.0 → 9.0 | -4.0 | 6.3 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | UTA @ CHI | Logan Cooley | 2+ assists | 12h → 6h | 16.0 → 11.0 | -5.0 | 11.6 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | UTA @ CHI | Nick Schmaltz | 1+ assists | 12h → 6h | 46.0 → 41.0 | -5.0 | 41.8 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | UTA @ CHI | Nick Schmaltz | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 12.1 | Market moving away from model (edge growing) |
+| 12-12 07:09 | UTA @ CHI | Frank Nazar | 1+ points | 12h → 6h | 59.0 → 53.0 | -6.0 | 52.9 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | UTA @ CHI | Frank Nazar | 2+ points | 12h → 6h | 26.0 → 21.0 | -5.0 | 19.7 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | UTA @ CHI | Roman Kantserov | 1+ points | 12h → 6h | 61.0 → 53.0 | -8.0 | 54.4 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | UTA @ CHI | Roman Kantserov | 2+ points | 12h → 6h | 26.0 → 21.0 | -5.0 | 22.0 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | UTA @ CHI | Logan Cooley | 1+ points | 12h → 6h | 70.0 → 65.0 | -5.0 | 67.8 | Market moving away from model (edge growing) |
+| 12-12 07:09 | VGK @ TOR | Mitch Marner | 1+ assists | 12h → 6h | 66.0 → 56.0 | -10.0 | 59.5 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | VGK @ TOR | Mitch Marner | 2+ assists | 12h → 6h | 98.0 → 20.0 | -78.0 | 22.6 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | VGK @ TOR | Victor Olofsson | 2+ assists | 12h → 6h | 98.0 → 7.0 | -91.0 | 6.1 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | VGK @ TOR | William Karlsson | 1+ assists | 12h → 6h | 34.0 → 27.0 | -7.0 | 24.7 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | VGK @ TOR | Jack Eichel | 1+ points | 12h → 6h | 77.0 → 72.0 | -5.0 | 71.3 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | VGK @ TOR | Jack Eichel | 4+ points | 12h → 6h | 98.0 → 7.0 | -91.0 | 4.6 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | VGK @ TOR | Mitch Marner | 1+ points | 12h → 6h | 73.0 → 67.0 | -6.0 | 69.5 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | VGK @ TOR | Mitch Marner | 2+ points | 12h → 6h | 36.0 → 32.0 | -4.0 | 34.8 | Market moving away from model (edge growing) |
+| 12-12 07:09 | VGK @ TOR | Mitch Marner | 3+ points | 12h → 6h | 98.0 → 12.0 | -86.0 | 11.3 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | VGK @ TOR | Victor Olofsson | 2+ points | 12h → 6h | 98.0 → 16.0 | -82.0 | 15.6 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | VGK @ TOR | William Karlsson | 1+ points | 12h → 6h | 50.0 → 45.0 | -5.0 | 47.5 | Market moving away from model (edge growing) |
+| 12-12 07:09 | VGK @ TOR | William Karlsson | 2+ points | 12h → 6h | 98.0 → 15.0 | -83.0 | 16.6 | Market moving toward model (edge shrinking) |
+| 12-12 07:09 | CHA @ WSH | Anthony Davis | 10+ rebounds | 12h → 6h | 64.0 → 60.0 | -4.0 | 63.1 | Market moving away from model (edge growing) |
 | 12-12 05:57 | NJ @ BOS | Connor Brown | 1+ points | 6h → 3h | 50.0 → 55.0 | +5.0 | 60.3 | Market moving toward model (edge shrinking) |
 | 12-12 04:12 | WPG @ MIN | Joel Eriksson Ek | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 7.0 | Market moving toward model (edge shrinking) |
 | 12-12 04:12 | WPG @ MIN | Gabriel Vilardi | 1+ assists | 12h → 6h | 40.0 → 35.0 | -5.0 | 37.5 | Market moving toward model (edge shrinking) |

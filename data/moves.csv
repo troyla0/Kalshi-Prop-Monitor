@@ -181,3 +181,57 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-12 04:12,NHL,WPG @ MIN,2026-12-12 12:30,Gabriel Vilardi,1+ assists,12h,6h,40.0,35.0,-5.0,37.5,Market moving toward model (edge shrinking),KXNHLAST-26DEC12WPGMIN-WPGGVILARDI13-1
 2026-12-12 04:12,NHL,WPG @ MIN,2026-12-12 12:30,Joel Eriksson Ek,2+ assists,12h,6h,14.0,10.0,-4.0,7.0,Market moving toward model (edge shrinking),KXNHLAST-26DEC12WPGMIN-MINJERIKSSONEK14-2
 2026-12-12 05:57,NHL,NJ @ BOS,2026-12-12 10:00,Connor Brown,1+ points,6h,3h,50.0,55.0,5.0,60.3,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12NJBOS-NJCBROWN16-1
+2026-12-12 07:09,NBA,CHA @ WSH,2026-12-12 16:00,Anthony Davis,10+ rebounds,12h,6h,64.0,60.0,-4.0,63.1,Market moving away from model (edge growing),KXNBAREB-26DEC12CHAWAS-WASADAVIS23-10
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,William Karlsson,2+ points,12h,6h,98.0,15.0,-83.0,16.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12VGKTOR-VGKWKARLSSON71-2
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,William Karlsson,1+ points,12h,6h,50.0,45.0,-5.0,47.5,Market moving away from model (edge growing),KXNHLPTS-26DEC12VGKTOR-VGKWKARLSSON71-1
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,Victor Olofsson,2+ points,12h,6h,98.0,16.0,-82.0,15.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12VGKTOR-VGKVOLOFSSON95-2
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,Mitch Marner,3+ points,12h,6h,98.0,12.0,-86.0,11.3,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12VGKTOR-VGKMMARNER93-3
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,Mitch Marner,2+ points,12h,6h,36.0,32.0,-4.0,34.8,Market moving away from model (edge growing),KXNHLPTS-26DEC12VGKTOR-VGKMMARNER93-2
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,Mitch Marner,1+ points,12h,6h,73.0,67.0,-6.0,69.5,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12VGKTOR-VGKMMARNER93-1
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,Jack Eichel,4+ points,12h,6h,98.0,7.0,-91.0,4.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12VGKTOR-VGKJEICHEL9-4
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,Jack Eichel,1+ points,12h,6h,77.0,72.0,-5.0,71.3,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12VGKTOR-VGKJEICHEL9-1
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,William Karlsson,1+ assists,12h,6h,34.0,27.0,-7.0,24.7,Market moving toward model (edge shrinking),KXNHLAST-26DEC12VGKTOR-VGKWKARLSSON71-1
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,Victor Olofsson,2+ assists,12h,6h,98.0,7.0,-91.0,6.1,Market moving toward model (edge shrinking),KXNHLAST-26DEC12VGKTOR-VGKVOLOFSSON95-2
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,Mitch Marner,2+ assists,12h,6h,98.0,20.0,-78.0,22.6,Market moving toward model (edge shrinking),KXNHLAST-26DEC12VGKTOR-VGKMMARNER93-2
+2026-12-12 07:09,NHL,VGK @ TOR,2026-12-12 16:00,Mitch Marner,1+ assists,12h,6h,66.0,56.0,-10.0,59.5,Market moving toward model (edge shrinking),KXNHLAST-26DEC12VGKTOR-VGKMMARNER93-1
+2026-12-12 07:09,NHL,UTA @ CHI,2026-12-12 16:00,Logan Cooley,1+ points,12h,6h,70.0,65.0,-5.0,67.8,Market moving away from model (edge growing),KXNHLPTS-26DEC12UTACHI-UTALCOOLEY92-1
+2026-12-12 07:09,NHL,UTA @ CHI,2026-12-12 16:00,Roman Kantserov,2+ points,12h,6h,26.0,21.0,-5.0,22.0,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12UTACHI-CHIRKANTSEROV80-2
+2026-12-12 07:09,NHL,UTA @ CHI,2026-12-12 16:00,Roman Kantserov,1+ points,12h,6h,61.0,53.0,-8.0,54.4,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12UTACHI-CHIRKANTSEROV80-1
+2026-12-12 07:09,NHL,UTA @ CHI,2026-12-12 16:00,Frank Nazar,2+ points,12h,6h,26.0,21.0,-5.0,19.7,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12UTACHI-CHIFNAZAR91-2
+2026-12-12 07:09,NHL,UTA @ CHI,2026-12-12 16:00,Frank Nazar,1+ points,12h,6h,59.0,53.0,-6.0,52.9,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12UTACHI-CHIFNAZAR91-1
+2026-12-12 07:09,NHL,UTA @ CHI,2026-12-12 16:00,Nick Schmaltz,2+ assists,12h,6h,14.0,10.0,-4.0,12.1,Market moving away from model (edge growing),KXNHLAST-26DEC12UTACHI-UTANSCHMALTZ8-2
+2026-12-12 07:09,NHL,UTA @ CHI,2026-12-12 16:00,Nick Schmaltz,1+ assists,12h,6h,46.0,41.0,-5.0,41.8,Market moving toward model (edge shrinking),KXNHLAST-26DEC12UTACHI-UTANSCHMALTZ8-1
+2026-12-12 07:09,NHL,UTA @ CHI,2026-12-12 16:00,Logan Cooley,2+ assists,12h,6h,16.0,11.0,-5.0,11.6,Market moving toward model (edge shrinking),KXNHLAST-26DEC12UTACHI-UTALCOOLEY92-2
+2026-12-12 07:09,NHL,UTA @ CHI,2026-12-12 16:00,Frank Nazar,2+ assists,12h,6h,13.0,9.0,-4.0,6.3,Market moving toward model (edge shrinking),KXNHLAST-26DEC12UTACHI-CHIFNAZAR91-2
+2026-12-12 07:09,NHL,FLA @ DET,2026-12-12 16:00,Sam Bennett,2+ points,12h,6h,98.0,18.0,-80.0,18.3,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12FLADET-FLASBENNETT9-2
+2026-12-12 07:09,NHL,FLA @ DET,2026-12-12 16:00,Matthew Tkachuk,2+ points,12h,6h,33.0,27.0,-6.0,25.1,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12FLADET-FLAMTKACHUK19-2
+2026-12-12 07:09,NHL,FLA @ DET,2026-12-12 16:00,Brady Tkachuk,1+ points,12h,6h,66.0,61.0,-5.0,57.1,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12FLADET-FLABTKACHUK8-1
+2026-12-12 07:09,NHL,FLA @ DET,2026-12-12 16:00,Matthew Tkachuk,1+ goals,12h,6h,32.0,28.0,-4.0,25.9,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC12FLADET-FLAMTKACHUK19-1
+2026-12-12 07:09,NHL,FLA @ DET,2026-12-12 16:00,Sam Bennett,2+ assists,12h,6h,10.0,6.0,-4.0,4.7,Market moving toward model (edge shrinking),KXNHLAST-26DEC12FLADET-FLASBENNETT9-2
+2026-12-12 07:09,NHL,FLA @ DET,2026-12-12 16:00,Sam Bennett,1+ assists,12h,6h,35.0,29.0,-6.0,31.0,Market moving toward model (edge shrinking),KXNHLAST-26DEC12FLADET-FLASBENNETT9-1
+2026-12-12 07:09,NHL,FLA @ DET,2026-12-12 16:00,Brady Tkachuk,1+ assists,12h,6h,43.0,38.0,-5.0,35.8,Market moving toward model (edge shrinking),KXNHLAST-26DEC12FLADET-FLABTKACHUK8-1
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Tim Stutzle,2+ points,12h,6h,38.0,30.0,-8.0,28.5,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12EDMOTT-OTTTSTUTZLE18-2
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Tim Stutzle,1+ points,12h,6h,73.0,66.0,-7.0,64.2,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12EDMOTT-OTTTSTUTZLE18-1
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Michael Amadio,2+ points,12h,6h,98.0,13.0,-85.0,14.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12EDMOTT-OTTMAMADIO22-2
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Michael Amadio,1+ points,12h,6h,50.0,42.0,-8.0,42.0,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12EDMOTT-OTTMAMADIO22-1
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Dylan Cozens,2+ points,12h,6h,23.0,19.0,-4.0,18.4,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12EDMOTT-OTTDCOZENS24-2
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Vasily Podkolzin,1+ points,12h,6h,51.0,47.0,-4.0,49.4,Market moving away from model (edge growing),KXNHLPTS-26DEC12EDMOTT-EDMVPODKOLZIN92-1
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Leon Draisaitl,4+ points,12h,6h,98.0,8.0,-90.0,5.8,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12EDMOTT-EDMLDRAISAITL29-4
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Leon Draisaitl,1+ points,12h,6h,77.0,72.0,-5.0,72.8,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12EDMOTT-EDMLDRAISAITL29-1
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Connor McDavid,4+ points,12h,6h,97.0,10.0,-87.0,7.4,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12EDMOTT-EDMCMCDAVID97-4
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Connor McDavid,1+ points,12h,6h,83.0,77.0,-6.0,77.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12EDMOTT-EDMCMCDAVID97-1
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Tim Stutzle,2+ assists,12h,6h,22.0,14.0,-8.0,11.4,Market moving toward model (edge shrinking),KXNHLAST-26DEC12EDMOTT-OTTTSTUTZLE18-2
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Michael Amadio,2+ assists,12h,6h,98.0,6.0,-92.0,4.9,Market moving toward model (edge shrinking),KXNHLAST-26DEC12EDMOTT-OTTMAMADIO22-2
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Michael Amadio,1+ assists,12h,6h,41.0,27.0,-14.0,26.6,Market moving toward model (edge shrinking),KXNHLAST-26DEC12EDMOTT-OTTMAMADIO22-1
+2026-12-12 07:09,NHL,EDM @ OTT,2026-12-12 16:00,Vasily Podkolzin,1+ assists,12h,6h,33.0,29.0,-4.0,28.8,Market moving toward model (edge shrinking),KXNHLAST-26DEC12EDMOTT-EDMVPODKOLZIN92-1
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Zach Benson,1+ points,12h,6h,71.0,63.0,-8.0,63.5,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12ANABUF-BUFZBENSON6-1
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Tage Thompson,4+ points,12h,6h,98.0,7.0,-91.0,4.4,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12ANABUF-BUFTTHOMPSON72-4
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Tage Thompson,1+ points,12h,6h,77.0,70.0,-7.0,66.8,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12ANABUF-BUFTTHOMPSON72-1
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Stian Solberg,2+ points,12h,6h,98.0,9.0,-89.0,14.4,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12ANABUF-ANASSOLBERG50-2
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Stian Solberg,1+ points,12h,6h,42.0,37.0,-5.0,44.0,Market moving away from model (edge growing),KXNHLPTS-26DEC12ANABUF-ANASSOLBERG50-1
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Cutter Gauthier,1+ points,12h,6h,72.0,66.0,-6.0,66.3,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12ANABUF-ANACGAUTHIER61-1
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Tage Thompson,2+ assists,12h,6h,19.0,13.0,-6.0,11.3,Market moving toward model (edge shrinking),KXNHLAST-26DEC12ANABUF-BUFTTHOMPSON72-2
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Tage Thompson,1+ assists,12h,6h,51.0,47.0,-4.0,43.1,Market moving toward model (edge shrinking),KXNHLAST-26DEC12ANABUF-BUFTTHOMPSON72-1
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Jack Quinn,2+ assists,12h,6h,14.0,10.0,-4.0,10.6,Market moving toward model (edge shrinking),KXNHLAST-26DEC12ANABUF-BUFJQUINN22-2
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Stian Solberg,2+ assists,12h,6h,98.0,5.0,-93.0,6.9,Market moving toward model (edge shrinking),KXNHLAST-26DEC12ANABUF-ANASSOLBERG50-2
+2026-12-12 07:09,NHL,ANA @ BUF,2026-12-12 16:00,Stian Solberg,1+ assists,12h,6h,37.0,27.0,-10.0,34.0,Market moving away from model (edge growing),KXNHLAST-26DEC12ANABUF-ANASSOLBERG50-1
