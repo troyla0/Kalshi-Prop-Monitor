@@ -1,32 +1,32 @@
 # Injury news vs line moves
 
-Updated 2026-12-12 14:18 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-12 15:34 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 25+ points | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 20+ points | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 15+ points | over ↓ | 50% | 48% | -2 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 10+ points | over ↓ | 79% | 78% | -1 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 8+ rebounds | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 6+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 4+ rebounds | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 2+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 8+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 6+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 4+ assists | over ↓ | 41% | 40% | -1 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 2+ assists | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 3+ threes | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 2+ threes | over ↓ | 49% | 48% | -1 | **NOT PRICED YET** |
-| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 1+ threes | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 25+ points | over ↓ | 9% | 13% | +4 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 20+ points | over ↓ | 23% | 28% | +5 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 15+ points | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 10+ points | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 8+ rebounds | over ↓ | 4% | 9% | +5 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 6+ rebounds | over ↓ | 15% | 20% | +5 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 4+ rebounds | over ↓ | 43% | 46% | +3 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 2+ rebounds | over ↓ | 82% | 87% | +5 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 8+ assists | over ↓ | 3% | 6% | +3 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 6+ assists | over ↓ | 13% | 16% | +3 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 4+ assists | over ↓ | 41% | 44% | +3 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 2+ assists | over ↓ | 82% | 86% | +4 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 5+ threes | over ↓ | 4% | 6% | +2 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 4+ threes | over ↓ | 10% | 12% | +2 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 3+ threes | over ↓ | 24% | 26% | +2 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 2+ threes | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-12 11:22 | MIN @ PHX | Terrence Shannon Jr. (MIN, prop): Active → Day-To-Day | Terrence Shannon Jr. 1+ threes | over ↓ | 78% | 82% | +4 | **NOT PRICED YET** |
 | 12-12 11:22 | UTA @ CHI | Tyler Bertuzzi (CHI, prop): Active → Day-To-Day | Tyler Bertuzzi 2+ goals | over ↓ | 98% | 5% | -93 | priced in |
 | 12-12 11:22 | UTA @ CHI | Tyler Bertuzzi (CHI, prop): Active → Day-To-Day | Tyler Bertuzzi 1+ goals | over ↓ | 99% | 26% | -73 | priced in |
 | 12-12 10:06 | VGK @ TOR | Tomas Hertl (VGK, prop): Active → Day-To-Day | Tomas Hertl 2+ goals | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-12 10:06 | VGK @ TOR | Tomas Hertl (VGK, prop): Active → Day-To-Day | Tomas Hertl 1+ goals | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
+| 12-12 10:06 | VGK @ TOR | Tomas Hertl (VGK, prop): Active → Day-To-Day | Tomas Hertl 1+ goals | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
 | 12-12 04:12 | EDM @ OTT | Connor Murphy (EDM, prop): Active → Day-To-Day | Connor Murphy 1+ goals | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-12 01:28 | PIT @ TB | Trevor van Riemsdyk (PIT, prop): Active → Day-To-Day | Trevor van Riemsdyk 1+ goals | over ↓ | 5% | 5% | +0 | game started |
 | 12-12 01:28 | WPG @ MIN | Mario Ferraro (WPG, prop): Active → Day-To-Day | Mario Ferraro 1+ goals | over ↓ | 6% | 5% | -1 | game started |

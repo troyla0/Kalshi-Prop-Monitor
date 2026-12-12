@@ -262,3 +262,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-12 12:43,NBA,GS @ CLE,2026-12-12 17:00,Stephen Curry,6+ assists,6h,3h,33.0,37.0,4.0,36.2,Market moving toward model (edge shrinking),KXNBAAST-26DEC12GSWCLE-GSWSCURRY30-6
 2026-12-12 12:43,NBA,GS @ CLE,2026-12-12 17:00,Stephen Curry,4+ assists,6h,3h,65.0,71.0,6.0,66.4,Market moving away from model (edge growing),KXNBAAST-26DEC12GSWCLE-GSWSCURRY30-4
 2026-12-12 14:18,NBA,NY @ MIA,2026-12-12 17:30,Davion Mitchell,2+ rebounds,6h,3h,67.0,71.0,4.0,74.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC12NYKMIA-MIADMITCHELL2-2
+2026-12-12 15:34,NBA,CHA @ WSH,2026-12-12 16:00,Trae Young,3+ threes,3h,1h,42.0,38.0,-4.0,43.6,Market moving away from model (edge growing),KXNBA3PT-26DEC12CHAWAS-WASTYOUNG3-3
