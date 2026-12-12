@@ -18,7 +18,7 @@ import odds as O
 import paper as P
 
 STAT = "shots_onGoal"
-LO, HI, MIN_P, VIG_ALLOW = 80, 95, 85, 3.0
+LO, HI, MIN_P, VIG_ALLOW = 80, 91, 85, 3.0   # Dec 12: price cap 95 -> 91
 BOOK_NAME = {"draftkings": "DK", "fanduel": "FanDuel", "betmgm": "BetMGM", "caesars": "Caesars",
              "espnbet": "ESPN BET", "bovada": "Bovada", "williamhill": "Caesars", "pointsbet": "PointsBet",
              "unibet": "Unibet"}
@@ -139,7 +139,9 @@ def picks_for_game(ev, players, logs, games_sample=15, min_games=8):
 
 def _entry(c, lg, game, start, snapshot, rank):
     d = dec(c["american"])
-    stake = round(P.TO_WIN / (d - 1), 2)
+    import tracker as T
+    units = T.stake_units(c["fair"] - c["implied"])   # book picks pay the margin, so this is usually 0.5u
+    stake = units * T.UNIT
     st = datetime.strptime(start, "%Y-%m-%d %H:%M")
     ou = "Over" if c["side"] == "over" else "Under"
     sel = f"{c['player']} {ou} {c['line']:g} Shots on Goal"
@@ -148,7 +150,7 @@ def _entry(c, lg, game, start, snapshot, rank):
             f"{st.strftime('%b %-d %-I:%M %p')} PT). {book} {c['american']} (implied {c['implied']:.1f}%); "
             f"books no-vig {c['fair']:.1f}% across {c['books']} book{'s' if c['books'] != 1 else ''}; model {c['model']:.1f}%; "
             f"this side hit in {round(c['hit'] * c['games'])} of last {c['games']} games. Price is "
-            f"{c['implied'] - c['fair']:+.1f} pts vs no-vig fair (book margin). To net $10: ${stake:.2f} stake. "
+            f"{c['implied'] - c['fair']:+.1f} pts vs no-vig fair (book margin). Stake {units:g}u (${stake:.0f}) sized by edge, wins ${stake * (d - 1):.2f}. "
             f"Auto-added; not placed.")
     key = f"sog|{game}|{start}|{M.norm(c['player'])}|{c['line']:g}|{c['side']}"
     link = c["link"] or f"https://sportsbook.draftkings.com/#{key.replace('|', '-').replace(' ', '')}"

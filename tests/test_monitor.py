@@ -194,7 +194,7 @@ class SportsbookOdds(unittest.TestCase):
         import tracker as T
         base = {"snapshot": "12h", "league": "NHL", "start_pt": "2026-12-08 19:00", "game": "EDM @ VAN",
                 "games_used": "15", "weather": "Indoor", "flag": "", "best_side": "", "hit_rate_pct": "0"}
-        a = dict(base, player="A B", prop="2+ assists", line="1.5", yes_ask_c="8", no_ask_c="93", true_pct="5",
+        a = dict(base, player="A B", prop="2+ assists", line="1.5", yes_ask_c="8", no_ask_c="90", true_pct="5",
                  ticker="KXNHLAST-26DEC08EDMVAN-EDMAB1-2")   # model 95% NO
         j = dict(base, player="J K", prop="3+ points", line="2.5", yes_ask_c="10", no_ask_c="91", true_pct="8",
                  ticker="KXNHLPTS-26DEC08EDMVAN-EDMJK5-3")   # model 92% NO
@@ -202,7 +202,7 @@ class SportsbookOdds(unittest.TestCase):
         self.assertEqual(T.safest([a, j])[0]["player"], "A B")
         self.assertIsNone(T.safest([a, j])[5])
         # books say A B under is only 90% (< 93c - 1) and J K under 95%: J K wins
-        books = {(a["ticker"], "NO"): (90.0, 3), (j["ticker"], "NO"): (95.0, 4)}
+        books = {(a["ticker"], "NO"): (87.0, 3), (j["ticker"], "NO"): (95.0, 4)}
         s = T.safest([a, j], books)
         self.assertEqual((s[0]["player"], s[5]), ("J K", (95.0, 4)))
         # books price a candidate but disagree with all of them: no pick
@@ -390,7 +390,7 @@ class Tracker(unittest.TestCase):
         now = datetime(2026, 12, 9, 2, 0, tzinfo=timezone.utc)
         base = {"snapshot": "1h", "league": "NHL", "start_pt": "2026-12-08 19:00", "game": "EDM @ VAN",
                 "games_used": "15", "line": "1.5", "weather": "Indoor"}
-        rows = [dict(base, player="A B", prop="2+ assists", yes_ask_c="8", no_ask_c="93", true_pct="6.4",
+        rows = [dict(base, player="A B", prop="2+ assists", yes_ask_c="8", no_ask_c="90", true_pct="6.4",
                      hit_rate_pct="0", flag="", best_side="NO (under)", ticker="KXNHLAST-26DEC08EDMVAN-EDMAB1-2"),
                 dict(base, player="C D", prop="1+ goals", yes_ask_c="36", no_ask_c="66", true_pct="41",
                      hit_rate_pct="50", flag="EDGE", best_side="YES (over)", ticker="KXNHLGOAL-26DEC08EDMVAN-EDMCD2-1"),
@@ -405,7 +405,7 @@ class Tracker(unittest.TestCase):
         safe = q[0]
         self.assertEqual(safe["kind"], "SAFEST")
         self.assertEqual(safe["row"][4], "A B Under 1.5 Assists (No on 2+)")
-        self.assertEqual(safe["row"][6], "-1329")
+        self.assertEqual(safe["row"][6], "-900")
         self.assertEqual(len(safe["row"]), 22)
         self.assertEqual(q[1]["row"][4], "C D 1+ Goals")
         self.assertEqual(T.american(0.36), "+178")
@@ -415,9 +415,9 @@ class Tracker(unittest.TestCase):
         now = datetime(2026, 12, 9, 0, 0, tzinfo=timezone.utc)
         base = {"league": "NHL", "start_pt": "2026-12-08 19:00", "game": "EDM @ VAN", "games_used": "15",
                 "line": "1.5", "weather": "Indoor", "flag": "", "best_side": "", "hit_rate_pct": "0"}
-        r3 = dict(base, snapshot="3h", player="A B", prop="2+ assists", yes_ask_c="8", no_ask_c="93", true_pct="6.4",
+        r3 = dict(base, snapshot="3h", player="A B", prop="2+ assists", yes_ask_c="8", no_ask_c="90", true_pct="6.4",
                   ticker="KXNHLAST-26DEC08EDMVAN-EDMAB1-2")
-        r1 = dict(base, snapshot="1h", player="G H", prop="2+ goals", yes_ask_c="6", no_ask_c="94", true_pct="5.0",
+        r1 = dict(base, snapshot="1h", player="G H", prop="2+ goals", yes_ask_c="6", no_ask_c="90", true_pct="5.0",
                   ticker="KXNHLGOAL-26DEC08EDMVAN-EDMGH4-2")
         q = []
         self.assertEqual(T.queue(q, [r3], now), 1)

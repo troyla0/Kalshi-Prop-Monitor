@@ -22,7 +22,19 @@ from datetime import datetime, timedelta
 import monitor as M
 import paper as P
 
-MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 80, 95, 85, 1
+MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 80, 91, 85, 1   # Dec 12: cap 95 -> 91 (losses were at 92-95c)
+UNIT = 100.0   # $ per unit of stake
+
+
+def stake_units(edge):
+    """Size by edge (Dec 12): edge = sportsbook no-vig % minus the price we pay, in points. None = no book line."""
+    if edge is None or edge < 0:
+        return 0.5
+    if edge < 1:
+        return 1.0
+    if edge < 2:
+        return 1.5
+    return 2.0
 PICK_SNAPSHOTS = ("12h", "6h", "3h", "1h")   # pick at the morning (12h) snapshot so picks are in the sheet by morning; later snapshots are fallbacks
 LOG_EDGES = False   # Dec 11: user asked to log only the safest bet per game (edges went 54-92 on Dec 10)
 
@@ -112,9 +124,14 @@ def qualifying(rows, books=None):
 
 def _entry(r, side, ask, m, h, kind, rank, book=None):
     p = ask / 100
-    c = P.size(p)
+    edge = (book[0] - ask) if book else None
+    units = stake_units(edge)
+    c = max(1, int(units * UNIT // p))
+    while c > 1 and c * p + P.fee(c, p) > units * UNIT:
+        c -= 1
     stake = round(c * p, 2)
     fee = P.fee(c, p)
+    win = c * (1 - p) - fee
     stat = r["prop"].split(" ", 1)[1].title() if " " in r["prop"] else r["prop"]
     if side == "YES":
         sel, ou = f"{r['player']} {r['prop'].split(' ', 1)[0]} {stat}", "Over"
@@ -134,7 +151,9 @@ def _entry(r, side, ask, m, h, kind, rank, book=None):
            else "Model EDGE flag. Backtests show most model edges are model error, so treat as a test.")
     note = (f"Kalshi API monitor ({kind}), {r['snapshot']} before start (game {st.strftime('%b %-d %-I:%M %p')} PT). "
             f"{side} ask {ask:.0f}¢ (implied {ask:.0f}%); model {m:.1f}%{hits}. Edge {m - ask:+.1f} pts. {why} "
-            f"To net $10 after fees: {c} contracts, ${stake:.2f} stake + ${fee:.2f} fee. Auto-added; not placed.")
+            f"Stake {units:g}u (${units * UNIT:.0f}) sized by edge "
+            f"({'no book line' if edge is None else f'books {edge:+.1f} pts vs price'}): {c} contracts, ${stake:.2f} + "
+            f"${fee:.2f} fee, wins ${win:.2f}. Auto-added; not placed.")
     weather = r.get("weather") or ""
     weather = "INDOOR" if weather.lower() in ("indoor", "") and r["league"] != "NFL" else weather
     link = f"https://kalshi.com/markets/{r['ticker'].split('-')[0].lower()}#{r['ticker']}-{side}"
