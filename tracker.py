@@ -204,3 +204,38 @@ def settle(q, now):
     if n:
         M.log(f"tracker: graded {n} picks")
     return n
+
+
+def preview_md(rows, path, now):
+    """Manual preview: the safest pick per game for the upcoming slate, with each candidate's sportsbook check."""
+    by_game = {}
+    for r in rows:
+        by_game.setdefault((r["league"], r["game"], r["start_pt"]), []).append(r)
+    out = [f"# Safest picks preview ({now.strftime('%b %-d %-I:%M %p')} PT)", "",
+           "Rule: Kalshi side priced 80-95c, model >= 85% and >= price - 1, and the sportsbooks' no-vig % >= 85 and "
+           ">= price - 1. Highest book % wins. Prices move; the morning run makes the official picks.", ""]
+    picks = []
+    for (lg, game, start), rs in sorted(by_game.items(), key=lambda kv: kv[0][2]):
+        cs = candidates(rs)
+        books = odds_lookup(lg, game, start, [(c[0], c[1]) for c in cs]) if cs else {}
+        s = safest(rs, books)
+        out.append(f"## {lg} {game} ({start[5:]} PT)")
+        if not cs:
+            out += ["No candidate (nothing priced 80-95c that the model agrees with).", ""]
+            continue
+        for r, side, ask, m, h in sorted(cs, key=lambda c: -c[3]):
+            b = books.get((r["ticker"], side))
+            sel = f"{r['player']} {r['prop']}" if side == "YES" else f"{r['player']} under {r['line']} ({r['prop']} NO)"
+            bt = f"books {b[0]:.1f}% ({b[1]})" if b else "no book line"
+            ok = b and b[0] >= MIN_MODEL and b[0] >= ask - MAX_BELOW_PRICE
+            mark = "PICK" if s and s[0] is r and s[1] == side else ("pass" if ok else ("reject" if b else "-"))
+            out.append(f"- {mark}: {sel}, {side} {ask:.0f}c, model {m:.1f}%, {bt}")
+        if s:
+            picks.append((lg, game, start, s))
+        out.append("")
+    out[4:4] = ["## Picks", ""] + [
+        f"- {lg} {game} {start[11:]} PT: {s[0]['player']} {s[0]['prop'] if s[1] == 'YES' else 'under ' + s[0]['line'] + ' (' + s[0]['prop'] + ' NO)'}"
+        f" at {s[2]:.0f}c, model {s[3]:.1f}%, " + (f"books {s[5][0]:.1f}% ({s[5][1]} books)" if s[5] else "no book line (model only)")
+        for lg, game, start, s in picks] + [""]
+    open(path, "w").write("\n".join(out))
+    return picks

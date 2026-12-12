@@ -946,6 +946,11 @@ def main():
         append_csv(tmp, SNAP_COLS, all_rows)
         write_edges_md(tmp, os.path.join(ROOT, "PREVIEW.md"), now)
         os.remove(tmp) if os.path.exists(tmp) else None
+        try:
+            import tracker as TR
+            TR.preview_md(all_rows, os.path.join(ROOT, "PREVIEW_PICKS.md"), now)
+        except Exception as e:
+            log(f"preview picks failed: {e}")
         flagged = sum(1 for r in all_rows if r["flag"] == "EDGE")
         nostats = sum(1 for r in all_rows if r["flag"] == "NO STATS")
         log(f"preview: skipped non-stars: {len(ctx_non_stars)}")
