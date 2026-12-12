@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-12 10:06 PT.
+Updated 2026-12-12 11:22 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-12 11:22 | WPG @ MIN | Morgan Barron | 1+ assists | 3h → 1h | 21.0 → 17.0 | -4.0 | 17.3 | Market moving toward model (edge shrinking) |
+| 12-12 11:22 | WPG @ MIN | Bobby Brink | 1+ assists | 3h → 1h | 28.0 → 24.0 | -4.0 | 22.3 | Market moving toward model (edge shrinking) |
+| 12-12 11:22 | WPG @ MIN | Morgan Barron | 1+ points | 3h → 1h | 36.0 → 30.0 | -6.0 | 35.7 | Market moving away from model (edge growing) |
+| 12-12 11:22 | WPG @ MIN | Bobby Brink | 1+ points | 3h → 1h | 98.0 → 40.0 | -58.0 | 41.4 | Market moving toward model (edge shrinking) |
+| 12-12 11:22 | WPG @ MIN | Bobby Brink | 2+ points | 3h → 1h | 99.0 → 11.0 | -88.0 | 12.0 | Market moving toward model (edge shrinking) |
 | 12-12 10:06 | NSH @ SEA | Ryan O'Reilly | 2+ assists | 12h → 6h | 20.0 → 16.0 | -4.0 | 16.9 | Market moving toward model (edge shrinking) |
 | 12-12 10:06 | NSH @ SEA | Steven Stamkos | 2+ assists | 12h → 6h | 17.0 → 11.0 | -6.0 | 11.3 | Market moving toward model (edge shrinking) |
 | 12-12 10:06 | VAN @ LA | Alex Laferriere | 1+ assists | 12h → 6h | 48.0 → 44.0 | -4.0 | 42.5 | Market moving toward model (edge shrinking) |
@@ -106,10 +111,3 @@ Updated 2026-12-12 10:06 PT.
 | 12-10 16:14 | HOU @ LAC | Alperen Sengun | 2+ threes | 6h → 3h | 25.0 → 18.0 | -7.0 | 17.5 | Market moving toward model (edge shrinking) |
 | 12-10 16:14 | HOU @ LAC | Alperen Sengun | 3+ threes | 6h → 3h | 12.0 → 6.0 | -6.0 | 6.0 | Market moving toward model (edge shrinking) |
 | 12-10 12:06 | IND @ WSH | Trae Young | 8+ assists | 6h → 3h | 60.0 → 64.0 | +4.0 | 63.0 | Market moving toward model (edge shrinking) |
-| 12-10 10:32 | UTAH @ LAL | Austin Reaves | 4+ assists | 12h → 6h | 88.0 → 83.0 | -5.0 | 78.7 | Market moving toward model (edge shrinking) |
-| 12-10 10:32 | UTAH @ LAL | Austin Reaves | 6+ assists | 12h → 6h | 63.0 → 54.0 | -9.0 | 43.1 | Market moving toward model (edge shrinking) |
-| 12-10 10:32 | UTAH @ LAL | Austin Reaves | 8+ assists | 12h → 6h | 34.0 → 28.0 | -6.0 | 19.9 | Market moving toward model (edge shrinking) |
-| 12-10 10:32 | UTAH @ LAL | Austin Reaves | 30+ points | 12h → 6h | 51.0 → 47.0 | -4.0 | 36.6 | Market moving toward model (edge shrinking) |
-| 12-10 10:32 | UTAH @ LAL | Walker Kessler | 15+ points | 12h → 6h | 44.0 → 40.0 | -4.0 | 37.2 | Market moving toward model (edge shrinking) |
-| 12-10 10:32 | UTAH @ LAL | Keyonte George | 20+ points | 12h → 6h | 53.0 → 48.0 | -5.0 | 50.5 | Market moving away from model (edge growing) |
-| 12-10 10:32 | MIN @ SAC | Domantas Sabonis | 12+ rebounds | 12h → 6h | 52.0 → 48.0 | -4.0 | 47.9 | Market moving toward model (edge shrinking) |
