@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-12 02:44 PT.
+Updated 2026-12-12 04:12 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-12 04:12 | WPG @ MIN | Joel Eriksson Ek | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 7.0 | Market moving toward model (edge shrinking) |
+| 12-12 04:12 | WPG @ MIN | Gabriel Vilardi | 1+ assists | 12h → 6h | 40.0 → 35.0 | -5.0 | 37.5 | Market moving toward model (edge shrinking) |
+| 12-12 04:12 | PIT @ TB | Jake Guentzel | 4+ points | 12h → 6h | 22.0 → 6.0 | -16.0 | 5.1 | Market moving toward model (edge shrinking) |
 | 12-11 15:14 | NYI @ CAR | Sebastian Aho | 2+ points | 3h → 1h | 39.0 → 43.0 | +4.0 | 42.7 | Market moving toward model (edge shrinking) |
 | 12-11 12:33 | NYI @ CAR | Andrei Svechnikov | 1+ assists | 6h → 3h | 48.0 → 41.0 | -7.0 | 37.3 | Market moving toward model (edge shrinking) |
 | 12-11 12:33 | SA @ BOS | Stephon Castle | 15+ points | 6h → 3h | 68.0 → 63.0 | -5.0 | 63.6 | Market moving toward model (edge shrinking) |
