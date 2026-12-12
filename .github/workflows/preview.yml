@@ -36,4 +36,4 @@ jobs:
           git add PREVIEW.md PREVIEW_PICKS.md data/sgo_usage.json
           git diff --cached --quiet && exit 0
           git commit -q -m "Preview $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M') PT"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
