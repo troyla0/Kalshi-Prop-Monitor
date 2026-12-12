@@ -1,12 +1,12 @@
 # Injury news vs line moves
 
-Updated 2026-12-12 04:12 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-12 05:57 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-12 04:12 | EDM @ OTT | Connor Murphy (EDM, prop): Active → Day-To-Day | Connor Murphy 1+ goals | over ↓ | 5% | 5% | +0 | just seen |
+| 12-12 04:12 | EDM @ OTT | Connor Murphy (EDM, prop): Active → Day-To-Day | Connor Murphy 1+ goals | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-12 01:28 | PIT @ TB | Trevor van Riemsdyk (PIT, prop): Active → Day-To-Day | Trevor van Riemsdyk 1+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-12 01:28 | WPG @ MIN | Mario Ferraro (WPG, prop): Active → Day-To-Day | Mario Ferraro 1+ goals | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-11 23:23 | NJ @ BOS | Nikita Zadorov (BOS, prop): Active → Day-To-Day | Nikita Zadorov 1+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
@@ -318,5 +318,3 @@ Updated 2026-12-12 04:12 PT. Status changes in the last 48h for star prop player
 | 12-10 10:32 | IND @ WSH | AJ Dybantsa (WSH, prop): Active → Day-To-Day | AJ Dybantsa 3+ threes | over ↓ | 19% | 18% | -1 | game started |
 | 12-10 10:32 | IND @ WSH | AJ Dybantsa (WSH, prop): Active → Day-To-Day | AJ Dybantsa 2+ threes | over ↓ | 40% | 39% | -1 | game started |
 | 12-10 10:32 | IND @ WSH | AJ Dybantsa (WSH, prop): Active → Day-To-Day | AJ Dybantsa 1+ threes | over ↓ | 72% | 72% | +0 | game started |
-| 12-10 04:38 | PIT @ FLA | Lars Eller (FLA, prop): Active → Day-To-Day | Lars Eller 2+ goals | over ↓ | 4% | 1% | -3 | game started |
-| 12-10 04:38 | PIT @ FLA | Lars Eller (FLA, prop): Active → Day-To-Day | Lars Eller 1+ goals | over ↓ | 11% | 11% | +0 | game started |

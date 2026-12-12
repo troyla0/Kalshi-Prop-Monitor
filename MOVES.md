@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-12 04:12 PT.
+Updated 2026-12-12 05:57 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-12 05:57 | NJ @ BOS | Connor Brown | 1+ points | 6h → 3h | 50.0 → 55.0 | +5.0 | 60.3 | Market moving toward model (edge shrinking) |
 | 12-12 04:12 | WPG @ MIN | Joel Eriksson Ek | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 7.0 | Market moving toward model (edge shrinking) |
 | 12-12 04:12 | WPG @ MIN | Gabriel Vilardi | 1+ assists | 12h → 6h | 40.0 → 35.0 | -5.0 | 37.5 | Market moving toward model (edge shrinking) |
 | 12-12 04:12 | PIT @ TB | Jake Guentzel | 4+ points | 12h → 6h | 22.0 → 6.0 | -16.0 | 5.1 | Market moving toward model (edge shrinking) |

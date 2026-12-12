@@ -180,3 +180,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-12 04:12,NHL,PIT @ TB,2026-12-12 12:30,Jake Guentzel,4+ points,12h,6h,22.0,6.0,-16.0,5.1,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12PITTB-TBJGUENTZEL59-4
 2026-12-12 04:12,NHL,WPG @ MIN,2026-12-12 12:30,Gabriel Vilardi,1+ assists,12h,6h,40.0,35.0,-5.0,37.5,Market moving toward model (edge shrinking),KXNHLAST-26DEC12WPGMIN-WPGGVILARDI13-1
 2026-12-12 04:12,NHL,WPG @ MIN,2026-12-12 12:30,Joel Eriksson Ek,2+ assists,12h,6h,14.0,10.0,-4.0,7.0,Market moving toward model (edge shrinking),KXNHLAST-26DEC12WPGMIN-MINJERIKSSONEK14-2
+2026-12-12 05:57,NHL,NJ @ BOS,2026-12-12 10:00,Connor Brown,1+ points,6h,3h,50.0,55.0,5.0,60.3,Market moving toward model (edge shrinking),KXNHLPTS-26DEC12NJBOS-NJCBROWN16-1
