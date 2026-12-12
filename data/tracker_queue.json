@@ -856,7 +856,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-11 19:00",
   "added": "2026-12-11T23:14:12.408809+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/11/2026",
    "NHL",
@@ -874,12 +874,13 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 3h before start (game Dec 11 7:00 PM PT). NO ask 95\u00a2 (implied 95%); model 94.4%; this side hit in 15 of last 15 games. Edge -0.6 pts. Safest bet in the game: favorite the model agrees with. To net $10 after fees: 215 contracts, $204.25 stake + $0.72 fee. Auto-added; not placed.",
    "INDOOR",
    "https://kalshi.com/markets/kxnhlpts#KXNHLPTS-26DEC11LASJ-SJISTENBERG41-3-NO"
-  ]
+  ],
+  "settled": "2026-12-12T07:23:47.873288+00:00"
  }
 ]
