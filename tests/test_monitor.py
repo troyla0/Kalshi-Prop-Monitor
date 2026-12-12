@@ -267,6 +267,48 @@ class SportsbookOdds(unittest.TestCase):
         os.environ.pop("SGO_API_KEY", None)
         self.assertEqual(O.book_pct("NHL", "EDM @ VAN", "2026-12-08 19:00", [({"ticker": "X"}, "NO")]), {})
 
+
+class ShotsOnGoal(unittest.TestCase):
+    def ev(self):
+        def odd(side, books):
+            return {"statID": "shots_onGoal", "playerID": "KK_1_NHL", "statEntityID": "KK_1_NHL", "periodID": "game",
+                    "betTypeID": "ou", "sideID": side, "byBookmaker": books}
+        return {"teams": {"home": {"names": {"long": "Minnesota Wild"}}, "away": {"names": {"long": "Winnipeg Jets"}}},
+                "players": {"KK_1_NHL": {"name": "Kirill Kaprizov"}},
+                "odds": {"shots_onGoal-KK_1_NHL-game-ou-over": odd("over", {
+                            "draftkings": {"odds": "-130", "overUnder": "3.5", "deeplink": "https://dk/x",
+                                           "altLines": [{"odds": "-900", "overUnder": "1.5"}]},
+                            "fanduel": {"odds": "-125", "overUnder": "3.5", "altLines": [{"odds": "-900", "overUnder": "1.5"}]}}),
+                         "shots_onGoal-KK_1_NHL-game-ou-under": odd("under", {
+                            "draftkings": {"odds": "+100", "overUnder": "3.5", "altLines": [{"odds": "+700", "overUnder": "1.5"}]},
+                            "fanduel": {"odds": "-105", "overUnder": "3.5", "altLines": [{"odds": "+700", "overUnder": "1.5"}]}})}}
+
+    def test_pick_and_grade(self):
+        import sog as S
+        ev = self.ev()
+        ls = S.lines_for(ev, "Kirill Kaprizov")
+        self.assertEqual(sorted(ls), [1.5, 3.5])
+        info = {"names": ["goals", "shotsTotal"], "rows": [{"date": "2026-12-01T01:00Z", "stats": ["0", str(v)]}
+                                                          for v in [4, 5, 3, 6, 4, 2, 5, 4, 3, 5, 6, 4, 3, 4, 5]]}
+        picks = S.picks_for_game(ev, ["Kirill Kaprizov"], {"kirillkaprizov": info})
+        self.assertEqual(len(picks), 1)
+        c = picks[0]
+        self.assertEqual((c["side"], c["line"], c["book"], c["american"]), ("over", 1.5, "draftkings", "-900"))
+        self.assertGreaterEqual(c["fair"], 85)
+        e = S._entry(c, "NHL", "WPG @ MIN", "2026-12-12 12:30", "12h", 1)
+        self.assertEqual(e["row"][4], "Kirill Kaprizov Over 1.5 Shots on Goal")
+        self.assertEqual((e["row"][12], e["row"][7], len(e["row"])), ("DK", "Sportsbook API", 22))
+        # grade from the game log
+        info2 = {"names": ["goals", "shotsTotal"], "rows": [{"date": "2026-12-12T20:30:00Z", "stats": ["1", "4"]}]}
+        orig = S.M.player_logs
+        S.M.player_logs = lambda L, names: {"kirillkaprizov": info2}
+        try:
+            q = [e]
+            self.assertEqual(S.settle(q, datetime(2026, 12, 13, 6, 0, tzinfo=timezone.utc)), 1)
+        finally:
+            S.M.player_logs = orig
+        self.assertEqual((q[0]["result"], q[0]["row"][16], q[0]["row"][17]), ("Win", "Win", "4"))
+
 if __name__ == "__main__":
     unittest.main()
 

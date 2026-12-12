@@ -977,6 +977,12 @@ def main():
             q = TR.load(ROOT)
             TR.queue(q, all_rows, now)
             TR.settle(q, now)
+            try:
+                import sog as SOG
+                SOG.queue(q, all_rows, now, TR.PICK_SNAPSHOTS)
+                SOG.settle(q, now)
+            except Exception as e:  # shots-on-goal picks must never block the Kalshi picks
+                log(f"sog failed: {e}")
             TR.save(ROOT, q)
             import odds as OD
             if OD.credits["used"]:

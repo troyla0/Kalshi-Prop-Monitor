@@ -201,7 +201,7 @@ def queue(q, rows, now):
 def settle(q, now):
     due = []
     for e in q:
-        if e["result"] != "Pending":
+        if e["result"] != "Pending" or e.get("source") == "book":   # sportsbook picks are graded by sog.py
             continue
         st = datetime.strptime(e["start_pt"], "%Y-%m-%d %H:%M").replace(tzinfo=M.PT)
         if now - st >= timedelta(hours=3):
@@ -257,5 +257,30 @@ def preview_md(rows, path, now):
         f"- {lg} {game} {start[11:]} PT: {s[0]['player']} {s[0]['prop'] if s[1] == 'YES' else f"under {s[0]['line']} ({s[0]['prop']} NO)"}"
         f" at {s[2]:.0f}c, model {s[3]:.1f}%, " + (f"books {s[5][0]:.1f}% ({s[5][1]} books)" if s[5] else "no book line (model only)")
         for lg, game, start, s in picks] + [""]
+    try:   # NHL shots on goal: sportsbook-only picks (Kalshi has no such markets)
+        import odds as O
+        import sog as S
+        games = {}
+        for r in rows:
+            if r["league"] == "NHL" and r.get("flag") != "PLAYER OUT":
+                games.setdefault((r["game"], r["start_pt"]), set()).add(r["player"])
+        sl = ["## NHL shots on goal (sportsbook only)", ""]
+        for (game, start), players in sorted(games.items(), key=lambda kv: kv[0][1]):
+            ev = O.sgo_find_event(O.sgo_events("NHL", start), "NHL", game) if O.sgo_key() else None
+            if not ev:
+                continue
+            logs = M.player_logs(M.LEAGUES["NHL"], sorted(players))
+            for nm, sd, ln, fair, n, imp, bk, am, mdl in S.near_misses(ev, sorted(players), logs)[:8]:
+                sl.append(f"  - checked: {game} {nm} {sd} {ln:g}: {S.BOOK_NAME.get(bk, bk)} {am} ({imp:.1f}%), "
+                          f"no-vig {fair:.1f}% ({n}), model {mdl:.1f}%")
+            for c in S.picks_for_game(ev, sorted(players), logs):
+                sl.append(f"- NHL {game} {start[11:]} PT: {c['player']} {c['side']} {c['line']:g} shots at "
+                          f"{S.BOOK_NAME.get(c['book'], c['book'])} {c['american']} ({c['implied']:.1f}%), books no-vig "
+                          f"{c['fair']:.1f}% ({c['books']}), model {c['model']:.1f}%")
+        if len(sl) == 2:
+            sl.append("No shots-on-goal bet passed the checks.")
+        out[4:4] = sl + [""]
+    except Exception as ex:
+        M.log(f"preview: shots on goal failed: {ex}")
     open(path, "w").write("\n".join(out))
     return picks
