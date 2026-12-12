@@ -1,6 +1,6 @@
 # Paper trading (pretend money, no real bets)
 
-Updated 2026-12-11 15:14 PT.
+Updated 2026-12-11 16:34 PT.
 
 **Rule being tested:** buy YES on every NHL star prop at the 1-hour snapshot, at the Kalshi ask, sized so each win nets about $10 after Kalshi's fee (whole contracts). Each loss costs the stake plus fee. NFL and NBA are logged with the same rule for comparison. Bets settle from Kalshi's result after the game.
 
@@ -12,7 +12,7 @@ Judge it on **games**, not bets: props in the same game win or lose together. Gi
 |---|---|---|---|---|---|---|---|
 | NHL_YES | 76 | 504 (13 games) | 24.2% | 26¢ | $2,602 | **−$182.00** | -7.0% |
 | NFL_YES | 0 | 67 (1 games) | 26.9% | 37¢ | $1,025 | **−$89.26** | -8.7% |
-| NBA_YES | 0 | 703 (13 games) | 45.5% | 46¢ | $18,865 | **−$514.32** | -2.7% |
+| NBA_YES | 55 | 703 (13 games) | 45.5% | 46¢ | $18,865 | **−$514.32** | -2.7% |
 
 ## NHL by prop
 
