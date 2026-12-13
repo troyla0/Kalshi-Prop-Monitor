@@ -1,29 +1,47 @@
 # Injury news vs line moves
 
-Updated 2026-12-13 01:23 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-13 02:57 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 30+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 25+ points | over ↓ | 21% | 21% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 20+ points | over ↓ | 44% | 44% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 15+ points | over ↓ | 72% | 72% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 10+ points | over ↓ | 91% | 91% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 8+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 6+ rebounds | over ↓ | 35% | 35% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ rebounds | over ↓ | 68% | 68% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ rebounds | over ↓ | 93% | 93% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 8+ assists | over ↓ | 5% | 5% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 6+ assists | over ↓ | 18% | 18% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ assists | over ↓ | 49% | 49% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ assists | over ↓ | 86% | 86% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 5+ threes | over ↓ | 17% | 17% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ threes | over ↓ | 32% | 32% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 3+ threes | over ↓ | 52% | 52% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ threes | over ↓ | 76% | 76% | +0 | just seen |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 1+ threes | over ↓ | 91% | 91% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 25+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 20+ points | over ↓ | 28% | 28% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 15+ points | over ↓ | 52% | 52% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 10+ points | over ↓ | 80% | 80% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 8+ rebounds | over ↓ | 4% | 4% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 6+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 4+ rebounds | over ↓ | 44% | 44% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 2+ rebounds | over ↓ | 82% | 82% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 12+ assists | over ↓ | 9% | 9% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 8+ assists | over ↓ | 43% | 43% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 6+ assists | over ↓ | 71% | 71% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 4+ assists | over ↓ | 90% | 90% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 10+ assists | over ↓ | 22% | 22% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 5+ threes | over ↓ | 9% | 9% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 4+ threes | over ↓ | 19% | 19% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 3+ threes | over ↓ | 37% | 37% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 2+ threes | over ↓ | 62% | 62% | +0 | just seen |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 1+ threes | over ↓ | 86% | 86% | +0 | just seen |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 30+ points | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 25+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 20+ points | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 15+ points | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 10+ points | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 8+ rebounds | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 6+ rebounds | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ rebounds | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 8+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 6+ assists | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ assists | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ assists | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 5+ threes | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ threes | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 3+ threes | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ threes | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 1+ threes | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
 | 12-12 16:47 | MIN @ PHX | Terrence Shannon Jr. (MIN, regular 12%): Day-To-Day → Out | Ayo Dosunmu 30+ points | over ↑ | 10% | 10% | +0 | game started |
 | 12-12 16:47 | MIN @ PHX | Terrence Shannon Jr. (MIN, regular 12%): Day-To-Day → Out | Trey Lyles 20+ points | over ↑ | 7% | 7% | +0 | game started |
 | 12-12 16:47 | MIN @ PHX | Terrence Shannon Jr. (MIN, regular 12%): Day-To-Day → Out | Bones Hyland 25+ points | over ↑ | 20% | 20% | +0 | game started |

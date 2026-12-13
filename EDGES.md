@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-13 01:23 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-13 02:57 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -17,6 +17,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-13 10:00 | 6h | CHI @ MIA | Rome Odunze | 40+ receiving yards | YES (over) | 63.0% | -170 | 71.0% | **+8.0** | 91.7% of 12 | 77.11 | MIA allows 103% of avg to WR | 80F, wind 15 mph (gusts 25), precip 0.0 in/h | Active, 16.1% of team usage out |
 | 12-13 12:30 | 12h | TOR @ OKC | RJ Barrett | 20+ points | YES (over) | 35.0% | +186 | 43.0% | **+8.0** | 66.7% of 15 | 22.62 | OKC allows 119% of avg to F | Indoor | Active |
 | 12-13 10:00 | 6h | CHI @ MIA | Caleb Williams | 275+ passing yards | YES (over) | 26.0% | +285 | 33.5% | **+7.5** | 44.4% of 9 | 256.83 | MIA allows 95% of avg to QB | 80F, wind 15 mph (gusts 25), precip 0.0 in/h | Active |
+| 12-13 15:00 | 12h | HOU @ CHI | Alperen Sengun | 1+ threes | YES (over) | 50.0% | -100 | 57.1% | **+7.1** | 80.0% of 15 | 1.01 | CHI allows 107% of avg to C | Indoor | Active |
 | 12-13 13:25 | 12h | LAR @ SF | Brock Purdy | 275+ passing yards | NO (under) | 60.0% | -150 | 67.0% | **+7.0** | 54.5% of 11 | 273.54 | LAR allows 101% of avg to QB | 86F, wind 6 mph (gusts 20), precip 0.0 in/h | Active |
 | 12-13 10:00 | 6h | BOS @ CAR | Morgan Geekie | 1+ assists | YES (over) | 32.0% | +212 | 38.6% | **+6.6** | 60.0% of 15 |  | 0.85 | Indoor | Active |
 | 12-13 10:00 | 6h | TB @ BAL | Derrick Henry | 20+ receiving yards | NO (under) | 73.0% | -270 | 79.4% | **+6.4** | 100.0% of 12 | 8.4 | TB allows 58% of avg to RB | 54F, wind 9 mph (gusts 17), precip 0.0 in/h | Active |
@@ -69,6 +70,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-13 10:00 | 6h | TB @ BAL | Derrick Henry | 50+ rushing yards | YES (over) | 62.0% | -163 | 66.3% | **+4.3** | 83.3% of 12 | 61.17 | TB allows 93% of avg to RB | 54F, wind 9 mph (gusts 17), precip 0.0 in/h | Active |
 | 12-13 10:00 | 6h | KC @ CIN | Kenneth Walker III | 3+ receptions | YES (over) | 50.0% | -100 | 54.3% | **+4.3** | 66.7% of 9 | 3.15 | CIN allows 105% of avg to RB | 47F, wind 6 mph (gusts 15), precip 0.028 in/h | Active |
 | 12-13 10:00 | 6h | BOS @ CAR | Casey Mittelstadt | 1+ goals | YES (over) | 22.0% | +355 | 26.3% | **+4.3** | 40.0% of 15 |  | 0.85 | Indoor | Active |
+| 12-13 15:00 | 12h | HOU @ CHI | Kevin Durant | 20+ points | YES (over) | 56.0% | -127 | 60.3% | **+4.3** | 73.3% of 15 | 19.33 | CHI allows 82% of avg to F | Indoor | Active |
 | 12-13 10:00 | 6h | KC @ CIN | Kenneth Walker III | 120+ rushing yards | YES (over) | 20.0% | +400 | 24.2% | **+4.2** | 33.3% of 9 | 98.01 | CIN allows 98% of avg to RB | 47F, wind 6 mph (gusts 15), precip 0.028 in/h | Active |
 | 12-13 10:00 | 6h | KC @ CIN | Ja'Marr Chase | 50+ receiving yards | NO (under) | 20.0% | +400 | 24.2% | **+4.2** | 33.3% of 12 | 88.98 | KC allows 72% of avg to WR | 47F, wind 6 mph (gusts 15), precip 0.028 in/h | Active |
 | 12-13 10:00 | 6h | CHI @ MIA | D'Andre Swift | 40+ receiving yards | YES (over) | 9.0% | +1011 | 13.1% | **+4.1** | 16.7% of 12 | 22.75 | MIA allows 104% of avg to RB | 80F, wind 15 mph (gusts 25), precip 0.0 in/h | Questionable, 16.1% of team usage out |
@@ -84,6 +86,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-13 10:00 | 6h | TB @ BAL | Jacoby Brissett | 2+ passing touchdowns | NO (under) | 58.0% | -138 | 61.8% | **+3.8** | 72.7% of 11 | 1.0 | TB allows 87% of avg to QB | 54F, wind 9 mph (gusts 17), precip 0.0 in/h | Active |
 | 12-13 10:00 | 6h | BOS @ CAR | Jackson Blake | 1+ goals | YES (over) | 34.0% | +194 | 37.8% | **+3.8** | 53.3% of 15 |  | 0.959 | Indoor | Active |
 | 12-13 14:00 | 12h | DET @ IND | Pascal Siakam | 20+ points | YES (over) | 53.0% | -113 | 56.8% | **+3.8** | 80.0% of 15 | 21.13 | DET allows 87% of avg to F | Indoor | Active |
+| 12-13 15:00 | 12h | HOU @ CHI | Josh Giddey | 12+ assists | YES (over) | 18.0% | +456 | 21.8% | **+3.8** | 26.7% of 15 | 9.52 | HOU allows 104% of avg to G | Indoor | Active |
 | 12-13 10:00 | 6h | HOU @ WSH | C.J. Stroud | 350+ passing yards | YES (over) | 12.0% | +733 | 15.7% | **+3.7** | 16.7% of 12 | 287.58 | WSH allows 111% of avg to QB | 54F, wind 10 mph (gusts 19), precip 0.0 in/h | Active |
 | 12-13 10:00 | 6h | HOU @ WSH | C.J. Stroud | 10+ rushing yards | YES (over) | 56.0% | -127 | 59.6% | **+3.6** | 66.7% of 12 | 19.81 | WSH allows 109% of avg to QB | 54F, wind 10 mph (gusts 19), precip 0.0 in/h | Active, 28.9% of team usage out |
 | 12-13 10:00 | 6h | TB @ BAL | Bucky Irving | 3+ receptions | NO (under) | 39.0% | +156 | 42.6% | **+3.6** | 58.3% of 12 | 2.18 | BAL allows 84% of avg to RB | 54F, wind 9 mph (gusts 17), precip 0.0 in/h | Active |
@@ -92,12 +95,16 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-13 10:00 | 6h | TEN @ DET | Carnell Tate | 70+ receiving yards | NO (under) | 43.0% | +133 | 46.6% | **+3.6** | 60.0% of 10 | 71.96 | DET allows 80% of avg to WR | Indoor / dome | Active |
 | 12-13 14:00 | 12h | DET @ IND | Andrew Nembhard | 4+ rebounds | NO (under) | 70.0% | -233 | 73.6% | **+3.6** | 80.0% of 15 | 2.42 | DET allows 106% of avg to G | Indoor | Active |
 | 12-13 10:00 | 6h | BOS @ CAR | JJ Peterka | 1+ points | YES (over) | 43.0% | +133 | 46.5% | **+3.5** | 60.0% of 15 |  | 0.85 | Indoor | Active |
+| 12-13 15:00 | 12h | HOU @ CHI | Kevin Durant | 8+ assists | YES (over) | 6.0% | +1567 | 9.5% | **+3.5** | 20.0% of 15 | 3.77 | CHI allows 72% of avg to F | Indoor | Active |
 | 12-13 10:00 | 6h | TEN @ DET | Tony Pollard | 70+ rushing yards | YES (over) | 46.0% | +117 | 49.4% | **+3.4** | 58.3% of 12 | 68.15 | DET allows 61% of avg to RB | Indoor / dome | Active |
 | 12-13 13:25 | 12h | LAR @ SF | Brock Purdy | 3+ passing touchdowns | YES (over) | 28.0% | +257 | 31.4% | **+3.4** | 45.5% of 11 | 2.01 | LAR allows 44% of avg to QB | 86F, wind 6 mph (gusts 20), precip 0.0 in/h | Active |
+| 12-13 15:00 | 12h | HOU @ CHI | Alperen Sengun | 8+ assists | YES (over) | 41.0% | +144 | 44.4% | **+3.4** | 60.0% of 15 | 8.46 | CHI allows 130% of avg to C | Indoor | Active |
 | 12-13 10:00 | 6h | KC @ CIN | Patrick Mahomes | 1+ passing touchdowns | NO (under) | 16.0% | +525 | 19.3% | **+3.3** | 33.3% of 12 | 1.76 | CIN allows 87% of avg to QB | 47F, wind 6 mph (gusts 15), precip 0.028 in/h | Active |
 | 12-13 12:00 | 12h | BOS @ BKN | Julius Randle | 15+ points | YES (over) | 78.0% | -355 | 81.3% | **+3.3** | 93.3% of 15 | 26.87 | BOS allows 123% of avg to F | Indoor | Active |
 | 12-13 12:00 | 12h | BOS @ BKN | Jayson Tatum | 5+ threes | YES (over) | 17.0% | +488 | 20.3% | **+3.3** | 26.7% of 15 | 3.02 | BKN allows 91% of avg to F | Indoor | Active |
 | 12-13 13:25 | 12h | LAR @ SF | Christian McCaffrey | 5+ receptions | NO (under) | 63.0% | -170 | 66.2% | **+3.2** | 58.3% of 12 | 4.39 | LAR allows 119% of avg to RB | 86F, wind 6 mph (gusts 20), precip 0.0 in/h | Active |
+| 12-13 15:00 | 12h | HOU @ CHI | Josh Giddey | 10+ points | NO (under) | 29.0% | +245 | 32.2% | **+3.2** | 40.0% of 15 | 11.34 | HOU allows 99% of avg to G | Indoor | Active |
+| 12-13 15:00 | 12h | HOU @ CHI | Josh Giddey | 10+ rebounds | YES (over) | 16.0% | +525 | 19.2% | **+3.2** | 26.7% of 15 | 6.04 | HOU allows 80% of avg to G | Indoor | Active |
 | 12-13 10:00 | 6h | DEN @ NYJ | Garrett Wilson | 6+ receptions | YES (over) | 31.0% | +223 | 34.1% | **+3.1** | 45.5% of 11 | 4.99 | DEN allows 94% of avg to WR | 52F, wind 8 mph (gusts 16), precip 0.0 in/h | Active |
 | 12-13 12:00 | 12h | BOS @ BKN | Julius Randle | 4+ assists | YES (over) | 61.0% | -156 | 64.1% | **+3.1** | 80.0% of 15 | 4.84 | BOS allows 109% of avg to F | Indoor | Active |
 | 12-13 13:25 | 12h | LAR @ SF | Kyren Williams | 15+ receiving yards | YES (over) | 54.0% | -117 | 57.1% | **+3.1** | 66.7% of 12 | 17.85 | SF allows 82% of avg to RB | 86F, wind 6 mph (gusts 20), precip 0.0 in/h | Active |
