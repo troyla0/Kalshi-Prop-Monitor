@@ -293,3 +293,8 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-13 07:11,NHL,ANA @ TOR,2026-12-13 16:00,Mikael Granlund,2+ assists,12h,6h,14.0,10.0,-4.0,13.2,Market moving away from model (edge growing),KXNHLAST-26DEC13ANATOR-ANAMGRANLUND64-2
 2026-12-13 07:11,NHL,ANA @ TOR,2026-12-13 16:00,Cutter Gauthier,2+ assists,12h,6h,14.0,10.0,-4.0,6.7,Market moving toward model (edge shrinking),KXNHLAST-26DEC13ANATOR-ANACGAUTHIER61-2
 2026-12-13 07:11,NHL,ANA @ TOR,2026-12-13 16:00,Beckett Sennecke,1+ assists,12h,6h,46.0,42.0,-4.0,46.0,Market moving away from model (edge growing),KXNHLAST-26DEC13ANATOR-ANABSENNECKE45-1
+2026-12-13 08:24,NBA,BOS @ BKN,2026-12-13 12:00,Jayson Tatum,10+ rebounds,6h,3h,34.0,30.0,-4.0,32.4,Market moving away from model (edge growing),KXNBAREB-26DEC13BOSBKN-BOSJTATUM0-10
+2026-12-13 08:24,NBA,BOS @ BKN,2026-12-13 12:00,Jayson Tatum,8+ assists,6h,3h,32.0,36.0,4.0,31.5,Market moving away from model (edge growing),KXNBAAST-26DEC13BOSBKN-BOSJTATUM0-8
+2026-12-13 08:24,NBA,BOS @ BKN,2026-12-13 12:00,Jayson Tatum,6+ assists,6h,3h,61.0,65.0,4.0,63.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC13BOSBKN-BOSJTATUM0-6
+2026-12-13 08:24,NBA,TOR @ OKC,2026-12-13 12:30,Scottie Barnes,8+ assists,6h,3h,24.0,28.0,4.0,26.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC13TOROKC-TORSBARNES4-8
+2026-12-13 08:24,NBA,TOR @ OKC,2026-12-13 12:30,Scottie Barnes,6+ assists,6h,3h,53.0,57.0,4.0,53.3,Market moving away from model (edge growing),KXNBAAST-26DEC13TOROKC-TORSBARNES4-6

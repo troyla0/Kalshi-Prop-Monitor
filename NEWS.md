@@ -1,47 +1,47 @@
 # Injury news vs line moves
 
-Updated 2026-12-13 07:11 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-13 08:24 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 30+ points | over ↑ | 21% | 20% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 25+ points | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 20+ points | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 15+ points | over ↑ | 84% | 85% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 5+ points | over ↑ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 30+ points | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 25+ points | over ↑ | 41% | 40% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 20+ points | over ↑ | 65% | 64% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 15+ points | over ↑ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 5+ points | over ↑ | 77% | 73% | -4 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 15+ points | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ points | over ↑ | 36% | 37% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ points | over ↑ | 36% | 36% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 20+ points | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 15+ points | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 10+ points | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 25+ points | over ↑ | 9% | 10% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 20+ points | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 25+ points | over ↑ | 9% | 11% | +2 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 20+ points | over ↑ | 25% | 27% | +2 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 15+ points | over ↑ | 52% | 54% | +2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 10+ points | over ↑ | 79% | 83% | +4 | priced in |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 12+ rebounds | over ↑ | 12% | 10% | -2 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 10+ points | over ↑ | 79% | 82% | +3 | priced in |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 12+ rebounds | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 10+ rebounds | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 8+ rebounds | over ↑ | 30% | 30% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ rebounds | over ↑ | 55% | 57% | +2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ rebounds | over ↑ | 83% | 84% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ rebounds | over ↑ | 97% | 98% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 8+ rebounds | over ↑ | 30% | 31% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ rebounds | over ↑ | 55% | 56% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ rebounds | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ rebounds | over ↑ | 97% | 97% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 8+ rebounds | over ↑ | 43% | 41% | -2 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 6+ rebounds | over ↑ | 62% | 62% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ rebounds | over ↑ | 87% | 89% | +2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ rebounds | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 8+ rebounds | over ↑ | 26% | 26% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 6+ rebounds | over ↑ | 51% | 51% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ rebounds | over ↑ | 80% | 80% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ rebounds | over ↑ | 97% | 98% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 8+ rebounds | over ↑ | 9% | 10% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ rebounds | over ↑ | 87% | 85% | -2 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ rebounds | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 8+ rebounds | over ↑ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 6+ rebounds | over ↑ | 51% | 52% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ rebounds | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ rebounds | over ↑ | 97% | 97% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 8+ rebounds | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 6+ rebounds | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ rebounds | over ↑ | 56% | 56% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ rebounds | over ↑ | 89% | 90% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ rebounds | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 8+ assists | over ↑ | 58% | 57% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ assists | over ↑ | 81% | 82% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ assists | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ assists | over ↑ | 95% | 95% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 12+ assists | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 12+ assists | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 10+ assists | over ↑ | 34% | 31% | -3 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 6+ assists | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ assists | over ↑ | 17% | 16% | -1 | **NOT PRICED YET** |
@@ -49,57 +49,57 @@ Updated 2026-12-13 07:11 PT. Status changes in the last 48h for star prop player
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 8+ assists | over ↑ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 6+ assists | over ↑ | 17% | 19% | +2 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ assists | over ↑ | 49% | 49% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ assists | over ↑ | 85% | 87% | +2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 5+ threes | over ↑ | 11% | 13% | +2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ threes | over ↑ | 23% | 24% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ assists | over ↑ | 85% | 86% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 5+ threes | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ threes | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 3+ threes | over ↑ | 41% | 42% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ threes | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 1+ threes | over ↑ | 87% | 88% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 5+ threes | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ threes | over ↑ | 67% | 68% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 1+ threes | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 5+ threes | over ↑ | 20% | 21% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ threes | over ↑ | 37% | 37% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 3+ threes | over ↑ | 57% | 56% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ threes | over ↑ | 79% | 80% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ threes | over ↑ | 79% | 78% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 1+ threes | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 5+ threes | over ↑ | 11% | 12% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ threes | over ↑ | 21% | 23% | +2 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 5+ threes | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ threes | over ↑ | 21% | 22% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 3+ threes | over ↑ | 34% | 41% | +7 | priced in |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ threes | over ↑ | 63% | 66% | +3 | priced in |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 1+ threes | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 1+ threes | over ↑ | 88% | 87% | -1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 25+ points | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 20+ points | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 15+ points | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 10+ points | over ↓ | 80% | 79% | -1 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 8+ rebounds | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 6+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 20+ points | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 15+ points | over ↓ | 52% | 53% | +1 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 10+ points | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 8+ rebounds | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 6+ rebounds | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 4+ rebounds | over ↓ | 44% | 40% | -4 | priced in |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 2+ rebounds | over ↓ | 82% | 80% | -2 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 2+ rebounds | over ↓ | 82% | 81% | -1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 12+ assists | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 8+ assists | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 6+ assists | over ↓ | 71% | 70% | -1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 4+ assists | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 10+ assists | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 5+ threes | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 5+ threes | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 4+ threes | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 3+ threes | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 3+ threes | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 2+ threes | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 1+ threes | over ↓ | 86% | 84% | -2 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 30+ points | over ↓ | 9% | 12% | +3 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 25+ points | over ↓ | 21% | 27% | +6 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 30+ points | over ↓ | 9% | 11% | +2 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 25+ points | over ↓ | 21% | 26% | +5 | **NOT PRICED YET** |
 | 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 20+ points | over ↓ | 44% | 50% | +6 | **NOT PRICED YET** |
 | 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 15+ points | over ↓ | 72% | 76% | +4 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 10+ points | over ↓ | 91% | 95% | +4 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 10+ points | over ↓ | 91% | 92% | +1 | **NOT PRICED YET** |
 | 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 8+ rebounds | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 6+ rebounds | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ rebounds | over ↓ | 68% | 65% | -3 | priced in |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ rebounds | over ↓ | 93% | 95% | +2 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 6+ rebounds | over ↓ | 35% | 36% | +1 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ rebounds | over ↓ | 68% | 69% | +1 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ rebounds | over ↓ | 93% | 94% | +1 | **NOT PRICED YET** |
 | 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 8+ assists | over ↓ | 5% | 7% | +2 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 6+ assists | over ↓ | 18% | 26% | +8 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ assists | over ↓ | 49% | 59% | +10 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ assists | over ↓ | 86% | 90% | +4 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 5+ threes | over ↓ | 17% | 24% | +7 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ threes | over ↓ | 32% | 41% | +9 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 3+ threes | over ↓ | 52% | 51% | -1 | **NOT PRICED YET** |
-| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ threes | over ↓ | 76% | 79% | +3 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 6+ assists | over ↓ | 18% | 25% | +7 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ assists | over ↓ | 49% | 56% | +7 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ assists | over ↓ | 86% | 88% | +2 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 5+ threes | over ↓ | 17% | 19% | +2 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 4+ threes | over ↓ | 32% | 34% | +2 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 3+ threes | over ↓ | 52% | 54% | +2 | **NOT PRICED YET** |
+| 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 2+ threes | over ↓ | 76% | 78% | +2 | **NOT PRICED YET** |
 | 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 1+ threes | over ↓ | 91% | 92% | +1 | **NOT PRICED YET** |
 | 12-12 16:47 | MIN @ PHX | Terrence Shannon Jr. (MIN, regular 12%): Day-To-Day → Out | Ayo Dosunmu 30+ points | over ↑ | 10% | 10% | +0 | game started |
 | 12-12 16:47 | MIN @ PHX | Terrence Shannon Jr. (MIN, regular 12%): Day-To-Day → Out | Trey Lyles 20+ points | over ↑ | 7% | 7% | +0 | game started |
@@ -214,38 +214,3 @@ Updated 2026-12-13 07:11 PT. Status changes in the last 48h for star prop player
 | 12-11 23:23 | NJ @ BOS | Nikita Zadorov (BOS, prop): Active → Day-To-Day | Nikita Zadorov 1+ goals | over ↓ | 5% | 5% | +0 | game started |
 | 12-11 23:23 | MTL @ CBJ | Alexandre Texier (MTL, prop): Active → Day-To-Day | Alexandre Texier 2+ goals | over ↓ | 2% | 2% | +0 | game started |
 | 12-11 23:23 | MTL @ CBJ | Alexandre Texier (MTL, prop): Active → Day-To-Day | Alexandre Texier 1+ goals | over ↓ | 16% | 16% | +0 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 18% | 18% | +0 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 33% | 34% | +1 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 54% | 56% | +2 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 76% | 77% | +1 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 88% | 89% | +1 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 18% | 19% | +1 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 34% | 35% | +1 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 53% | 53% | +0 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 76% | 74% | -2 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 8+ assists | over ↓ | 4% | 3% | -1 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 12% | 12% | +0 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 40% | 41% | +1 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 78% | 80% | +2 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 11% | 10% | -1 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 22% | +0 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 41% | -1 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 67% | 66% | -1 | game started |
-| 12-11 07:41 | SA @ BOS | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 92% | 88% | -4 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 25+ points | over ↓ | 22% | 15% | -7 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 20+ points | over ↓ | 42% | 33% | -9 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 15+ points | over ↓ | 69% | 60% | -9 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 10+ points | over ↓ | 90% | 84% | -6 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 8+ rebounds | over ↓ | 15% | 11% | -4 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 6+ rebounds | over ↓ | 37% | 29% | -8 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 4+ rebounds | over ↓ | 69% | 61% | -8 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 2+ rebounds | over ↓ | 96% | 91% | -5 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 8+ assists | over ↓ | 7% | 5% | -2 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 6+ assists | over ↓ | 25% | 18% | -7 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 4+ assists | over ↓ | 58% | 49% | -9 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 2+ assists | over ↓ | 93% | 86% | -7 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 5+ threes | over ↓ | 4% | 3% | -1 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 4+ threes | over ↓ | 10% | 8% | -2 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 3+ threes | over ↓ | 23% | 19% | -4 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 2+ threes | over ↓ | 45% | 42% | -3 | game started |
-| 12-11 07:41 | SA @ BOS | Dylan Harper (SA, prop): Active → Day-To-Day | Dylan Harper 1+ threes | over ↓ | 81% | 72% | -9 | game started |

@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-13 07:11 PT.
+Updated 2026-12-13 08:24 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-13 08:24 | TOR @ OKC | Scottie Barnes | 6+ assists | 6h → 3h | 53.0 → 57.0 | +4.0 | 53.3 | Market moving away from model (edge growing) |
+| 12-13 08:24 | TOR @ OKC | Scottie Barnes | 8+ assists | 6h → 3h | 24.0 → 28.0 | +4.0 | 26.9 | Market moving toward model (edge shrinking) |
+| 12-13 08:24 | BOS @ BKN | Jayson Tatum | 6+ assists | 6h → 3h | 61.0 → 65.0 | +4.0 | 63.9 | Market moving toward model (edge shrinking) |
+| 12-13 08:24 | BOS @ BKN | Jayson Tatum | 8+ assists | 6h → 3h | 32.0 → 36.0 | +4.0 | 31.5 | Market moving away from model (edge growing) |
+| 12-13 08:24 | BOS @ BKN | Jayson Tatum | 10+ rebounds | 6h → 3h | 34.0 → 30.0 | -4.0 | 32.4 | Market moving away from model (edge growing) |
 | 12-13 07:11 | ANA @ TOR | Beckett Sennecke | 1+ assists | 12h → 6h | 46.0 → 42.0 | -4.0 | 46.0 | Market moving away from model (edge growing) |
 | 12-13 07:11 | ANA @ TOR | Cutter Gauthier | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 6.7 | Market moving toward model (edge shrinking) |
 | 12-13 07:11 | ANA @ TOR | Mikael Granlund | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 13.2 | Market moving away from model (edge growing) |
@@ -127,4 +132,3 @@ Updated 2026-12-13 07:11 PT.
 | 12-11 09:36 | SA @ BOS | Jayson Tatum | 1+ threes | 12h → 6h | 96.0 → 92.0 | -4.0 | 91.1 | Market moving toward model (edge shrinking) |
 | 12-11 09:36 | SA @ BOS | Victor Wembanyama | 1+ threes | 12h → 6h | 92.0 → 88.0 | -4.0 | 86.7 | Market moving toward model (edge shrinking) |
 | 12-11 09:36 | SA @ BOS | Jayson Tatum | 4+ rebounds | 12h → 6h | 95.0 → 90.0 | -5.0 | 90.5 | Market moving toward model (edge shrinking) |
-| 12-11 07:41 | NYI @ CAR | Sebastian Aho | 1+ points | 12h → 6h | 69.0 → 73.0 | +4.0 | 71.4 | Market moving toward model (edge shrinking) |
