@@ -1,8 +1,21 @@
 # Line moves (last 48h)
-Updated 2026-12-13 04:09 PT.
+Updated 2026-12-13 06:00 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-13 06:00 | BOS @ CAR | Sebastian Aho | 2+ assists | 6h → 3h | 31.0 → 22.0 | -9.0 | 22.9 | Market moving toward model (edge shrinking) |
+| 12-13 06:00 | BOS @ CAR | Sebastian Aho | 3+ assists | 6h → 3h | 34.0 → 4.0 | -30.0 | 4.0 | Market moving toward model (edge shrinking) |
+| 12-13 06:00 | BOS @ CAR | Sebastian Aho | 2+ points | 6h → 3h | 45.0 → 38.0 | -7.0 | 39.7 | Market moving toward model (edge shrinking) |
+| 12-13 06:00 | BOS @ CAR | Sebastian Aho | 4+ points | 6h → 3h | 21.0 → 7.0 | -14.0 | 4.9 | Market moving toward model (edge shrinking) |
+| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 10+ receiving yards | 6h → 3h | 58.0 → 54.0 | -4.0 | 51.5 | Market moving toward model (edge shrinking) |
+| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 25+ receiving yards | 6h → 3h | 25.0 → 29.0 | +4.0 | 23.2 | Market moving away from model (edge growing) |
+| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 100+ rushing yards | 6h → 3h | 8.0 → 12.0 | +4.0 | 10.1 | Market moving toward model (edge shrinking) |
+| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 120+ rushing yards | 6h → 3h | 3.0 → 7.0 | +4.0 | 5.5 | Market moving toward model (edge shrinking) |
+| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 30+ rushing yards | 6h → 3h | 79.0 → 57.0 | -22.0 | 61.8 | Market moving toward model (edge shrinking) |
+| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 40+ rushing yards | 6h → 3h | 65.0 → 48.0 | -17.0 | 55.0 | Market moving toward model (edge shrinking) |
+| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 50+ rushing yards | 6h → 3h | 52.0 → 43.0 | -9.0 | 50.1 | Market moving away from model (edge growing) |
+| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 55+ rushing yards | 6h → 3h | 44.0 → 33.0 | -11.0 | 38.1 | Market moving toward model (edge shrinking) |
+| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 80+ rushing yards | 6h → 3h | 18.0 → 23.0 | +5.0 | 22.7 | Market moving toward model (edge shrinking) |
 | 12-12 18:23 | DEN @ UTAH | Keyonte George | 3+ threes | 3h → 1h | 45.0 → 41.0 | -4.0 | 42.9 | Market moving toward model (edge shrinking) |
 | 12-12 18:23 | DEN @ UTAH | Keyonte George | 10+ assists | 3h → 1h | 23.0 → 17.0 | -6.0 | 18.3 | Market moving toward model (edge shrinking) |
 | 12-12 18:23 | DEN @ UTAH | Keyonte George | 6+ assists | 3h → 1h | 71.0 → 66.0 | -5.0 | 66.0 | Market moving toward model (edge shrinking) |

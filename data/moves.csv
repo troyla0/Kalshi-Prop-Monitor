@@ -268,3 +268,16 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-12 18:23,NBA,DEN @ UTAH,2026-12-12 18:30,Keyonte George,6+ assists,3h,1h,71.0,66.0,-5.0,66.0,Market moving toward model (edge shrinking),KXNBAAST-26DEC12DENUTA-UTAKGEORGE3-6
 2026-12-12 18:23,NBA,DEN @ UTAH,2026-12-12 18:30,Keyonte George,10+ assists,3h,1h,23.0,17.0,-6.0,18.3,Market moving toward model (edge shrinking),KXNBAAST-26DEC12DENUTA-UTAKGEORGE3-10
 2026-12-12 18:23,NBA,DEN @ UTAH,2026-12-12 18:30,Keyonte George,3+ threes,3h,1h,45.0,41.0,-4.0,42.9,Market moving toward model (edge shrinking),KXNBA3PT-26DEC12DENUTA-UTAKGEORGE3-3
+2026-12-13 06:00,NFL,CHI @ MIA,2026-12-13 10:00,D'Andre Swift,80+ rushing yards,6h,3h,18.0,23.0,5.0,22.7,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC13CHIMIA-CHIDSWIFT4-80
+2026-12-13 06:00,NFL,CHI @ MIA,2026-12-13 10:00,D'Andre Swift,55+ rushing yards,6h,3h,44.0,33.0,-11.0,38.1,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC13CHIMIA-CHIDSWIFT4-55
+2026-12-13 06:00,NFL,CHI @ MIA,2026-12-13 10:00,D'Andre Swift,50+ rushing yards,6h,3h,52.0,43.0,-9.0,50.1,Market moving away from model (edge growing),KXNFLRSHYDS-26DEC13CHIMIA-CHIDSWIFT4-50
+2026-12-13 06:00,NFL,CHI @ MIA,2026-12-13 10:00,D'Andre Swift,40+ rushing yards,6h,3h,65.0,48.0,-17.0,55.0,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC13CHIMIA-CHIDSWIFT4-40
+2026-12-13 06:00,NFL,CHI @ MIA,2026-12-13 10:00,D'Andre Swift,30+ rushing yards,6h,3h,79.0,57.0,-22.0,61.8,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC13CHIMIA-CHIDSWIFT4-30
+2026-12-13 06:00,NFL,CHI @ MIA,2026-12-13 10:00,D'Andre Swift,120+ rushing yards,6h,3h,3.0,7.0,4.0,5.5,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC13CHIMIA-CHIDSWIFT4-120
+2026-12-13 06:00,NFL,CHI @ MIA,2026-12-13 10:00,D'Andre Swift,100+ rushing yards,6h,3h,8.0,12.0,4.0,10.1,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC13CHIMIA-CHIDSWIFT4-100
+2026-12-13 06:00,NFL,CHI @ MIA,2026-12-13 10:00,D'Andre Swift,25+ receiving yards,6h,3h,25.0,29.0,4.0,23.2,Market moving away from model (edge growing),KXNFLRECYDS-26DEC13CHIMIA-CHIDSWIFT4-25
+2026-12-13 06:00,NFL,CHI @ MIA,2026-12-13 10:00,D'Andre Swift,10+ receiving yards,6h,3h,58.0,54.0,-4.0,51.5,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC13CHIMIA-CHIDSWIFT4-10
+2026-12-13 06:00,NHL,BOS @ CAR,2026-12-13 10:00,Sebastian Aho,4+ points,6h,3h,21.0,7.0,-14.0,4.9,Market moving toward model (edge shrinking),KXNHLPTS-26DEC13BOSCAR-CARSAHO20-4
+2026-12-13 06:00,NHL,BOS @ CAR,2026-12-13 10:00,Sebastian Aho,2+ points,6h,3h,45.0,38.0,-7.0,39.7,Market moving toward model (edge shrinking),KXNHLPTS-26DEC13BOSCAR-CARSAHO20-2
+2026-12-13 06:00,NHL,BOS @ CAR,2026-12-13 10:00,Sebastian Aho,3+ assists,6h,3h,34.0,4.0,-30.0,4.0,Market moving toward model (edge shrinking),KXNHLAST-26DEC13BOSCAR-CARSAHO20-3
+2026-12-13 06:00,NHL,BOS @ CAR,2026-12-13 10:00,Sebastian Aho,2+ assists,6h,3h,31.0,22.0,-9.0,22.9,Market moving toward model (edge shrinking),KXNHLAST-26DEC13BOSCAR-CARSAHO20-2
