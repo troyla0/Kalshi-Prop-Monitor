@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-13 08:40 PT.
+Updated 2026-12-13 10:08 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-13 10:08 | LAR @ SF | Blake Corum | 50+ rushing yards | 6h → 3h | 78.0 → 74.0 | -4.0 | 69.9 | Market moving toward model (edge shrinking) |
 | 12-13 08:40 | TB @ BAL | Derrick Henry | 15+ receiving yards | 3h → 1h | 38.0 → 42.0 | +4.0 | 37.0 | Market moving away from model (edge growing) |
 | 12-13 08:40 | CHI @ MIA | D'Andre Swift | 10+ receiving yards | 3h → 1h | 54.0 → 82.0 | +28.0 | 63.9 | Market moving away from model (edge growing) |
 | 12-13 08:40 | CHI @ MIA | D'Andre Swift | 20+ receiving yards | 3h → 1h | 36.0 → 49.0 | +13.0 | 40.3 | Market moving away from model (edge growing) |
@@ -141,6 +142,3 @@ Updated 2026-12-13 08:40 PT.
 | 12-11 12:33 | SA @ BOS | Stephon Castle | 15+ points | 6h → 3h | 68.0 → 63.0 | -5.0 | 63.6 | Market moving toward model (edge shrinking) |
 | 12-11 12:33 | SA @ BOS | Stephon Castle | 20+ points | 6h → 3h | 40.0 → 36.0 | -4.0 | 36.1 | Market moving toward model (edge shrinking) |
 | 12-11 10:52 | LA @ SJ | Macklin Celebrini | 4+ points | 12h → 6h | 16.0 → 8.0 | -8.0 | 6.7 | Market moving toward model (edge shrinking) |
-| 12-11 09:36 | SA @ BOS | Jayson Tatum | 1+ threes | 12h → 6h | 96.0 → 92.0 | -4.0 | 91.1 | Market moving toward model (edge shrinking) |
-| 12-11 09:36 | SA @ BOS | Victor Wembanyama | 1+ threes | 12h → 6h | 92.0 → 88.0 | -4.0 | 86.7 | Market moving toward model (edge shrinking) |
-| 12-11 09:36 | SA @ BOS | Jayson Tatum | 4+ rebounds | 12h → 6h | 95.0 → 90.0 | -5.0 | 90.5 | Market moving toward model (edge shrinking) |
