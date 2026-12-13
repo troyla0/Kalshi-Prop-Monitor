@@ -1,8 +1,20 @@
 # Line moves (last 48h)
-Updated 2026-12-13 06:00 PT.
+Updated 2026-12-13 07:11 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-13 07:11 | ANA @ TOR | Beckett Sennecke | 1+ assists | 12h → 6h | 46.0 → 42.0 | -4.0 | 46.0 | Market moving away from model (edge growing) |
+| 12-13 07:11 | ANA @ TOR | Cutter Gauthier | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 6.7 | Market moving toward model (edge shrinking) |
+| 12-13 07:11 | ANA @ TOR | Mikael Granlund | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 13.2 | Market moving away from model (edge growing) |
+| 12-13 07:11 | ANA @ TOR | Ryan Poehling | 1+ assists | 12h → 6h | 98.0 → 25.0 | -73.0 | 21.9 | Market moving toward model (edge shrinking) |
+| 12-13 07:11 | ANA @ TOR | Stian Solberg | 1+ assists | 12h → 6h | 97.0 → 30.0 | -67.0 | 37.1 | Market moving toward model (edge shrinking) |
+| 12-13 07:11 | ANA @ TOR | Stian Solberg | 2+ assists | 12h → 6h | 97.0 → 5.0 | -92.0 | 7.2 | Market moving toward model (edge shrinking) |
+| 12-13 07:11 | ANA @ TOR | Cutter Gauthier | 1+ points | 12h → 6h | 72.0 → 66.0 | -6.0 | 66.2 | Market moving toward model (edge shrinking) |
+| 12-13 07:11 | ANA @ TOR | Mikael Granlund | 1+ points | 12h → 6h | 64.0 → 57.0 | -7.0 | 57.2 | Market moving toward model (edge shrinking) |
+| 12-13 07:11 | ANA @ TOR | Ryan Poehling | 1+ points | 12h → 6h | 97.0 → 35.0 | -62.0 | 37.0 | Market moving toward model (edge shrinking) |
+| 12-13 07:11 | ANA @ TOR | Ryan Poehling | 2+ points | 12h → 6h | 97.0 → 8.0 | -89.0 | 8.9 | Market moving toward model (edge shrinking) |
+| 12-13 07:11 | ANA @ TOR | Stian Solberg | 1+ points | 12h → 6h | 97.0 → 36.0 | -61.0 | 44.7 | Market moving toward model (edge shrinking) |
+| 12-13 07:11 | ANA @ TOR | Stian Solberg | 2+ points | 12h → 6h | 97.0 → 10.0 | -87.0 | 13.3 | Market moving toward model (edge shrinking) |
 | 12-13 06:00 | BOS @ CAR | Sebastian Aho | 2+ assists | 6h → 3h | 31.0 → 22.0 | -9.0 | 22.9 | Market moving toward model (edge shrinking) |
 | 12-13 06:00 | BOS @ CAR | Sebastian Aho | 3+ assists | 6h → 3h | 34.0 → 4.0 | -30.0 | 4.0 | Market moving toward model (edge shrinking) |
 | 12-13 06:00 | BOS @ CAR | Sebastian Aho | 2+ points | 6h → 3h | 45.0 → 38.0 | -7.0 | 39.7 | Market moving toward model (edge shrinking) |
