@@ -1,8 +1,24 @@
 # Line moves (last 48h)
-Updated 2026-12-13 11:54 PT.
+Updated 2026-12-13 13:00 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-13 13:00 | DET @ IND | Andrew Nembhard | 1+ threes | 3h → 1h | 75.0 → 79.0 | +4.0 | 79.8 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | DET @ IND | Andrew Nembhard | 2+ threes | 3h → 1h | 45.0 → 49.0 | +4.0 | 51.7 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | DET @ IND | Andrew Nembhard | 3+ threes | 3h → 1h | 21.0 → 25.0 | +4.0 | 25.2 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | DET @ IND | Andrew Nembhard | 4+ assists | 3h → 1h | 82.0 → 89.0 | +7.0 | 88.3 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | DET @ IND | Andrew Nembhard | 6+ assists | 3h → 1h | 55.0 → 66.0 | +11.0 | 65.2 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | DET @ IND | Andrew Nembhard | 8+ assists | 3h → 1h | 29.0 → 39.0 | +10.0 | 39.2 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | DET @ IND | Pascal Siakam | 4+ assists | 3h → 1h | 38.0 → 43.0 | +5.0 | 43.7 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | DET @ IND | Pascal Siakam | 6+ assists | 3h → 1h | 10.0 → 14.0 | +4.0 | 12.6 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | DET @ IND | Andrew Nembhard | 10+ points | 3h → 1h | 68.0 → 72.0 | +4.0 | 69.5 | Market moving away from model (edge growing) |
+| 12-13 13:00 | DET @ IND | Andrew Nembhard | 15+ points | 3h → 1h | 34.0 → 39.0 | +5.0 | 35.7 | Market moving away from model (edge growing) |
+| 12-13 13:00 | DET @ IND | Pascal Siakam | 15+ points | 3h → 1h | 78.0 → 82.0 | +4.0 | 82.2 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | DET @ IND | Pascal Siakam | 20+ points | 3h → 1h | 55.0 → 60.0 | +5.0 | 61.1 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | DET @ IND | Pascal Siakam | 25+ points | 3h → 1h | 28.0 → 32.0 | +4.0 | 31.8 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | BUF @ GB | Jordan Love | 1+ passing touchdowns | 6h → 3h | 85.0 → 89.0 | +4.0 | 87.8 | Market moving toward model (edge shrinking) |
+| 12-13 13:00 | LAR @ SF | Blake Corum | 70+ rushing yards | 3h → 1h | 53.0 → 57.0 | +4.0 | 52.4 | Market moving away from model (edge growing) |
+| 12-13 13:00 | LAR @ SF | Blake Corum | 80+ rushing yards | 3h → 1h | 43.0 → 47.0 | +4.0 | 43.1 | Market moving away from model (edge growing) |
 | 12-13 11:54 | TOR @ OKC | Immanuel Quickley | 3+ threes | 3h → 1h | 57.0 → 52.0 | -5.0 | 52.5 | Market moving toward model (edge shrinking) |
 | 12-13 11:54 | TOR @ OKC | Scottie Barnes | 2+ threes | 3h → 1h | 38.0 → 34.0 | -4.0 | 34.0 | Market moving toward model (edge shrinking) |
 | 12-13 11:54 | TOR @ OKC | Scottie Barnes | 6+ rebounds | 3h → 1h | 66.0 → 70.0 | +4.0 | 64.7 | Market moving away from model (edge growing) |
@@ -148,6 +164,3 @@ Updated 2026-12-13 11:54 PT.
 | 12-12 04:12 | WPG @ MIN | Gabriel Vilardi | 1+ assists | 12h → 6h | 40.0 → 35.0 | -5.0 | 37.5 | Market moving toward model (edge shrinking) |
 | 12-12 04:12 | PIT @ TB | Jake Guentzel | 4+ points | 12h → 6h | 22.0 → 6.0 | -16.0 | 5.1 | Market moving toward model (edge shrinking) |
 | 12-11 15:14 | NYI @ CAR | Sebastian Aho | 2+ points | 3h → 1h | 39.0 → 43.0 | +4.0 | 42.7 | Market moving toward model (edge shrinking) |
-| 12-11 12:33 | NYI @ CAR | Andrei Svechnikov | 1+ assists | 6h → 3h | 48.0 → 41.0 | -7.0 | 37.3 | Market moving toward model (edge shrinking) |
-| 12-11 12:33 | SA @ BOS | Stephon Castle | 15+ points | 6h → 3h | 68.0 → 63.0 | -5.0 | 63.6 | Market moving toward model (edge shrinking) |
-| 12-11 12:33 | SA @ BOS | Stephon Castle | 20+ points | 6h → 3h | 40.0 → 36.0 | -4.0 | 36.1 | Market moving toward model (edge shrinking) |
