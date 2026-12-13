@@ -1860,7 +1860,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T07:07:17.394579+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NFL",
@@ -1878,7 +1878,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 10:00 AM PT). YES ask 88\u00a2 (implied 88%); model 87.9%; this side hit in 8 of last 9 games. Edge -0.1 pts. Sportsbooks agree: 88.9% no-vig across 6 books (+0.9 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.9 pts vs price): 11 contracts, $9.68 + $0.09 fee, wins $1.23. Auto-added; not placed.",
@@ -1886,7 +1886,8 @@
    "https://kalshi.com/markets/kxnflpassyds#KXNFLPASSYDS-26DEC13CHIMIA-CHICWILLIAMS18-150-YES"
   ],
   "book_pct": 88.9,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLPASSTDS-26DEC13HOUWAS-HOUCSTROUD7-1|YES",
@@ -1967,7 +1968,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T07:07:17.394579+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/13/2026",
    "NFL",
@@ -1985,7 +1986,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 10:00 AM PT). YES ask 85\u00a2 (implied 85%); model 85.5%; this side hit in 11 of last 12 games. Edge +0.5 pts. Sportsbooks agree: 86.6% no-vig across 5 books (+1.6 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.6 pts vs price): 17 contracts, $14.45 + $0.16 fee, wins $2.39. Auto-added; not placed.",
@@ -1993,7 +1994,8 @@
    "https://kalshi.com/markets/kxnflrshyds#KXNFLRSHYDS-26DEC13TBBAL-BALDHENRY22-30-YES"
   ],
   "book_pct": 86.6,
-  "books": 5
+  "books": 5,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLREC-26DEC13NOCAR-NOCOLAVE12-3|YES",
@@ -2074,7 +2076,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T07:07:17.394579+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NFL",
@@ -2092,7 +2094,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 10:00 AM PT). YES ask 87\u00a2 (implied 87%); model 86.2%; this side hit in 11 of last 12 games. Edge -0.8 pts. Sportsbooks agree: 87.3% no-vig across 3 books (+0.3 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.3 pts vs price): 11 contracts, $9.57 + $0.09 fee, wins $1.34. Auto-added; not placed.",
@@ -2100,7 +2102,8 @@
    "https://kalshi.com/markets/kxnflrecyds#KXNFLRECYDS-26DEC13NOCAR-NOCOLAVE12-25-YES"
   ],
   "book_pct": 87.3,
-  "books": 3
+  "books": 3,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLPASSTDS-26DEC13NOCAR-CARBYOUNG9-1|YES",
@@ -2145,7 +2148,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T07:07:17.394579+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NFL",
@@ -2163,7 +2166,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 10:00 AM PT). YES ask 86\u00a2 (implied 86%); model 88.2%; this side hit in 11 of last 12 games. Edge +2.2 pts. Sportsbooks agree: 86.6% no-vig across 3 books (+0.6 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.6 pts vs price): 11 contracts, $9.46 + $0.10 fee, wins $1.44. Auto-added; not placed.",
@@ -2171,7 +2174,8 @@
    "https://kalshi.com/markets/kxnflpassyds#KXNFLPASSYDS-26DEC13NOCAR-CARBYOUNG9-175-YES"
   ],
   "book_pct": 86.6,
-  "books": 3
+  "books": 3,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLRECYDS-26DEC13NOCAR-CARTMCMILLAN4-30|YES",
@@ -2180,7 +2184,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T07:07:17.394579+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NFL",
@@ -2198,7 +2202,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 10:00 AM PT). YES ask 86\u00a2 (implied 86%); model 85.6%; this side hit in 11 of last 12 games. Edge -0.4 pts. Sportsbooks agree: 86.2% no-vig across 5 books (+0.2 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.2 pts vs price): 11 contracts, $9.46 + $0.10 fee, wins $1.44. Auto-added; not placed.",
@@ -2206,7 +2210,8 @@
    "https://kalshi.com/markets/kxnflrecyds#KXNFLRECYDS-26DEC13NOCAR-CARTMCMILLAN4-30-YES"
   ],
   "book_pct": 86.2,
-  "books": 5
+  "books": 5,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLREC-26DEC13DENNYJ-NYJGWILSON5-2|YES",
@@ -2251,7 +2256,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T07:07:17.394579+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NFL",
@@ -2269,7 +2274,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 10:00 AM PT). YES ask 87\u00a2 (implied 87%); model 88.3%; this side hit in 11 of last 11 games. Edge +1.3 pts. Sportsbooks agree: 87.9% no-vig across 5 books (+0.9 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.9 pts vs price): 11 contracts, $9.57 + $0.09 fee, wins $1.34. Auto-added; not placed.",
@@ -2277,7 +2282,8 @@
    "https://kalshi.com/markets/kxnflrecyds#KXNFLRECYDS-26DEC13DENNYJ-NYJGWILSON5-20-YES"
   ],
   "book_pct": 87.9,
-  "books": 5
+  "books": 5,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLREC-26DEC13TENDET-DETASTBROWN14-4|YES",
@@ -2322,7 +2328,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T07:07:17.394579+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NFL",
@@ -2340,7 +2346,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 10:00 AM PT). YES ask 89\u00a2 (implied 89%); model 88.4%; this side hit in 10 of last 12 games. Edge -0.6 pts. Sportsbooks agree: 89.0% no-vig across 6 books (-0.0 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.0 pts vs price): 5 contracts, $4.45 + $0.04 fee, wins $0.51. Auto-added; not placed.",
@@ -2348,7 +2354,8 @@
    "https://kalshi.com/markets/kxnflpassyds#KXNFLPASSYDS-26DEC13TENDET-DETJGOFF16-200-YES"
   ],
   "book_pct": 89.0,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLRECYDS-26DEC13TENDET-DETASTBROWN14-40|YES",
@@ -2357,7 +2364,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T07:07:17.394579+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NFL",
@@ -2375,7 +2382,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 10:00 AM PT). YES ask 88\u00a2 (implied 88%); model 87.1%; this side hit in 10 of last 12 games. Edge -0.9 pts. Sportsbooks agree: 87.3% no-vig across 5 books (-0.7 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.7 pts vs price): 5 contracts, $4.40 + $0.04 fee, wins $0.56. Auto-added; not placed.",
@@ -2383,7 +2390,8 @@
    "https://kalshi.com/markets/kxnflrecyds#KXNFLRECYDS-26DEC13TENDET-DETASTBROWN14-40-YES"
   ],
   "book_pct": 87.3,
-  "books": 5
+  "books": 5,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLPASSTDS-26DEC13KCCIN-CINJBURROW9-1|YES",
@@ -2392,7 +2400,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T07:07:17.394579+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/13/2026",
    "NFL",
@@ -2410,7 +2418,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 10:00 AM PT). YES ask 86\u00a2 (implied 86%); model 86.0%; this side hit in 11 of last 12 games. Edge +0.0 pts. Sportsbooks agree: 87.6% no-vig across 6 books (+1.6 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.6 pts vs price): 17 contracts, $14.62 + $0.15 fee, wins $2.23. Auto-added; not placed.",
@@ -2418,7 +2426,8 @@
    "https://kalshi.com/markets/kxnflpasstds#KXNFLPASSTDS-26DEC13KCCIN-CINJBURROW9-1-YES"
   ],
   "book_pct": 87.6,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLRECYDS-26DEC13KCCIN-CINTHIGGINS5-25|YES",
@@ -2427,7 +2436,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T07:07:17.394579+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NFL",
@@ -2445,7 +2454,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 10:00 AM PT). YES ask 86\u00a2 (implied 86%); model 85.1%; this side hit in 9 of last 10 games. Edge -0.9 pts. Sportsbooks agree: 86.2% no-vig across 3 books (+0.2 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.2 pts vs price): 11 contracts, $9.46 + $0.10 fee, wins $1.44. Auto-added; not placed.",
@@ -2453,7 +2462,8 @@
    "https://kalshi.com/markets/kxnflrecyds#KXNFLRECYDS-26DEC13KCCIN-CINTHIGGINS5-25-YES"
   ],
   "book_pct": 86.2,
-  "books": 3
+  "books": 3,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLRSHYDS-26DEC13TBBAL-TBBIRVING7-50|YES",
@@ -2462,7 +2472,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T09:23:34.861818+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/13/2026",
    "NFL",
@@ -2480,7 +2490,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 13 10:00 AM PT). YES ask 85\u00a2 (implied 85%); model 85.5%; this side hit in 9 of last 12 games. Edge +0.5 pts. Sportsbooks agree: 85.5% no-vig across 6 books (+0.5 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.5 pts vs price): 11 contracts, $9.35 + $0.10 fee, wins $1.55. Auto-added; not placed.",
@@ -2488,7 +2498,8 @@
    "https://kalshi.com/markets/kxnflrshyds#KXNFLRSHYDS-26DEC13TBBAL-TBBIRVING7-50-YES"
   ],
   "book_pct": 85.5,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNBAAST-26DEC13TOROKC-TORIQUICKLEY5-4|YES",
@@ -2497,7 +2508,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 12:30",
   "added": "2026-12-13T09:23:34.861818+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NBA",
@@ -2515,7 +2526,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 12:30 PM PT). YES ask 90\u00a2 (implied 90%); model 89.3%; this side hit in 14 of last 15 games. Edge -0.7 pts. Sportsbooks agree: 90.7% no-vig across 3 books (+0.7 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.7 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed.",
@@ -2523,7 +2534,8 @@
    "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC13TOROKC-TORIQUICKLEY5-4-YES"
   ],
   "book_pct": 90.7,
-  "books": 3
+  "books": 3,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNBAPTS-26DEC13TOROKC-TORRBARRETT9-10|YES",
@@ -2532,7 +2544,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 12:30",
   "added": "2026-12-13T09:23:34.861818+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NBA",
@@ -2550,7 +2562,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 13 12:30 PM PT). YES ask 86\u00a2 (implied 86%); model 87.8%; this side hit in 14 of last 15 games. Edge +1.8 pts. Sportsbooks agree: 86.6% no-vig across 5 books (+0.6 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.6 pts vs price): 11 contracts, $9.46 + $0.10 fee, wins $1.44. Auto-added; not placed.",
@@ -2558,7 +2570,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC13TOROKC-TORRBARRETT9-10-YES"
   ],
   "book_pct": 86.6,
-  "books": 5
+  "books": 5,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLREC-26DEC13LARSF-SFGKITTLE85-2|YES",
@@ -2743,7 +2756,7 @@
   "source": "book",
   "start_pt": "2026-12-13 10:00",
   "added": "2026-12-13T09:23:34.861818+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NHL",
@@ -2761,8 +2774,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "6",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 6h before start (game Dec 13 10:00 AM PT). DK -1000 (implied 90.9%); books no-vig 87.9% across 3 books; model 90.1%; this side hit in 14 of last 15 games. Price is +3.0 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.50. Auto-added; not placed.",
    "INDOOR",
@@ -2776,7 +2789,8 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNBAAST-26DEC13HOUCHI-HOUKDURANT7-2|YES",
@@ -2890,7 +2904,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 12:00",
   "added": "2026-12-13T12:09:04.385900+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NBA",
@@ -2908,7 +2922,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 13 12:00 PM PT). YES ask 87\u00a2 (implied 87%); model 86.5%; this side hit in 13 of last 15 games. Edge -0.5 pts. Sportsbooks agree: 86.6% no-vig across 4 books (-0.4 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.4 pts vs price): 5 contracts, $4.35 + $0.04 fee, wins $0.61. Auto-added; not placed.",
@@ -2916,7 +2930,8 @@
    "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC13BOSBKN-BOSJTATUM0-4-YES"
   ],
   "book_pct": 86.6,
-  "books": 4
+  "books": 4,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNBA3PT-26DEC13LACSAS-SASSCASTLE5-1|YES",
@@ -3003,7 +3018,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-13 12:30",
   "added": "2026-12-13T16:24:07.530554+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/13/2026",
    "NBA",
@@ -3021,7 +3036,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 3h before start (game Dec 13 12:30 PM PT). YES ask 90\u00a2 (implied 90%); model 89.1%; this side hit in 14 of last 15 games. Edge -0.9 pts. Sportsbooks agree: 90.2% no-vig across 4 books (+0.2 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.2 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed.",
@@ -3029,7 +3044,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC13TOROKC-TORSBARNES4-15-YES"
   ],
   "book_pct": 90.2,
-  "books": 4
+  "books": 4,
+  "settled": "2026-12-13T23:32:01.365527+00:00"
  },
  {
   "key": "KXNFLREC-26DEC13BUFGB-GBMGOLDEN0-3|YES",
@@ -3485,5 +3501,83 @@
   ],
   "book_pct": 88.0,
   "books": 4
+ },
+ {
+  "key": "KXNBA3PT-26DEC13LACSAS-SASVWEMBANYAMA1-1|YES",
+  "ticker": "KXNBA3PT-26DEC13LACSAS-SASVWEMBANYAMA1-1",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-13 16:00",
+  "added": "2026-12-13T23:32:01.365527+00:00",
+  "result": "Pending",
+  "row": [
+   "12/13/2026",
+   "NBA",
+   "LAC @ SA",
+   "Threes",
+   "Victor Wembanyama 1+ Threes",
+   "Over",
+   "-809",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "48",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 1h before start (game Dec 13 4:00 PM PT). YES ask 89\u00a2 (implied 89%); model 88.3%; this side hit in 14 of last 15 games. Edge -0.7 pts. Sportsbooks agree: 88.4% no-vig across 3 books (-0.6 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.6 pts vs price): 5 contracts, $4.45 + $0.04 fee, wins $0.51. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnba3pt#KXNBA3PT-26DEC13LACSAS-SASVWEMBANYAMA1-1-YES"
+  ],
+  "book_pct": 88.4,
+  "books": 3
+ },
+ {
+  "key": "sog|ANA @ TOR|2026-12-13 16:00|cuttergauthier|1.5|over",
+  "ticker": null,
+  "side": "over",
+  "kind": "SAFEST",
+  "source": "book",
+  "start_pt": "2026-12-13 16:00",
+  "added": "2026-12-13T23:32:01.365527+00:00",
+  "result": "Pending",
+  "row": [
+   "12/13/2026",
+   "NHL",
+   "ANA @ TOR",
+   "Shots on Goal",
+   "Cutter Gauthier Over 1.5 Shots on Goal",
+   "Over",
+   "-900",
+   "Sportsbook API",
+   "Sportsbook API",
+   "",
+   "49",
+   "Not Placed",
+   "DK",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 1h before start (game Dec 13 4:00 PM PT). DK -900 (implied 90.0%); books no-vig 87.3% across 5 books; model 88.2%; this side hit in 14 of last 15 games. Price is +2.7 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.56. Auto-added; not placed.",
+   "INDOOR",
+   "https://sportsbook.draftkings.com/event/35175582?outcomes=0QA397295657%232402826613_13L42133Q1-1804866356Q20"
+  ],
+  "book_pct": 87.3,
+  "books": 5,
+  "grade": {
+   "league": "NHL",
+   "player": "Cutter Gauthier",
+   "line": 1.5,
+   "side": "over",
+   "stat": "shotsTotal"
+  }
  }
 ]

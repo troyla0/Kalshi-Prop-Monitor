@@ -1,86 +1,162 @@
 # Injury news vs line moves
 
-Updated 2026-12-13 14:12 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-13 15:32 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 20+ points | over ↑ | 8% | 8% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 15+ points | over ↑ | 25% | 25% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 10+ points | over ↑ | 56% | 56% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 25+ points | over ↑ | 11% | 11% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 20+ points | over ↑ | 28% | 28% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 15+ points | over ↑ | 54% | 54% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 10+ points | over ↑ | 81% | 81% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 25+ points | over ↑ | 7% | 7% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 20+ points | over ↑ | 22% | 22% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 15+ points | over ↑ | 48% | 48% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 10+ points | over ↑ | 80% | 80% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 25+ points | over ↑ | 11% | 11% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 20+ points | over ↑ | 30% | 30% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 15+ points | over ↑ | 57% | 57% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 10+ points | over ↑ | 83% | 83% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 35+ points | over ↑ | 16% | 16% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 30+ points | over ↑ | 32% | 32% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 25+ points | over ↑ | 53% | 53% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 20+ points | over ↑ | 76% | 76% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 15+ points | over ↑ | 90% | 90% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 10+ rebounds | over ↑ | 20% | 20% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 8+ rebounds | over ↑ | 36% | 36% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 6+ rebounds | over ↑ | 61% | 61% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 4+ rebounds | over ↑ | 86% | 86% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 6+ rebounds | over ↑ | 8% | 8% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ rebounds | over ↑ | 33% | 33% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ rebounds | over ↑ | 74% | 74% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 8+ rebounds | over ↑ | 87% | 87% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 16+ rebounds | over ↑ | 22% | 22% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 14+ rebounds | over ↑ | 37% | 37% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 12+ rebounds | over ↑ | 56% | 56% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 10+ rebounds | over ↑ | 74% | 74% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 8+ rebounds | over ↑ | 14% | 14% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 6+ rebounds | over ↑ | 36% | 36% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ rebounds | over ↑ | 68% | 68% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ rebounds | over ↑ | 93% | 93% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 8+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ rebounds | over ↑ | 47% | 47% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ rebounds | over ↑ | 85% | 85% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 6+ assists | over ↑ | 5% | 5% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ assists | over ↑ | 23% | 23% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ assists | over ↑ | 66% | 66% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 8+ assists | over ↑ | 15% | 15% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 6+ assists | over ↑ | 38% | 38% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 4+ assists | over ↑ | 70% | 70% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 2+ assists | over ↑ | 95% | 95% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ assists | over ↑ | 22% | 22% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ assists | over ↑ | 65% | 65% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 8+ assists | over ↑ | 49% | 49% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ assists | over ↑ | 74% | 74% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ assists | over ↑ | 93% | 93% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 12+ assists | over ↑ | 10% | 10% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 10+ assists | over ↑ | 25% | 25% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ threes | over ↑ | 11% | 11% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 5+ threes | over ↑ | 8% | 8% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ threes | over ↑ | 18% | 18% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 3+ threes | over ↑ | 36% | 36% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ threes | over ↑ | 62% | 62% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 1+ threes | over ↑ | 85% | 85% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 4+ threes | over ↑ | 2% | 2% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 3+ threes | over ↑ | 2% | 2% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 2+ threes | over ↑ | 7% | 7% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 1+ threes | over ↑ | 27% | 27% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 5+ threes | over ↑ | 7% | 7% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ threes | over ↑ | 15% | 15% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 3+ threes | over ↑ | 33% | 33% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ threes | over ↑ | 59% | 59% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 1+ threes | over ↑ | 84% | 84% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 5+ threes | over ↑ | 21% | 21% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ threes | over ↑ | 38% | 38% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 3+ threes | over ↑ | 58% | 58% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ threes | over ↑ | 79% | 79% | +0 | just seen |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 1+ threes | over ↑ | 93% | 93% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 40+ points | over ↑ | 19% | 19% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 35+ points | over ↑ | 37% | 37% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 30+ points | over ↑ | 60% | 60% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 25+ points | over ↑ | 78% | 78% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 30+ points | over ↑ | 15% | 15% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 25+ points | over ↑ | 34% | 34% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 20+ points | over ↑ | 56% | 56% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 15+ points | over ↑ | 83% | 83% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 5+ points | over ↑ | 47% | 47% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 15+ points | over ↑ | 6% | 6% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 10+ points | over ↑ | 17% | 17% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 20+ points | over ↑ | 13% | 13% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 15+ points | over ↑ | 36% | 36% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 10+ points | over ↑ | 61% | 61% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 25+ points | over ↑ | 10% | 10% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 20+ points | over ↑ | 26% | 26% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 15+ points | over ↑ | 49% | 49% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 10+ points | over ↑ | 82% | 82% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 16+ rebounds | over ↑ | 23% | 23% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 14+ rebounds | over ↑ | 37% | 37% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 12+ rebounds | over ↑ | 58% | 58% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 10+ rebounds | over ↑ | 76% | 76% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 8+ rebounds | over ↑ | 89% | 89% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 12+ rebounds | over ↑ | 7% | 7% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 10+ rebounds | over ↑ | 13% | 13% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 8+ rebounds | over ↑ | 31% | 31% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 6+ rebounds | over ↑ | 54% | 54% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 4+ rebounds | over ↑ | 79% | 79% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 2+ rebounds | over ↑ | 98% | 98% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 8+ rebounds | over ↑ | 23% | 23% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 6+ rebounds | over ↑ | 38% | 38% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 4+ rebounds | over ↑ | 62% | 62% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 10+ rebounds | over ↑ | 13% | 13% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 8+ rebounds | over ↑ | 21% | 21% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 6+ rebounds | over ↑ | 48% | 48% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 4+ rebounds | over ↑ | 77% | 77% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 2+ rebounds | over ↑ | 98% | 98% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 8+ rebounds | over ↑ | 8% | 8% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 6+ rebounds | over ↑ | 25% | 25% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 4+ rebounds | over ↑ | 57% | 57% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 2+ rebounds | over ↑ | 90% | 90% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 6+ assists | over ↑ | 15% | 15% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 4+ assists | over ↑ | 43% | 43% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 2+ assists | over ↑ | 83% | 83% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 8+ assists | over ↑ | 58% | 58% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 6+ assists | over ↑ | 82% | 82% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 4+ assists | over ↑ | 95% | 95% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 12+ assists | over ↑ | 15% | 15% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 10+ assists | over ↑ | 33% | 33% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 6+ assists | over ↑ | 6% | 6% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 4+ assists | over ↑ | 15% | 15% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Luke Kornet 2+ assists | over ↑ | 42% | 42% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 8+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 6+ assists | over ↑ | 18% | 18% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 4+ assists | over ↑ | 49% | 49% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 2+ assists | over ↑ | 87% | 87% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 5+ threes | over ↑ | 11% | 11% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 4+ threes | over ↑ | 24% | 24% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 3+ threes | over ↑ | 45% | 45% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 2+ threes | over ↑ | 68% | 68% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 1+ threes | over ↑ | 89% | 89% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 5+ threes | over ↑ | 11% | 11% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 4+ threes | over ↑ | 22% | 22% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 3+ threes | over ↑ | 40% | 40% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 2+ threes | over ↑ | 64% | 64% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Stephon Castle 1+ threes | over ↑ | 87% | 87% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 5+ threes | over ↑ | 17% | 17% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 4+ threes | over ↑ | 34% | 34% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 3+ threes | over ↑ | 54% | 54% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 2+ threes | over ↑ | 75% | 75% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Julian Champagnie 1+ threes | over ↑ | 92% | 92% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 5+ threes | over ↑ | 10% | 10% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 4+ threes | over ↑ | 22% | 22% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 3+ threes | over ↑ | 42% | 42% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 2+ threes | over ↑ | 66% | 66% | +0 | just seen |
+| 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 1+ threes | over ↑ | 88% | 88% | +0 | just seen |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 20+ points | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 15+ points | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 10+ points | over ↑ | 56% | 58% | +2 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 25+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 20+ points | over ↑ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 15+ points | over ↑ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 10+ points | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 25+ points | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 20+ points | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 15+ points | over ↑ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 10+ points | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 25+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 20+ points | over ↑ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 15+ points | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 10+ points | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 35+ points | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 30+ points | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 25+ points | over ↑ | 53% | 55% | +2 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 20+ points | over ↑ | 76% | 77% | +1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 15+ points | over ↑ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 10+ rebounds | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 8+ rebounds | over ↑ | 36% | 37% | +1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 6+ rebounds | over ↑ | 61% | 63% | +2 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 4+ rebounds | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 6+ rebounds | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ rebounds | over ↑ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ rebounds | over ↑ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 8+ rebounds | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 16+ rebounds | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 14+ rebounds | over ↑ | 37% | 36% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 12+ rebounds | over ↑ | 56% | 55% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 10+ rebounds | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 8+ rebounds | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 6+ rebounds | over ↑ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ rebounds | over ↑ | 68% | 68% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ rebounds | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 8+ rebounds | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ rebounds | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ rebounds | over ↑ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ rebounds | over ↑ | 85% | 84% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 6+ assists | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ assists | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ assists | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 8+ assists | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 6+ assists | over ↑ | 38% | 39% | +1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 4+ assists | over ↑ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 2+ assists | over ↑ | 95% | 95% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 6+ assists | over ↑ | 3% | 5% | +2 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ assists | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ assists | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 8+ assists | over ↑ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ assists | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ assists | over ↑ | 93% | 92% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 12+ assists | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 10+ assists | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ threes | over ↑ | 11% | 12% | +1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 5+ threes | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ threes | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 3+ threes | over ↑ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ threes | over ↑ | 62% | 62% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 1+ threes | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 4+ threes | over ↑ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 3+ threes | over ↑ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 2+ threes | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 1+ threes | over ↑ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 5+ threes | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ threes | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 3+ threes | over ↑ | 33% | 35% | +2 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ threes | over ↑ | 59% | 60% | +1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 1+ threes | over ↑ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 5+ threes | over ↑ | 21% | 22% | +1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ threes | over ↑ | 38% | 39% | +1 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 3+ threes | over ↑ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ threes | over ↑ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 1+ threes | over ↑ | 93% | 92% | -1 | **NOT PRICED YET** |
 | 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 15+ points | over ↑ | 14% | 14% | +0 | game started |
 | 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 10+ points | over ↑ | 41% | 41% | +0 | game started |
 | 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 5+ points | over ↑ | 79% | 79% | +0 | game started |
@@ -295,65 +371,65 @@ Updated 2026-12-13 14:12 PT. Status changes in the last 48h for star prop player
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 4+ receptions | over ↑ | 44% | 44% | +0 | game started |
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 3+ receptions | over ↑ | 64% | 64% | +0 | game started |
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 2+ receptions | over ↑ | 83% | 83% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 30+ points | over ↑ | 21% | 22% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 25+ points | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 20+ points | over ↑ | 65% | 66% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 15+ points | over ↑ | 84% | 86% | +2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 5+ points | over ↑ | 77% | 74% | -3 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 15+ points | over ↑ | 12% | 10% | -2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ points | over ↑ | 36% | 35% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 20+ points | over ↑ | 14% | 15% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 15+ points | over ↑ | 35% | 37% | +2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 10+ points | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 30+ points | over ↑ | 21% | 15% | -6 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 25+ points | over ↑ | 41% | 34% | -7 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 20+ points | over ↑ | 65% | 56% | -9 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 15+ points | over ↑ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 5+ points | over ↑ | 77% | 47% | -30 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 15+ points | over ↑ | 12% | 6% | -6 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ points | over ↑ | 36% | 17% | -19 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 20+ points | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 15+ points | over ↑ | 35% | 36% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 10+ points | over ↑ | 66% | 61% | -5 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 25+ points | over ↑ | 9% | 10% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 20+ points | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 15+ points | over ↑ | 52% | 54% | +2 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 15+ points | over ↑ | 52% | 49% | -3 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 10+ points | over ↑ | 79% | 82% | +3 | priced in |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 12+ rebounds | over ↑ | 12% | 10% | -2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 10+ rebounds | over ↑ | 14% | 15% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 8+ rebounds | over ↑ | 30% | 32% | +2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ rebounds | over ↑ | 55% | 57% | +2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ rebounds | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ rebounds | over ↑ | 97% | 97% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 8+ rebounds | over ↑ | 43% | 38% | -5 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 6+ rebounds | over ↑ | 62% | 63% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ rebounds | over ↑ | 87% | 83% | -4 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ rebounds | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 8+ rebounds | over ↑ | 26% | 24% | -2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 6+ rebounds | over ↑ | 51% | 49% | -2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ rebounds | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ rebounds | over ↑ | 97% | 96% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 8+ rebounds | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 12+ rebounds | over ↑ | 12% | 7% | -5 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 10+ rebounds | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 8+ rebounds | over ↑ | 30% | 31% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ rebounds | over ↑ | 55% | 54% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ rebounds | over ↑ | 83% | 79% | -4 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ rebounds | over ↑ | 97% | 98% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 8+ rebounds | over ↑ | 43% | 23% | -20 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 6+ rebounds | over ↑ | 62% | 38% | -24 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ rebounds | over ↑ | 87% | 62% | -25 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ rebounds | over ↑ | 23% | 13% | -10 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 8+ rebounds | over ↑ | 26% | 21% | -5 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 6+ rebounds | over ↑ | 51% | 48% | -3 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ rebounds | over ↑ | 80% | 77% | -3 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ rebounds | over ↑ | 97% | 98% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 8+ rebounds | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 6+ rebounds | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ rebounds | over ↑ | 56% | 57% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ rebounds | over ↑ | 89% | 90% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 8+ assists | over ↑ | 58% | 56% | -2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ assists | over ↑ | 81% | 80% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 8+ assists | over ↑ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ assists | over ↑ | 81% | 82% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ assists | over ↑ | 95% | 95% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 12+ assists | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 10+ assists | over ↑ | 34% | 32% | -2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 6+ assists | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ assists | over ↑ | 17% | 16% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 2+ assists | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 8+ assists | over ↑ | 5% | 6% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 6+ assists | over ↑ | 17% | 19% | +2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ assists | over ↑ | 49% | 50% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ assists | over ↑ | 85% | 86% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 10+ assists | over ↑ | 34% | 33% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 6+ assists | over ↑ | 4% | 6% | +2 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ assists | over ↑ | 17% | 15% | -2 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 2+ assists | over ↑ | 55% | 42% | -13 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 8+ assists | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 6+ assists | over ↑ | 17% | 18% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ assists | over ↑ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ assists | over ↑ | 85% | 87% | +2 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 5+ threes | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ threes | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 3+ threes | over ↑ | 41% | 42% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ threes | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 3+ threes | over ↑ | 41% | 40% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ threes | over ↑ | 67% | 64% | -3 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 1+ threes | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 5+ threes | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ threes | over ↑ | 37% | 36% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 3+ threes | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ threes | over ↑ | 79% | 78% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 1+ threes | over ↑ | 92% | 93% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 5+ threes | over ↑ | 20% | 17% | -3 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ threes | over ↑ | 37% | 34% | -3 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 3+ threes | over ↑ | 57% | 54% | -3 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ threes | over ↑ | 79% | 75% | -4 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 1+ threes | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 5+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ threes | over ↑ | 21% | 22% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 3+ threes | over ↑ | 34% | 41% | +7 | priced in |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ threes | over ↑ | 63% | 67% | +4 | priced in |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 1+ threes | over ↑ | 88% | 87% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 3+ threes | over ↑ | 34% | 42% | +8 | priced in |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ threes | over ↑ | 63% | 66% | +3 | priced in |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 1+ threes | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 25+ points | over ↓ | 12% | 12% | +0 | game started |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 20+ points | over ↓ | 28% | 28% | +0 | game started |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 15+ points | over ↓ | 52% | 53% | +1 | game started |

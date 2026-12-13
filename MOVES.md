@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-13 14:12 PT.
+Updated 2026-12-13 15:32 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-13 15:32 | LAC @ SA | Stephon Castle | 2+ threes | 3h → 1h | 68.0 → 64.0 | -4.0 | 68.2 | Market moving away from model (edge growing) |
+| 12-13 15:32 | LAC @ SA | Stephon Castle | 4+ rebounds | 3h → 1h | 84.0 → 79.0 | -5.0 | 78.0 | Market moving toward model (edge shrinking) |
+| 12-13 15:32 | LAC @ SA | Stephon Castle | 20+ points | 3h → 1h | 65.0 → 56.0 | -9.0 | 55.8 | Market moving toward model (edge shrinking) |
+| 12-13 15:32 | LAC @ SA | Stephon Castle | 25+ points | 3h → 1h | 40.0 → 34.0 | -6.0 | 32.2 | Market moving toward model (edge shrinking) |
+| 12-13 15:32 | LAC @ SA | Stephon Castle | 30+ points | 3h → 1h | 21.0 → 15.0 | -6.0 | 14.3 | Market moving toward model (edge shrinking) |
 | 12-13 13:00 | DET @ IND | Andrew Nembhard | 1+ threes | 3h → 1h | 75.0 → 79.0 | +4.0 | 79.8 | Market moving toward model (edge shrinking) |
 | 12-13 13:00 | DET @ IND | Andrew Nembhard | 2+ threes | 3h → 1h | 45.0 → 49.0 | +4.0 | 51.7 | Market moving toward model (edge shrinking) |
 | 12-13 13:00 | DET @ IND | Andrew Nembhard | 3+ threes | 3h → 1h | 21.0 → 25.0 | +4.0 | 25.2 | Market moving toward model (edge shrinking) |
@@ -163,4 +168,3 @@ Updated 2026-12-13 14:12 PT.
 | 12-12 04:12 | WPG @ MIN | Joel Eriksson Ek | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 7.0 | Market moving toward model (edge shrinking) |
 | 12-12 04:12 | WPG @ MIN | Gabriel Vilardi | 1+ assists | 12h → 6h | 40.0 → 35.0 | -5.0 | 37.5 | Market moving toward model (edge shrinking) |
 | 12-12 04:12 | PIT @ TB | Jake Guentzel | 4+ points | 12h → 6h | 22.0 → 6.0 | -16.0 | 5.1 | Market moving toward model (edge shrinking) |
-| 12-11 15:14 | NYI @ CAR | Sebastian Aho | 2+ points | 3h → 1h | 39.0 → 43.0 | +4.0 | 42.7 | Market moving toward model (edge shrinking) |
