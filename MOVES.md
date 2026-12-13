@@ -1,8 +1,20 @@
 # Line moves (last 48h)
-Updated 2026-12-13 08:24 PT.
+Updated 2026-12-13 08:40 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-13 08:40 | TB @ BAL | Derrick Henry | 15+ receiving yards | 3h → 1h | 38.0 → 42.0 | +4.0 | 37.0 | Market moving away from model (edge growing) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 10+ receiving yards | 3h → 1h | 54.0 → 82.0 | +28.0 | 63.9 | Market moving away from model (edge growing) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 20+ receiving yards | 3h → 1h | 36.0 → 49.0 | +13.0 | 40.3 | Market moving away from model (edge growing) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 25+ receiving yards | 3h → 1h | 29.0 → 50.0 | +21.0 | 39.2 | Market moving away from model (edge growing) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 30+ receiving yards | 3h → 1h | 22.0 → 50.0 | +28.0 | 38.9 | Market moving toward model (edge shrinking) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 40+ receiving yards | 3h → 1h | 12.0 → 51.0 | +39.0 | 31.6 | Market moving toward model (edge shrinking) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 30+ rushing yards | 3h → 1h | 57.0 → 69.0 | +12.0 | 70.2 | Market moving toward model (edge shrinking) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 40+ rushing yards | 3h → 1h | 48.0 → 59.0 | +11.0 | 64.4 | Market moving toward model (edge shrinking) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 55+ rushing yards | 3h → 1h | 33.0 → 47.0 | +14.0 | 46.2 | Market moving toward model (edge shrinking) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 60+ rushing yards | 3h → 1h | 37.0 → 45.0 | +8.0 | 41.5 | Market moving toward model (edge shrinking) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 70+ rushing yards | 3h → 1h | 26.0 → 30.0 | +4.0 | 29.8 | Market moving toward model (edge shrinking) |
+| 12-13 08:40 | CHI @ MIA | D'Andre Swift | 90+ rushing yards | 3h → 1h | 15.0 → 19.0 | +4.0 | 16.5 | Market moving away from model (edge growing) |
 | 12-13 08:24 | TOR @ OKC | Scottie Barnes | 6+ assists | 6h → 3h | 53.0 → 57.0 | +4.0 | 53.3 | Market moving away from model (edge growing) |
 | 12-13 08:24 | TOR @ OKC | Scottie Barnes | 8+ assists | 6h → 3h | 24.0 → 28.0 | +4.0 | 26.9 | Market moving toward model (edge shrinking) |
 | 12-13 08:24 | BOS @ BKN | Jayson Tatum | 6+ assists | 6h → 3h | 61.0 → 65.0 | +4.0 | 63.9 | Market moving toward model (edge shrinking) |
