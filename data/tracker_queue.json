@@ -998,7 +998,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-12 17:30",
   "added": "2026-12-12T13:57:54.085827+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/12/2026",
    "NBA",
@@ -1016,7 +1016,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 12 5:30 PM PT). YES ask 93\u00a2 (implied 93%); model 92.4%; this side hit in 14 of last 15 games. Edge -0.6 pts. Sportsbooks agree: 93.2% no-vig across 1 book (+0.2 pts vs Kalshi). Safest bet in the game. To net $10 after fees: 153 contracts, $142.29 stake + $0.70 fee. Auto-added; not placed.",
@@ -1024,7 +1024,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC12NYKMIA-NYKJBRUNSON11-15-YES"
   ],
   "book_pct": 93.2,
-  "books": 1
+  "books": 1,
+  "settled": "2026-12-13T04:55:07.645149+00:00"
  },
  {
   "key": "KXNBAPTS-26DEC12DENUTA-DENNJOKIC15-15|YES",
