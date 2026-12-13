@@ -311,3 +311,13 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-13 08:40,NFL,CHI @ MIA,2026-12-13 10:00,D'Andre Swift,10+ receiving yards,3h,1h,54.0,82.0,28.0,63.9,Market moving away from model (edge growing),KXNFLRECYDS-26DEC13CHIMIA-CHIDSWIFT4-10
 2026-12-13 08:40,NFL,TB @ BAL,2026-12-13 10:00,Derrick Henry,15+ receiving yards,3h,1h,38.0,42.0,4.0,37.0,Market moving away from model (edge growing),KXNFLRECYDS-26DEC13TBBAL-BALDHENRY22-15
 2026-12-13 10:08,NFL,LAR @ SF,2026-12-13 13:25,Blake Corum,50+ rushing yards,6h,3h,78.0,74.0,-4.0,69.9,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC13LARSF-LARBCORUM24-50
+2026-12-13 11:54,NBA,BOS @ BKN,2026-12-13 12:00,Jayson Tatum,35+ points,3h,1h,19.0,25.0,6.0,19.9,Market moving away from model (edge growing),KXNBAPTS-26DEC13BOSBKN-BOSJTATUM0-35
+2026-12-13 11:54,NBA,BOS @ BKN,2026-12-13 12:00,Jayson Tatum,30+ points,3h,1h,37.0,47.0,10.0,39.6,Market moving away from model (edge growing),KXNBAPTS-26DEC13BOSBKN-BOSJTATUM0-30
+2026-12-13 11:54,NBA,BOS @ BKN,2026-12-13 12:00,Jayson Tatum,25+ points,3h,1h,61.0,69.0,8.0,63.7,Market moving away from model (edge growing),KXNBAPTS-26DEC13BOSBKN-BOSJTATUM0-25
+2026-12-13 11:54,NBA,BOS @ BKN,2026-12-13 12:00,Jayson Tatum,20+ points,3h,1h,81.0,88.0,7.0,85.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC13BOSBKN-BOSJTATUM0-20
+2026-12-13 11:54,NBA,BOS @ BKN,2026-12-13 12:00,Jayson Tatum,8+ assists,3h,1h,36.0,41.0,5.0,34.9,Market moving away from model (edge growing),KXNBAAST-26DEC13BOSBKN-BOSJTATUM0-8
+2026-12-13 11:54,NBA,TOR @ OKC,2026-12-13 12:30,Shai Gilgeous-Alexander,4+ rebounds,3h,1h,62.0,66.0,4.0,64.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC13TOROKC-OKCSGILGEOUSALEXANDER2-4
+2026-12-13 11:54,NBA,TOR @ OKC,2026-12-13 12:30,Scottie Barnes,8+ rebounds,3h,1h,39.0,45.0,6.0,39.1,Market moving away from model (edge growing),KXNBAREB-26DEC13TOROKC-TORSBARNES4-8
+2026-12-13 11:54,NBA,TOR @ OKC,2026-12-13 12:30,Scottie Barnes,6+ rebounds,3h,1h,66.0,70.0,4.0,64.7,Market moving away from model (edge growing),KXNBAREB-26DEC13TOROKC-TORSBARNES4-6
+2026-12-13 11:54,NBA,TOR @ OKC,2026-12-13 12:30,Scottie Barnes,2+ threes,3h,1h,38.0,34.0,-4.0,34.0,Market moving toward model (edge shrinking),KXNBA3PT-26DEC13TOROKC-TORSBARNES4-2
+2026-12-13 11:54,NBA,TOR @ OKC,2026-12-13 12:30,Immanuel Quickley,3+ threes,3h,1h,57.0,52.0,-5.0,52.5,Market moving toward model (edge shrinking),KXNBA3PT-26DEC13TOROKC-TORIQUICKLEY5-3

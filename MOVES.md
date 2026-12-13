@@ -1,8 +1,18 @@
 # Line moves (last 48h)
-Updated 2026-12-13 10:08 PT.
+Updated 2026-12-13 11:54 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-13 11:54 | TOR @ OKC | Immanuel Quickley | 3+ threes | 3h → 1h | 57.0 → 52.0 | -5.0 | 52.5 | Market moving toward model (edge shrinking) |
+| 12-13 11:54 | TOR @ OKC | Scottie Barnes | 2+ threes | 3h → 1h | 38.0 → 34.0 | -4.0 | 34.0 | Market moving toward model (edge shrinking) |
+| 12-13 11:54 | TOR @ OKC | Scottie Barnes | 6+ rebounds | 3h → 1h | 66.0 → 70.0 | +4.0 | 64.7 | Market moving away from model (edge growing) |
+| 12-13 11:54 | TOR @ OKC | Scottie Barnes | 8+ rebounds | 3h → 1h | 39.0 → 45.0 | +6.0 | 39.1 | Market moving away from model (edge growing) |
+| 12-13 11:54 | TOR @ OKC | Shai Gilgeous-Alexander | 4+ rebounds | 3h → 1h | 62.0 → 66.0 | +4.0 | 64.2 | Market moving toward model (edge shrinking) |
+| 12-13 11:54 | BOS @ BKN | Jayson Tatum | 8+ assists | 3h → 1h | 36.0 → 41.0 | +5.0 | 34.9 | Market moving away from model (edge growing) |
+| 12-13 11:54 | BOS @ BKN | Jayson Tatum | 20+ points | 3h → 1h | 81.0 → 88.0 | +7.0 | 85.1 | Market moving toward model (edge shrinking) |
+| 12-13 11:54 | BOS @ BKN | Jayson Tatum | 25+ points | 3h → 1h | 61.0 → 69.0 | +8.0 | 63.7 | Market moving away from model (edge growing) |
+| 12-13 11:54 | BOS @ BKN | Jayson Tatum | 30+ points | 3h → 1h | 37.0 → 47.0 | +10.0 | 39.6 | Market moving away from model (edge growing) |
+| 12-13 11:54 | BOS @ BKN | Jayson Tatum | 35+ points | 3h → 1h | 19.0 → 25.0 | +6.0 | 19.9 | Market moving away from model (edge growing) |
 | 12-13 10:08 | LAR @ SF | Blake Corum | 50+ rushing yards | 6h → 3h | 78.0 → 74.0 | -4.0 | 69.9 | Market moving toward model (edge shrinking) |
 | 12-13 08:40 | TB @ BAL | Derrick Henry | 15+ receiving yards | 3h → 1h | 38.0 → 42.0 | +4.0 | 37.0 | Market moving away from model (edge growing) |
 | 12-13 08:40 | CHI @ MIA | D'Andre Swift | 10+ receiving yards | 3h → 1h | 54.0 → 82.0 | +28.0 | 63.9 | Market moving away from model (edge growing) |
@@ -141,4 +151,3 @@ Updated 2026-12-13 10:08 PT.
 | 12-11 12:33 | NYI @ CAR | Andrei Svechnikov | 1+ assists | 6h → 3h | 48.0 → 41.0 | -7.0 | 37.3 | Market moving toward model (edge shrinking) |
 | 12-11 12:33 | SA @ BOS | Stephon Castle | 15+ points | 6h → 3h | 68.0 → 63.0 | -5.0 | 63.6 | Market moving toward model (edge shrinking) |
 | 12-11 12:33 | SA @ BOS | Stephon Castle | 20+ points | 6h → 3h | 40.0 → 36.0 | -4.0 | 36.1 | Market moving toward model (edge shrinking) |
-| 12-11 10:52 | LA @ SJ | Macklin Celebrini | 4+ points | 12h → 6h | 16.0 → 8.0 | -8.0 | 6.7 | Market moving toward model (edge shrinking) |

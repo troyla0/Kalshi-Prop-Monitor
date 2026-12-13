@@ -1,11 +1,103 @@
 # Injury news vs line moves
 
-Updated 2026-12-13 10:08 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-13 11:54 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 15+ points | over ↑ | 14% | 14% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 10+ points | over ↑ | 41% | 41% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 5+ points | over ↑ | 79% | 79% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 20+ points | over ↑ | 21% | 21% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 15+ points | over ↑ | 47% | 47% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 10+ points | over ↑ | 77% | 77% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 40+ points | over ↑ | 17% | 17% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 35+ points | over ↑ | 34% | 34% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 30+ points | over ↑ | 57% | 57% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 25+ points | over ↑ | 78% | 78% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 20+ points | over ↑ | 11% | 11% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 15+ points | over ↑ | 32% | 32% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 10+ points | over ↑ | 65% | 65% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 5+ points | over ↑ | 91% | 91% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 25+ points | over ↑ | 16% | 16% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 20+ points | over ↑ | 38% | 38% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 15+ points | over ↑ | 67% | 67% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 10+ points | over ↑ | 89% | 89% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 15+ points | over ↑ | 12% | 12% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 10+ points | over ↑ | 38% | 38% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 5+ points | over ↑ | 76% | 76% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 14+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 8+ rebounds | over ↑ | 6% | 6% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 6+ rebounds | over ↑ | 21% | 21% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 4+ rebounds | over ↑ | 52% | 52% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 2+ rebounds | over ↑ | 86% | 86% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 8+ rebounds | over ↑ | 3% | 3% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 6+ rebounds | over ↑ | 13% | 13% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 4+ rebounds | over ↑ | 41% | 41% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 2+ rebounds | over ↑ | 81% | 81% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 8+ rebounds | over ↑ | 11% | 11% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 6+ rebounds | over ↑ | 31% | 31% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 4+ rebounds | over ↑ | 66% | 66% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 2+ rebounds | over ↑ | 92% | 92% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 12+ rebounds | over ↑ | 33% | 33% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 10+ rebounds | over ↑ | 52% | 52% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 8+ rebounds | over ↑ | 69% | 69% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 6+ rebounds | over ↑ | 88% | 88% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 4+ rebounds | over ↑ | 97% | 97% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 8+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 6+ rebounds | over ↑ | 20% | 20% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 4+ rebounds | over ↑ | 51% | 51% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 2+ rebounds | over ↑ | 88% | 88% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 8+ rebounds | over ↑ | 15% | 15% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 6+ rebounds | over ↑ | 36% | 36% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 4+ rebounds | over ↑ | 66% | 66% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 2+ rebounds | over ↑ | 92% | 92% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 6+ assists | over ↑ | 8% | 8% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 4+ assists | over ↑ | 32% | 32% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 2+ assists | over ↑ | 75% | 75% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 6+ assists | over ↑ | 2% | 2% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 4+ assists | over ↑ | 10% | 10% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 2+ assists | over ↑ | 47% | 47% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 8+ assists | over ↑ | 21% | 21% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 6+ assists | over ↑ | 46% | 46% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 4+ assists | over ↑ | 78% | 78% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 2+ assists | over ↑ | 97% | 97% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 6+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 4+ assists | over ↑ | 22% | 22% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 2+ assists | over ↑ | 61% | 61% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 8+ assists | over ↑ | 7% | 7% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 6+ assists | over ↑ | 22% | 22% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 4+ assists | over ↑ | 54% | 54% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 2+ assists | over ↑ | 89% | 89% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 6+ assists | over ↑ | 2% | 2% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 4+ assists | over ↑ | 9% | 9% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 2+ assists | over ↑ | 45% | 45% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 4+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 3+ threes | over ↑ | 19% | 19% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 2+ threes | over ↑ | 43% | 43% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 1+ threes | over ↑ | 75% | 75% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 5+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 4+ threes | over ↑ | 24% | 24% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 3+ threes | over ↑ | 44% | 44% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 2+ threes | over ↑ | 68% | 68% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 1+ threes | over ↑ | 89% | 89% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 5+ threes | over ↑ | 7% | 7% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 4+ threes | over ↑ | 15% | 15% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 3+ threes | over ↑ | 34% | 34% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 2+ threes | over ↑ | 59% | 59% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 1+ threes | over ↑ | 84% | 84% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 5+ threes | over ↑ | 2% | 2% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 4+ threes | over ↑ | 5% | 5% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 3+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 2+ threes | over ↑ | 30% | 30% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 1+ threes | over ↑ | 66% | 66% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 4+ threes | over ↑ | 7% | 7% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 3+ threes | over ↑ | 18% | 18% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 2+ threes | over ↑ | 40% | 40% | +0 | just seen |
+| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 1+ threes | over ↑ | 73% | 73% | +0 | just seen |
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 325+ passing yards | over ↑ | 5% | 5% | +0 | game started |
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 300+ passing yards | over ↑ | 11% | 11% | +0 | game started |
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 275+ passing yards | over ↑ | 16% | 16% | +0 | game started |
@@ -128,34 +220,34 @@ Updated 2026-12-13 10:08 PT. Status changes in the last 48h for star prop player
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 4+ receptions | over ↑ | 44% | 44% | +0 | game started |
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 3+ receptions | over ↑ | 64% | 64% | +0 | game started |
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 2+ receptions | over ↑ | 83% | 83% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 30+ points | over ↑ | 21% | 22% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 30+ points | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 25+ points | over ↑ | 41% | 40% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 20+ points | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 15+ points | over ↑ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 15+ points | over ↑ | 84% | 85% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 5+ points | over ↑ | 77% | 73% | -4 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 15+ points | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ points | over ↑ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ points | over ↑ | 36% | 35% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 20+ points | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 15+ points | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 15+ points | over ↑ | 35% | 37% | +2 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 10+ points | over ↑ | 66% | 67% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 25+ points | over ↑ | 9% | 10% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 20+ points | over ↑ | 25% | 27% | +2 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 15+ points | over ↑ | 52% | 55% | +3 | priced in |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 10+ points | over ↑ | 79% | 82% | +3 | priced in |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 12+ rebounds | over ↑ | 12% | 10% | -2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 10+ rebounds | over ↑ | 14% | 16% | +2 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 10+ rebounds | over ↑ | 14% | 15% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 8+ rebounds | over ↑ | 30% | 31% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ rebounds | over ↑ | 55% | 56% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ rebounds | over ↑ | 55% | 57% | +2 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ rebounds | over ↑ | 83% | 84% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ rebounds | over ↑ | 97% | 97% | +0 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 8+ rebounds | over ↑ | 43% | 39% | -4 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 6+ rebounds | over ↑ | 62% | 60% | -2 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ rebounds | over ↑ | 87% | 84% | -3 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 8+ rebounds | over ↑ | 43% | 40% | -3 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 6+ rebounds | over ↑ | 62% | 61% | -1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ rebounds | over ↑ | 87% | 85% | -2 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ rebounds | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 8+ rebounds | over ↑ | 26% | 25% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 6+ rebounds | over ↑ | 51% | 50% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ rebounds | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ rebounds | over ↑ | 97% | 97% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ rebounds | over ↑ | 97% | 96% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 8+ rebounds | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 6+ rebounds | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ rebounds | over ↑ | 56% | 58% | +2 | **NOT PRICED YET** |
@@ -172,39 +264,39 @@ Updated 2026-12-13 10:08 PT. Status changes in the last 48h for star prop player
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 6+ assists | over ↑ | 17% | 19% | +2 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ assists | over ↑ | 49% | 50% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ assists | over ↑ | 85% | 86% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 5+ threes | over ↑ | 11% | 12% | +1 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 5+ threes | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ threes | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 3+ threes | over ↑ | 41% | 43% | +2 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ threes | over ↑ | 67% | 68% | +1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 1+ threes | over ↑ | 87% | 88% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 5+ threes | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 5+ threes | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ threes | over ↑ | 37% | 36% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 3+ threes | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ threes | over ↑ | 79% | 78% | -1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 1+ threes | over ↑ | 92% | 93% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 5+ threes | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 1+ threes | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 5+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ threes | over ↑ | 21% | 22% | +1 | **NOT PRICED YET** |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 3+ threes | over ↑ | 34% | 41% | +7 | priced in |
+| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 3+ threes | over ↑ | 34% | 42% | +8 | priced in |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ threes | over ↑ | 63% | 67% | +4 | priced in |
 | 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 1+ threes | over ↑ | 88% | 87% | -1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 25+ points | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 20+ points | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 15+ points | over ↓ | 52% | 53% | +1 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 10+ points | over ↓ | 80% | 79% | -1 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 10+ points | over ↓ | 80% | 81% | +1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 8+ rebounds | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 6+ rebounds | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 4+ rebounds | over ↓ | 44% | 40% | -4 | priced in |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 2+ rebounds | over ↓ | 82% | 81% | -1 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 12+ assists | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 8+ assists | over ↓ | 43% | 41% | -2 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 6+ assists | over ↓ | 71% | 69% | -2 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 4+ assists | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 10+ assists | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 5+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 2+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 12+ assists | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 8+ assists | over ↓ | 43% | 38% | -5 | priced in |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 6+ assists | over ↓ | 71% | 64% | -7 | priced in |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 4+ assists | over ↓ | 90% | 87% | -3 | priced in |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 10+ assists | over ↓ | 22% | 18% | -4 | priced in |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 5+ threes | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 4+ threes | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 3+ threes | over ↓ | 37% | 38% | +1 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 3+ threes | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
 | 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 2+ threes | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
-| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 1+ threes | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
+| 12-13 02:57 | DET @ IND | Tyrese Haliburton (IND, prop): Active → Day-To-Day | Tyrese Haliburton 1+ threes | over ↓ | 86% | 88% | +2 | **NOT PRICED YET** |
 | 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 30+ points | over ↓ | 9% | 11% | +2 | **NOT PRICED YET** |
 | 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 25+ points | over ↓ | 21% | 26% | +5 | **NOT PRICED YET** |
 | 12-13 01:23 | BOS @ BKN | Paul George (BOS, prop): Active → Day-To-Day | Paul George 20+ points | over ↓ | 44% | 51% | +7 | **NOT PRICED YET** |
