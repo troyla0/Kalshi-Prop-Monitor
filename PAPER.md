@@ -1,6 +1,6 @@
 # Paper trading (pretend money, no real bets)
 
-Updated 2026-12-12 16:47 PT.
+Updated 2026-12-12 18:23 PT.
 
 **Rule being tested:** buy YES on every NHL star prop at the 1-hour snapshot, at the Kalshi ask, sized so each win nets about $10 after Kalshi's fee (whole contracts). Each loss costs the stake plus fee. NFL and NBA are logged with the same rule for comparison. Bets settle from Kalshi's result after the game.
 
@@ -10,23 +10,23 @@ Judge it on **games**, not bets: props in the same game win or lose together. Gi
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| NHL_YES | 306 | 774 (21 games) | 26.9% | 26¢ | $3,968 | **+$72.57** | +1.8% |
+| NHL_YES | 376 | 774 (21 games) | 26.9% | 26¢ | $3,968 | **+$72.57** | +1.8% |
 | NFL_YES | 0 | 67 (1 games) | 26.9% | 37¢ | $1,025 | **−$89.26** | -8.7% |
-| NBA_YES | 236 | 758 (14 games) | 45.4% | 46¢ | $20,575 | **−$800.69** | -3.9% |
+| NBA_YES | 330 | 775 (15 games) | 45.2% | 46¢ | $21,247 | **−$917.07** | -4.3% |
 
 ## NHL by prop
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| KXNHLAST | 95 | 229 (21 games) | 24.9% | 26¢ | $1,053 | **−$68.35** | -6.5% |
-| KXNHLGOAL | 92 | 229 (21 games) | 20.5% | 17¢ | $585 | **+$83.04** | +14.2% |
-| KXNHLPTS | 119 | 316 (21 games) | 32.9% | 32¢ | $2,330 | **+$57.88** | +2.5% |
+| KXNHLAST | 118 | 229 (21 games) | 24.9% | 26¢ | $1,053 | **−$68.35** | -6.5% |
+| KXNHLGOAL | 111 | 229 (21 games) | 20.5% | 17¢ | $585 | **+$83.04** | +14.2% |
+| KXNHLPTS | 147 | 316 (21 games) | 32.9% | 32¢ | $2,330 | **+$57.88** | +2.5% |
 
 ## NHL by week
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| Week of 2026-12-07 | 306 | 774 (21 games) | 26.9% | 26¢ | $3,968 | **+$72.57** | +1.8% |
+| Week of 2026-12-07 | 376 | 774 (21 games) | 26.9% | 26¢ | $3,968 | **+$72.57** | +1.8% |
 
 ## Latest settled NHL bets
 

@@ -264,3 +264,7 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-12 14:18,NBA,NY @ MIA,2026-12-12 17:30,Davion Mitchell,2+ rebounds,6h,3h,67.0,71.0,4.0,74.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC12NYKMIA-MIADMITCHELL2-2
 2026-12-12 15:34,NBA,CHA @ WSH,2026-12-12 16:00,Trae Young,3+ threes,3h,1h,42.0,38.0,-4.0,43.6,Market moving away from model (edge growing),KXNBA3PT-26DEC12CHAWAS-WASTYOUNG3-3
 2026-12-12 16:47,NBA,NY @ MIA,2026-12-12 17:30,Karl-Anthony Towns,20+ points,3h,1h,59.0,55.0,-4.0,61.4,Market moving away from model (edge growing),KXNBAPTS-26DEC12NYKMIA-NYKKTOWNS32-20
+2026-12-12 18:23,NBA,DEN @ UTAH,2026-12-12 18:30,Keyonte George,8+ assists,3h,1h,44.0,38.0,-6.0,37.8,Market moving toward model (edge shrinking),KXNBAAST-26DEC12DENUTA-UTAKGEORGE3-8
+2026-12-12 18:23,NBA,DEN @ UTAH,2026-12-12 18:30,Keyonte George,6+ assists,3h,1h,71.0,66.0,-5.0,66.0,Market moving toward model (edge shrinking),KXNBAAST-26DEC12DENUTA-UTAKGEORGE3-6
+2026-12-12 18:23,NBA,DEN @ UTAH,2026-12-12 18:30,Keyonte George,10+ assists,3h,1h,23.0,17.0,-6.0,18.3,Market moving toward model (edge shrinking),KXNBAAST-26DEC12DENUTA-UTAKGEORGE3-10
+2026-12-12 18:23,NBA,DEN @ UTAH,2026-12-12 18:30,Keyonte George,3+ threes,3h,1h,45.0,41.0,-4.0,42.9,Market moving toward model (edge shrinking),KXNBA3PT-26DEC12DENUTA-UTAKGEORGE3-3

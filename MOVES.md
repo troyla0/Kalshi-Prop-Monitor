@@ -1,8 +1,12 @@
 # Line moves (last 48h)
-Updated 2026-12-12 16:47 PT.
+Updated 2026-12-12 18:23 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-12 18:23 | DEN @ UTAH | Keyonte George | 3+ threes | 3h → 1h | 45.0 → 41.0 | -4.0 | 42.9 | Market moving toward model (edge shrinking) |
+| 12-12 18:23 | DEN @ UTAH | Keyonte George | 10+ assists | 3h → 1h | 23.0 → 17.0 | -6.0 | 18.3 | Market moving toward model (edge shrinking) |
+| 12-12 18:23 | DEN @ UTAH | Keyonte George | 6+ assists | 3h → 1h | 71.0 → 66.0 | -5.0 | 66.0 | Market moving toward model (edge shrinking) |
+| 12-12 18:23 | DEN @ UTAH | Keyonte George | 8+ assists | 3h → 1h | 44.0 → 38.0 | -6.0 | 37.8 | Market moving toward model (edge shrinking) |
 | 12-12 16:47 | NY @ MIA | Karl-Anthony Towns | 20+ points | 3h → 1h | 59.0 → 55.0 | -4.0 | 61.4 | Market moving away from model (edge growing) |
 | 12-12 15:34 | CHA @ WSH | Trae Young | 3+ threes | 3h → 1h | 42.0 → 38.0 | -4.0 | 43.6 | Market moving away from model (edge growing) |
 | 12-12 14:18 | NY @ MIA | Davion Mitchell | 2+ rebounds | 6h → 3h | 67.0 → 71.0 | +4.0 | 74.4 | Market moving toward model (edge shrinking) |
@@ -99,9 +103,3 @@ Updated 2026-12-12 16:47 PT.
 | 12-11 09:36 | SA @ BOS | Victor Wembanyama | 1+ threes | 12h → 6h | 92.0 → 88.0 | -4.0 | 86.7 | Market moving toward model (edge shrinking) |
 | 12-11 09:36 | SA @ BOS | Jayson Tatum | 4+ rebounds | 12h → 6h | 95.0 → 90.0 | -5.0 | 90.5 | Market moving toward model (edge shrinking) |
 | 12-11 07:41 | NYI @ CAR | Sebastian Aho | 1+ points | 12h → 6h | 69.0 → 73.0 | +4.0 | 71.4 | Market moving toward model (edge shrinking) |
-| 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 8+ rebounds | 3h → 1h | 85.0 → 81.0 | -4.0 | 80.3 | Market moving toward model (edge shrinking) |
-| 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 10+ rebounds | 3h → 1h | 69.0 → 64.0 | -5.0 | 66.5 | Market moving toward model (edge shrinking) |
-| 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 12+ rebounds | 3h → 1h | 48.0 → 42.0 | -6.0 | 43.9 | Market moving toward model (edge shrinking) |
-| 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 14+ rebounds | 3h → 1h | 31.0 → 27.0 | -4.0 | 27.9 | Market moving toward model (edge shrinking) |
-| 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 16+ rebounds | 3h → 1h | 18.0 → 14.0 | -4.0 | 15.8 | Market moving toward model (edge shrinking) |
-| 12-10 18:23 | HOU @ LAC | Kevin Durant | 2+ threes | 3h → 1h | 53.0 → 49.0 | -4.0 | 50.8 | Market moving toward model (edge shrinking) |
