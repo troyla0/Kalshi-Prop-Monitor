@@ -1,6 +1,6 @@
 # Paper trading (pretend money, no real bets)
 
-Updated 2026-12-12 18:52 PT.
+Updated 2026-12-12 20:24 PT.
 
 **Rule being tested:** buy YES on every NHL star prop at the 1-hour snapshot, at the Kalshi ask, sized so each win nets about $10 after Kalshi's fee (whole contracts). Each loss costs the stake plus fee. NFL and NBA are logged with the same rule for comparison. Bets settle from Kalshi's result after the game.
 
@@ -10,50 +10,50 @@ Judge it on **games**, not bets: props in the same game win or lose together. Gi
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| NHL_YES | 376 | 774 (21 games) | 26.9% | 26¢ | $3,968 | **+$72.57** | +1.8% |
+| NHL_YES | 148 | 1002 (27 games) | 25.1% | 26¢ | $5,211 | **−$243.71** | -4.7% |
 | NFL_YES | 0 | 67 (1 games) | 26.9% | 37¢ | $1,025 | **−$89.26** | -8.7% |
-| NBA_YES | 330 | 775 (15 games) | 45.2% | 46¢ | $21,247 | **−$917.07** | -4.3% |
+| NBA_YES | 196 | 909 (18 games) | 44.0% | 46¢ | $25,198 | **−$1,287.88** | -5.1% |
 
 ## NHL by prop
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| KXNHLAST | 118 | 229 (21 games) | 24.9% | 26¢ | $1,053 | **−$68.35** | -6.5% |
-| KXNHLGOAL | 111 | 229 (21 games) | 20.5% | 17¢ | $585 | **+$83.04** | +14.2% |
-| KXNHLPTS | 147 | 316 (21 games) | 32.9% | 32¢ | $2,330 | **+$57.88** | +2.5% |
+| KXNHLAST | 43 | 304 (27 games) | 24.0% | 25¢ | $1,393 | **−$116.18** | -8.3% |
+| KXNHLGOAL | 51 | 289 (26 games) | 17.3% | 17¢ | $744 | **−$31.33** | -4.2% |
+| KXNHLPTS | 54 | 409 (27 games) | 31.5% | 32¢ | $3,074 | **−$96.20** | -3.1% |
 
 ## NHL by week
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| Week of 2026-12-07 | 376 | 774 (21 games) | 26.9% | 26¢ | $3,968 | **+$72.57** | +1.8% |
+| Week of 2026-12-07 | 148 | 1002 (27 games) | 25.1% | 26¢ | $5,211 | **−$243.71** | -4.7% |
 
 ## Latest settled NHL bets
 
 | Game start (PT) | Game | Player | Prop | Price | Contracts | Stake | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
-| 12-12 12:30 | PIT @ TB | Evgeni Malkin | 2+ points | 21¢ | 13 | $2.73 | lost | -2.89 |
-| 12-12 12:30 | PIT @ TB | Evgeni Malkin | 1+ points | 56¢ | 24 | $13.44 | lost | -13.86 |
-| 12-12 12:30 | PIT @ TB | John Carlson | 3+ points | 6¢ | 11 | $0.66 | lost | -0.71 |
-| 12-12 12:30 | PIT @ TB | John Carlson | 2+ points | 19¢ | 13 | $2.47 | lost | -2.62 |
-| 12-12 12:30 | PIT @ TB | Jake Guentzel | 1+ points | 69¢ | 34 | $23.46 | lost | -23.97 |
-| 12-12 12:30 | PIT @ TB | Evgeni Malkin | 3+ points | 7¢ | 11 | $0.77 | lost | -0.83 |
-| 12-12 12:30 | PIT @ TB | Jake Guentzel | 4+ points | 5¢ | 11 | $0.55 | lost | -0.59 |
-| 12-12 12:30 | PIT @ TB | John Carlson | 1+ points | 53¢ | 23 | $12.19 | lost | -12.60 |
-| 12-12 12:30 | PIT @ TB | Jake Guentzel | 3+ points | 14¢ | 12 | $1.68 | lost | -1.79 |
-| 12-12 12:30 | WPG @ MIN | Morgan Barron | 1+ goals | 15¢ | 12 | $1.80 | lost | -1.91 |
-| 12-12 12:30 | WPG @ MIN | Morgan Barron | 1+ points | 30¢ | 15 | $4.50 | lost | -4.73 |
-| 12-12 12:30 | WPG @ MIN | Blake Coleman | 1+ goals | 26¢ | 14 | $3.64 | lost | -3.83 |
-| 12-12 12:30 | WPG @ MIN | Bobby Brink | 1+ goals | 19¢ | 13 | $2.47 | lost | -2.62 |
-| 12-12 12:30 | WPG @ MIN | Joel Eriksson Ek | 1+ points | 63¢ | 29 | $18.27 | won | +10.25 |
-| 12-12 12:30 | WPG @ MIN | Blake Coleman | 1+ points | 47¢ | 20 | $9.40 | won | +10.25 |
-| 12-12 12:30 | WPG @ MIN | Gabriel Vilardi | 2+ points | 16¢ | 13 | $2.08 | lost | -2.21 |
-| 12-12 12:30 | WPG @ MIN | Kyle Connor | 2+ points | 30¢ | 15 | $4.50 | lost | -4.73 |
-| 12-12 12:30 | WPG @ MIN | Mark Scheifele | 1+ goals | 29¢ | 15 | $4.35 | won | +10.43 |
-| 12-12 12:30 | WPG @ MIN | Gabriel Vilardi | 1+ assists | 33¢ | 16 | $5.28 | lost | -5.53 |
-| 12-12 12:30 | WPG @ MIN | Kyle Connor | 1+ assists | 43¢ | 19 | $8.17 | won | +10.50 |
-| 12-12 12:30 | WPG @ MIN | Quinn Hughes | 1+ goals | 21¢ | 13 | $2.73 | lost | -2.89 |
-| 12-12 12:30 | WPG @ MIN | Joel Eriksson Ek | 1+ assists | 43¢ | 19 | $8.17 | lost | -8.50 |
-| 12-12 12:30 | WPG @ MIN | Mark Scheifele | 1+ points | 63¢ | 29 | $18.27 | won | +10.25 |
-| 12-12 12:30 | WPG @ MIN | Kyle Connor | 3+ points | 11¢ | 12 | $1.32 | lost | -1.41 |
-| 12-12 12:30 | WPG @ MIN | Kyle Connor | 2+ assists | 10¢ | 12 | $1.20 | lost | -1.28 |
+| 12-12 17:00 | STL @ DAL | Wyatt Johnston | 1+ points | 64¢ | 30 | $19.20 | won | +10.31 |
+| 12-12 17:00 | STL @ DAL | Jake Neighbours | 2+ assists | 8¢ | 11 | $0.88 | lost | -0.94 |
+| 12-12 17:00 | STL @ DAL | Jason Robertson | 2+ assists | 15¢ | 12 | $1.80 | lost | -1.91 |
+| 12-12 17:00 | STL @ DAL | Jake Neighbours | 2+ points | 17¢ | 13 | $2.21 | lost | -2.34 |
+| 12-12 17:00 | STL @ DAL | Jason Robertson | 2+ points | 35¢ | 16 | $5.60 | won | +10.14 |
+| 12-12 17:00 | STL @ DAL | Dylan Holloway | 1+ points | 44¢ | 19 | $8.36 | won | +10.31 |
+| 12-12 17:00 | STL @ DAL | Mikko Rantanen | 2+ assists | 17¢ | 13 | $2.21 | won | +10.66 |
+| 12-12 17:00 | STL @ DAL | Jimmy Snuggerud | 2+ points | 22¢ | 14 | $3.08 | won | +10.75 |
+| 12-12 17:00 | STL @ DAL | Jimmy Snuggerud | 1+ assists | 36¢ | 17 | $6.12 | won | +10.60 |
+| 12-12 17:00 | STL @ DAL | Wyatt Johnston | 2+ assists | 11¢ | 12 | $1.32 | lost | -1.41 |
+| 12-12 17:00 | STL @ DAL | Mikko Rantanen | 1+ points | 70¢ | 36 | $25.20 | won | +10.27 |
+| 12-12 17:00 | STL @ DAL | Mikko Rantanen | 3+ assists | 4¢ | 11 | $0.44 | lost | -0.47 |
+| 12-12 17:00 | STL @ DAL | Jason Robertson | 1+ assists | 49¢ | 21 | $10.29 | won | +10.34 |
+| 12-12 17:00 | STL @ DAL | Wyatt Johnston | 3+ points | 10¢ | 12 | $1.20 | won | +10.72 |
+| 12-12 17:00 | STL @ DAL | Jimmy Snuggerud | 1+ points | 55¢ | 24 | $13.20 | won | +10.38 |
+| 12-12 17:00 | STL @ DAL | Jason Robertson | 3+ points | 13¢ | 12 | $1.56 | lost | -1.66 |
+| 12-12 17:00 | STL @ DAL | Mikko Rantanen | 1+ assists | 55¢ | 24 | $13.20 | won | +10.38 |
+| 12-12 17:00 | STL @ DAL | Wyatt Johnston | 1+ assists | 45¢ | 19 | $8.55 | won | +10.12 |
+| 12-12 17:00 | STL @ DAL | Mikko Rantanen | 3+ points | 13¢ | 12 | $1.56 | won | +10.34 |
+| 12-12 17:00 | STL @ DAL | Jake Neighbours | 1+ assists | 36¢ | 17 | $6.12 | lost | -6.40 |
+| 12-12 17:00 | STL @ DAL | Dylan Holloway | 1+ assists | 28¢ | 15 | $4.20 | lost | -4.42 |
+| 12-12 17:00 | STL @ DAL | Jimmy Snuggerud | 2+ assists | 7¢ | 11 | $0.77 | won | +10.17 |
+| 12-12 17:00 | STL @ DAL | Jake Neighbours | 3+ points | 7¢ | 11 | $0.77 | lost | -0.83 |
+| 12-12 17:00 | STL @ DAL | Jake Neighbours | 1+ points | 50¢ | 21 | $10.50 | won | +10.13 |
+| 12-12 17:00 | STL @ DAL | Jimmy Snuggerud | 3+ points | 7¢ | 11 | $0.77 | won | +10.17 |
