@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-12 15:34 PT.
+Updated 2026-12-12 16:47 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-12 16:47 | NY @ MIA | Karl-Anthony Towns | 20+ points | 3h → 1h | 59.0 → 55.0 | -4.0 | 61.4 | Market moving away from model (edge growing) |
 | 12-12 15:34 | CHA @ WSH | Trae Young | 3+ threes | 3h → 1h | 42.0 → 38.0 | -4.0 | 43.6 | Market moving away from model (edge growing) |
 | 12-12 14:18 | NY @ MIA | Davion Mitchell | 2+ rebounds | 6h → 3h | 67.0 → 71.0 | +4.0 | 74.4 | Market moving toward model (edge shrinking) |
 | 12-12 12:43 | GS @ CLE | Stephen Curry | 4+ assists | 6h → 3h | 65.0 → 71.0 | +6.0 | 66.4 | Market moving away from model (edge growing) |
@@ -104,16 +105,3 @@ Updated 2026-12-12 15:34 PT.
 | 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 14+ rebounds | 3h → 1h | 31.0 → 27.0 | -4.0 | 27.9 | Market moving toward model (edge shrinking) |
 | 12-10 18:23 | MIN @ SAC | Domantas Sabonis | 16+ rebounds | 3h → 1h | 18.0 → 14.0 | -4.0 | 15.8 | Market moving toward model (edge shrinking) |
 | 12-10 18:23 | HOU @ LAC | Kevin Durant | 2+ threes | 3h → 1h | 53.0 → 49.0 | -4.0 | 50.8 | Market moving toward model (edge shrinking) |
-| 12-10 16:14 | TOR @ MIL | RJ Barrett | 4+ rebounds | 3h → 1h | 73.0 → 69.0 | -4.0 | 71.2 | Market moving away from model (edge growing) |
-| 12-10 16:14 | TOR @ MIL | RJ Barrett | 6+ rebounds | 3h → 1h | 41.0 → 35.0 | -6.0 | 41.9 | Market moving away from model (edge growing) |
-| 12-10 16:14 | TOR @ MIL | RJ Barrett | 15+ points | 3h → 1h | 62.0 → 58.0 | -4.0 | 65.8 | Market moving away from model (edge growing) |
-| 12-10 16:14 | CLE @ MIA | Giannis Antetokounmpo | 1+ threes | 3h → 1h | 48.0 → 43.0 | -5.0 | 44.5 | Market moving toward model (edge shrinking) |
-| 12-10 16:14 | CLE @ MIA | Davion Mitchell | 10+ assists | 3h → 1h | 41.0 → 37.0 | -4.0 | 39.6 | Market moving away from model (edge growing) |
-| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 12+ rebounds | 3h → 1h | 31.0 → 26.0 | -5.0 | 25.2 | Market moving toward model (edge shrinking) |
-| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 14+ rebounds | 3h → 1h | 16.0 → 12.0 | -4.0 | 12.8 | Market moving toward model (edge shrinking) |
-| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 15+ points | 3h → 1h | 78.0 → 72.0 | -6.0 | 73.1 | Market moving toward model (edge shrinking) |
-| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 20+ points | 3h → 1h | 53.0 → 47.0 | -6.0 | 50.1 | Market moving away from model (edge growing) |
-| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 25+ points | 3h → 1h | 30.0 → 23.0 | -7.0 | 26.6 | Market moving away from model (edge growing) |
-| 12-10 16:14 | CLE @ MIA | Bam Adebayo | 30+ points | 3h → 1h | 14.0 → 10.0 | -4.0 | 12.1 | Market moving away from model (edge growing) |
-| 12-10 16:14 | HOU @ LAC | Alperen Sengun | 2+ threes | 6h → 3h | 25.0 → 18.0 | -7.0 | 17.5 | Market moving toward model (edge shrinking) |
-| 12-10 16:14 | HOU @ LAC | Alperen Sengun | 3+ threes | 6h → 3h | 12.0 → 6.0 | -6.0 | 6.0 | Market moving toward model (edge shrinking) |
