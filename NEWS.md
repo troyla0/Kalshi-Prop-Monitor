@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-13 16:38 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-13 18:23 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -82,81 +82,81 @@ Updated 2026-12-13 16:38 PT. Status changes in the last 48h for star prop player
 | 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 3+ threes | over ↑ | 42% | 42% | +0 | game started |
 | 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 2+ threes | over ↑ | 66% | 66% | +0 | game started |
 | 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 1+ threes | over ↑ | 88% | 88% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 20+ points | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 15+ points | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 10+ points | over ↑ | 56% | 58% | +2 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 25+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 20+ points | over ↑ | 28% | 28% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 15+ points | over ↑ | 54% | 55% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 10+ points | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 25+ points | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 20+ points | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 15+ points | over ↑ | 48% | 48% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 10+ points | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 25+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 20+ points | over ↑ | 30% | 30% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 15+ points | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 10+ points | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 35+ points | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 30+ points | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 25+ points | over ↑ | 53% | 56% | +3 | priced in |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 20+ points | over ↑ | 76% | 77% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 15+ points | over ↑ | 90% | 91% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 10+ rebounds | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 8+ rebounds | over ↑ | 36% | 37% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 6+ rebounds | over ↑ | 61% | 63% | +2 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 4+ rebounds | over ↑ | 86% | 87% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 6+ rebounds | over ↑ | 8% | 10% | +2 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ rebounds | over ↑ | 33% | 34% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ rebounds | over ↑ | 74% | 76% | +2 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 8+ rebounds | over ↑ | 87% | 88% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 16+ rebounds | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 14+ rebounds | over ↑ | 37% | 35% | -2 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 12+ rebounds | over ↑ | 56% | 55% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 10+ rebounds | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 8+ rebounds | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 6+ rebounds | over ↑ | 36% | 36% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ rebounds | over ↑ | 68% | 68% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ rebounds | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 8+ rebounds | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ rebounds | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ rebounds | over ↑ | 47% | 47% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ rebounds | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 6+ assists | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ assists | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ assists | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 8+ assists | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 6+ assists | over ↑ | 38% | 39% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 4+ assists | over ↑ | 70% | 71% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 2+ assists | over ↑ | 95% | 95% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 6+ assists | over ↑ | 3% | 5% | +2 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ assists | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ assists | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 8+ assists | over ↑ | 49% | 48% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ assists | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ assists | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 12+ assists | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 10+ assists | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ threes | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 5+ threes | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ threes | over ↑ | 18% | 19% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 3+ threes | over ↑ | 36% | 37% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ threes | over ↑ | 62% | 63% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 1+ threes | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 4+ threes | over ↑ | 2% | 2% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 3+ threes | over ↑ | 2% | 2% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 2+ threes | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 1+ threes | over ↑ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 5+ threes | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ threes | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 3+ threes | over ↑ | 33% | 34% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ threes | over ↑ | 59% | 60% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 1+ threes | over ↑ | 84% | 84% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 5+ threes | over ↑ | 21% | 22% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ threes | over ↑ | 38% | 38% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 3+ threes | over ↑ | 58% | 59% | +1 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ threes | over ↑ | 79% | 79% | +0 | **NOT PRICED YET** |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 1+ threes | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 20+ points | over ↑ | 8% | 7% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 15+ points | over ↑ | 25% | 25% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 10+ points | over ↑ | 56% | 58% | +2 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 25+ points | over ↑ | 11% | 11% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 20+ points | over ↑ | 28% | 28% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 15+ points | over ↑ | 54% | 55% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 10+ points | over ↑ | 81% | 81% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 25+ points | over ↑ | 7% | 7% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 20+ points | over ↑ | 22% | 22% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 15+ points | over ↑ | 48% | 48% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 10+ points | over ↑ | 80% | 79% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 25+ points | over ↑ | 11% | 11% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 20+ points | over ↑ | 30% | 30% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 15+ points | over ↑ | 57% | 57% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 10+ points | over ↑ | 83% | 83% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 35+ points | over ↑ | 16% | 16% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 30+ points | over ↑ | 32% | 32% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 25+ points | over ↑ | 53% | 56% | +3 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 20+ points | over ↑ | 76% | 77% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 15+ points | over ↑ | 90% | 91% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 10+ rebounds | over ↑ | 20% | 19% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 8+ rebounds | over ↑ | 36% | 37% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 6+ rebounds | over ↑ | 61% | 63% | +2 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 4+ rebounds | over ↑ | 86% | 87% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 6+ rebounds | over ↑ | 8% | 10% | +2 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ rebounds | over ↑ | 33% | 34% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ rebounds | over ↑ | 74% | 76% | +2 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 8+ rebounds | over ↑ | 87% | 88% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 16+ rebounds | over ↑ | 22% | 21% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 14+ rebounds | over ↑ | 37% | 35% | -2 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 12+ rebounds | over ↑ | 56% | 55% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 10+ rebounds | over ↑ | 74% | 73% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 8+ rebounds | over ↑ | 14% | 14% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 6+ rebounds | over ↑ | 36% | 36% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ rebounds | over ↑ | 68% | 68% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ rebounds | over ↑ | 93% | 93% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 8+ rebounds | over ↑ | 5% | 5% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ rebounds | over ↑ | 18% | 17% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ rebounds | over ↑ | 47% | 47% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ rebounds | over ↑ | 85% | 85% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 6+ assists | over ↑ | 5% | 5% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ assists | over ↑ | 23% | 23% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ assists | over ↑ | 66% | 66% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 8+ assists | over ↑ | 15% | 15% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 6+ assists | over ↑ | 38% | 39% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 4+ assists | over ↑ | 70% | 71% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 2+ assists | over ↑ | 95% | 95% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 6+ assists | over ↑ | 3% | 5% | +2 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ assists | over ↑ | 22% | 22% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ assists | over ↑ | 65% | 65% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 8+ assists | over ↑ | 49% | 48% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ assists | over ↑ | 74% | 73% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ assists | over ↑ | 93% | 93% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 12+ assists | over ↑ | 10% | 10% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 10+ assists | over ↑ | 25% | 24% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ threes | over ↑ | 11% | 11% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 5+ threes | over ↑ | 8% | 8% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ threes | over ↑ | 18% | 19% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 3+ threes | over ↑ | 36% | 37% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ threes | over ↑ | 62% | 63% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 1+ threes | over ↑ | 85% | 85% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 4+ threes | over ↑ | 2% | 2% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 3+ threes | over ↑ | 2% | 2% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 2+ threes | over ↑ | 7% | 6% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 1+ threes | over ↑ | 27% | 26% | -1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 5+ threes | over ↑ | 7% | 7% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ threes | over ↑ | 15% | 16% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 3+ threes | over ↑ | 33% | 34% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ threes | over ↑ | 59% | 60% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 1+ threes | over ↑ | 84% | 84% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 5+ threes | over ↑ | 21% | 22% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ threes | over ↑ | 38% | 38% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 3+ threes | over ↑ | 58% | 59% | +1 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ threes | over ↑ | 79% | 79% | +0 | game started |
+| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 1+ threes | over ↑ | 93% | 93% | +0 | game started |
 | 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 15+ points | over ↑ | 14% | 14% | +0 | game started |
 | 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 10+ points | over ↑ | 41% | 41% | +0 | game started |
 | 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 5+ points | over ↑ | 79% | 79% | +0 | game started |
