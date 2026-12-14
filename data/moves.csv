@@ -362,3 +362,12 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-14 09:42,NFL,PIT @ JAX,2026-12-14 17:15,Trevor Lawrence,10+ rushing yards,12h,6h,53.0,62.0,9.0,56.4,Market moving away from model (edge growing),KXNFLRSHYDS-26DEC14PITJAC-JACTLAWRENCE16-10
 2026-12-14 09:42,NBA,MIA @ CHI,2026-12-14 17:00,Josh Giddey,6+ rebounds,12h,6h,65.0,61.0,-4.0,60.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC14MIACHI-CHIJGIDDEY3-6
 2026-12-14 09:42,NBA,MIN @ UTAH,2026-12-14 18:00,Keyonte George,20+ points,12h,6h,44.0,48.0,4.0,49.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14MINUTA-UTAKGEORGE3-20
+2026-12-14 11:29,NBA,NO @ LAL,2026-12-14 19:00,Michael Porter Jr.,25+ points,12h,6h,23.0,28.0,5.0,27.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14NOPLAL-NOPMPORTER17-25
+2026-12-14 11:29,NBA,NO @ LAL,2026-12-14 19:00,Michael Porter Jr.,20+ points,12h,6h,49.0,56.0,7.0,55.8,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14NOPLAL-NOPMPORTER17-20
+2026-12-14 11:29,NBA,NO @ LAL,2026-12-14 19:00,Michael Porter Jr.,10+ points,12h,6h,90.0,94.0,4.0,91.8,Market moving away from model (edge growing),KXNBAPTS-26DEC14NOPLAL-NOPMPORTER17-10
+2026-12-14 11:29,NBA,NO @ LAL,2026-12-14 19:00,Austin Reaves,8+ assists,12h,6h,36.0,32.0,-4.0,23.2,Market moving toward model (edge shrinking),KXNBAAST-26DEC14NOPLAL-LALAREAVES15-8
+2026-12-14 11:29,NBA,NO @ LAL,2026-12-14 19:00,Austin Reaves,6+ assists,12h,6h,65.0,61.0,-4.0,50.6,Market moving toward model (edge shrinking),KXNBAAST-26DEC14NOPLAL-LALAREAVES15-6
+2026-12-14 11:29,NHL,VAN @ SJ,2026-12-14 19:00,Macklin Celebrini,3+ points,12h,6h,24.0,29.0,5.0,26.9,Market moving toward model (edge shrinking),KXNHLPTS-26DEC14VANSJ-SJMCELEBRINI71-3
+2026-12-14 11:29,NHL,VAN @ SJ,2026-12-14 19:00,Macklin Celebrini,2+ points,12h,6h,50.0,54.0,4.0,55.0,Market moving toward model (edge shrinking),KXNHLPTS-26DEC14VANSJ-SJMCELEBRINI71-2
+2026-12-14 11:29,NHL,VAN @ SJ,2026-12-14 19:00,Macklin Celebrini,1+ points,12h,6h,80.0,84.0,4.0,82.9,Market moving toward model (edge shrinking),KXNHLPTS-26DEC14VANSJ-SJMCELEBRINI71-1
+2026-12-14 11:29,NHL,VAN @ SJ,2026-12-14 19:00,Ivar Stenberg,1+ points,12h,6h,59.0,64.0,5.0,64.8,Market moving toward model (edge shrinking),KXNHLPTS-26DEC14VANSJ-SJISTENBERG41-1

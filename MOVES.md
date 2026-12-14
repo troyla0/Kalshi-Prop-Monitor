@@ -1,8 +1,17 @@
 # Line moves (last 48h)
-Updated 2026-12-14 09:42 PT.
+Updated 2026-12-14 11:29 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-14 11:29 | VAN @ SJ | Ivar Stenberg | 1+ points | 12h → 6h | 59.0 → 64.0 | +5.0 | 64.8 | Market moving toward model (edge shrinking) |
+| 12-14 11:29 | VAN @ SJ | Macklin Celebrini | 1+ points | 12h → 6h | 80.0 → 84.0 | +4.0 | 82.9 | Market moving toward model (edge shrinking) |
+| 12-14 11:29 | VAN @ SJ | Macklin Celebrini | 2+ points | 12h → 6h | 50.0 → 54.0 | +4.0 | 55.0 | Market moving toward model (edge shrinking) |
+| 12-14 11:29 | VAN @ SJ | Macklin Celebrini | 3+ points | 12h → 6h | 24.0 → 29.0 | +5.0 | 26.9 | Market moving toward model (edge shrinking) |
+| 12-14 11:29 | NO @ LAL | Austin Reaves | 6+ assists | 12h → 6h | 65.0 → 61.0 | -4.0 | 50.6 | Market moving toward model (edge shrinking) |
+| 12-14 11:29 | NO @ LAL | Austin Reaves | 8+ assists | 12h → 6h | 36.0 → 32.0 | -4.0 | 23.2 | Market moving toward model (edge shrinking) |
+| 12-14 11:29 | NO @ LAL | Michael Porter Jr. | 10+ points | 12h → 6h | 90.0 → 94.0 | +4.0 | 91.8 | Market moving away from model (edge growing) |
+| 12-14 11:29 | NO @ LAL | Michael Porter Jr. | 20+ points | 12h → 6h | 49.0 → 56.0 | +7.0 | 55.8 | Market moving toward model (edge shrinking) |
+| 12-14 11:29 | NO @ LAL | Michael Porter Jr. | 25+ points | 12h → 6h | 23.0 → 28.0 | +5.0 | 27.9 | Market moving toward model (edge shrinking) |
 | 12-14 09:42 | MIN @ UTAH | Keyonte George | 20+ points | 12h → 6h | 44.0 → 48.0 | +4.0 | 49.1 | Market moving toward model (edge shrinking) |
 | 12-14 09:42 | MIA @ CHI | Josh Giddey | 6+ rebounds | 12h → 6h | 65.0 → 61.0 | -4.0 | 60.6 | Market moving toward model (edge shrinking) |
 | 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 10+ rushing yards | 12h → 6h | 53.0 → 62.0 | +9.0 | 56.4 | Market moving away from model (edge growing) |
@@ -109,16 +118,3 @@ Updated 2026-12-14 09:42 PT.
 | 12-12 12:43 | CHA @ WSH | Anthony Davis | 1+ threes | 6h → 3h | 47.0 → 43.0 | -4.0 | 42.4 | Market moving toward model (edge shrinking) |
 | 12-12 12:43 | CHA @ WSH | Moussa Diabaté | 10+ points | 6h → 3h | 54.0 → 50.0 | -4.0 | 53.3 | Market moving away from model (edge growing) |
 | 12-12 12:43 | CHA @ WSH | Moussa Diabaté | 5+ points | 6h → 3h | 89.0 → 85.0 | -4.0 | 87.3 | Market moving away from model (edge growing) |
-| 12-12 11:22 | WPG @ MIN | Morgan Barron | 1+ assists | 3h → 1h | 21.0 → 17.0 | -4.0 | 17.3 | Market moving toward model (edge shrinking) |
-| 12-12 11:22 | WPG @ MIN | Bobby Brink | 1+ assists | 3h → 1h | 28.0 → 24.0 | -4.0 | 22.3 | Market moving toward model (edge shrinking) |
-| 12-12 11:22 | WPG @ MIN | Morgan Barron | 1+ points | 3h → 1h | 36.0 → 30.0 | -6.0 | 35.7 | Market moving away from model (edge growing) |
-| 12-12 11:22 | WPG @ MIN | Bobby Brink | 1+ points | 3h → 1h | 98.0 → 40.0 | -58.0 | 41.4 | Market moving toward model (edge shrinking) |
-| 12-12 11:22 | WPG @ MIN | Bobby Brink | 2+ points | 3h → 1h | 99.0 → 11.0 | -88.0 | 12.0 | Market moving toward model (edge shrinking) |
-| 12-12 10:06 | NSH @ SEA | Ryan O'Reilly | 2+ assists | 12h → 6h | 20.0 → 16.0 | -4.0 | 16.9 | Market moving toward model (edge shrinking) |
-| 12-12 10:06 | NSH @ SEA | Steven Stamkos | 2+ assists | 12h → 6h | 17.0 → 11.0 | -6.0 | 11.3 | Market moving toward model (edge shrinking) |
-| 12-12 10:06 | VAN @ LA | Alex Laferriere | 1+ assists | 12h → 6h | 48.0 → 44.0 | -4.0 | 42.5 | Market moving toward model (edge shrinking) |
-| 12-12 10:06 | VAN @ LA | Alex Laferriere | 2+ assists | 12h → 6h | 17.0 → 12.0 | -5.0 | 12.7 | Market moving toward model (edge shrinking) |
-| 12-12 10:06 | VAN @ LA | Artemi Panarin | 2+ assists | 12h → 6h | 25.0 → 21.0 | -4.0 | 21.9 | Market moving toward model (edge shrinking) |
-| 12-12 10:06 | VAN @ LA | Brock Boeser | 1+ goals | 12h → 6h | 33.0 → 27.0 | -6.0 | 20.8 | Market moving toward model (edge shrinking) |
-| 12-12 10:06 | ATL @ POR | Donovan Clingan | 5+ threes | 12h → 6h | 6.0 → 2.0 | -4.0 | 2.0 | Market moving toward model (edge shrinking) |
-| 12-12 10:06 | ATL @ POR | Donovan Clingan | 2+ assists | 12h → 6h | 72.0 → 67.0 | -5.0 | 71.5 | Market moving away from model (edge growing) |
