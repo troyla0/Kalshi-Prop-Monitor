@@ -379,3 +379,17 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-14 12:56,NBA,BKN @ DET,2026-12-14 16:00,Julius Randle,15+ points,6h,3h,81.0,86.0,5.0,86.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14BKNDET-BKNJRANDLE30-15
 2026-12-14 12:56,NBA,BKN @ DET,2026-12-14 16:00,Julius Randle,6+ rebounds,6h,3h,57.0,61.0,4.0,56.0,Market moving away from model (edge growing),KXNBAREB-26DEC14BKNDET-BKNJRANDLE30-6
 2026-12-14 12:56,NHL,FLA @ PHI,2026-12-14 16:00,Sam Reinhart,1+ assists,6h,3h,38.0,42.0,4.0,41.2,Market moving toward model (edge shrinking),KXNHLAST-26DEC14FLAPHI-FLASREINHART13-1
+2026-12-14 14:11,NBA,NY @ HOU,2026-12-14 17:30,Kevin Durant,30+ points,6h,3h,11.0,15.0,4.0,13.5,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14NYKHOU-HOUKDURANT7-30
+2026-12-14 14:11,NBA,NY @ HOU,2026-12-14 17:30,Kevin Durant,25+ points,6h,3h,27.0,34.0,7.0,30.5,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14NYKHOU-HOUKDURANT7-25
+2026-12-14 14:11,NBA,NY @ HOU,2026-12-14 17:30,Kevin Durant,20+ points,6h,3h,52.0,60.0,8.0,59.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14NYKHOU-HOUKDURANT7-20
+2026-12-14 14:11,NBA,NY @ HOU,2026-12-14 17:30,Kevin Durant,15+ points,6h,3h,78.0,83.0,5.0,83.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14NYKHOU-HOUKDURANT7-15
+2026-12-14 14:11,NBA,NY @ HOU,2026-12-14 17:30,Kevin Durant,6+ assists,6h,3h,23.0,27.0,4.0,29.0,Market moving toward model (edge shrinking),KXNBAAST-26DEC14NYKHOU-HOUKDURANT7-6
+2026-12-14 14:11,NBA,NY @ HOU,2026-12-14 17:30,Alperen Sengun,8+ assists,6h,3h,44.0,40.0,-4.0,43.9,Market moving away from model (edge growing),KXNBAAST-26DEC14NYKHOU-HOUASENGUN28-8
+2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jaren Jackson Jr.,25+ points,6h,3h,12.0,7.0,-5.0,4.4,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14MINUTA-UTAJJACKSON20-25
+2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jaren Jackson Jr.,20+ points,6h,3h,28.0,19.0,-9.0,12.4,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14MINUTA-UTAJJACKSON20-20
+2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jaren Jackson Jr.,15+ points,6h,3h,52.0,41.0,-11.0,27.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14MINUTA-UTAJJACKSON20-15
+2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jaren Jackson Jr.,10+ points,6h,3h,78.0,71.0,-7.0,47.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14MINUTA-UTAJJACKSON20-10
+2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jaren Jackson Jr.,6+ rebounds,6h,3h,32.0,28.0,-4.0,18.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC14MINUTA-UTAJJACKSON20-6
+2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jaren Jackson Jr.,4+ rebounds,6h,3h,62.0,58.0,-4.0,38.5,Market moving toward model (edge shrinking),KXNBAREB-26DEC14MINUTA-UTAJJACKSON20-4
+2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jusuf Nurkić,8+ assists,6h,3h,28.0,24.0,-4.0,30.3,Market moving away from model (edge growing),KXNBAAST-26DEC14MINUTA-UTAJNURKIC30-8
+2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jusuf Nurkić,6+ assists,6h,3h,56.0,51.0,-5.0,55.3,Market moving away from model (edge growing),KXNBAAST-26DEC14MINUTA-UTAJNURKIC30-6
