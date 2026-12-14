@@ -1,11 +1,130 @@
 # Injury news vs line moves
 
-Updated 2026-12-14 03:58 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-14 05:57 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 35+ points | over ↓ | 14% | 14% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 30+ points | over ↓ | 27% | 27% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 25+ points | over ↓ | 50% | 50% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 20+ points | over ↓ | 74% | 74% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 15+ points | over ↓ | 90% | 90% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 6+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ rebounds | over ↓ | 33% | 33% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 2+ rebounds | over ↓ | 76% | 76% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 10+ assists | over ↓ | 13% | 13% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 8+ assists | over ↓ | 31% | 31% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 6+ assists | over ↓ | 59% | 59% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ assists | over ↓ | 86% | 86% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 5+ threes | over ↓ | 11% | 11% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ threes | over ↓ | 22% | 22% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 3+ threes | over ↓ | 41% | 41% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 2+ threes | over ↓ | 68% | 68% | +0 | just seen |
+| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 1+ threes | over ↓ | 89% | 89% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 10+ points | over ↑ | 93% | 93% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 20+ points | over ↑ | 11% | 11% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 15+ points | over ↑ | 32% | 32% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 10+ points | over ↑ | 68% | 68% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 20+ points | over ↑ | 17% | 17% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 15+ points | over ↑ | 40% | 40% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 10+ points | over ↑ | 71% | 71% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 20+ points | over ↑ | 15% | 15% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 15+ points | over ↑ | 34% | 34% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 10+ points | over ↑ | 65% | 65% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 20+ points | over ↑ | 13% | 13% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 15+ points | over ↑ | 35% | 35% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 10+ points | over ↑ | 69% | 69% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 5+ points | over ↑ | 80% | 80% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 15+ points | over ↑ | 11% | 11% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 10+ points | over ↑ | 38% | 38% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 30+ points | over ↑ | 12% | 12% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 25+ points | over ↑ | 28% | 28% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 20+ points | over ↑ | 53% | 53% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 15+ points | over ↑ | 77% | 77% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 20+ points | over ↑ | 17% | 17% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 15+ points | over ↑ | 42% | 42% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 10+ points | over ↑ | 74% | 74% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 8+ rebounds | over ↑ | 56% | 56% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 6+ rebounds | over ↑ | 79% | 79% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 4+ rebounds | over ↑ | 94% | 94% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 12+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 10+ rebounds | over ↑ | 33% | 33% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 8+ rebounds | over ↑ | 9% | 9% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 6+ rebounds | over ↑ | 27% | 27% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 4+ rebounds | over ↑ | 59% | 59% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 2+ rebounds | over ↑ | 90% | 90% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 8+ rebounds | over ↑ | 10% | 10% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 6+ rebounds | over ↑ | 30% | 30% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 4+ rebounds | over ↑ | 63% | 63% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 2+ rebounds | over ↑ | 91% | 91% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 8+ rebounds | over ↑ | 58% | 58% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 6+ rebounds | over ↑ | 80% | 80% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 4+ rebounds | over ↑ | 94% | 94% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 12+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 10+ rebounds | over ↑ | 35% | 35% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 8+ rebounds | over ↑ | 8% | 8% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 6+ rebounds | over ↑ | 26% | 26% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 4+ rebounds | over ↑ | 59% | 59% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 2+ rebounds | over ↑ | 89% | 89% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 8+ rebounds | over ↑ | 17% | 17% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 6+ rebounds | over ↑ | 38% | 38% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 4+ rebounds | over ↑ | 70% | 70% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 2+ rebounds | over ↑ | 93% | 93% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 4+ assists | over ↑ | 12% | 12% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 2+ assists | over ↑ | 56% | 56% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 4+ assists | over ↑ | 12% | 12% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 2+ assists | over ↑ | 53% | 53% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 8+ assists | over ↑ | 17% | 17% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 6+ assists | over ↑ | 42% | 42% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 4+ assists | over ↑ | 75% | 75% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 2+ assists | over ↑ | 95% | 95% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 4+ assists | over ↑ | 11% | 11% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 2+ assists | over ↑ | 49% | 49% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 8+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 6+ assists | over ↑ | 18% | 18% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 4+ assists | over ↑ | 50% | 50% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 2+ assists | over ↑ | 87% | 87% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 8+ assists | over ↑ | 16% | 16% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 6+ assists | over ↑ | 39% | 39% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 4+ assists | over ↑ | 70% | 70% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 2+ assists | over ↑ | 94% | 94% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 4+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 3+ threes | over ↑ | 7% | 7% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 2+ threes | over ↑ | 20% | 20% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 1+ threes | over ↑ | 54% | 54% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 5+ threes | over ↑ | 18% | 18% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 4+ threes | over ↑ | 34% | 34% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 3+ threes | over ↑ | 55% | 55% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 2+ threes | over ↑ | 77% | 77% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 1+ threes | over ↑ | 92% | 92% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 4+ threes | over ↑ | 5% | 5% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 3+ threes | over ↑ | 14% | 14% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 2+ threes | over ↑ | 32% | 32% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 1+ threes | over ↑ | 65% | 65% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 4+ threes | over ↑ | 14% | 14% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 3+ threes | over ↑ | 31% | 31% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 2+ threes | over ↑ | 56% | 56% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 1+ threes | over ↑ | 83% | 83% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 6+ threes | over ↑ | 16% | 16% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 5+ threes | over ↑ | 29% | 29% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 4+ threes | over ↑ | 46% | 46% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 3+ threes | over ↑ | 68% | 68% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 2+ threes | over ↑ | 86% | 86% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 4+ threes | over ↑ | 5% | 5% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 3+ threes | over ↑ | 15% | 15% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 2+ threes | over ↑ | 37% | 37% | +0 | just seen |
+| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 1+ threes | over ↑ | 69% | 69% | +0 | just seen |
+| 12-14 05:57 | FLA @ PHI | Matthew Tkachuk (FLA, prop): Active → Day-To-Day | Matthew Tkachuk 2+ goals | over ↓ | 5% | 5% | +0 | just seen |
+| 12-14 05:57 | FLA @ PHI | Matthew Tkachuk (FLA, prop): Active → Day-To-Day | Matthew Tkachuk 1+ goals | over ↓ | 28% | 28% | +0 | just seen |
+| 12-14 05:57 | FLA @ PHI | Cam York (PHI, prop): Active → Day-To-Day | Cam York 1+ goals | over ↓ | 7% | 7% | +0 | just seen |
 | 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 40+ points | over ↑ | 19% | 19% | +0 | game started |
 | 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 35+ points | over ↑ | 37% | 37% | +0 | game started |
 | 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Victor Wembanyama 30+ points | over ↑ | 60% | 60% | +0 | game started |
@@ -573,4 +692,3 @@ Updated 2026-12-14 03:58 PT. Status changes in the last 48h for star prop player
 | 12-12 11:22 | UTA @ CHI | Tyler Bertuzzi (CHI, prop): Active → Day-To-Day | Tyler Bertuzzi 1+ goals | over ↓ | 99% | 26% | -73 | game started |
 | 12-12 10:06 | VGK @ TOR | Tomas Hertl (VGK, prop): Active → Day-To-Day | Tomas Hertl 2+ goals | over ↓ | 5% | 4% | -1 | game started |
 | 12-12 10:06 | VGK @ TOR | Tomas Hertl (VGK, prop): Active → Day-To-Day | Tomas Hertl 1+ goals | over ↓ | 27% | 27% | +0 | game started |
-| 12-12 04:12 | EDM @ OTT | Connor Murphy (EDM, prop): Active → Day-To-Day | Connor Murphy 1+ goals | over ↓ | 5% | 4% | -1 | game started |
