@@ -371,3 +371,11 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-14 11:29,NHL,VAN @ SJ,2026-12-14 19:00,Macklin Celebrini,2+ points,12h,6h,50.0,54.0,4.0,55.0,Market moving toward model (edge shrinking),KXNHLPTS-26DEC14VANSJ-SJMCELEBRINI71-2
 2026-12-14 11:29,NHL,VAN @ SJ,2026-12-14 19:00,Macklin Celebrini,1+ points,12h,6h,80.0,84.0,4.0,82.9,Market moving toward model (edge shrinking),KXNHLPTS-26DEC14VANSJ-SJMCELEBRINI71-1
 2026-12-14 11:29,NHL,VAN @ SJ,2026-12-14 19:00,Ivar Stenberg,1+ points,12h,6h,59.0,64.0,5.0,64.8,Market moving toward model (edge shrinking),KXNHLPTS-26DEC14VANSJ-SJISTENBERG41-1
+2026-12-14 12:56,NBA,MIL @ DAL,2026-12-14 17:00,Tyler Herro,25+ points,6h,3h,34.0,39.0,5.0,37.5,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14MILDAL-MILTHERRO11-25
+2026-12-14 12:56,NBA,MIL @ DAL,2026-12-14 17:00,Tyler Herro,20+ points,6h,3h,59.0,64.0,5.0,59.6,Market moving away from model (edge growing),KXNBAPTS-26DEC14MILDAL-MILTHERRO11-20
+2026-12-14 12:56,NBA,TOR @ CHA,2026-12-14 16:00,Scottie Barnes,25+ points,6h,3h,56.0,60.0,4.0,63.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14TORCHA-TORSBARNES4-25
+2026-12-14 12:56,NBA,BKN @ DET,2026-12-14 16:00,Julius Randle,25+ points,6h,3h,32.0,36.0,4.0,37.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14BKNDET-BKNJRANDLE30-25
+2026-12-14 12:56,NBA,BKN @ DET,2026-12-14 16:00,Julius Randle,20+ points,6h,3h,58.0,64.0,6.0,64.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14BKNDET-BKNJRANDLE30-20
+2026-12-14 12:56,NBA,BKN @ DET,2026-12-14 16:00,Julius Randle,15+ points,6h,3h,81.0,86.0,5.0,86.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14BKNDET-BKNJRANDLE30-15
+2026-12-14 12:56,NBA,BKN @ DET,2026-12-14 16:00,Julius Randle,6+ rebounds,6h,3h,57.0,61.0,4.0,56.0,Market moving away from model (edge growing),KXNBAREB-26DEC14BKNDET-BKNJRANDLE30-6
+2026-12-14 12:56,NHL,FLA @ PHI,2026-12-14 16:00,Sam Reinhart,1+ assists,6h,3h,38.0,42.0,4.0,41.2,Market moving toward model (edge shrinking),KXNHLAST-26DEC14FLAPHI-FLASREINHART13-1

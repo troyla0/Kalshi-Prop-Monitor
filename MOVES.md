@@ -1,8 +1,16 @@
 # Line moves (last 48h)
-Updated 2026-12-14 11:29 PT.
+Updated 2026-12-14 12:56 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-14 12:56 | FLA @ PHI | Sam Reinhart | 1+ assists | 6h → 3h | 38.0 → 42.0 | +4.0 | 41.2 | Market moving toward model (edge shrinking) |
+| 12-14 12:56 | BKN @ DET | Julius Randle | 6+ rebounds | 6h → 3h | 57.0 → 61.0 | +4.0 | 56.0 | Market moving away from model (edge growing) |
+| 12-14 12:56 | BKN @ DET | Julius Randle | 15+ points | 6h → 3h | 81.0 → 86.0 | +5.0 | 86.7 | Market moving toward model (edge shrinking) |
+| 12-14 12:56 | BKN @ DET | Julius Randle | 20+ points | 6h → 3h | 58.0 → 64.0 | +6.0 | 64.9 | Market moving toward model (edge shrinking) |
+| 12-14 12:56 | BKN @ DET | Julius Randle | 25+ points | 6h → 3h | 32.0 → 36.0 | +4.0 | 37.7 | Market moving toward model (edge shrinking) |
+| 12-14 12:56 | TOR @ CHA | Scottie Barnes | 25+ points | 6h → 3h | 56.0 → 60.0 | +4.0 | 63.7 | Market moving toward model (edge shrinking) |
+| 12-14 12:56 | MIL @ DAL | Tyler Herro | 20+ points | 6h → 3h | 59.0 → 64.0 | +5.0 | 59.6 | Market moving away from model (edge growing) |
+| 12-14 12:56 | MIL @ DAL | Tyler Herro | 25+ points | 6h → 3h | 34.0 → 39.0 | +5.0 | 37.5 | Market moving toward model (edge shrinking) |
 | 12-14 11:29 | VAN @ SJ | Ivar Stenberg | 1+ points | 12h → 6h | 59.0 → 64.0 | +5.0 | 64.8 | Market moving toward model (edge shrinking) |
 | 12-14 11:29 | VAN @ SJ | Macklin Celebrini | 1+ points | 12h → 6h | 80.0 → 84.0 | +4.0 | 82.9 | Market moving toward model (edge shrinking) |
 | 12-14 11:29 | VAN @ SJ | Macklin Celebrini | 2+ points | 12h → 6h | 50.0 → 54.0 | +4.0 | 55.0 | Market moving toward model (edge shrinking) |
@@ -113,8 +121,3 @@ Updated 2026-12-14 11:29 PT.
 | 12-12 16:47 | NY @ MIA | Karl-Anthony Towns | 20+ points | 3h → 1h | 59.0 → 55.0 | -4.0 | 61.4 | Market moving away from model (edge growing) |
 | 12-12 15:34 | CHA @ WSH | Trae Young | 3+ threes | 3h → 1h | 42.0 → 38.0 | -4.0 | 43.6 | Market moving away from model (edge growing) |
 | 12-12 14:18 | NY @ MIA | Davion Mitchell | 2+ rebounds | 6h → 3h | 67.0 → 71.0 | +4.0 | 74.4 | Market moving toward model (edge shrinking) |
-| 12-12 12:43 | GS @ CLE | Stephen Curry | 4+ assists | 6h → 3h | 65.0 → 71.0 | +6.0 | 66.4 | Market moving away from model (edge growing) |
-| 12-12 12:43 | GS @ CLE | Stephen Curry | 6+ assists | 6h → 3h | 33.0 → 37.0 | +4.0 | 36.2 | Market moving toward model (edge shrinking) |
-| 12-12 12:43 | CHA @ WSH | Anthony Davis | 1+ threes | 6h → 3h | 47.0 → 43.0 | -4.0 | 42.4 | Market moving toward model (edge shrinking) |
-| 12-12 12:43 | CHA @ WSH | Moussa Diabaté | 10+ points | 6h → 3h | 54.0 → 50.0 | -4.0 | 53.3 | Market moving away from model (edge growing) |
-| 12-12 12:43 | CHA @ WSH | Moussa Diabaté | 5+ points | 6h → 3h | 89.0 → 85.0 | -4.0 | 87.3 | Market moving away from model (edge growing) |
