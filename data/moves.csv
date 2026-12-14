@@ -393,3 +393,7 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jaren Jackson Jr.,4+ rebounds,6h,3h,62.0,58.0,-4.0,38.5,Market moving toward model (edge shrinking),KXNBAREB-26DEC14MINUTA-UTAJJACKSON20-4
 2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jusuf Nurkić,8+ assists,6h,3h,28.0,24.0,-4.0,30.3,Market moving away from model (edge growing),KXNBAAST-26DEC14MINUTA-UTAJNURKIC30-8
 2026-12-14 14:11,NBA,MIN @ UTAH,2026-12-14 18:00,Jusuf Nurkić,6+ assists,6h,3h,56.0,51.0,-5.0,55.3,Market moving away from model (edge growing),KXNBAAST-26DEC14MINUTA-UTAJNURKIC30-6
+2026-12-14 15:23,NBA,NO @ LAL,2026-12-14 19:00,Walker Kessler,4+ assists,6h,3h,25.0,21.0,-4.0,24.6,Market moving away from model (edge growing),KXNBAAST-26DEC14NOPLAL-LALWKESSLER14-4
+2026-12-14 15:23,NBA,TOR @ CHA,2026-12-14 16:00,Scottie Barnes,30+ points,3h,1h,35.0,40.0,5.0,42.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14TORCHA-TORSBARNES4-30
+2026-12-14 15:23,NBA,TOR @ CHA,2026-12-14 16:00,Scottie Barnes,25+ points,3h,1h,60.0,65.0,5.0,67.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14TORCHA-TORSBARNES4-25
+2026-12-14 15:23,NBA,TOR @ CHA,2026-12-14 16:00,Moussa Diabaté,10+ rebounds,3h,1h,56.0,60.0,4.0,60.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC14TORCHA-CHAMDIABATE14-10
