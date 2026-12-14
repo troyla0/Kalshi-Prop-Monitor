@@ -1,8 +1,15 @@
 # Line moves (last 48h)
-Updated 2026-12-14 07:58 PT.
+Updated 2026-12-14 09:42 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-14 09:42 | MIN @ UTAH | Keyonte George | 20+ points | 12h → 6h | 44.0 → 48.0 | +4.0 | 49.1 | Market moving toward model (edge shrinking) |
+| 12-14 09:42 | MIA @ CHI | Josh Giddey | 6+ rebounds | 12h → 6h | 65.0 → 61.0 | -4.0 | 60.6 | Market moving toward model (edge shrinking) |
+| 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 10+ rushing yards | 12h → 6h | 53.0 → 62.0 | +9.0 | 56.4 | Market moving away from model (edge growing) |
+| 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 15+ rushing yards | 12h → 6h | 36.0 → 46.0 | +10.0 | 43.0 | Market moving toward model (edge shrinking) |
+| 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 20+ rushing yards | 12h → 6h | 26.0 → 34.0 | +8.0 | 32.5 | Market moving toward model (edge shrinking) |
+| 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 25+ rushing yards | 12h → 6h | 17.0 → 24.0 | +7.0 | 20.4 | Market moving away from model (edge growing) |
+| 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 30+ rushing yards | 12h → 6h | 12.0 → 18.0 | +6.0 | 15.2 | Market moving toward model (edge shrinking) |
 | 12-14 07:58 | WSH @ BOS | Trae Young | 10+ assists | 12h → 6h | 37.0 → 33.0 | -4.0 | 34.2 | Market moving toward model (edge shrinking) |
 | 12-14 07:58 | WSH @ BOS | Trae Young | 8+ assists | 12h → 6h | 62.0 → 58.0 | -4.0 | 56.2 | Market moving toward model (edge shrinking) |
 | 12-14 02:01 | BUF @ OTT | Dylan Cozens | 2+ assists | 12h → 6h | 13.0 → 7.0 | -6.0 | 7.0 | Market moving toward model (edge shrinking) |
@@ -115,11 +122,3 @@ Updated 2026-12-14 07:58 PT.
 | 12-12 10:06 | VAN @ LA | Brock Boeser | 1+ goals | 12h → 6h | 33.0 → 27.0 | -6.0 | 20.8 | Market moving toward model (edge shrinking) |
 | 12-12 10:06 | ATL @ POR | Donovan Clingan | 5+ threes | 12h → 6h | 6.0 → 2.0 | -4.0 | 2.0 | Market moving toward model (edge shrinking) |
 | 12-12 10:06 | ATL @ POR | Donovan Clingan | 2+ assists | 12h → 6h | 72.0 → 67.0 | -5.0 | 71.5 | Market moving away from model (edge growing) |
-| 12-12 08:40 | NY @ MIA | Giannis Antetokounmpo | 4+ assists | 12h → 6h | 81.0 → 77.0 | -4.0 | 75.1 | Market moving toward model (edge shrinking) |
-| 12-12 08:40 | NY @ MIA | Karl-Anthony Towns | 12+ rebounds | 12h → 6h | 59.0 → 55.0 | -4.0 | 58.7 | Market moving away from model (edge growing) |
-| 12-12 08:40 | NY @ MIA | Karl-Anthony Towns | 14+ rebounds | 12h → 6h | 40.0 → 36.0 | -4.0 | 36.3 | Market moving toward model (edge shrinking) |
-| 12-12 08:24 | PIT @ TB | Jake Guentzel | 1+ points | 6h → 3h | 71.0 → 66.0 | -5.0 | 67.8 | Market moving toward model (edge shrinking) |
-| 12-12 08:24 | GS @ CLE | Stephen Curry | 25+ points | 12h → 6h | 52.0 → 57.0 | +5.0 | 60.4 | Market moving toward model (edge shrinking) |
-| 12-12 08:24 | GS @ CLE | Stephen Curry | 30+ points | 12h → 6h | 32.0 → 37.0 | +5.0 | 40.6 | Market moving toward model (edge shrinking) |
-| 12-12 08:24 | GS @ CLE | Donovan Mitchell | 25+ points | 12h → 6h | 51.0 → 46.0 | -5.0 | 50.2 | Market moving away from model (edge growing) |
-| 12-12 08:24 | GS @ CLE | Donovan Mitchell | 30+ points | 12h → 6h | 29.0 → 25.0 | -4.0 | 27.8 | Market moving away from model (edge growing) |
