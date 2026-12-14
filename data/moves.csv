@@ -397,3 +397,7 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-14 15:23,NBA,TOR @ CHA,2026-12-14 16:00,Scottie Barnes,30+ points,3h,1h,35.0,40.0,5.0,42.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14TORCHA-TORSBARNES4-30
 2026-12-14 15:23,NBA,TOR @ CHA,2026-12-14 16:00,Scottie Barnes,25+ points,3h,1h,60.0,65.0,5.0,67.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC14TORCHA-TORSBARNES4-25
 2026-12-14 15:23,NBA,TOR @ CHA,2026-12-14 16:00,Moussa Diabaté,10+ rebounds,3h,1h,56.0,60.0,4.0,60.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC14TORCHA-CHAMDIABATE14-10
+2026-12-14 15:49,NBA,MIA @ CHI,2026-12-14 17:00,Norman Powell,20+ points,3h,1h,45.0,40.0,-5.0,43.3,Market moving away from model (edge growing),KXNBAPTS-26DEC14MIACHI-CHINPOWELL24-20
+2026-12-14 15:49,NBA,MIA @ CHI,2026-12-14 17:00,Norman Powell,15+ points,3h,1h,70.0,66.0,-4.0,70.7,Market moving away from model (edge growing),KXNBAPTS-26DEC14MIACHI-CHINPOWELL24-15
+2026-12-14 15:49,NBA,MIA @ CHI,2026-12-14 17:00,Josh Giddey,10+ assists,3h,1h,37.0,33.0,-4.0,37.2,Market moving away from model (edge growing),KXNBAAST-26DEC14MIACHI-CHIJGIDDEY3-10
+2026-12-14 15:49,NBA,MIL @ DAL,2026-12-14 17:00,Tyler Herro,25+ points,3h,1h,39.0,43.0,4.0,40.2,Market moving away from model (edge growing),KXNBAPTS-26DEC14MILDAL-MILTHERRO11-25
