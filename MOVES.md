@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-13 15:32 PT.
+Updated 2026-12-13 16:38 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-13 16:38 | BUF @ GB | Matthew Golden | 7+ receptions | 3h → 1h | 27.0 → 31.0 | +4.0 | 26.0 | Market moving away from model (edge growing) |
+| 12-13 16:38 | BUF @ GB | Christian Watson | 6+ receptions | 3h → 1h | 31.0 → 35.0 | +4.0 | 32.1 | Market moving away from model (edge growing) |
+| 12-13 16:38 | BUF @ GB | Matthew Golden | 90+ receiving yards | 3h → 1h | 34.0 → 38.0 | +4.0 | 38.6 | Market moving toward model (edge shrinking) |
+| 12-13 16:38 | BUF @ GB | Matthew Golden | 100+ receiving yards | 3h → 1h | 26.0 → 30.0 | +4.0 | 29.0 | Market moving toward model (edge shrinking) |
+| 12-13 16:38 | BUF @ GB | Christian Watson | 110+ receiving yards | 3h → 1h | 21.0 → 25.0 | +4.0 | 24.7 | Market moving toward model (edge shrinking) |
 | 12-13 15:32 | LAC @ SA | Stephon Castle | 2+ threes | 3h → 1h | 68.0 → 64.0 | -4.0 | 68.2 | Market moving away from model (edge growing) |
 | 12-13 15:32 | LAC @ SA | Stephon Castle | 4+ rebounds | 3h → 1h | 84.0 → 79.0 | -5.0 | 78.0 | Market moving toward model (edge shrinking) |
 | 12-13 15:32 | LAC @ SA | Stephon Castle | 20+ points | 3h → 1h | 65.0 → 56.0 | -9.0 | 55.8 | Market moving toward model (edge shrinking) |

@@ -342,3 +342,8 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-13 15:32,NBA,LAC @ SA,2026-12-13 16:00,Stephon Castle,20+ points,3h,1h,65.0,56.0,-9.0,55.8,Market moving toward model (edge shrinking),KXNBAPTS-26DEC13LACSAS-SASSCASTLE5-20
 2026-12-13 15:32,NBA,LAC @ SA,2026-12-13 16:00,Stephon Castle,4+ rebounds,3h,1h,84.0,79.0,-5.0,78.0,Market moving toward model (edge shrinking),KXNBAREB-26DEC13LACSAS-SASSCASTLE5-4
 2026-12-13 15:32,NBA,LAC @ SA,2026-12-13 16:00,Stephon Castle,2+ threes,3h,1h,68.0,64.0,-4.0,68.2,Market moving away from model (edge growing),KXNBA3PT-26DEC13LACSAS-SASSCASTLE5-2
+2026-12-13 16:38,NFL,BUF @ GB,2026-12-13 17:20,Christian Watson,110+ receiving yards,3h,1h,21.0,25.0,4.0,24.7,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC13BUFGB-GBCWATSON9-110
+2026-12-13 16:38,NFL,BUF @ GB,2026-12-13 17:20,Matthew Golden,100+ receiving yards,3h,1h,26.0,30.0,4.0,29.0,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC13BUFGB-GBMGOLDEN0-100
+2026-12-13 16:38,NFL,BUF @ GB,2026-12-13 17:20,Matthew Golden,90+ receiving yards,3h,1h,34.0,38.0,4.0,38.6,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC13BUFGB-GBMGOLDEN0-90
+2026-12-13 16:38,NFL,BUF @ GB,2026-12-13 17:20,Christian Watson,6+ receptions,3h,1h,31.0,35.0,4.0,32.1,Market moving away from model (edge growing),KXNFLREC-26DEC13BUFGB-GBCWATSON9-6
+2026-12-13 16:38,NFL,BUF @ GB,2026-12-13 17:20,Matthew Golden,7+ receptions,3h,1h,27.0,31.0,4.0,26.0,Market moving away from model (edge growing),KXNFLREC-26DEC13BUFGB-GBMGOLDEN0-7
