@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2026-12-13 23:08 PT.
+Updated 2026-12-14 02:01 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-14 02:01 | BUF @ OTT | Dylan Cozens | 2+ assists | 12h → 6h | 13.0 → 7.0 | -6.0 | 7.0 | Market moving toward model (edge shrinking) |
+| 12-14 02:01 | BUF @ OTT | Michael Amadio | 1+ assists | 12h → 6h | 32.0 → 28.0 | -4.0 | 27.4 | Market moving toward model (edge shrinking) |
+| 12-14 02:01 | BUF @ OTT | Tim Stutzle | 1+ assists | 12h → 6h | 54.0 → 49.0 | -5.0 | 46.3 | Market moving toward model (edge shrinking) |
+| 12-14 02:01 | BUF @ OTT | Tim Stutzle | 2+ assists | 12h → 6h | 21.0 → 16.0 | -5.0 | 14.7 | Market moving toward model (edge shrinking) |
+| 12-14 02:01 | BUF @ OTT | Dylan Cozens | 1+ points | 12h → 6h | 59.0 → 55.0 | -4.0 | 56.7 | Market moving toward model (edge shrinking) |
+| 12-14 02:01 | BUF @ OTT | Michael Amadio | 1+ points | 12h → 6h | 47.0 → 43.0 | -4.0 | 43.7 | Market moving toward model (edge shrinking) |
 | 12-13 16:38 | BUF @ GB | Matthew Golden | 7+ receptions | 3h → 1h | 27.0 → 31.0 | +4.0 | 26.0 | Market moving away from model (edge growing) |
 | 12-13 16:38 | BUF @ GB | Christian Watson | 6+ receptions | 3h → 1h | 31.0 → 35.0 | +4.0 | 32.1 | Market moving away from model (edge growing) |
 | 12-13 16:38 | BUF @ GB | Matthew Golden | 90+ receiving yards | 3h → 1h | 34.0 → 38.0 | +4.0 | 38.6 | Market moving toward model (edge shrinking) |

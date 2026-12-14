@@ -347,3 +347,9 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-13 16:38,NFL,BUF @ GB,2026-12-13 17:20,Matthew Golden,90+ receiving yards,3h,1h,34.0,38.0,4.0,38.6,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC13BUFGB-GBMGOLDEN0-90
 2026-12-13 16:38,NFL,BUF @ GB,2026-12-13 17:20,Christian Watson,6+ receptions,3h,1h,31.0,35.0,4.0,32.1,Market moving away from model (edge growing),KXNFLREC-26DEC13BUFGB-GBCWATSON9-6
 2026-12-13 16:38,NFL,BUF @ GB,2026-12-13 17:20,Matthew Golden,7+ receptions,3h,1h,27.0,31.0,4.0,26.0,Market moving away from model (edge growing),KXNFLREC-26DEC13BUFGB-GBMGOLDEN0-7
+2026-12-14 02:01,NHL,BUF @ OTT,2026-12-14 11:00,Michael Amadio,1+ points,12h,6h,47.0,43.0,-4.0,43.7,Market moving toward model (edge shrinking),KXNHLPTS-26DEC14BUFOTT-OTTMAMADIO22-1
+2026-12-14 02:01,NHL,BUF @ OTT,2026-12-14 11:00,Dylan Cozens,1+ points,12h,6h,59.0,55.0,-4.0,56.7,Market moving toward model (edge shrinking),KXNHLPTS-26DEC14BUFOTT-OTTDCOZENS24-1
+2026-12-14 02:01,NHL,BUF @ OTT,2026-12-14 11:00,Tim Stutzle,2+ assists,12h,6h,21.0,16.0,-5.0,14.7,Market moving toward model (edge shrinking),KXNHLAST-26DEC14BUFOTT-OTTTSTUTZLE18-2
+2026-12-14 02:01,NHL,BUF @ OTT,2026-12-14 11:00,Tim Stutzle,1+ assists,12h,6h,54.0,49.0,-5.0,46.3,Market moving toward model (edge shrinking),KXNHLAST-26DEC14BUFOTT-OTTTSTUTZLE18-1
+2026-12-14 02:01,NHL,BUF @ OTT,2026-12-14 11:00,Michael Amadio,1+ assists,12h,6h,32.0,28.0,-4.0,27.4,Market moving toward model (edge shrinking),KXNHLAST-26DEC14BUFOTT-OTTMAMADIO22-1
+2026-12-14 02:01,NHL,BUF @ OTT,2026-12-14 11:00,Dylan Cozens,2+ assists,12h,6h,13.0,7.0,-6.0,7.0,Market moving toward model (edge shrinking),KXNHLAST-26DEC14BUFOTT-OTTDCOZENS24-2
