@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-15 10:50 PT.
+Updated 2026-12-15 12:23 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-15 12:23 | DEN @ POR | Nikola Jokić | 25+ points | 12h → 6h | 52.0 → 56.0 | +4.0 | 53.6 | Market moving away from model (edge growing) |
 | 12-14 17:23 | NY @ HOU | Kevin Durant | 1+ threes | 3h → 1h | 82.0 → 86.0 | +4.0 | 83.2 | Market moving away from model (edge growing) |
 | 12-14 17:23 | NY @ HOU | Kevin Durant | 4+ assists | 3h → 1h | 61.0 → 68.0 | +7.0 | 66.8 | Market moving toward model (edge shrinking) |
 | 12-14 17:23 | NY @ HOU | Kevin Durant | 6+ assists | 3h → 1h | 27.0 → 34.0 | +7.0 | 33.7 | Market moving toward model (edge shrinking) |
@@ -107,13 +108,3 @@ Updated 2026-12-15 10:50 PT.
 | 12-13 13:00 | BUF @ GB | Jordan Love | 1+ passing touchdowns | 6h → 3h | 85.0 → 89.0 | +4.0 | 87.8 | Market moving toward model (edge shrinking) |
 | 12-13 13:00 | LAR @ SF | Blake Corum | 70+ rushing yards | 3h → 1h | 53.0 → 57.0 | +4.0 | 52.4 | Market moving away from model (edge growing) |
 | 12-13 13:00 | LAR @ SF | Blake Corum | 80+ rushing yards | 3h → 1h | 43.0 → 47.0 | +4.0 | 43.1 | Market moving away from model (edge growing) |
-| 12-13 11:54 | TOR @ OKC | Immanuel Quickley | 3+ threes | 3h → 1h | 57.0 → 52.0 | -5.0 | 52.5 | Market moving toward model (edge shrinking) |
-| 12-13 11:54 | TOR @ OKC | Scottie Barnes | 2+ threes | 3h → 1h | 38.0 → 34.0 | -4.0 | 34.0 | Market moving toward model (edge shrinking) |
-| 12-13 11:54 | TOR @ OKC | Scottie Barnes | 6+ rebounds | 3h → 1h | 66.0 → 70.0 | +4.0 | 64.7 | Market moving away from model (edge growing) |
-| 12-13 11:54 | TOR @ OKC | Scottie Barnes | 8+ rebounds | 3h → 1h | 39.0 → 45.0 | +6.0 | 39.1 | Market moving away from model (edge growing) |
-| 12-13 11:54 | TOR @ OKC | Shai Gilgeous-Alexander | 4+ rebounds | 3h → 1h | 62.0 → 66.0 | +4.0 | 64.2 | Market moving toward model (edge shrinking) |
-| 12-13 11:54 | BOS @ BKN | Jayson Tatum | 8+ assists | 3h → 1h | 36.0 → 41.0 | +5.0 | 34.9 | Market moving away from model (edge growing) |
-| 12-13 11:54 | BOS @ BKN | Jayson Tatum | 20+ points | 3h → 1h | 81.0 → 88.0 | +7.0 | 85.1 | Market moving toward model (edge shrinking) |
-| 12-13 11:54 | BOS @ BKN | Jayson Tatum | 25+ points | 3h → 1h | 61.0 → 69.0 | +8.0 | 63.7 | Market moving away from model (edge growing) |
-| 12-13 11:54 | BOS @ BKN | Jayson Tatum | 30+ points | 3h → 1h | 37.0 → 47.0 | +10.0 | 39.6 | Market moving away from model (edge growing) |
-| 12-13 11:54 | BOS @ BKN | Jayson Tatum | 35+ points | 3h → 1h | 19.0 → 25.0 | +6.0 | 19.9 | Market moving away from model (edge growing) |

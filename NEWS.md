@@ -1,138 +1,138 @@
 # Injury news vs line moves
 
-Updated 2026-12-15 10:50 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-15 12:23 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 25+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 20+ points | over ↓ | 26% | 26% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 15+ points | over ↓ | 54% | 54% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 10+ points | over ↓ | 82% | 82% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 12+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 10+ rebounds | over ↓ | 31% | 31% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 8+ rebounds | over ↓ | 54% | 54% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 6+ rebounds | over ↓ | 78% | 78% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 4+ rebounds | over ↓ | 93% | 93% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 8+ assists | over ↓ | 3% | 3% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 6+ assists | over ↓ | 13% | 13% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 4+ assists | over ↓ | 41% | 41% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 2+ assists | over ↓ | 82% | 82% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 5+ threes | over ↓ | 2% | 2% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 4+ threes | over ↓ | 5% | 5% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 3+ threes | over ↓ | 14% | 14% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 2+ threes | over ↓ | 37% | 37% | +0 | just seen |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 1+ threes | over ↓ | 70% | 70% | +0 | just seen |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 25+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 20+ points | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 15+ points | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 10+ points | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 12+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 10+ rebounds | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 8+ rebounds | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 6+ rebounds | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 4+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 8+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 6+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 4+ assists | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 2+ assists | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 5+ threes | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 4+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 3+ threes | over ↓ | 14% | 15% | +1 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 2+ threes | over ↓ | 37% | 35% | -2 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 1+ threes | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
 | 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 3+ points | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ points | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ points | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
 | 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 3+ goals | over ↓ | 1% | 1% | +0 | **NOT PRICED YET** |
 | 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ goals | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
-| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ assists | over ↓ | 34% | 35% | +1 | **NOT PRICED YET** |
-| 12-15 09:33 | WPG @ STL | Alex Iafallo (WPG, prop): Active → Day-To-Day | Alex Iafallo 2+ goals | over ↓ | 1% | 2% | +1 | **NOT PRICED YET** |
-| 12-15 09:33 | WPG @ STL | Alex Iafallo (WPG, prop): Active → Day-To-Day | Alex Iafallo 1+ goals | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-15 09:33 | WPG @ STL | Alex Iafallo (WPG, prop): Active → Day-To-Day | Alex Iafallo 2+ goals | over ↓ | 1% | 1% | +0 | **NOT PRICED YET** |
+| 12-15 09:33 | WPG @ STL | Alex Iafallo (WPG, prop): Active → Day-To-Day | Alex Iafallo 1+ goals | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 2+ points | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 1+ points | over ↑ | 41% | 40% | -1 | **NOT PRICED YET** |
-| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 2+ goals | over ↑ | 3% | 2% | -1 | **NOT PRICED YET** |
+| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 2+ goals | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 1+ goals | over ↑ | 17% | 18% | +1 | **NOT PRICED YET** |
 | 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 1+ assists | over ↑ | 26% | 25% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ points | over ↓ | 84% | 86% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 40% | 41% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 63% | 65% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 5+ points | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 15+ points | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 10+ points | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 15+ points | over ↓ | 15% | 17% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 10+ points | over ↓ | 41% | 42% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 25+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 20+ points | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 15+ points | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ points | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 20+ points | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 20+ points | over ↓ | 7% | 9% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 15+ points | over ↓ | 22% | 26% | +4 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 10+ points | over ↓ | 52% | 56% | +4 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 20+ points | over ↓ | 12% | 14% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 15+ points | over ↓ | 34% | 37% | +3 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 10+ points | over ↓ | 68% | 70% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 10+ points | over ↓ | 68% | 71% | +3 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 25+ points | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 20+ points | over ↑ | 42% | 42% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 15+ points | over ↑ | 72% | 70% | -2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 10+ points | over ↑ | 91% | 90% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 92% | 93% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 44% | 45% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 8+ rebounds | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 6+ rebounds | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ rebounds | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 6+ rebounds | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ rebounds | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ rebounds | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ rebounds | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ rebounds | over ↓ | 25% | 23% | -2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ rebounds | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ rebounds | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ rebounds | over ↓ | 80% | 79% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ rebounds | over ↓ | 96% | 97% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 8+ rebounds | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ rebounds | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ rebounds | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ rebounds | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ rebounds | over ↓ | 95% | 94% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ rebounds | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ rebounds | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ rebounds | over ↓ | 57% | 58% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ rebounds | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ rebounds | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ rebounds | over ↑ | 34% | 34% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ rebounds | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ rebounds | over ↑ | 93% | 92% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ rebounds | over ↑ | 66% | 67% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ rebounds | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 15% | 17% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 86% | 84% | -2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ assists | over ↓ | 48% | 49% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ assists | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ assists | over ↓ | 48% | 50% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ assists | over ↓ | 75% | 76% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ assists | over ↓ | 93% | 92% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 12+ assists | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ assists | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 12+ assists | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ assists | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ assists | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ assists | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ assists | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ assists | over ↓ | 54% | 55% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ assists | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ assists | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ assists | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ assists | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ assists | over ↑ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ assists | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ assists | over ↑ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ assists | over ↑ | 70% | 68% | -2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ assists | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 43% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 68% | 69% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 68% | 67% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ threes | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 3+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ threes | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 1+ threes | over ↓ | 58% | 60% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ threes | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 1+ threes | over ↓ | 58% | 59% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 5+ threes | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ threes | over ↓ | 16% | 17% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 3+ threes | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 3+ threes | over ↓ | 34% | 36% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ threes | over ↓ | 60% | 63% | +3 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 1+ threes | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ threes | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ threes | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ threes | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 3+ threes | over ↓ | 45% | 47% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ threes | over ↓ | 69% | 71% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ threes | over ↓ | 69% | 70% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 1+ threes | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 5+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ threes | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ threes | over ↓ | 21% | 20% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 3+ threes | over ↓ | 39% | 40% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ threes | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ threes | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 1+ threes | over ↓ | 87% | 88% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 5+ threes | over ↑ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ threes | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 3+ threes | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 3+ threes | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ threes | over ↑ | 33% | 34% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 1+ threes | over ↑ | 67% | 68% | +1 | **NOT PRICED YET** |
 | 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 25+ points | over ↓ | 11% | 11% | +0 | game started |
@@ -943,95 +943,3 @@ Updated 2026-12-15 10:50 PT. Status changes in the last 48h for star prop player
 | 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 3+ threes | over ↑ | 58% | 59% | +1 | game started |
 | 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ threes | over ↑ | 79% | 79% | +0 | game started |
 | 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 1+ threes | over ↑ | 93% | 93% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 15+ points | over ↑ | 14% | 14% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 10+ points | over ↑ | 41% | 41% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 5+ points | over ↑ | 79% | 79% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 20+ points | over ↑ | 21% | 21% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 15+ points | over ↑ | 47% | 47% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 10+ points | over ↑ | 77% | 77% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 40+ points | over ↑ | 17% | 17% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 35+ points | over ↑ | 34% | 34% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 30+ points | over ↑ | 57% | 57% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 25+ points | over ↑ | 78% | 78% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 20+ points | over ↑ | 11% | 11% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 15+ points | over ↑ | 32% | 32% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 10+ points | over ↑ | 65% | 65% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 5+ points | over ↑ | 91% | 91% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 25+ points | over ↑ | 16% | 16% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 20+ points | over ↑ | 38% | 38% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 15+ points | over ↑ | 67% | 67% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 10+ points | over ↑ | 89% | 89% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 15+ points | over ↑ | 12% | 12% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 10+ points | over ↑ | 38% | 38% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 5+ points | over ↑ | 76% | 76% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 14+ rebounds | over ↑ | 16% | 16% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 8+ rebounds | over ↑ | 6% | 6% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 6+ rebounds | over ↑ | 21% | 21% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 4+ rebounds | over ↑ | 52% | 52% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 2+ rebounds | over ↑ | 86% | 86% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 8+ rebounds | over ↑ | 3% | 3% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 6+ rebounds | over ↑ | 13% | 13% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 4+ rebounds | over ↑ | 41% | 41% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 2+ rebounds | over ↑ | 81% | 81% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 8+ rebounds | over ↑ | 11% | 11% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 6+ rebounds | over ↑ | 31% | 31% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 4+ rebounds | over ↑ | 66% | 66% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 2+ rebounds | over ↑ | 92% | 92% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 12+ rebounds | over ↑ | 33% | 33% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 10+ rebounds | over ↑ | 52% | 52% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 8+ rebounds | over ↑ | 69% | 69% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 6+ rebounds | over ↑ | 88% | 88% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 4+ rebounds | over ↑ | 97% | 97% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 8+ rebounds | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 6+ rebounds | over ↑ | 20% | 20% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 4+ rebounds | over ↑ | 51% | 51% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 2+ rebounds | over ↑ | 88% | 88% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 8+ rebounds | over ↑ | 15% | 15% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 6+ rebounds | over ↑ | 36% | 36% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 4+ rebounds | over ↑ | 66% | 66% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 2+ rebounds | over ↑ | 92% | 92% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 6+ assists | over ↑ | 8% | 8% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 4+ assists | over ↑ | 32% | 32% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 2+ assists | over ↑ | 75% | 75% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 6+ assists | over ↑ | 2% | 2% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 4+ assists | over ↑ | 10% | 10% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 2+ assists | over ↑ | 47% | 47% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 8+ assists | over ↑ | 21% | 21% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 6+ assists | over ↑ | 46% | 46% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 4+ assists | over ↑ | 78% | 78% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 2+ assists | over ↑ | 97% | 97% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 6+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 4+ assists | over ↑ | 22% | 22% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Aday Mara 2+ assists | over ↑ | 61% | 61% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 8+ assists | over ↑ | 7% | 7% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 6+ assists | over ↑ | 22% | 22% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 4+ assists | over ↑ | 54% | 54% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 2+ assists | over ↑ | 89% | 89% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 6+ assists | over ↑ | 2% | 2% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 4+ assists | over ↑ | 9% | 9% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 2+ assists | over ↑ | 45% | 45% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 5+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 4+ threes | over ↑ | 8% | 8% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 3+ threes | over ↑ | 19% | 19% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 2+ threes | over ↑ | 43% | 43% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Alex Caruso 1+ threes | over ↑ | 75% | 75% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 5+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 4+ threes | over ↑ | 24% | 24% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 3+ threes | over ↑ | 44% | 44% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 2+ threes | over ↑ | 68% | 68% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Jared McCain 1+ threes | over ↑ | 89% | 89% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 5+ threes | over ↑ | 7% | 7% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 4+ threes | over ↑ | 15% | 15% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 3+ threes | over ↑ | 34% | 34% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 2+ threes | over ↑ | 59% | 59% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Shai Gilgeous-Alexander 1+ threes | over ↑ | 84% | 84% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 5+ threes | over ↑ | 2% | 2% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 4+ threes | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 3+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 2+ threes | over ↑ | 30% | 30% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Ajay Mitchell 1+ threes | over ↑ | 66% | 66% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 5+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 4+ threes | over ↑ | 7% | 7% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 3+ threes | over ↑ | 18% | 18% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 2+ threes | over ↑ | 40% | 40% | +0 | game started |
-| 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 1+ threes | over ↑ | 73% | 73% | +0 | game started |
