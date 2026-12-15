@@ -1,186 +1,186 @@
 # Injury news vs line moves
 
-Updated 2026-12-14 17:42 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-14 19:23 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 25+ points | over ↓ | 11% | 11% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 20+ points | over ↓ | 26% | 25% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 15+ points | over ↓ | 51% | 51% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 10+ points | over ↓ | 77% | 77% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 5+ points | over ↓ | 86% | 85% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 20+ points | over ↓ | 5% | 5% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 15+ points | over ↓ | 16% | 16% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 10+ points | over ↓ | 49% | 50% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 25+ points | over ↓ | 15% | 15% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 20+ points | over ↓ | 35% | 36% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 15+ points | over ↓ | 64% | 64% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 10+ points | over ↓ | 88% | 88% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 25+ points | over ↓ | 8% | 8% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 20+ points | over ↓ | 22% | 22% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 15+ points | over ↓ | 50% | 50% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 10+ points | over ↓ | 80% | 80% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 25+ points | over ↓ | 16% | 16% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 20+ points | over ↓ | 36% | 37% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 15+ points | over ↓ | 64% | 64% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 10+ points | over ↓ | 88% | 88% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 6+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 4+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 2+ rebounds | over ↓ | 71% | 71% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 10+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 16+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 8+ rebounds | over ↓ | 80% | 79% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 6+ rebounds | over ↓ | 92% | 92% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 14+ rebounds | over ↓ | 22% | 21% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 12+ rebounds | over ↓ | 40% | 40% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 10+ rebounds | over ↓ | 60% | 60% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 8+ rebounds | over ↓ | 22% | 23% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 6+ rebounds | over ↓ | 48% | 48% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 4+ rebounds | over ↓ | 78% | 78% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 2+ rebounds | over ↓ | 97% | 96% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 8+ rebounds | over ↓ | 21% | 21% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 6+ rebounds | over ↓ | 47% | 47% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 4+ rebounds | over ↓ | 77% | 78% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 2+ rebounds | over ↓ | 96% | 96% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 8+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 6+ rebounds | over ↓ | 23% | 23% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 4+ rebounds | over ↓ | 55% | 55% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 2+ rebounds | over ↓ | 89% | 89% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 8+ assists | over ↓ | 9% | 9% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 6+ assists | over ↓ | 26% | 25% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 4+ assists | over ↓ | 57% | 57% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 2+ assists | over ↓ | 90% | 89% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 6+ assists | over ↓ | 4% | 3% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 4+ assists | over ↓ | 14% | 14% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 2+ assists | over ↓ | 56% | 56% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 8+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 6+ assists | over ↓ | 14% | 14% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 4+ assists | over ↓ | 41% | 43% | +2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 2+ assists | over ↓ | 84% | 84% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 6+ assists | over ↓ | 6% | 5% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 4+ assists | over ↓ | 24% | 24% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 2+ assists | over ↓ | 69% | 69% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 8+ assists | over ↓ | 5% | 5% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 6+ assists | over ↓ | 19% | 18% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 4+ assists | over ↓ | 49% | 51% | +2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 2+ assists | over ↓ | 86% | 86% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 5+ threes | over ↓ | 18% | 18% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 4+ threes | over ↓ | 34% | 33% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 3+ threes | over ↓ | 55% | 55% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 2+ threes | over ↓ | 75% | 75% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 1+ threes | over ↓ | 93% | 92% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 4+ threes | over ↓ | 9% | 9% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 3+ threes | over ↓ | 22% | 22% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 2+ threes | over ↓ | 44% | 44% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 1+ threes | over ↓ | 76% | 76% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 5+ threes | over ↓ | 4% | 3% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 4+ threes | over ↓ | 8% | 8% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 3+ threes | over ↓ | 19% | 19% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 2+ threes | over ↓ | 43% | 42% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 1+ threes | over ↓ | 75% | 75% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 5+ threes | over ↓ | 8% | 7% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 4+ threes | over ↓ | 17% | 17% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 3+ threes | over ↓ | 36% | 36% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 2+ threes | over ↓ | 61% | 61% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 1+ threes | over ↓ | 86% | 85% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 20+ points | over ↓ | 11% | 11% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 15+ points | over ↓ | 27% | 25% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 10+ points | over ↓ | 58% | 58% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 30+ points | over ↓ | 9% | 8% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 15+ points | over ↓ | 8% | 8% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 10+ points | over ↓ | 28% | 28% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 5+ points | over ↓ | 72% | 70% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 25+ points | over ↓ | 24% | 21% | -3 | priced in |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 20+ points | over ↓ | 48% | 45% | -3 | priced in |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 15+ points | over ↓ | 74% | 70% | -4 | priced in |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 10+ points | over ↓ | 91% | 90% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 25+ points | over ↓ | 9% | 8% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 20+ points | over ↓ | 24% | 24% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 15+ points | over ↓ | 52% | 52% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 10+ points | over ↓ | 80% | 80% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 20+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 15+ points | over ↓ | 27% | 30% | +3 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 10+ points | over ↓ | 60% | 60% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 25+ points | over ↓ | 15% | 15% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 20+ points | over ↓ | 35% | 35% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 15+ points | over ↓ | 64% | 63% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 10+ points | over ↓ | 87% | 86% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 8+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 6+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 4+ rebounds | over ↓ | 43% | 41% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 2+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 10+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 12+ rebounds | over ↓ | 18% | 16% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 10+ rebounds | over ↓ | 34% | 33% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 8+ rebounds | over ↓ | 55% | 53% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 6+ rebounds | over ↓ | 77% | 74% | -3 | priced in |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 4+ rebounds | over ↓ | 91% | 90% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 8+ rebounds | over ↓ | 7% | 7% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 6+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 4+ rebounds | over ↓ | 54% | 54% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 2+ rebounds | over ↓ | 89% | 89% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 8+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 6+ rebounds | over ↓ | 24% | 24% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 4+ rebounds | over ↓ | 57% | 56% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 8+ rebounds | over ↓ | 12% | 13% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 6+ rebounds | over ↓ | 32% | 32% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 4+ rebounds | over ↓ | 63% | 65% | +2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 2+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 8+ rebounds | over ↓ | 27% | 25% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 6+ rebounds | over ↓ | 52% | 51% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 4+ rebounds | over ↓ | 79% | 79% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 2+ rebounds | over ↓ | 98% | 97% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 6+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 4+ assists | over ↓ | 17% | 14% | -3 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 2+ assists | over ↓ | 56% | 56% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 10+ assists | over ↓ | 12% | 9% | -3 | priced in |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 8+ assists | over ↓ | 23% | 22% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 6+ assists | over ↓ | 51% | 48% | -3 | priced in |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 4+ assists | over ↓ | 78% | 76% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 2+ assists | over ↓ | 96% | 96% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 10+ assists | over ↓ | 15% | 15% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 8+ assists | over ↓ | 34% | 33% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 6+ assists | over ↓ | 62% | 62% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 4+ assists | over ↓ | 88% | 87% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 8+ assists | over ↓ | 8% | 8% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 6+ assists | over ↓ | 23% | 23% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 4+ assists | over ↓ | 57% | 56% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 2+ assists | over ↓ | 90% | 90% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 4+ assists | over ↓ | 11% | 11% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 2+ assists | over ↓ | 49% | 50% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 4+ assists | over ↓ | 10% | 10% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 2+ assists | over ↓ | 48% | 47% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 5+ threes | over ↓ | 7% | 6% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 4+ threes | over ↓ | 13% | 14% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 3+ threes | over ↓ | 29% | 28% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 2+ threes | over ↓ | 52% | 52% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 1+ threes | over ↓ | 79% | 81% | +2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 5+ threes | over ↓ | 8% | 7% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 4+ threes | over ↓ | 18% | 16% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 3+ threes | over ↓ | 36% | 36% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 2+ threes | over ↓ | 60% | 59% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 1+ threes | over ↓ | 86% | 84% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 5+ threes | over ↓ | 5% | 4% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 4+ threes | over ↓ | 11% | 10% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 3+ threes | over ↓ | 23% | 23% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 2+ threes | over ↓ | 49% | 47% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 1+ threes | over ↓ | 79% | 77% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 4+ threes | over ↓ | 8% | 8% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 3+ threes | over ↓ | 19% | 20% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 2+ threes | over ↓ | 42% | 43% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 1+ threes | over ↓ | 74% | 75% | +1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 5+ threes | over ↓ | 15% | 15% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 4+ threes | over ↓ | 29% | 27% | -2 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 3+ threes | over ↓ | 49% | 49% | +0 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 2+ threes | over ↓ | 73% | 72% | -1 | just seen |
-| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 1+ threes | over ↓ | 91% | 90% | -1 | just seen |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 25+ points | over ↓ | 11% | 11% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 20+ points | over ↓ | 26% | 25% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 15+ points | over ↓ | 51% | 51% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 10+ points | over ↓ | 77% | 77% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 5+ points | over ↓ | 86% | 85% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 20+ points | over ↓ | 5% | 5% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 15+ points | over ↓ | 16% | 16% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 10+ points | over ↓ | 49% | 50% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 25+ points | over ↓ | 15% | 15% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 20+ points | over ↓ | 35% | 36% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 15+ points | over ↓ | 64% | 64% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 10+ points | over ↓ | 88% | 88% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 25+ points | over ↓ | 8% | 8% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 20+ points | over ↓ | 22% | 22% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 15+ points | over ↓ | 50% | 50% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 10+ points | over ↓ | 80% | 80% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 25+ points | over ↓ | 16% | 16% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 20+ points | over ↓ | 36% | 37% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 15+ points | over ↓ | 64% | 64% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 10+ points | over ↓ | 88% | 88% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 6+ rebounds | over ↓ | 8% | 8% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 4+ rebounds | over ↓ | 29% | 29% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 2+ rebounds | over ↓ | 71% | 71% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 10+ rebounds | over ↓ | 8% | 8% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 16+ rebounds | over ↓ | 11% | 11% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 8+ rebounds | over ↓ | 80% | 79% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 6+ rebounds | over ↓ | 92% | 92% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 14+ rebounds | over ↓ | 22% | 21% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 12+ rebounds | over ↓ | 40% | 40% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 10+ rebounds | over ↓ | 60% | 60% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 8+ rebounds | over ↓ | 22% | 23% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 6+ rebounds | over ↓ | 48% | 48% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 4+ rebounds | over ↓ | 78% | 78% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 2+ rebounds | over ↓ | 97% | 96% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 8+ rebounds | over ↓ | 21% | 21% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 6+ rebounds | over ↓ | 47% | 47% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 4+ rebounds | over ↓ | 77% | 78% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 2+ rebounds | over ↓ | 96% | 96% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 8+ rebounds | over ↓ | 8% | 8% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 6+ rebounds | over ↓ | 23% | 23% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 4+ rebounds | over ↓ | 55% | 55% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 2+ rebounds | over ↓ | 89% | 89% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 8+ assists | over ↓ | 9% | 9% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 6+ assists | over ↓ | 26% | 25% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 4+ assists | over ↓ | 57% | 57% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 2+ assists | over ↓ | 90% | 89% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 6+ assists | over ↓ | 4% | 3% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 4+ assists | over ↓ | 14% | 14% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Rudy Gobert 2+ assists | over ↓ | 56% | 56% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 8+ assists | over ↓ | 4% | 4% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 6+ assists | over ↓ | 14% | 14% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 4+ assists | over ↓ | 41% | 43% | +2 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 2+ assists | over ↓ | 84% | 84% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 6+ assists | over ↓ | 6% | 5% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 4+ assists | over ↓ | 24% | 24% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 2+ assists | over ↓ | 69% | 69% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 8+ assists | over ↓ | 5% | 5% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 6+ assists | over ↓ | 19% | 18% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 4+ assists | over ↓ | 49% | 51% | +2 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 2+ assists | over ↓ | 86% | 86% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 5+ threes | over ↓ | 18% | 18% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 4+ threes | over ↓ | 34% | 33% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 3+ threes | over ↓ | 55% | 55% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 2+ threes | over ↓ | 75% | 75% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 1+ threes | over ↓ | 93% | 92% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 5+ threes | over ↓ | 4% | 4% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 4+ threes | over ↓ | 9% | 9% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 3+ threes | over ↓ | 22% | 22% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 2+ threes | over ↓ | 44% | 44% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jaden McDaniels 1+ threes | over ↓ | 76% | 76% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 5+ threes | over ↓ | 4% | 3% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 4+ threes | over ↓ | 8% | 8% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 3+ threes | over ↓ | 19% | 19% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 2+ threes | over ↓ | 43% | 42% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Jonathan Kuminga 1+ threes | over ↓ | 75% | 75% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 5+ threes | over ↓ | 8% | 7% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 4+ threes | over ↓ | 17% | 17% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 3+ threes | over ↓ | 36% | 36% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 2+ threes | over ↓ | 61% | 61% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Ayo Dosunmu 1+ threes | over ↓ | 86% | 85% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 20+ points | over ↓ | 11% | 11% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 15+ points | over ↓ | 27% | 25% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 10+ points | over ↓ | 58% | 58% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 30+ points | over ↓ | 9% | 8% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 15+ points | over ↓ | 8% | 8% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 10+ points | over ↓ | 28% | 28% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 5+ points | over ↓ | 72% | 70% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 25+ points | over ↓ | 24% | 21% | -3 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 20+ points | over ↓ | 48% | 45% | -3 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 15+ points | over ↓ | 74% | 70% | -4 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 10+ points | over ↓ | 91% | 90% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 25+ points | over ↓ | 9% | 8% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 20+ points | over ↓ | 24% | 24% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 15+ points | over ↓ | 52% | 52% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 10+ points | over ↓ | 80% | 80% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 20+ points | over ↓ | 9% | 9% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 15+ points | over ↓ | 27% | 30% | +3 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 10+ points | over ↓ | 60% | 60% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 25+ points | over ↓ | 15% | 15% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 20+ points | over ↓ | 35% | 35% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 15+ points | over ↓ | 64% | 63% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 10+ points | over ↓ | 87% | 86% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 8+ rebounds | over ↓ | 6% | 6% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 6+ rebounds | over ↓ | 16% | 16% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 4+ rebounds | over ↓ | 43% | 41% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 2+ rebounds | over ↓ | 81% | 81% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 10+ rebounds | over ↓ | 11% | 11% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 12+ rebounds | over ↓ | 18% | 16% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 10+ rebounds | over ↓ | 34% | 33% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 8+ rebounds | over ↓ | 55% | 53% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 6+ rebounds | over ↓ | 77% | 74% | -3 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 4+ rebounds | over ↓ | 91% | 90% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 8+ rebounds | over ↓ | 7% | 7% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 6+ rebounds | over ↓ | 20% | 20% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 4+ rebounds | over ↓ | 54% | 54% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 2+ rebounds | over ↓ | 89% | 89% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 8+ rebounds | over ↓ | 8% | 8% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 6+ rebounds | over ↓ | 24% | 24% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 4+ rebounds | over ↓ | 57% | 56% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 2+ rebounds | over ↓ | 90% | 90% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 8+ rebounds | over ↓ | 12% | 13% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 6+ rebounds | over ↓ | 32% | 32% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 4+ rebounds | over ↓ | 63% | 65% | +2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 2+ rebounds | over ↓ | 91% | 91% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 8+ rebounds | over ↓ | 27% | 25% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 6+ rebounds | over ↓ | 52% | 51% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 4+ rebounds | over ↓ | 79% | 79% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 2+ rebounds | over ↓ | 98% | 97% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 6+ assists | over ↓ | 4% | 4% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 4+ assists | over ↓ | 17% | 14% | -3 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 2+ assists | over ↓ | 56% | 56% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 10+ assists | over ↓ | 12% | 9% | -3 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 8+ assists | over ↓ | 23% | 22% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 6+ assists | over ↓ | 51% | 48% | -3 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 4+ assists | over ↓ | 78% | 76% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Jusuf Nurkić 2+ assists | over ↓ | 96% | 96% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 10+ assists | over ↓ | 15% | 15% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 8+ assists | over ↓ | 34% | 33% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 6+ assists | over ↓ | 62% | 62% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 4+ assists | over ↓ | 88% | 87% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 8+ assists | over ↓ | 8% | 8% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 6+ assists | over ↓ | 23% | 23% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 4+ assists | over ↓ | 57% | 56% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 2+ assists | over ↓ | 90% | 90% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 6+ assists | over ↓ | 3% | 3% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 4+ assists | over ↓ | 11% | 11% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 2+ assists | over ↓ | 49% | 50% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 6+ assists | over ↓ | 2% | 2% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 4+ assists | over ↓ | 10% | 10% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 2+ assists | over ↓ | 48% | 47% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 5+ threes | over ↓ | 7% | 6% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 4+ threes | over ↓ | 13% | 14% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 3+ threes | over ↓ | 29% | 28% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 2+ threes | over ↓ | 52% | 52% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Brice Sensabaugh 1+ threes | over ↓ | 79% | 81% | +2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 5+ threes | over ↓ | 8% | 7% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 4+ threes | over ↓ | 18% | 16% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 3+ threes | over ↓ | 36% | 36% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 2+ threes | over ↓ | 60% | 59% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Keyonte George 1+ threes | over ↓ | 86% | 84% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 5+ threes | over ↓ | 5% | 4% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 4+ threes | over ↓ | 11% | 10% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 3+ threes | over ↓ | 23% | 23% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 2+ threes | over ↓ | 49% | 47% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Darryn Peterson 1+ threes | over ↓ | 79% | 77% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 5+ threes | over ↓ | 3% | 3% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 4+ threes | over ↓ | 8% | 8% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 3+ threes | over ↓ | 19% | 20% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 2+ threes | over ↓ | 42% | 43% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Ace Bailey 1+ threes | over ↓ | 74% | 75% | +1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 5+ threes | over ↓ | 15% | 15% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 4+ threes | over ↓ | 29% | 27% | -2 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 3+ threes | over ↓ | 49% | 49% | +0 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 2+ threes | over ↓ | 73% | 72% | -1 | game started |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. (UTAH, prop): Out → Active | Lauri Markkanen 1+ threes | over ↓ | 91% | 90% | -1 | game started |
 | 12-14 17:23 | NY @ HOU | Alperen Sengun (HOU, regular 14%): Day-To-Day → Out | Jabari Smith Jr. 25+ points | over ↑ | 10% | 10% | +0 | game started |
 | 12-14 17:23 | NY @ HOU | Alperen Sengun (HOU, regular 14%): Day-To-Day → Out | Reed Sheppard 5+ points | over ↑ | 88% | 88% | +0 | game started |
 | 12-14 17:23 | NY @ HOU | Alperen Sengun (HOU, regular 14%): Day-To-Day → Out | Tari Eason 5+ points | over ↑ | 90% | 90% | +0 | game started |
@@ -455,95 +455,95 @@ Updated 2026-12-14 17:42 PT. Status changes in the last 48h for star prop player
 | 12-14 07:58 | WSH @ BOS | Payton Pritchard (BOS, prop): Active → Day-To-Day | Payton Pritchard 3+ threes | over ↓ | 56% | 58% | +2 | game started |
 | 12-14 07:58 | WSH @ BOS | Payton Pritchard (BOS, prop): Active → Day-To-Day | Payton Pritchard 2+ threes | over ↓ | 77% | 91% | +14 | game started |
 | 12-14 07:58 | WSH @ BOS | Payton Pritchard (BOS, prop): Active → Day-To-Day | Payton Pritchard 1+ threes | over ↓ | 91% | 95% | +4 | game started |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 25+ points | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 20+ points | over ↑ | 25% | 23% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 15+ points | over ↑ | 52% | 51% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 10+ points | over ↑ | 80% | 81% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 30+ points | over ↑ | 20% | 17% | -3 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 25+ points | over ↑ | 42% | 35% | -7 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 20+ points | over ↑ | 67% | 59% | -8 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 15+ points | over ↑ | 85% | 82% | -3 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 20+ points | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 15+ points | over ↑ | 26% | 24% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 10+ points | over ↑ | 59% | 57% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 20+ points | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 15+ points | over ↑ | 27% | 27% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 10+ points | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 25+ points | over ↑ | 16% | 11% | -5 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 20+ points | over ↑ | 35% | 28% | -7 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 15+ points | over ↑ | 63% | 56% | -7 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 10+ points | over ↑ | 85% | 82% | -3 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 8+ rebounds | over ↑ | 65% | 59% | -6 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 6+ rebounds | over ↑ | 83% | 81% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 4+ rebounds | over ↑ | 95% | 95% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 12+ rebounds | over ↑ | 24% | 19% | -5 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 10+ rebounds | over ↑ | 42% | 36% | -6 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 8+ rebounds | over ↑ | 4% | 5% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 6+ rebounds | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 4+ rebounds | over ↑ | 44% | 46% | +2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 2+ rebounds | over ↑ | 82% | 84% | +2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 8+ rebounds | over ↑ | 7% | 8% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 6+ rebounds | over ↑ | 23% | 21% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 4+ rebounds | over ↑ | 54% | 54% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 2+ rebounds | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 8+ rebounds | over ↑ | 58% | 57% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 6+ rebounds | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 4+ rebounds | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 12+ rebounds | over ↑ | 18% | 16% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 10+ rebounds | over ↑ | 36% | 36% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 8+ rebounds | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 6+ rebounds | over ↑ | 28% | 23% | -5 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 4+ rebounds | over ↑ | 58% | 55% | -3 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 2+ rebounds | over ↑ | 89% | 90% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 10+ assists | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 6+ assists | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 4+ assists | over ↑ | 31% | 33% | +2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 2+ assists | over ↑ | 74% | 76% | +2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 8+ assists | over ↑ | 3% | 4% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 6+ assists | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 4+ assists | over ↑ | 40% | 40% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 2+ assists | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 8+ assists | over ↑ | 35% | 33% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 6+ assists | over ↑ | 62% | 61% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 4+ assists | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 10+ assists | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 8+ assists | over ↑ | 29% | 30% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 6+ assists | over ↑ | 58% | 56% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 4+ assists | over ↑ | 84% | 85% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 2+ assists | over ↑ | 98% | 99% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 6+ assists | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 4+ assists | over ↑ | 27% | 23% | -4 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 2+ assists | over ↑ | 71% | 69% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 5+ threes | over ↑ | 6% | 7% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 4+ threes | over ↑ | 15% | 14% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 3+ threes | over ↑ | 33% | 31% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 2+ threes | over ↑ | 58% | 57% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 1+ threes | over ↑ | 83% | 85% | +2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 5+ threes | over ↑ | 22% | 23% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 4+ threes | over ↑ | 39% | 38% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 3+ threes | over ↑ | 60% | 58% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 2+ threes | over ↑ | 80% | 82% | +2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 1+ threes | over ↑ | 93% | 94% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 4+ threes | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 3+ threes | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 2+ threes | over ↑ | 24% | 21% | -3 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 1+ threes | over ↑ | 56% | 54% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 4+ threes | over ↑ | 19% | 3% | -16 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 3+ threes | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 2+ threes | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 1+ threes | over ↑ | 39% | 38% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 5+ threes | over ↑ | 20% | 15% | -5 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 4+ threes | over ↑ | 37% | 29% | -8 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 3+ threes | over ↑ | 56% | 50% | -6 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 2+ threes | over ↑ | 78% | 72% | -6 | **NOT PRICED YET** |
-| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 1+ threes | over ↑ | 91% | 91% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 3+ points | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 2+ points | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 1+ points | over ↓ | 55% | 57% | +2 | **NOT PRICED YET** |
-| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 2+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 1+ goals | over ↓ | 29% | 30% | +1 | **NOT PRICED YET** |
-| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 2+ assists | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
-| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 1+ assists | over ↓ | 37% | 38% | +1 | **NOT PRICED YET** |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 25+ points | over ↑ | 9% | 8% | -1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 20+ points | over ↑ | 25% | 23% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 15+ points | over ↑ | 52% | 51% | -1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 10+ points | over ↑ | 80% | 81% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 30+ points | over ↑ | 20% | 17% | -3 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 25+ points | over ↑ | 42% | 35% | -7 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 20+ points | over ↑ | 67% | 59% | -8 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 15+ points | over ↑ | 85% | 82% | -3 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 20+ points | over ↑ | 8% | 8% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 15+ points | over ↑ | 26% | 24% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 10+ points | over ↑ | 59% | 57% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 20+ points | over ↑ | 9% | 9% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 15+ points | over ↑ | 27% | 27% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 10+ points | over ↑ | 63% | 63% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 25+ points | over ↑ | 16% | 11% | -5 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 20+ points | over ↑ | 35% | 28% | -7 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 15+ points | over ↑ | 63% | 56% | -7 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 10+ points | over ↑ | 85% | 82% | -3 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 8+ rebounds | over ↑ | 65% | 59% | -6 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 6+ rebounds | over ↑ | 83% | 81% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 4+ rebounds | over ↑ | 95% | 95% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 12+ rebounds | over ↑ | 24% | 19% | -5 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 10+ rebounds | over ↑ | 42% | 36% | -6 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 8+ rebounds | over ↑ | 4% | 5% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 6+ rebounds | over ↑ | 16% | 16% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 4+ rebounds | over ↑ | 44% | 46% | +2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 2+ rebounds | over ↑ | 82% | 84% | +2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 8+ rebounds | over ↑ | 7% | 8% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 6+ rebounds | over ↑ | 23% | 21% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 4+ rebounds | over ↑ | 54% | 54% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 2+ rebounds | over ↑ | 87% | 87% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 8+ rebounds | over ↑ | 58% | 57% | -1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 6+ rebounds | over ↑ | 81% | 81% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 4+ rebounds | over ↑ | 94% | 94% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 12+ rebounds | over ↑ | 18% | 16% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 10+ rebounds | over ↑ | 36% | 36% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 8+ rebounds | over ↑ | 10% | 8% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 6+ rebounds | over ↑ | 28% | 23% | -5 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 4+ rebounds | over ↑ | 58% | 55% | -3 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 2+ rebounds | over ↑ | 89% | 90% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 10+ assists | over ↑ | 12% | 12% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 6+ assists | over ↑ | 8% | 9% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 4+ assists | over ↑ | 31% | 33% | +2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 2+ assists | over ↑ | 74% | 76% | +2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 8+ assists | over ↑ | 3% | 4% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 6+ assists | over ↑ | 13% | 13% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 4+ assists | over ↑ | 40% | 40% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 2+ assists | over ↑ | 82% | 82% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 8+ assists | over ↑ | 35% | 33% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 6+ assists | over ↑ | 62% | 61% | -1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 4+ assists | over ↑ | 85% | 85% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 10+ assists | over ↑ | 16% | 15% | -1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 8+ assists | over ↑ | 29% | 30% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 6+ assists | over ↑ | 58% | 56% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 4+ assists | over ↑ | 84% | 85% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 2+ assists | over ↑ | 98% | 99% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 6+ assists | over ↑ | 7% | 7% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 4+ assists | over ↑ | 27% | 23% | -4 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 2+ assists | over ↑ | 71% | 69% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 5+ threes | over ↑ | 6% | 7% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 4+ threes | over ↑ | 15% | 14% | -1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 3+ threes | over ↑ | 33% | 31% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 2+ threes | over ↑ | 58% | 57% | -1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Onyeka Okongwu 1+ threes | over ↑ | 83% | 85% | +2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 5+ threes | over ↑ | 22% | 23% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 4+ threes | over ↑ | 39% | 38% | -1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 3+ threes | over ↑ | 60% | 58% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 2+ threes | over ↑ | 80% | 82% | +2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Nickeil Alexander-Walker 1+ threes | over ↑ | 93% | 94% | +1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 4+ threes | over ↑ | 3% | 3% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 3+ threes | over ↑ | 8% | 8% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 2+ threes | over ↑ | 24% | 21% | -3 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Kingston Flemings 1+ threes | over ↑ | 56% | 54% | -2 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 4+ threes | over ↑ | 19% | 3% | -16 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 3+ threes | over ↑ | 4% | 3% | -1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 2+ threes | over ↑ | 11% | 11% | +0 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Dyson Daniels 1+ threes | over ↑ | 39% | 38% | -1 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 5+ threes | over ↑ | 20% | 15% | -5 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 4+ threes | over ↑ | 37% | 29% | -8 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 3+ threes | over ↑ | 56% | 50% | -6 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 2+ threes | over ↑ | 78% | 72% | -6 | game started |
+| 12-14 07:58 | ATL @ PHX | Jalen Johnson (ATL, regular 13%): Active → Out | Aaron Wiggins 1+ threes | over ↑ | 91% | 91% | +0 | game started |
+| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 3+ points | over ↓ | 7% | 6% | -1 | game started |
+| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 2+ points | over ↓ | 22% | 22% | +0 | game started |
+| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 1+ points | over ↓ | 55% | 57% | +2 | game started |
+| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 2+ goals | over ↓ | 5% | 5% | +0 | game started |
+| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 1+ goals | over ↓ | 29% | 30% | +1 | game started |
+| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 2+ assists | over ↓ | 10% | 8% | -2 | game started |
+| 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 1+ assists | over ↓ | 37% | 38% | +1 | game started |
 | 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 35+ points | over ↓ | 14% | 12% | -2 | game started |
 | 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 30+ points | over ↓ | 27% | 27% | +0 | game started |
 | 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 25+ points | over ↓ | 50% | 50% | +0 | game started |

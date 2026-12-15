@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-14 17:42 PT.
+Updated 2026-12-14 19:23 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -160,7 +160,3 @@ Updated 2026-12-14 17:42 PT.
 | 12-13 06:00 | CHI @ MIA | D'Andre Swift | 50+ rushing yards | 6h → 3h | 52.0 → 43.0 | -9.0 | 50.1 | Market moving away from model (edge growing) |
 | 12-13 06:00 | CHI @ MIA | D'Andre Swift | 55+ rushing yards | 6h → 3h | 44.0 → 33.0 | -11.0 | 38.1 | Market moving toward model (edge shrinking) |
 | 12-13 06:00 | CHI @ MIA | D'Andre Swift | 80+ rushing yards | 6h → 3h | 18.0 → 23.0 | +5.0 | 22.7 | Market moving toward model (edge shrinking) |
-| 12-12 18:23 | DEN @ UTAH | Keyonte George | 3+ threes | 3h → 1h | 45.0 → 41.0 | -4.0 | 42.9 | Market moving toward model (edge shrinking) |
-| 12-12 18:23 | DEN @ UTAH | Keyonte George | 10+ assists | 3h → 1h | 23.0 → 17.0 | -6.0 | 18.3 | Market moving toward model (edge shrinking) |
-| 12-12 18:23 | DEN @ UTAH | Keyonte George | 6+ assists | 3h → 1h | 71.0 → 66.0 | -5.0 | 66.0 | Market moving toward model (edge shrinking) |
-| 12-12 18:23 | DEN @ UTAH | Keyonte George | 8+ assists | 3h → 1h | 44.0 → 38.0 | -6.0 | 37.8 | Market moving toward model (edge shrinking) |
