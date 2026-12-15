@@ -1,8 +1,32 @@
 # Line moves (last 48h)
-Updated 2026-12-14 15:49 PT.
+Updated 2026-12-14 17:23 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-14 17:23 | NY @ HOU | Kevin Durant | 1+ threes | 3h → 1h | 82.0 → 86.0 | +4.0 | 83.2 | Market moving away from model (edge growing) |
+| 12-14 17:23 | NY @ HOU | Kevin Durant | 4+ assists | 3h → 1h | 61.0 → 68.0 | +7.0 | 66.8 | Market moving toward model (edge shrinking) |
+| 12-14 17:23 | NY @ HOU | Kevin Durant | 6+ assists | 3h → 1h | 27.0 → 34.0 | +7.0 | 33.7 | Market moving toward model (edge shrinking) |
+| 12-14 17:23 | NY @ HOU | Karl-Anthony Towns | 4+ assists | 3h → 1h | 57.0 → 50.0 | -7.0 | 55.3 | Market moving away from model (edge growing) |
+| 12-14 17:23 | NY @ HOU | Karl-Anthony Towns | 6+ assists | 3h → 1h | 24.0 → 18.0 | -6.0 | 23.0 | Market moving away from model (edge growing) |
+| 12-14 17:23 | NY @ HOU | Kevin Durant | 20+ points | 3h → 1h | 60.0 → 68.0 | +8.0 | 64.3 | Market moving toward model (edge shrinking) |
+| 12-14 17:23 | NY @ HOU | Kevin Durant | 25+ points | 3h → 1h | 34.0 → 41.0 | +7.0 | 35.2 | Market moving away from model (edge growing) |
+| 12-14 17:23 | NY @ HOU | Kevin Durant | 30+ points | 3h → 1h | 15.0 → 19.0 | +4.0 | 16.2 | Market moving away from model (edge growing) |
+| 12-14 17:23 | NY @ HOU | Karl-Anthony Towns | 15+ points | 3h → 1h | 83.0 → 78.0 | -5.0 | 81.1 | Market moving away from model (edge growing) |
+| 12-14 17:23 | NY @ HOU | Karl-Anthony Towns | 20+ points | 3h → 1h | 62.0 → 52.0 | -10.0 | 57.3 | Market moving away from model (edge growing) |
+| 12-14 17:23 | NY @ HOU | Karl-Anthony Towns | 25+ points | 3h → 1h | 37.0 → 27.0 | -10.0 | 29.2 | Market moving toward model (edge shrinking) |
+| 12-14 17:23 | NY @ HOU | Karl-Anthony Towns | 30+ points | 3h → 1h | 18.0 → 11.0 | -7.0 | 10.7 | Market moving toward model (edge shrinking) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 1+ threes | 3h → 1h | 66.0 → 61.0 | -5.0 | 69.6 | Market moving away from model (edge growing) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 2+ threes | 3h → 1h | 34.0 → 27.0 | -7.0 | 36.6 | Market moving away from model (edge growing) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 2+ assists | 3h → 1h | 50.0 → 35.0 | -15.0 | 44.4 | Market moving away from model (edge growing) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 4+ assists | 3h → 1h | 11.0 → 7.0 | -4.0 | 6.4 | Market moving toward model (edge shrinking) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 2+ rebounds | 3h → 1h | 88.0 → 81.0 | -7.0 | 81.4 | Market moving toward model (edge shrinking) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 4+ rebounds | 3h → 1h | 58.0 → 43.0 | -15.0 | 53.1 | Market moving away from model (edge growing) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 6+ rebounds | 3h → 1h | 28.0 → 16.0 | -12.0 | 23.6 | Market moving away from model (edge growing) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 8+ rebounds | 3h → 1h | 10.0 → 6.0 | -4.0 | 10.2 | Market moving away from model (edge growing) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 10+ points | 3h → 1h | 71.0 → 51.0 | -20.0 | 62.5 | Market moving away from model (edge growing) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 15+ points | 3h → 1h | 41.0 → 24.0 | -17.0 | 41.8 | Market moving away from model (edge growing) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 20+ points | 3h → 1h | 19.0 → 9.0 | -10.0 | 22.2 | Market moving away from model (edge growing) |
+| 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 25+ points | 3h → 1h | 7.0 → 3.0 | -4.0 | 9.9 | Market moving away from model (edge growing) |
 | 12-14 15:49 | MIL @ DAL | Tyler Herro | 25+ points | 3h → 1h | 39.0 → 43.0 | +4.0 | 40.2 | Market moving away from model (edge growing) |
 | 12-14 15:49 | MIA @ CHI | Josh Giddey | 10+ assists | 3h → 1h | 37.0 → 33.0 | -4.0 | 37.2 | Market moving away from model (edge growing) |
 | 12-14 15:49 | MIA @ CHI | Norman Powell | 15+ points | 3h → 1h | 70.0 → 66.0 | -4.0 | 70.7 | Market moving away from model (edge growing) |
@@ -140,4 +164,3 @@ Updated 2026-12-14 15:49 PT.
 | 12-12 18:23 | DEN @ UTAH | Keyonte George | 10+ assists | 3h → 1h | 23.0 → 17.0 | -6.0 | 18.3 | Market moving toward model (edge shrinking) |
 | 12-12 18:23 | DEN @ UTAH | Keyonte George | 6+ assists | 3h → 1h | 71.0 → 66.0 | -5.0 | 66.0 | Market moving toward model (edge shrinking) |
 | 12-12 18:23 | DEN @ UTAH | Keyonte George | 8+ assists | 3h → 1h | 44.0 → 38.0 | -6.0 | 37.8 | Market moving toward model (edge shrinking) |
-| 12-12 16:47 | NY @ MIA | Karl-Anthony Towns | 20+ points | 3h → 1h | 59.0 → 55.0 | -4.0 | 61.4 | Market moving away from model (edge growing) |
