@@ -1,13 +1,13 @@
 # Injury news vs line moves
 
-Updated 2026-12-15 13:47 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-15 15:22 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 25+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 20+ points | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 20+ points | over ↓ | 26% | 24% | -2 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 15+ points | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 10+ points | over ↓ | 82% | 81% | -1 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 12+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
@@ -16,49 +16,49 @@ Updated 2026-12-15 13:47 PT. Status changes in the last 48h for star prop player
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 6+ rebounds | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 4+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 8+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 6+ assists | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 6+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 4+ assists | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
-| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 2+ assists | over ↓ | 82% | 83% | +1 | **NOT PRICED YET** |
+| 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 2+ assists | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 5+ threes | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 4+ threes | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 3+ threes | over ↓ | 14% | 15% | +1 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 2+ threes | over ↓ | 37% | 35% | -2 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 1+ threes | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
-| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 3+ points | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ points | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
-| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ points | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 3+ points | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ points | over ↓ | 54% | 52% | -2 | **NOT PRICED YET** |
 | 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 3+ goals | over ↓ | 1% | 1% | +0 | **NOT PRICED YET** |
-| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ goals | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ goals | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ assists | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
-| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ assists | over ↓ | 34% | 35% | +1 | **NOT PRICED YET** |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ assists | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
 | 12-15 09:33 | WPG @ STL | Alex Iafallo (WPG, prop): Active → Day-To-Day | Alex Iafallo 2+ goals | over ↓ | 1% | 1% | +0 | **NOT PRICED YET** |
 | 12-15 09:33 | WPG @ STL | Alex Iafallo (WPG, prop): Active → Day-To-Day | Alex Iafallo 1+ goals | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 2+ points | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 1+ points | over ↑ | 41% | 40% | -1 | **NOT PRICED YET** |
-| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 2+ goals | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 1+ points | over ↑ | 41% | 39% | -2 | **NOT PRICED YET** |
+| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 2+ goals | over ↑ | 3% | 2% | -1 | **NOT PRICED YET** |
 | 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 1+ goals | over ↑ | 17% | 18% | +1 | **NOT PRICED YET** |
 | 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 1+ assists | over ↑ | 26% | 25% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ points | over ↓ | 84% | 87% | +3 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 22% | 24% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 40% | 42% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 63% | 65% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 83% | 84% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 5+ points | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 15+ points | over ↓ | 15% | 17% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 10+ points | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 25+ points | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 20+ points | over ↓ | 41% | 42% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 15+ points | over ↓ | 69% | 70% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ points | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 15+ points | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ points | over ↓ | 89% | 90% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 20+ points | over ↓ | 7% | 9% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 15+ points | over ↓ | 22% | 27% | +5 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 10+ points | over ↓ | 52% | 58% | +6 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 20+ points | over ↓ | 12% | 15% | +3 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 15+ points | over ↓ | 34% | 39% | +5 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 10+ points | over ↓ | 68% | 70% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 10+ points | over ↓ | 68% | 72% | +4 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 25+ points | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 20+ points | over ↑ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 20+ points | over ↑ | 42% | 41% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 15+ points | over ↑ | 72% | 70% | -2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 10+ points | over ↑ | 91% | 90% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
@@ -67,14 +67,14 @@ Updated 2026-12-15 13:47 PT. Status changes in the last 48h for star prop player
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 8+ rebounds | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 6+ rebounds | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ rebounds | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 6+ rebounds | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ rebounds | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ rebounds | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ rebounds | over ↓ | 25% | 23% | -2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ rebounds | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ rebounds | over ↓ | 80% | 79% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ rebounds | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 8+ rebounds | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ rebounds | over ↓ | 96% | 97% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 8+ rebounds | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ rebounds | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ rebounds | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
@@ -88,51 +88,51 @@ Updated 2026-12-15 13:47 PT. Status changes in the last 48h for star prop player
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ rebounds | over ↑ | 93% | 92% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 15% | 17% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 86% | 84% | -2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ assists | over ↓ | 48% | 50% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ assists | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 45% | 48% | +3 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ assists | over ↓ | 48% | 51% | +3 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ assists | over ↓ | 75% | 74% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ assists | over ↓ | 93% | 92% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 12+ assists | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ assists | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ assists | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ assists | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ assists | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ assists | over ↓ | 2% | 3% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ assists | over ↓ | 13% | 15% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ assists | over ↓ | 54% | 56% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ assists | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ assists | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ assists | over ↓ | 40% | 42% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ assists | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ assists | over ↑ | 13% | 14% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ assists | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ assists | over ↑ | 70% | 68% | -2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ assists | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ assists | over ↑ | 35% | 36% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ assists | over ↑ | 70% | 69% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ assists | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 24% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 68% | 67% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 10% | 11% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 43% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ threes | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 3+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ threes | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ threes | over ↓ | 26% | 24% | -2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 1+ threes | over ↓ | 58% | 59% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 5+ threes | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ threes | over ↓ | 16% | 18% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 3+ threes | over ↓ | 34% | 36% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 3+ threes | over ↓ | 34% | 37% | +3 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ threes | over ↓ | 60% | 63% | +3 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 1+ threes | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ threes | over ↓ | 12% | 14% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ threes | over ↓ | 26% | 28% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 1+ threes | over ↓ | 85% | 86% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ threes | over ↓ | 12% | 15% | +3 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ threes | over ↓ | 26% | 29% | +3 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 3+ threes | over ↓ | 45% | 50% | +5 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ threes | over ↓ | 69% | 73% | +4 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 1+ threes | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 5+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ threes | over ↓ | 21% | 22% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 3+ threes | over ↓ | 39% | 41% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ threes | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 1+ threes | over ↓ | 87% | 88% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 1+ threes | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 5+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ threes | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 3+ threes | over ↓ | 39% | 40% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ threes | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 1+ threes | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 5+ threes | over ↑ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ threes | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 3+ threes | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 3+ threes | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ threes | over ↑ | 33% | 34% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 1+ threes | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
 | 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 25+ points | over ↓ | 11% | 11% | +0 | game started |
@@ -868,78 +868,3 @@ Updated 2026-12-15 13:47 PT. Status changes in the last 48h for star prop player
 | 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 3+ threes | over ↑ | 42% | 42% | +0 | game started |
 | 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 2+ threes | over ↑ | 66% | 66% | +0 | game started |
 | 12-13 15:32 | LAC @ SA | Dylan Harper (SA, prop): Day-To-Day → Out | Devin Vassell 1+ threes | over ↑ | 88% | 88% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 20+ points | over ↑ | 8% | 7% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 15+ points | over ↑ | 25% | 25% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 10+ points | over ↑ | 56% | 58% | +2 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 25+ points | over ↑ | 11% | 11% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 20+ points | over ↑ | 28% | 28% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 15+ points | over ↑ | 54% | 55% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 10+ points | over ↑ | 81% | 81% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 25+ points | over ↑ | 7% | 7% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 20+ points | over ↑ | 22% | 22% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 15+ points | over ↑ | 48% | 48% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 10+ points | over ↑ | 80% | 79% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 25+ points | over ↑ | 11% | 11% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 20+ points | over ↑ | 30% | 30% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 15+ points | over ↑ | 57% | 57% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 10+ points | over ↑ | 83% | 83% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 35+ points | over ↑ | 16% | 16% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 30+ points | over ↑ | 32% | 32% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 25+ points | over ↑ | 53% | 56% | +3 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 20+ points | over ↑ | 76% | 77% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 15+ points | over ↑ | 90% | 91% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 10+ rebounds | over ↑ | 20% | 19% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 8+ rebounds | over ↑ | 36% | 37% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 6+ rebounds | over ↑ | 61% | 63% | +2 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Precious Achiuwa 4+ rebounds | over ↑ | 86% | 87% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 6+ rebounds | over ↑ | 8% | 10% | +2 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ rebounds | over ↑ | 33% | 34% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ rebounds | over ↑ | 74% | 76% | +2 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 8+ rebounds | over ↑ | 87% | 88% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 16+ rebounds | over ↑ | 22% | 21% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 14+ rebounds | over ↑ | 37% | 35% | -2 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 12+ rebounds | over ↑ | 56% | 55% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 10+ rebounds | over ↑ | 74% | 73% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 8+ rebounds | over ↑ | 14% | 14% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 6+ rebounds | over ↑ | 36% | 36% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ rebounds | over ↑ | 68% | 68% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ rebounds | over ↑ | 93% | 93% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 8+ rebounds | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ rebounds | over ↑ | 18% | 17% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ rebounds | over ↑ | 47% | 47% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ rebounds | over ↑ | 85% | 85% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 6+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ assists | over ↑ | 23% | 23% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ assists | over ↑ | 66% | 66% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 8+ assists | over ↑ | 15% | 15% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 6+ assists | over ↑ | 38% | 39% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 4+ assists | over ↑ | 70% | 71% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 2+ assists | over ↑ | 95% | 95% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 6+ assists | over ↑ | 3% | 5% | +2 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ assists | over ↑ | 22% | 22% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ assists | over ↑ | 65% | 65% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 8+ assists | over ↑ | 49% | 48% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ assists | over ↑ | 74% | 73% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ assists | over ↑ | 93% | 93% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 12+ assists | over ↑ | 10% | 10% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 10+ assists | over ↑ | 25% | 24% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 6+ threes | over ↑ | 11% | 11% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 5+ threes | over ↑ | 8% | 8% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 4+ threes | over ↑ | 18% | 19% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 3+ threes | over ↑ | 36% | 37% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 2+ threes | over ↑ | 62% | 63% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Zach LaVine 1+ threes | over ↑ | 85% | 85% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 4+ threes | over ↑ | 2% | 2% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 3+ threes | over ↑ | 2% | 2% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 2+ threes | over ↑ | 7% | 6% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Domantas Sabonis 1+ threes | over ↑ | 27% | 26% | -1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 5+ threes | over ↑ | 7% | 7% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 4+ threes | over ↑ | 15% | 16% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 3+ threes | over ↑ | 33% | 34% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 2+ threes | over ↑ | 59% | 60% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | De'Andre Hunter 1+ threes | over ↑ | 84% | 84% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 5+ threes | over ↑ | 21% | 22% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 4+ threes | over ↑ | 38% | 38% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 3+ threes | over ↑ | 58% | 59% | +1 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 2+ threes | over ↑ | 79% | 79% | +0 | game started |
-| 12-13 14:12 | NO @ SAC | Keegan Murray (SAC, regular 14%): Day-To-Day → Out | Darius Acuff Jr. 1+ threes | over ↑ | 93% | 93% | +0 | game started |

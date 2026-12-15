@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-15 13:47 PT.
+Updated 2026-12-15 15:22 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-15 15:22 | WSH @ DAL | Roope Hintz | 2+ points | 6h → 3h | 23.0 → 19.0 | -4.0 | 22.5 | Market moving away from model (edge growing) |
 | 12-15 13:47 | SA @ CLE | Victor Wembanyama | 35+ points | 6h → 3h | 38.0 → 42.0 | +4.0 | 45.3 | Market moving toward model (edge shrinking) |
 | 12-15 12:23 | DEN @ POR | Nikola Jokić | 25+ points | 12h → 6h | 52.0 → 56.0 | +4.0 | 53.6 | Market moving away from model (edge growing) |
 | 12-14 17:23 | NY @ HOU | Kevin Durant | 1+ threes | 3h → 1h | 82.0 → 86.0 | +4.0 | 83.2 | Market moving away from model (edge growing) |
