@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-15 09:33 PT.
+Updated 2026-12-15 10:50 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -117,4 +117,3 @@ Updated 2026-12-15 09:33 PT.
 | 12-13 11:54 | BOS @ BKN | Jayson Tatum | 25+ points | 3h → 1h | 61.0 → 69.0 | +8.0 | 63.7 | Market moving away from model (edge growing) |
 | 12-13 11:54 | BOS @ BKN | Jayson Tatum | 30+ points | 3h → 1h | 37.0 → 47.0 | +10.0 | 39.6 | Market moving away from model (edge growing) |
 | 12-13 11:54 | BOS @ BKN | Jayson Tatum | 35+ points | 3h → 1h | 19.0 → 25.0 | +6.0 | 19.9 | Market moving away from model (edge growing) |
-| 12-13 10:08 | LAR @ SF | Blake Corum | 50+ rushing yards | 6h → 3h | 78.0 → 74.0 | -4.0 | 69.9 | Market moving toward model (edge shrinking) |
