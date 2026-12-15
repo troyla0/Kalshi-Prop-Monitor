@@ -1,106 +1,121 @@
 # Injury news vs line moves
 
-Updated 2026-12-15 07:44 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-15 09:33 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ points | over ↓ | 84% | 87% | +3 | **NOT PRICED YET** |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 3+ points | over ↓ | 5% | 5% | +0 | just seen |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ points | over ↓ | 18% | 18% | +0 | just seen |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ points | over ↓ | 54% | 54% | +0 | just seen |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 3+ goals | over ↓ | 1% | 1% | +0 | just seen |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ goals | over ↓ | 5% | 5% | +0 | just seen |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ goals | over ↓ | 29% | 29% | +0 | just seen |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 2+ assists | over ↓ | 8% | 8% | +0 | just seen |
+| 12-15 09:33 | LA @ DET | Quinton Byfield (LA, prop): Active → Day-To-Day | Quinton Byfield 1+ assists | over ↓ | 34% | 34% | +0 | just seen |
+| 12-15 09:33 | WPG @ STL | Alex Iafallo (WPG, prop): Active → Day-To-Day | Alex Iafallo 2+ goals | over ↓ | 1% | 1% | +0 | just seen |
+| 12-15 09:33 | WPG @ STL | Alex Iafallo (WPG, prop): Active → Day-To-Day | Alex Iafallo 1+ goals | over ↓ | 13% | 13% | +0 | just seen |
+| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 2+ points | over ↑ | 12% | 12% | +0 | just seen |
+| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 1+ points | over ↑ | 41% | 41% | +0 | just seen |
+| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 2+ goals | over ↑ | 3% | 3% | +0 | just seen |
+| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 1+ goals | over ↑ | 17% | 17% | +0 | just seen |
+| 12-15 09:33 | NYR @ NJ | Evan Rodrigues (NJ, prop): Out → Day-To-Day | Evan Rodrigues 1+ assists | over ↑ | 26% | 26% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ points | over ↓ | 84% | 86% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 40% | 38% | -2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 63% | 62% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 83% | 82% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 5+ points | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 15+ points | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 10+ points | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 15+ points | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 10+ points | over ↓ | 41% | 42% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 25+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 20+ points | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 15+ points | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ points | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 20+ points | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 15+ points | over ↓ | 22% | 24% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 10+ points | over ↓ | 52% | 55% | +3 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 10+ points | over ↓ | 52% | 56% | +4 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 20+ points | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 15+ points | over ↓ | 34% | 37% | +3 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 10+ points | over ↓ | 68% | 70% | +2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 25+ points | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 25+ points | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 20+ points | over ↑ | 42% | 41% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 15+ points | over ↑ | 72% | 71% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 10+ points | over ↑ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 15+ points | over ↑ | 72% | 70% | -2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 10+ points | over ↑ | 91% | 90% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 44% | 45% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 8+ rebounds | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 6+ rebounds | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ rebounds | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ rebounds | over ↓ | 84% | 85% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ rebounds | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 8+ rebounds | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 6+ rebounds | over ↓ | 22% | 20% | -2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ rebounds | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ rebounds | over ↓ | 84% | 82% | -2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ rebounds | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ rebounds | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ rebounds | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ rebounds | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 8+ rebounds | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ rebounds | over ↓ | 96% | 97% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 8+ rebounds | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ rebounds | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ rebounds | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ rebounds | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ rebounds | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ rebounds | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ rebounds | over ↓ | 57% | 58% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ rebounds | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ rebounds | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ rebounds | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ rebounds | over ↑ | 34% | 35% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ rebounds | over ↑ | 34% | 33% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ rebounds | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ rebounds | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ assists | over ↓ | 48% | 49% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ assists | over ↓ | 75% | 76% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ assists | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ assists | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ assists | over ↓ | 93% | 92% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 12+ assists | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ assists | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ assists | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ assists | over ↓ | 54% | 52% | -2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ assists | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ assists | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ assists | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ assists | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ assists | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ assists | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ assists | over ↑ | 35% | 36% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ assists | over ↑ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ assists | over ↑ | 70% | 69% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ assists | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 88% | 89% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 3+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ threes | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 88% | 87% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ threes | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 3+ threes | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ threes | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 1+ threes | over ↓ | 58% | 59% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 3+ threes | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ threes | over ↓ | 60% | 61% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ threes | over ↓ | 16% | 17% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 3+ threes | over ↓ | 34% | 35% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ threes | over ↓ | 60% | 62% | +2 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 1+ threes | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ threes | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ threes | over ↓ | 26% | 24% | -2 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 3+ threes | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ threes | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 3+ threes | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ threes | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 1+ threes | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 5+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ threes | over ↓ | 21% | 22% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 1+ threes | over ↓ | 90% | 88% | -2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 5+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ threes | over ↓ | 21% | 20% | -1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 3+ threes | over ↓ | 39% | 40% | +1 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ threes | over ↓ | 64% | 66% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ threes | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 1+ threes | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 5+ threes | over ↑ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ threes | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 3+ threes | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ threes | over ↑ | 33% | 34% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 3+ threes | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ threes | over ↑ | 33% | 33% | +0 | **NOT PRICED YET** |
 | 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 1+ threes | over ↑ | 67% | 68% | +1 | **NOT PRICED YET** |
 | 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 25+ points | over ↓ | 11% | 11% | +0 | game started |
 | 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 20+ points | over ↓ | 26% | 25% | -1 | game started |
@@ -1002,125 +1017,3 @@ Updated 2026-12-15 07:44 PT. Status changes in the last 48h for star prop player
 | 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 3+ threes | over ↑ | 18% | 18% | +0 | game started |
 | 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 2+ threes | over ↑ | 40% | 40% | +0 | game started |
 | 12-13 11:54 | TOR @ OKC | Isaiah Hartenstein (OKC, regular 13%): Active → Out | Kenrich Williams 1+ threes | over ↑ | 73% | 73% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 325+ passing yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 300+ passing yards | over ↑ | 11% | 11% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 275+ passing yards | over ↑ | 16% | 16% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 250+ passing yards | over ↑ | 26% | 26% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 225+ passing yards | over ↑ | 39% | 39% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 200+ passing yards | over ↑ | 55% | 55% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 175+ passing yards | over ↑ | 69% | 69% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 150+ passing yards | over ↑ | 81% | 81% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 4+ passing touchdowns | over ↑ | 3% | 3% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 3+ passing touchdowns | over ↑ | 11% | 11% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 2+ passing touchdowns | over ↑ | 34% | 34% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 1+ passing touchdowns | over ↑ | 71% | 71% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Sean Tucker 70+ rushing yards | over ↑ | 4% | 4% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Sean Tucker 60+ rushing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Sean Tucker 50+ rushing yards | over ↑ | 8% | 8% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Sean Tucker 40+ rushing yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Sean Tucker 30+ rushing yards | over ↑ | 14% | 14% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Sean Tucker 25+ rushing yards | over ↑ | 18% | 18% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Sean Tucker 20+ rushing yards | over ↑ | 24% | 24% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Sean Tucker 15+ rushing yards | over ↑ | 34% | 34% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Sean Tucker 10+ rushing yards | over ↑ | 44% | 44% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 50+ rushing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 40+ rushing yards | over ↑ | 10% | 10% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 30+ rushing yards | over ↑ | 21% | 21% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 25+ rushing yards | over ↑ | 30% | 30% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 20+ rushing yards | over ↑ | 39% | 39% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 15+ rushing yards | over ↑ | 53% | 53% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Baker Mayfield 10+ rushing yards | over ↑ | 67% | 67% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 90+ rushing yards | over ↑ | 46% | 46% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 80+ rushing yards | over ↑ | 55% | 55% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 70+ rushing yards | over ↑ | 64% | 64% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 60+ rushing yards | over ↑ | 76% | 76% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 50+ rushing yards | over ↑ | 84% | 84% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 180+ rushing yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 170+ rushing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 160+ rushing yards | over ↑ | 8% | 8% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 150+ rushing yards | over ↑ | 10% | 10% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 140+ rushing yards | over ↑ | 13% | 13% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 130+ rushing yards | over ↑ | 17% | 17% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 120+ rushing yards | over ↑ | 22% | 22% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 110+ rushing yards | over ↑ | 30% | 30% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 100+ rushing yards | over ↑ | 36% | 36% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 60+ receiving yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 50+ receiving yards | over ↑ | 11% | 11% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 40+ receiving yards | over ↑ | 19% | 19% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 30+ receiving yards | over ↑ | 27% | 27% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 25+ receiving yards | over ↑ | 34% | 34% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 20+ receiving yards | over ↑ | 40% | 40% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 15+ receiving yards | over ↑ | 53% | 53% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 10+ receiving yards | over ↑ | 65% | 65% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 80+ receiving yards | over ↑ | 12% | 12% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 70+ receiving yards | over ↑ | 17% | 17% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 60+ receiving yards | over ↑ | 23% | 23% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 50+ receiving yards | over ↑ | 33% | 33% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 40+ receiving yards | over ↑ | 44% | 44% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 30+ receiving yards | over ↑ | 57% | 57% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 25+ receiving yards | over ↑ | 62% | 62% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 20+ receiving yards | over ↑ | 69% | 69% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 15+ receiving yards | over ↑ | 76% | 76% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 10+ receiving yards | over ↑ | 82% | 82% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 90+ receiving yards | over ↑ | 14% | 14% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 80+ receiving yards | over ↑ | 19% | 19% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 70+ receiving yards | over ↑ | 26% | 26% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 60+ receiving yards | over ↑ | 34% | 34% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 50+ receiving yards | over ↑ | 46% | 46% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 40+ receiving yards | over ↑ | 59% | 59% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 30+ receiving yards | over ↑ | 70% | 70% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 25+ receiving yards | over ↑ | 76% | 76% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 20+ receiving yards | over ↑ | 83% | 83% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 120+ receiving yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 110+ receiving yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 100+ receiving yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 80+ receiving yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 70+ receiving yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 60+ receiving yards | over ↑ | 12% | 12% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 50+ receiving yards | over ↑ | 18% | 18% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 40+ receiving yards | over ↑ | 29% | 29% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 30+ receiving yards | over ↑ | 45% | 45% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 25+ receiving yards | over ↑ | 54% | 54% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 20+ receiving yards | over ↑ | 62% | 62% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 15+ receiving yards | over ↑ | 72% | 72% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 10+ receiving yards | over ↑ | 80% | 80% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 60+ receiving yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 50+ receiving yards | over ↑ | 12% | 12% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 40+ receiving yards | over ↑ | 20% | 20% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 30+ receiving yards | over ↑ | 32% | 32% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 25+ receiving yards | over ↑ | 40% | 40% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 20+ receiving yards | over ↑ | 50% | 50% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 15+ receiving yards | over ↑ | 62% | 62% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 10+ receiving yards | over ↑ | 73% | 73% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 5+ receptions | over ↑ | 28% | 28% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 4+ receptions | over ↑ | 27% | 27% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 3+ receptions | over ↑ | 38% | 38% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Jalen McMillan 2+ receptions | over ↑ | 49% | 49% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 6+ receptions | over ↑ | 7% | 7% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 5+ receptions | over ↑ | 11% | 11% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 4+ receptions | over ↑ | 23% | 23% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 3+ receptions | over ↑ | 44% | 44% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Ted Hurst III 2+ receptions | over ↑ | 69% | 69% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 9+ receptions | over ↑ | 6% | 6% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 8+ receptions | over ↑ | 8% | 8% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 7+ receptions | over ↑ | 13% | 13% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 6+ receptions | over ↑ | 23% | 23% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 5+ receptions | over ↑ | 40% | 40% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 4+ receptions | over ↑ | 58% | 58% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 3+ receptions | over ↑ | 76% | 76% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Emeka Egbuka 2+ receptions | over ↑ | 89% | 89% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 8+ receptions | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 7+ receptions | over ↑ | 8% | 8% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 6+ receptions | over ↑ | 12% | 12% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 5+ receptions | over ↑ | 22% | 22% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 4+ receptions | over ↑ | 37% | 37% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 3+ receptions | over ↑ | 58% | 58% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Cade Otton 2+ receptions | over ↑ | 80% | 80% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 9+ receptions | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 8+ receptions | over ↑ | 7% | 7% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 7+ receptions | over ↑ | 10% | 10% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 6+ receptions | over ↑ | 16% | 16% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 5+ receptions | over ↑ | 27% | 27% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 4+ receptions | over ↑ | 44% | 44% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 3+ receptions | over ↑ | 64% | 64% | +0 | game started |
-| 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 2+ receptions | over ↑ | 83% | 83% | +0 | game started |
