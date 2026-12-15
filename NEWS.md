@@ -1,11 +1,107 @@
 # Injury news vs line moves
 
-Updated 2026-12-15 03:45 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-15 05:44 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ points | over ↓ | 84% | 84% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 22% | 22% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 40% | 40% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 63% | 63% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 83% | 83% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 5+ points | over ↓ | 78% | 78% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 15+ points | over ↓ | 15% | 15% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 10+ points | over ↓ | 41% | 41% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 25+ points | over ↓ | 18% | 18% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 20+ points | over ↓ | 41% | 41% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 15+ points | over ↓ | 69% | 69% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ points | over ↓ | 89% | 89% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 20+ points | over ↓ | 7% | 7% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 15+ points | over ↓ | 22% | 22% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 10+ points | over ↓ | 52% | 52% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 20+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 15+ points | over ↓ | 34% | 34% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 10+ points | over ↓ | 68% | 68% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 25+ points | over ↑ | 20% | 20% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 20+ points | over ↑ | 42% | 42% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 15+ points | over ↑ | 72% | 72% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 10+ points | over ↑ | 91% | 91% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 92% | 92% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 26% | 26% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 44% | 44% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 64% | 64% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 8+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 6+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ rebounds | over ↓ | 50% | 50% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ rebounds | over ↓ | 84% | 84% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ rebounds | over ↓ | 25% | 25% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ rebounds | over ↓ | 51% | 51% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ rebounds | over ↓ | 80% | 80% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ rebounds | over ↓ | 96% | 96% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 8+ rebounds | over ↓ | 18% | 18% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ rebounds | over ↓ | 43% | 43% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ rebounds | over ↓ | 25% | 25% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ rebounds | over ↓ | 57% | 57% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ rebounds | over ↑ | 13% | 13% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ rebounds | over ↑ | 34% | 34% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ rebounds | over ↑ | 66% | 66% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ rebounds | over ↑ | 93% | 93% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 15% | 15% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 45% | 45% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 86% | 86% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ assists | over ↓ | 48% | 48% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ assists | over ↓ | 75% | 75% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ assists | over ↓ | 93% | 93% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 12+ assists | over ↓ | 10% | 10% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ assists | over ↓ | 26% | 26% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ assists | over ↓ | 13% | 13% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ assists | over ↓ | 54% | 54% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ assists | over ↓ | 13% | 13% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ assists | over ↓ | 40% | 40% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ assists | over ↓ | 81% | 81% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ assists | over ↑ | 13% | 13% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ assists | over ↑ | 35% | 35% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ assists | over ↑ | 70% | 70% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ assists | over ↑ | 94% | 94% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 22% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 42% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 68% | 68% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 88% | 88% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 3+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ threes | over ↓ | 26% | 26% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 1+ threes | over ↓ | 58% | 58% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 3+ threes | over ↓ | 34% | 34% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ threes | over ↓ | 60% | 60% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 1+ threes | over ↓ | 85% | 85% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ threes | over ↓ | 12% | 12% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ threes | over ↓ | 26% | 26% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 3+ threes | over ↓ | 45% | 45% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ threes | over ↓ | 69% | 69% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 1+ threes | over ↓ | 90% | 90% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 5+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ threes | over ↓ | 21% | 21% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 3+ threes | over ↓ | 39% | 39% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ threes | over ↓ | 64% | 64% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 1+ threes | over ↓ | 87% | 87% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 5+ threes | over ↑ | 2% | 2% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ threes | over ↑ | 5% | 5% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 3+ threes | over ↑ | 14% | 14% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ threes | over ↑ | 33% | 33% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 1+ threes | over ↑ | 67% | 67% | +0 | just seen |
 | 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 25+ points | over ↓ | 11% | 11% | +0 | game started |
 | 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 20+ points | over ↓ | 26% | 25% | -1 | game started |
 | 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 15+ points | over ↓ | 51% | 51% | +0 | game started |
@@ -1028,62 +1124,3 @@ Updated 2026-12-15 03:45 PT. Status changes in the last 48h for star prop player
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 4+ receptions | over ↑ | 44% | 44% | +0 | game started |
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 3+ receptions | over ↑ | 64% | 64% | +0 | game started |
 | 12-13 08:40 | TB @ BAL | Chris Godwin Jr. (TB, prop): Questionable → Out | Bucky Irving 2+ receptions | over ↑ | 83% | 83% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 30+ points | over ↑ | 21% | 15% | -6 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 25+ points | over ↑ | 41% | 34% | -7 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 20+ points | over ↑ | 65% | 56% | -9 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 15+ points | over ↑ | 84% | 83% | -1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 5+ points | over ↑ | 77% | 47% | -30 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 15+ points | over ↑ | 12% | 6% | -6 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ points | over ↑ | 36% | 17% | -19 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 20+ points | over ↑ | 14% | 13% | -1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 15+ points | over ↑ | 35% | 36% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 10+ points | over ↑ | 66% | 61% | -5 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 25+ points | over ↑ | 9% | 10% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 20+ points | over ↑ | 25% | 26% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 15+ points | over ↑ | 52% | 49% | -3 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 10+ points | over ↑ | 79% | 82% | +3 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 12+ rebounds | over ↑ | 12% | 7% | -5 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 10+ rebounds | over ↑ | 14% | 13% | -1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 8+ rebounds | over ↑ | 30% | 31% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ rebounds | over ↑ | 55% | 54% | -1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ rebounds | over ↑ | 83% | 79% | -4 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ rebounds | over ↑ | 97% | 98% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 8+ rebounds | over ↑ | 43% | 23% | -20 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 6+ rebounds | over ↑ | 62% | 38% | -24 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ rebounds | over ↑ | 87% | 62% | -25 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 10+ rebounds | over ↑ | 23% | 13% | -10 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 8+ rebounds | over ↑ | 26% | 21% | -5 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 6+ rebounds | over ↑ | 51% | 48% | -3 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ rebounds | over ↑ | 80% | 77% | -3 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ rebounds | over ↑ | 97% | 98% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 8+ rebounds | over ↑ | 9% | 8% | -1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 6+ rebounds | over ↑ | 24% | 25% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ rebounds | over ↑ | 56% | 57% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ rebounds | over ↑ | 89% | 90% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 8+ assists | over ↑ | 58% | 58% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 6+ assists | over ↑ | 81% | 82% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ assists | over ↑ | 95% | 95% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 12+ assists | over ↑ | 15% | 15% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 10+ assists | over ↑ | 34% | 33% | -1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 6+ assists | over ↑ | 4% | 6% | +2 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 4+ assists | over ↑ | 17% | 15% | -2 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Luke Kornet 2+ assists | over ↑ | 55% | 42% | -13 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 8+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 6+ assists | over ↑ | 17% | 18% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ assists | over ↑ | 49% | 49% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ assists | over ↑ | 85% | 87% | +2 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 5+ threes | over ↑ | 11% | 11% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 4+ threes | over ↑ | 23% | 22% | -1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 3+ threes | over ↑ | 41% | 40% | -1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 2+ threes | over ↑ | 67% | 64% | -3 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Stephon Castle 1+ threes | over ↑ | 87% | 87% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 5+ threes | over ↑ | 20% | 17% | -3 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 4+ threes | over ↑ | 37% | 34% | -3 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 3+ threes | over ↑ | 57% | 54% | -3 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 2+ threes | over ↑ | 79% | 75% | -4 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Julian Champagnie 1+ threes | over ↑ | 92% | 92% | +0 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 5+ threes | over ↑ | 11% | 10% | -1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 4+ threes | over ↑ | 21% | 22% | +1 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 3+ threes | over ↑ | 34% | 42% | +8 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 2+ threes | over ↑ | 63% | 66% | +3 | game started |
-| 12-13 04:09 | LAC @ SA | De'Aaron Fox (SA, regular 12%): Active → Out | Devin Vassell 1+ threes | over ↑ | 88% | 88% | +0 | game started |
