@@ -1,107 +1,107 @@
 # Injury news vs line moves
 
-Updated 2026-12-15 05:44 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-15 07:44 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ points | over ↓ | 84% | 84% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 22% | 22% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 40% | 40% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 63% | 63% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 83% | 83% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 5+ points | over ↓ | 78% | 78% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 15+ points | over ↓ | 15% | 15% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 10+ points | over ↓ | 41% | 41% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 25+ points | over ↓ | 18% | 18% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 20+ points | over ↓ | 41% | 41% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 15+ points | over ↓ | 69% | 69% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ points | over ↓ | 89% | 89% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 20+ points | over ↓ | 7% | 7% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 15+ points | over ↓ | 22% | 22% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 10+ points | over ↓ | 52% | 52% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 20+ points | over ↓ | 12% | 12% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 15+ points | over ↓ | 34% | 34% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 10+ points | over ↓ | 68% | 68% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 25+ points | over ↑ | 20% | 20% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 20+ points | over ↑ | 42% | 42% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 15+ points | over ↑ | 72% | 72% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 10+ points | over ↑ | 91% | 91% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 92% | 92% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 26% | 26% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 44% | 44% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 64% | 64% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 8+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 6+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ rebounds | over ↓ | 50% | 50% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ rebounds | over ↓ | 84% | 84% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ rebounds | over ↓ | 25% | 25% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ rebounds | over ↓ | 51% | 51% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ rebounds | over ↓ | 80% | 80% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ rebounds | over ↓ | 96% | 96% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 8+ rebounds | over ↓ | 18% | 18% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ rebounds | over ↓ | 43% | 43% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ rebounds | over ↓ | 25% | 25% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ rebounds | over ↓ | 57% | 57% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ rebounds | over ↑ | 13% | 13% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ rebounds | over ↑ | 34% | 34% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ rebounds | over ↑ | 66% | 66% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ rebounds | over ↑ | 93% | 93% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ assists | over ↓ | 5% | 5% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 15% | 15% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 45% | 45% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 86% | 86% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ assists | over ↓ | 48% | 48% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ assists | over ↓ | 75% | 75% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ assists | over ↓ | 93% | 93% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 12+ assists | over ↓ | 10% | 10% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ assists | over ↓ | 26% | 26% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ assists | over ↓ | 13% | 13% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ assists | over ↓ | 54% | 54% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ assists | over ↓ | 3% | 3% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ assists | over ↓ | 13% | 13% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ assists | over ↓ | 40% | 40% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ assists | over ↓ | 81% | 81% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ assists | over ↑ | 13% | 13% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ assists | over ↑ | 35% | 35% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ assists | over ↑ | 70% | 70% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ assists | over ↑ | 94% | 94% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 22% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 42% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 68% | 68% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 88% | 88% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ threes | over ↓ | 3% | 3% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 3+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ threes | over ↓ | 26% | 26% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 1+ threes | over ↓ | 58% | 58% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ threes | over ↓ | 16% | 16% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 3+ threes | over ↓ | 34% | 34% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ threes | over ↓ | 60% | 60% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 1+ threes | over ↓ | 85% | 85% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ threes | over ↓ | 12% | 12% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ threes | over ↓ | 26% | 26% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 3+ threes | over ↓ | 45% | 45% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ threes | over ↓ | 69% | 69% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 1+ threes | over ↓ | 90% | 90% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 5+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ threes | over ↓ | 21% | 21% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 3+ threes | over ↓ | 39% | 39% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ threes | over ↓ | 64% | 64% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 1+ threes | over ↓ | 87% | 87% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 5+ threes | over ↑ | 2% | 2% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ threes | over ↑ | 5% | 5% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 3+ threes | over ↑ | 14% | 14% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ threes | over ↑ | 33% | 33% | +0 | just seen |
-| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 1+ threes | over ↑ | 67% | 67% | +0 | just seen |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ points | over ↓ | 84% | 87% | +3 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 83% | 82% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 5+ points | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 15+ points | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 10+ points | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 25+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 20+ points | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 15+ points | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ points | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 20+ points | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 15+ points | over ↓ | 22% | 24% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 10+ points | over ↓ | 52% | 55% | +3 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 20+ points | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 15+ points | over ↓ | 34% | 37% | +3 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 10+ points | over ↓ | 68% | 70% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 25+ points | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 20+ points | over ↑ | 42% | 41% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 15+ points | over ↑ | 72% | 71% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 10+ points | over ↑ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 44% | 45% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 8+ rebounds | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 6+ rebounds | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ rebounds | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ rebounds | over ↓ | 84% | 85% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ rebounds | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ rebounds | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ rebounds | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ rebounds | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 8+ rebounds | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ rebounds | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ rebounds | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ rebounds | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ rebounds | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ rebounds | over ↓ | 57% | 58% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ rebounds | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ rebounds | over ↑ | 34% | 35% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ rebounds | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ rebounds | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 8+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 8+ assists | over ↓ | 48% | 49% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 6+ assists | over ↓ | 75% | 76% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ assists | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 12+ assists | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 10+ assists | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 6+ assists | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ assists | over ↓ | 54% | 52% | -2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 8+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 6+ assists | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ assists | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ assists | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 8+ assists | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 6+ assists | over ↑ | 35% | 36% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ assists | over ↑ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ assists | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 88% | 89% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 4+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 3+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 2+ threes | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Tobias Harris 1+ threes | over ↓ | 58% | 59% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 4+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 3+ threes | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 2+ threes | over ↓ | 60% | 61% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Stephon Castle 1+ threes | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 5+ threes | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 4+ threes | over ↓ | 26% | 24% | -2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 3+ threes | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 2+ threes | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Julian Champagnie 1+ threes | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 5+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 4+ threes | over ↓ | 21% | 22% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 3+ threes | over ↓ | 39% | 40% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 2+ threes | over ↓ | 64% | 66% | +2 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Devin Vassell 1+ threes | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 5+ threes | over ↑ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 4+ threes | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 3+ threes | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 2+ threes | over ↑ | 33% | 34% | +1 | **NOT PRICED YET** |
+| 12-15 05:44 | SA @ CLE | Dylan Harper (SA, prop): Out → Day-To-Day | Dylan Harper 1+ threes | over ↑ | 67% | 68% | +1 | **NOT PRICED YET** |
 | 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 25+ points | over ↓ | 11% | 11% | +0 | game started |
 | 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 20+ points | over ↓ | 26% | 25% | -1 | game started |
 | 12-14 17:23 | MIN @ UTAH | LaMelo Ball (MIN, prop): Out → Active | Bones Hyland 15+ points | over ↓ | 51% | 51% | +0 | game started |

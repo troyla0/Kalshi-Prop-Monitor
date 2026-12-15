@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-15 05:44 PT.
+Updated 2026-12-15 07:44 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -135,28 +135,3 @@ Updated 2026-12-15 05:44 PT.
 | 12-13 08:24 | BOS @ BKN | Jayson Tatum | 6+ assists | 6h → 3h | 61.0 → 65.0 | +4.0 | 63.9 | Market moving toward model (edge shrinking) |
 | 12-13 08:24 | BOS @ BKN | Jayson Tatum | 8+ assists | 6h → 3h | 32.0 → 36.0 | +4.0 | 31.5 | Market moving away from model (edge growing) |
 | 12-13 08:24 | BOS @ BKN | Jayson Tatum | 10+ rebounds | 6h → 3h | 34.0 → 30.0 | -4.0 | 32.4 | Market moving away from model (edge growing) |
-| 12-13 07:11 | ANA @ TOR | Beckett Sennecke | 1+ assists | 12h → 6h | 46.0 → 42.0 | -4.0 | 46.0 | Market moving away from model (edge growing) |
-| 12-13 07:11 | ANA @ TOR | Cutter Gauthier | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 6.7 | Market moving toward model (edge shrinking) |
-| 12-13 07:11 | ANA @ TOR | Mikael Granlund | 2+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 13.2 | Market moving away from model (edge growing) |
-| 12-13 07:11 | ANA @ TOR | Ryan Poehling | 1+ assists | 12h → 6h | 98.0 → 25.0 | -73.0 | 21.9 | Market moving toward model (edge shrinking) |
-| 12-13 07:11 | ANA @ TOR | Stian Solberg | 1+ assists | 12h → 6h | 97.0 → 30.0 | -67.0 | 37.1 | Market moving toward model (edge shrinking) |
-| 12-13 07:11 | ANA @ TOR | Stian Solberg | 2+ assists | 12h → 6h | 97.0 → 5.0 | -92.0 | 7.2 | Market moving toward model (edge shrinking) |
-| 12-13 07:11 | ANA @ TOR | Cutter Gauthier | 1+ points | 12h → 6h | 72.0 → 66.0 | -6.0 | 66.2 | Market moving toward model (edge shrinking) |
-| 12-13 07:11 | ANA @ TOR | Mikael Granlund | 1+ points | 12h → 6h | 64.0 → 57.0 | -7.0 | 57.2 | Market moving toward model (edge shrinking) |
-| 12-13 07:11 | ANA @ TOR | Ryan Poehling | 1+ points | 12h → 6h | 97.0 → 35.0 | -62.0 | 37.0 | Market moving toward model (edge shrinking) |
-| 12-13 07:11 | ANA @ TOR | Ryan Poehling | 2+ points | 12h → 6h | 97.0 → 8.0 | -89.0 | 8.9 | Market moving toward model (edge shrinking) |
-| 12-13 07:11 | ANA @ TOR | Stian Solberg | 1+ points | 12h → 6h | 97.0 → 36.0 | -61.0 | 44.7 | Market moving toward model (edge shrinking) |
-| 12-13 07:11 | ANA @ TOR | Stian Solberg | 2+ points | 12h → 6h | 97.0 → 10.0 | -87.0 | 13.3 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | BOS @ CAR | Sebastian Aho | 2+ assists | 6h → 3h | 31.0 → 22.0 | -9.0 | 22.9 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | BOS @ CAR | Sebastian Aho | 3+ assists | 6h → 3h | 34.0 → 4.0 | -30.0 | 4.0 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | BOS @ CAR | Sebastian Aho | 2+ points | 6h → 3h | 45.0 → 38.0 | -7.0 | 39.7 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | BOS @ CAR | Sebastian Aho | 4+ points | 6h → 3h | 21.0 → 7.0 | -14.0 | 4.9 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 10+ receiving yards | 6h → 3h | 58.0 → 54.0 | -4.0 | 51.5 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 25+ receiving yards | 6h → 3h | 25.0 → 29.0 | +4.0 | 23.2 | Market moving away from model (edge growing) |
-| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 100+ rushing yards | 6h → 3h | 8.0 → 12.0 | +4.0 | 10.1 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 120+ rushing yards | 6h → 3h | 3.0 → 7.0 | +4.0 | 5.5 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 30+ rushing yards | 6h → 3h | 79.0 → 57.0 | -22.0 | 61.8 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 40+ rushing yards | 6h → 3h | 65.0 → 48.0 | -17.0 | 55.0 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 50+ rushing yards | 6h → 3h | 52.0 → 43.0 | -9.0 | 50.1 | Market moving away from model (edge growing) |
-| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 55+ rushing yards | 6h → 3h | 44.0 → 33.0 | -11.0 | 38.1 | Market moving toward model (edge shrinking) |
-| 12-13 06:00 | CHI @ MIA | D'Andre Swift | 80+ rushing yards | 6h → 3h | 18.0 → 23.0 | +5.0 | 22.7 | Market moving toward model (edge shrinking) |
