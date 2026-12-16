@@ -1,8 +1,15 @@
 # Line moves (last 48h)
-Updated 2026-12-15 15:22 PT.
+Updated 2026-12-15 16:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-15 16:39 | SA @ CLE | Stephon Castle | 10+ assists | 3h → 1h | 25.0 → 32.0 | +7.0 | 27.8 | Market moving away from model (edge growing) |
+| 12-15 16:39 | SA @ CLE | Stephon Castle | 6+ assists | 3h → 1h | 75.0 → 79.0 | +4.0 | 76.5 | Market moving away from model (edge growing) |
+| 12-15 16:39 | SA @ CLE | Stephon Castle | 8+ assists | 3h → 1h | 50.0 → 54.0 | +4.0 | 51.7 | Market moving away from model (edge growing) |
+| 12-15 16:39 | SA @ CLE | Stephon Castle | 15+ points | 3h → 1h | 70.0 → 75.0 | +5.0 | 75.7 | Market moving toward model (edge shrinking) |
+| 12-15 16:39 | SA @ CLE | Stephon Castle | 20+ points | 3h → 1h | 42.0 → 47.0 | +5.0 | 50.1 | Market moving toward model (edge shrinking) |
+| 12-15 16:39 | SA @ CLE | Victor Wembanyama | 25+ points | 3h → 1h | 83.0 → 87.0 | +4.0 | 86.3 | Market moving toward model (edge shrinking) |
+| 12-15 16:39 | SA @ CLE | Victor Wembanyama | 35+ points | 3h → 1h | 42.0 → 46.0 | +4.0 | 48.0 | Market moving toward model (edge shrinking) |
 | 12-15 15:22 | WSH @ DAL | Roope Hintz | 2+ points | 6h → 3h | 23.0 → 19.0 | -4.0 | 22.5 | Market moving away from model (edge growing) |
 | 12-15 13:47 | SA @ CLE | Victor Wembanyama | 35+ points | 6h → 3h | 38.0 → 42.0 | +4.0 | 45.3 | Market moving toward model (edge shrinking) |
 | 12-15 12:23 | DEN @ POR | Nikola Jokić | 25+ points | 12h → 6h | 52.0 → 56.0 | +4.0 | 53.6 | Market moving away from model (edge growing) |
@@ -84,13 +91,3 @@ Updated 2026-12-15 15:22 PT.
 | 12-14 02:01 | BUF @ OTT | Tim Stutzle | 2+ assists | 12h → 6h | 21.0 → 16.0 | -5.0 | 14.7 | Market moving toward model (edge shrinking) |
 | 12-14 02:01 | BUF @ OTT | Dylan Cozens | 1+ points | 12h → 6h | 59.0 → 55.0 | -4.0 | 56.7 | Market moving toward model (edge shrinking) |
 | 12-14 02:01 | BUF @ OTT | Michael Amadio | 1+ points | 12h → 6h | 47.0 → 43.0 | -4.0 | 43.7 | Market moving toward model (edge shrinking) |
-| 12-13 16:38 | BUF @ GB | Matthew Golden | 7+ receptions | 3h → 1h | 27.0 → 31.0 | +4.0 | 26.0 | Market moving away from model (edge growing) |
-| 12-13 16:38 | BUF @ GB | Christian Watson | 6+ receptions | 3h → 1h | 31.0 → 35.0 | +4.0 | 32.1 | Market moving away from model (edge growing) |
-| 12-13 16:38 | BUF @ GB | Matthew Golden | 90+ receiving yards | 3h → 1h | 34.0 → 38.0 | +4.0 | 38.6 | Market moving toward model (edge shrinking) |
-| 12-13 16:38 | BUF @ GB | Matthew Golden | 100+ receiving yards | 3h → 1h | 26.0 → 30.0 | +4.0 | 29.0 | Market moving toward model (edge shrinking) |
-| 12-13 16:38 | BUF @ GB | Christian Watson | 110+ receiving yards | 3h → 1h | 21.0 → 25.0 | +4.0 | 24.7 | Market moving toward model (edge shrinking) |
-| 12-13 15:32 | LAC @ SA | Stephon Castle | 2+ threes | 3h → 1h | 68.0 → 64.0 | -4.0 | 68.2 | Market moving away from model (edge growing) |
-| 12-13 15:32 | LAC @ SA | Stephon Castle | 4+ rebounds | 3h → 1h | 84.0 → 79.0 | -5.0 | 78.0 | Market moving toward model (edge shrinking) |
-| 12-13 15:32 | LAC @ SA | Stephon Castle | 20+ points | 3h → 1h | 65.0 → 56.0 | -9.0 | 55.8 | Market moving toward model (edge shrinking) |
-| 12-13 15:32 | LAC @ SA | Stephon Castle | 25+ points | 3h → 1h | 40.0 → 34.0 | -6.0 | 32.2 | Market moving toward model (edge shrinking) |
-| 12-13 15:32 | LAC @ SA | Stephon Castle | 30+ points | 3h → 1h | 21.0 → 15.0 | -6.0 | 14.3 | Market moving toward model (edge shrinking) |

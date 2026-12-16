@@ -1,6 +1,6 @@
 # Paper trading (pretend money, no real bets)
 
-Updated 2026-12-15 15:22 PT.
+Updated 2026-12-15 16:39 PT.
 
 **Rule being tested:** buy YES on every NHL star prop at the 1-hour snapshot, at the Kalshi ask, sized so each win nets about $10 after Kalshi's fee (whole contracts). Each loss costs the stake plus fee. NFL and NBA are logged with the same rule for comparison. Bets settle from Kalshi's result after the game.
 
@@ -10,23 +10,23 @@ Judge it on **games**, not bets: props in the same game win or lose together. Gi
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| NHL_YES | 225 | 1518 (39 games) | 22.7% | 26¢ | $7,876 | **−$932.06** | -11.8% |
+| NHL_YES | 356 | 1518 (39 games) | 22.7% | 26¢ | $7,876 | **−$932.06** | -11.8% |
 | NFL_YES | 0 | 1278 (14 games) | 35.3% | 35¢ | $17,106 | **+$351.82** | +2.1% |
-| NBA_YES | 0 | 1817 (39 games) | 44.4% | 46¢ | $51,459 | **−$2,142.46** | -4.2% |
+| NBA_YES | 55 | 1817 (39 games) | 44.4% | 46¢ | $51,459 | **−$2,142.46** | -4.2% |
 
 ## NHL by prop
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| KXNHLAST | 67 | 459 (39 games) | 22.0% | 25¢ | $2,091 | **−$303.80** | -14.5% |
-| KXNHLGOAL | 64 | 446 (39 games) | 16.1% | 18¢ | $1,165 | **−$128.41** | -11.0% |
-| KXNHLPTS | 94 | 613 (39 games) | 28.1% | 32¢ | $4,619 | **−$499.85** | -10.8% |
+| KXNHLAST | 108 | 459 (39 games) | 22.0% | 25¢ | $2,091 | **−$303.80** | -14.5% |
+| KXNHLGOAL | 102 | 446 (39 games) | 16.1% | 18¢ | $1,165 | **−$128.41** | -11.0% |
+| KXNHLPTS | 146 | 613 (39 games) | 28.1% | 32¢ | $4,619 | **−$499.85** | -10.8% |
 
 ## NHL by week
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| Week of 2026-12-14 | 225 | 203 (5 games) | 19.7% | 26¢ | $1,132 | **−$225.75** | -19.9% |
+| Week of 2026-12-14 | 356 | 203 (5 games) | 19.7% | 26¢ | $1,132 | **−$225.75** | -19.9% |
 | Week of 2026-12-07 | 0 | 1315 (34 games) | 23.2% | 26¢ | $6,743 | **−$706.31** | -10.5% |
 
 ## Latest settled NHL bets
