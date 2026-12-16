@@ -1,110 +1,281 @@
 # Injury news vs line moves
 
-Updated 2026-12-16 04:56 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-16 05:58 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 10+ points | over ↓ | 93% | 93% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 30+ points | over ↓ | 15% | 15% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 25+ points | over ↓ | 31% | 31% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 20+ points | over ↓ | 51% | 51% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 15+ points | over ↓ | 78% | 78% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 8+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 6+ rebounds | over ↓ | 23% | 23% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 4+ rebounds | over ↓ | 56% | 56% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 2+ rebounds | over ↓ | 88% | 88% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 8+ assists | over ↓ | 18% | 18% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 6+ assists | over ↓ | 42% | 42% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 4+ assists | over ↓ | 74% | 74% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 2+ assists | over ↓ | 97% | 97% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 5+ threes | over ↓ | 20% | 20% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 4+ threes | over ↓ | 36% | 36% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 3+ threes | over ↓ | 56% | 56% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 2+ threes | over ↓ | 78% | 78% | +0 | just seen |
-| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 1+ threes | over ↓ | 91% | 91% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 5+ points | over ↓ | 74% | 74% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 15+ points | over ↓ | 12% | 12% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 10+ points | over ↓ | 34% | 34% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 25+ points | over ↓ | 15% | 15% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 20+ points | over ↓ | 36% | 36% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 15+ points | over ↓ | 65% | 65% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 10+ points | over ↓ | 87% | 87% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 30+ points | over ↓ | 10% | 10% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 25+ points | over ↓ | 24% | 24% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 20+ points | over ↓ | 48% | 48% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 15+ points | over ↓ | 74% | 74% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 10+ points | over ↓ | 91% | 91% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 20+ points | over ↓ | 8% | 8% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 15+ points | over ↓ | 24% | 24% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 10+ points | over ↓ | 60% | 60% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 5+ points | over ↓ | 61% | 61% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 15+ points | over ↓ | 4% | 4% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 10+ points | over ↓ | 21% | 21% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 5+ points | over ↓ | 73% | 73% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 15+ points | over ↓ | 14% | 14% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 10+ points | over ↓ | 35% | 35% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 8+ rebounds | over ↓ | 4% | 4% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 6+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 4+ rebounds | over ↓ | 39% | 39% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 2+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 8+ rebounds | over ↓ | 4% | 4% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 6+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 4+ rebounds | over ↓ | 43% | 43% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 2+ rebounds | over ↓ | 82% | 82% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 8+ rebounds | over ↓ | 18% | 18% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 6+ rebounds | over ↓ | 43% | 43% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 4+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 2+ rebounds | over ↓ | 96% | 96% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 8+ rebounds | over ↓ | 46% | 46% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 6+ rebounds | over ↓ | 71% | 71% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 4+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 12+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 10+ rebounds | over ↓ | 27% | 27% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 8+ rebounds | over ↓ | 46% | 46% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 6+ rebounds | over ↓ | 69% | 69% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 4+ rebounds | over ↓ | 88% | 88% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 12+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 10+ rebounds | over ↓ | 28% | 28% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 8+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 6+ rebounds | over ↓ | 30% | 30% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 4+ rebounds | over ↓ | 59% | 59% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 2+ rebounds | over ↓ | 89% | 89% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 8+ assists | over ↓ | 20% | 20% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 6+ assists | over ↓ | 44% | 44% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 4+ assists | over ↓ | 77% | 77% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 2+ assists | over ↓ | 97% | 97% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 8+ assists | over ↓ | 9% | 9% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 6+ assists | over ↓ | 28% | 28% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 4+ assists | over ↓ | 62% | 62% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 2+ assists | over ↓ | 90% | 90% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 6+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 4+ assists | over ↓ | 19% | 19% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 2+ assists | over ↓ | 63% | 63% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 4+ assists | over ↓ | 17% | 17% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 2+ assists | over ↓ | 58% | 58% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 5+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 4+ threes | over ↓ | 21% | 21% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 3+ threes | over ↓ | 37% | 37% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 2+ threes | over ↓ | 62% | 62% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 1+ threes | over ↓ | 87% | 87% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 5+ threes | over ↓ | 17% | 17% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 4+ threes | over ↓ | 32% | 32% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 3+ threes | over ↓ | 52% | 52% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 2+ threes | over ↓ | 75% | 75% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 1+ threes | over ↓ | 92% | 92% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 5+ threes | over ↓ | 19% | 19% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 4+ threes | over ↓ | 36% | 36% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 3+ threes | over ↓ | 57% | 57% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 2+ threes | over ↓ | 78% | 78% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 1+ threes | over ↓ | 93% | 93% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 4+ threes | over ↓ | 11% | 11% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 3+ threes | over ↓ | 25% | 25% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 2+ threes | over ↓ | 46% | 46% | +0 | just seen |
-| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 1+ threes | over ↓ | 76% | 76% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 15+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 10+ points | over ↓ | 37% | 37% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 5+ points | over ↓ | 77% | 77% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 30+ points | over ↓ | 20% | 20% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 25+ points | over ↓ | 45% | 45% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 20+ points | over ↓ | 70% | 70% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 15+ points | over ↓ | 90% | 90% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 25+ points | over ↓ | 7% | 7% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 20+ points | over ↓ | 21% | 21% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 15+ points | over ↓ | 49% | 49% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 10+ points | over ↓ | 78% | 78% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 20+ points | over ↓ | 11% | 11% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 15+ points | over ↓ | 32% | 32% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 10+ points | over ↓ | 64% | 64% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 25+ points | over ↓ | 13% | 13% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 20+ points | over ↓ | 33% | 33% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 15+ points | over ↓ | 64% | 64% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 10+ points | over ↓ | 88% | 88% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 30+ points | over ↑ | 13% | 13% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 25+ points | over ↑ | 31% | 31% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 20+ points | over ↑ | 57% | 57% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 15+ points | over ↑ | 82% | 82% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 6+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 4+ rebounds | over ↓ | 27% | 27% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 2+ rebounds | over ↓ | 70% | 70% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 4+ rebounds | over ↑ | 96% | 96% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 8+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 6+ rebounds | over ↓ | 45% | 45% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 4+ rebounds | over ↓ | 76% | 76% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 2+ rebounds | over ↓ | 96% | 96% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 8+ rebounds | over ↓ | 32% | 32% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 6+ rebounds | over ↓ | 60% | 60% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 4+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 10+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 6+ rebounds | over ↓ | 7% | 7% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 4+ rebounds | over ↓ | 28% | 28% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 2+ rebounds | over ↓ | 73% | 73% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 8+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 6+ rebounds | over ↓ | 68% | 68% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 4+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 12+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 10+ rebounds | over ↓ | 21% | 21% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 8+ rebounds | over ↑ | 66% | 66% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 6+ rebounds | over ↑ | 85% | 85% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 14+ rebounds | over ↑ | 11% | 11% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 12+ rebounds | over ↑ | 24% | 24% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 10+ rebounds | over ↑ | 43% | 43% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 8+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 6+ assists | over ↓ | 16% | 16% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 4+ assists | over ↓ | 43% | 43% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 2+ assists | over ↓ | 79% | 79% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 8+ assists | over ↓ | 9% | 9% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 6+ assists | over ↓ | 28% | 28% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 4+ assists | over ↓ | 62% | 62% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 2+ assists | over ↓ | 91% | 91% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 8+ assists | over ↓ | 25% | 25% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 6+ assists | over ↓ | 51% | 51% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 4+ assists | over ↓ | 81% | 81% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 2+ assists | over ↓ | 98% | 98% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 8+ assists | over ↓ | 4% | 4% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 6+ assists | over ↓ | 15% | 15% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 4+ assists | over ↓ | 46% | 46% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Amen Thompson 2+ assists | over ↓ | 84% | 84% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 8+ assists | over ↑ | 53% | 53% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 6+ assists | over ↑ | 77% | 77% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 4+ assists | over ↑ | 96% | 96% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 12+ assists | over ↑ | 12% | 12% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Alperen Sengun 10+ assists | over ↑ | 27% | 27% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 4+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 3+ threes | over ↓ | 17% | 17% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 2+ threes | over ↓ | 39% | 39% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 1+ threes | over ↓ | 70% | 70% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 4+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 3+ threes | over ↓ | 34% | 34% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 2+ threes | over ↓ | 60% | 60% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Kevin Durant 1+ threes | over ↓ | 84% | 84% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 5+ threes | over ↓ | 8% | 8% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 4+ threes | over ↓ | 17% | 17% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 3+ threes | over ↓ | 35% | 35% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 2+ threes | over ↓ | 61% | 61% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Jabari Smith Jr. 1+ threes | over ↓ | 84% | 84% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 5+ threes | over ↓ | 11% | 11% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 4+ threes | over ↓ | 24% | 24% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 3+ threes | over ↓ | 45% | 45% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 2+ threes | over ↓ | 70% | 70% | +0 | just seen |
+| 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Fred VanVleet 1+ threes | over ↓ | 89% | 89% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jaxson Hayes 20+ points | over ↑ | 5% | 5% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jaxson Hayes 15+ points | over ↑ | 17% | 17% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jaxson Hayes 10+ points | over ↑ | 48% | 48% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jaxson Hayes 5+ points | over ↑ | 83% | 83% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 20+ points | over ↑ | 10% | 10% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 15+ points | over ↑ | 29% | 29% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 10+ points | over ↑ | 57% | 57% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 25+ points | over ↑ | 21% | 21% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 20+ points | over ↑ | 46% | 46% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 15+ points | over ↑ | 72% | 72% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 10+ points | over ↑ | 90% | 90% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 25+ points | over ↑ | 22% | 22% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 20+ points | over ↑ | 47% | 47% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 15+ points | over ↑ | 73% | 73% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 10+ points | over ↑ | 90% | 90% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 5+ points | over ↑ | 72% | 72% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 15+ points | over ↑ | 8% | 8% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 10+ points | over ↑ | 31% | 31% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 20+ points | over ↑ | 14% | 14% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 15+ points | over ↑ | 39% | 39% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 10+ points | over ↑ | 72% | 72% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jaxson Hayes 8+ rebounds | over ↑ | 28% | 28% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jaxson Hayes 6+ rebounds | over ↑ | 51% | 51% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jaxson Hayes 4+ rebounds | over ↑ | 78% | 78% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jaxson Hayes 2+ rebounds | over ↑ | 97% | 97% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 8+ rebounds | over ↑ | 6% | 6% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 6+ rebounds | over ↑ | 15% | 15% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 4+ rebounds | over ↑ | 42% | 42% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 2+ rebounds | over ↑ | 80% | 80% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 8+ rebounds | over ↑ | 28% | 28% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 6+ rebounds | over ↑ | 54% | 54% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 4+ rebounds | over ↑ | 81% | 81% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 2+ rebounds | over ↑ | 97% | 97% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 8+ rebounds | over ↑ | 6% | 6% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 6+ rebounds | over ↑ | 19% | 19% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 4+ rebounds | over ↑ | 52% | 52% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 2+ rebounds | over ↑ | 86% | 86% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 8+ rebounds | over ↑ | 64% | 64% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 6+ rebounds | over ↑ | 83% | 83% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 14+ rebounds | over ↑ | 12% | 12% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 12+ rebounds | over ↑ | 24% | 24% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 10+ rebounds | over ↑ | 42% | 42% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 8+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 6+ rebounds | over ↑ | 39% | 39% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 4+ rebounds | over ↑ | 71% | 71% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 2+ rebounds | over ↑ | 94% | 94% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 6+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 4+ assists | over ↑ | 19% | 19% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 2+ assists | over ↑ | 60% | 60% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 4+ assists | over ↑ | 9% | 9% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 2+ assists | over ↑ | 47% | 47% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 8+ assists | over ↑ | 43% | 43% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 6+ assists | over ↑ | 69% | 69% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 4+ assists | over ↑ | 89% | 89% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 10+ assists | over ↑ | 20% | 20% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 8+ assists | over ↑ | 28% | 28% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 6+ assists | over ↑ | 54% | 54% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 4+ assists | over ↑ | 81% | 81% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Jusuf Nurkić 2+ assists | over ↑ | 98% | 98% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 4+ assists | over ↑ | 13% | 13% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 2+ assists | over ↑ | 54% | 54% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 5+ threes | over ↑ | 5% | 5% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 4+ threes | over ↑ | 13% | 13% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 3+ threes | over ↑ | 27% | 27% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 2+ threes | over ↑ | 52% | 52% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Brice Sensabaugh 1+ threes | over ↑ | 79% | 79% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 5+ threes | over ↑ | 16% | 16% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 4+ threes | over ↑ | 31% | 31% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 3+ threes | over ↑ | 52% | 52% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 2+ threes | over ↑ | 75% | 75% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Lauri Markkanen 1+ threes | over ↑ | 90% | 90% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 5+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 4+ threes | over ↑ | 22% | 22% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 3+ threes | over ↑ | 40% | 40% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 2+ threes | over ↑ | 66% | 66% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Keyonte George 1+ threes | over ↑ | 87% | 87% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 4+ threes | over ↑ | 11% | 11% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 3+ threes | over ↑ | 26% | 26% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 2+ threes | over ↑ | 50% | 50% | +0 | just seen |
+| 12-16 05:58 | UTAH @ CHI | Darryn Peterson (UTAH, regular 13%): Active → Out | Ace Bailey 1+ threes | over ↑ | 79% | 79% | +0 | just seen |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 10+ points | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 30+ points | over ↓ | 15% | 12% | -3 | priced in |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 25+ points | over ↓ | 31% | 28% | -3 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 20+ points | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 15+ points | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 8+ rebounds | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 6+ rebounds | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 4+ rebounds | over ↓ | 56% | 54% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 2+ rebounds | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 8+ assists | over ↓ | 18% | 16% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 6+ assists | over ↓ | 42% | 40% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 4+ assists | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 2+ assists | over ↓ | 97% | 97% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 5+ threes | over ↓ | 20% | 17% | -3 | priced in |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 4+ threes | over ↓ | 36% | 33% | -3 | priced in |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 3+ threes | over ↓ | 56% | 55% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 2+ threes | over ↓ | 78% | 75% | -3 | priced in |
+| 12-16 04:56 | DAL @ BKN | Kyrie Irving (DAL, prop): Active → Day-To-Day | Kyrie Irving 1+ threes | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 5+ points | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 15+ points | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 10+ points | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 25+ points | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 20+ points | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 15+ points | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 10+ points | over ↓ | 87% | 86% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 30+ points | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 25+ points | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 20+ points | over ↓ | 48% | 47% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 15+ points | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 10+ points | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 20+ points | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 15+ points | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 10+ points | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 5+ points | over ↓ | 61% | 59% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 15+ points | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 10+ points | over ↓ | 21% | 19% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 5+ points | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 15+ points | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 10+ points | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 8+ rebounds | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 6+ rebounds | over ↓ | 14% | 12% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 4+ rebounds | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 2+ rebounds | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 8+ rebounds | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 6+ rebounds | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 4+ rebounds | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 2+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 8+ rebounds | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 6+ rebounds | over ↓ | 43% | 40% | -3 | priced in |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 4+ rebounds | over ↓ | 74% | 72% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 2+ rebounds | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 8+ rebounds | over ↓ | 46% | 45% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 6+ rebounds | over ↓ | 71% | 70% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 4+ rebounds | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 12+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 10+ rebounds | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 8+ rebounds | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 6+ rebounds | over ↓ | 69% | 67% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 4+ rebounds | over ↓ | 88% | 86% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 12+ rebounds | over ↓ | 15% | 13% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Mitchell Robinson 10+ rebounds | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 8+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 6+ rebounds | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 4+ rebounds | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 2+ rebounds | over ↓ | 89% | 88% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 8+ assists | over ↓ | 20% | 18% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 6+ assists | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 4+ assists | over ↓ | 77% | 75% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 2+ assists | over ↓ | 97% | 96% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 8+ assists | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 6+ assists | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 4+ assists | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 2+ assists | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 6+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 4+ assists | over ↓ | 19% | 20% | +1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Neemias Queta 2+ assists | over ↓ | 63% | 62% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 6+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 4+ assists | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 2+ assists | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 5+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 4+ threes | over ↓ | 21% | 19% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 3+ threes | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 2+ threes | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Sam Hauser 1+ threes | over ↓ | 87% | 84% | -3 | priced in |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 5+ threes | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 4+ threes | over ↓ | 32% | 30% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 3+ threes | over ↓ | 52% | 50% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 2+ threes | over ↓ | 75% | 74% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Payton Pritchard 1+ threes | over ↓ | 92% | 90% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 5+ threes | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 4+ threes | over ↓ | 36% | 33% | -3 | priced in |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 3+ threes | over ↓ | 57% | 55% | -2 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 2+ threes | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Paul George 1+ threes | over ↓ | 93% | 92% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 4+ threes | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 3+ threes | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 2+ threes | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
+| 12-16 04:56 | WSH @ BOS | Jayson Tatum (BOS, prop): Out → Active | Baylor Scheierman 1+ threes | over ↓ | 76% | 75% | -1 | **NOT PRICED YET** |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 25+ points | over ↓ | 9% | 9% | +0 | game started |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 20+ points | over ↓ | 26% | 24% | -2 | game started |
 | 12-15 10:50 | SA @ CLE | Evan Mobley (CLE, prop): Active → Day-To-Day | Evan Mobley 15+ points | over ↓ | 54% | 53% | -1 | game started |
@@ -772,122 +943,3 @@ Updated 2026-12-16 04:56 PT. Status changes in the last 48h for star prop player
 | 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 1+ goals | over ↓ | 29% | 30% | +1 | game started |
 | 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 2+ assists | over ↓ | 10% | 8% | -2 | game started |
 | 12-14 07:58 | UTA @ COL | Brock Nelson (COL, prop): Active → Day-To-Day | Brock Nelson 1+ assists | over ↓ | 37% | 38% | +1 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 35+ points | over ↓ | 14% | 12% | -2 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 30+ points | over ↓ | 27% | 27% | +0 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 25+ points | over ↓ | 50% | 50% | +0 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 20+ points | over ↓ | 74% | 74% | +0 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 15+ points | over ↓ | 90% | 90% | +0 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 6+ rebounds | over ↓ | 9% | 9% | +0 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ rebounds | over ↓ | 33% | 33% | +0 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 2+ rebounds | over ↓ | 76% | 76% | +0 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 10+ assists | over ↓ | 13% | 12% | -1 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 8+ assists | over ↓ | 31% | 30% | -1 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 6+ assists | over ↓ | 59% | 57% | -2 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ assists | over ↓ | 86% | 86% | +0 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 5+ threes | over ↓ | 11% | 10% | -1 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ threes | over ↓ | 22% | 22% | +0 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 3+ threes | over ↓ | 41% | 40% | -1 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 2+ threes | over ↓ | 68% | 66% | -2 | game started |
-| 12-14 05:57 | NY @ HOU | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 1+ threes | over ↓ | 89% | 89% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 10+ points | over ↑ | 93% | 92% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 20+ points | over ↑ | 11% | 9% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 15+ points | over ↑ | 32% | 29% | -3 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 10+ points | over ↑ | 68% | 65% | -3 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 20+ points | over ↑ | 17% | 21% | +4 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 15+ points | over ↑ | 40% | 46% | +6 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 10+ points | over ↑ | 71% | 74% | +3 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 20+ points | over ↑ | 15% | 13% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 15+ points | over ↑ | 34% | 34% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 10+ points | over ↑ | 65% | 63% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 20+ points | over ↑ | 13% | 16% | +3 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 15+ points | over ↑ | 35% | 40% | +5 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 10+ points | over ↑ | 69% | 72% | +3 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 5+ points | over ↑ | 80% | 77% | -3 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 15+ points | over ↑ | 11% | 9% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 10+ points | over ↑ | 38% | 35% | -3 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 30+ points | over ↑ | 12% | 11% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 25+ points | over ↑ | 28% | 27% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 20+ points | over ↑ | 53% | 51% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 15+ points | over ↑ | 77% | 77% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 20+ points | over ↑ | 17% | 17% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 15+ points | over ↑ | 42% | 41% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 10+ points | over ↑ | 74% | 72% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 8+ rebounds | over ↑ | 56% | 55% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 6+ rebounds | over ↑ | 79% | 78% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 4+ rebounds | over ↑ | 94% | 93% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 12+ rebounds | over ↑ | 16% | 14% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 10+ rebounds | over ↑ | 33% | 31% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 8+ rebounds | over ↑ | 9% | 9% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 6+ rebounds | over ↑ | 27% | 28% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 4+ rebounds | over ↑ | 59% | 60% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 2+ rebounds | over ↑ | 90% | 90% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 8+ rebounds | over ↑ | 10% | 12% | +2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 6+ rebounds | over ↑ | 30% | 32% | +2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 4+ rebounds | over ↑ | 63% | 64% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 2+ rebounds | over ↑ | 91% | 91% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 8+ rebounds | over ↑ | 58% | 54% | -4 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 6+ rebounds | over ↑ | 80% | 79% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 4+ rebounds | over ↑ | 94% | 93% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 12+ rebounds | over ↑ | 18% | 18% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 10+ rebounds | over ↑ | 35% | 35% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 8+ rebounds | over ↑ | 8% | 8% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 6+ rebounds | over ↑ | 26% | 25% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 4+ rebounds | over ↑ | 59% | 57% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 2+ rebounds | over ↑ | 89% | 89% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 8+ rebounds | over ↑ | 17% | 15% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 6+ rebounds | over ↑ | 38% | 35% | -3 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 4+ rebounds | over ↑ | 70% | 68% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 2+ rebounds | over ↑ | 93% | 92% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 6+ assists | over ↑ | 3% | 2% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 4+ assists | over ↑ | 12% | 13% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 2+ assists | over ↑ | 56% | 54% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 6+ assists | over ↑ | 3% | 3% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 4+ assists | over ↑ | 12% | 13% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 2+ assists | over ↑ | 53% | 55% | +2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 8+ assists | over ↑ | 17% | 17% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 6+ assists | over ↑ | 42% | 42% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 4+ assists | over ↑ | 75% | 75% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 2+ assists | over ↑ | 95% | 96% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 6+ assists | over ↑ | 3% | 3% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 4+ assists | over ↑ | 11% | 12% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Goga Bitadze 2+ assists | over ↑ | 49% | 50% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 8+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 6+ assists | over ↑ | 18% | 19% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 4+ assists | over ↑ | 50% | 52% | +2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 2+ assists | over ↑ | 87% | 88% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 8+ assists | over ↑ | 16% | 16% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 6+ assists | over ↑ | 39% | 37% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 4+ assists | over ↑ | 70% | 68% | -2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 2+ assists | over ↑ | 94% | 93% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 5+ threes | over ↑ | 6% | 1% | -5 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 4+ threes | over ↑ | 3% | 2% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 3+ threes | over ↑ | 7% | 7% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 2+ threes | over ↑ | 20% | 20% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Wendell Carter Jr. 1+ threes | over ↑ | 54% | 54% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 5+ threes | over ↑ | 18% | 20% | +2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 4+ threes | over ↑ | 34% | 36% | +2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 3+ threes | over ↑ | 55% | 56% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 2+ threes | over ↑ | 77% | 78% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Tristan da Silva 1+ threes | over ↑ | 92% | 92% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 4+ threes | over ↑ | 5% | 4% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 3+ threes | over ↑ | 14% | 11% | -3 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 2+ threes | over ↑ | 32% | 28% | -4 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Kevin Porter Jr. 1+ threes | over ↑ | 65% | 58% | -7 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 5+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 4+ threes | over ↑ | 14% | 14% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 3+ threes | over ↑ | 31% | 30% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 2+ threes | over ↑ | 56% | 56% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Jalen Suggs 1+ threes | over ↑ | 83% | 82% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 6+ threes | over ↑ | 16% | 15% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 5+ threes | over ↑ | 29% | 29% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 4+ threes | over ↑ | 46% | 45% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 3+ threes | over ↑ | 68% | 67% | -1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Desmond Bane 2+ threes | over ↑ | 86% | 83% | -3 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 5+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 4+ threes | over ↑ | 5% | 6% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 3+ threes | over ↑ | 15% | 16% | +1 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 2+ threes | over ↑ | 37% | 39% | +2 | game started |
-| 12-14 05:57 | PHI @ ORL | Franz Wagner (ORL, regular 14%): Active → Out | Anthony Black 1+ threes | over ↑ | 69% | 72% | +3 | game started |
-| 12-14 05:57 | FLA @ PHI | Matthew Tkachuk (FLA, prop): Active → Day-To-Day | Matthew Tkachuk 2+ goals | over ↓ | 5% | 4% | -1 | game started |
-| 12-14 05:57 | FLA @ PHI | Matthew Tkachuk (FLA, prop): Active → Day-To-Day | Matthew Tkachuk 1+ goals | over ↓ | 28% | 27% | -1 | game started |
-| 12-14 05:57 | FLA @ PHI | Cam York (PHI, prop): Active → Day-To-Day | Cam York 1+ goals | over ↓ | 7% | 7% | +0 | game started |

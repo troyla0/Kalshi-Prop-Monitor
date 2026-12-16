@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-16 04:56 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-16 05:58 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -25,14 +25,19 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-16 17:00 | 12h | SAC @ OKC | Domantas Sabonis | 20+ points | YES (over) | 10.0% | +900 | 14.4% | **+4.4** | 26.7% of 15 | 13.33 | OKC allows 119% of avg to F | Indoor | Active |
 | 12-16 16:30 | 12h | SA @ TOR | Victor Wembanyama | 2+ threes | YES (over) | 62.0% | -163 | 66.3% | **+4.3** | 80.0% of 15 | 2.4 | TOR allows 92% of avg to F | Indoor | Active |
 | 12-16 16:30 | 12h | SA @ TOR | RJ Barrett | 2+ threes | YES (over) | 38.0% | +163 | 42.3% | **+4.3** | 53.3% of 15 | 1.71 | SA allows 107% of avg to F | Indoor | Active |
+| 12-16 18:30 | 12h | LAL @ MIN | Walker Kessler | 10+ points | YES (over) | 66.0% | -194 | 70.3% | **+4.3** | 93.3% of 15 | 10.72 | MIN allows 79% of avg to C | Indoor | Active |
+| 12-16 18:30 | 12h | LAL @ MIN | Austin Reaves | 6+ assists | NO (under) | 56.0% | -127 | 60.3% | **+4.3** | 73.3% of 15 | 4.6 | MIN allows 97% of avg to G | Indoor | Active |
 | 12-16 17:00 | 12h | NY @ NO | Karl-Anthony Towns | 20+ points | YES (over) | 57.0% | -133 | 61.2% | **+4.2** | 66.7% of 15 | 20.25 | NO allows 88% of avg to C | Indoor | Active |
 | 12-16 16:30 | 12h | DAL @ BKN | Julius Randle | 20+ points | YES (over) | 63.0% | -170 | 67.1% | **+4.1** | 80.0% of 15 | 23.18 | DAL allows 85% of avg to F | Indoor | Active |
 | 12-16 16:00 | 12h | LAC @ CHA | Moussa Diabaté | 10+ points | YES (over) | 51.0% | -104 | 55.1% | **+4.1** | 66.7% of 15 | 12.6 | LAC allows 130% of avg to F | Indoor | Active |
 | 12-16 17:00 | 12h | NY @ NO | Karl-Anthony Towns | 4+ assists | YES (over) | 54.0% | -117 | 58.0% | **+4.0** | 66.7% of 15 | 3.84 | NO allows 69% of avg to C | Indoor | Active |
 | 12-16 16:00 | 12h | WSH @ BOS | Anthony Davis | 30+ points | YES (over) | 14.0% | +614 | 17.9% | **+3.9** | 33.3% of 15 | 27.78 | BOS allows 123% of avg to F | Indoor | Active |
 | 12-16 16:00 | 12h | WSH @ BOS | Jayson Tatum | 25+ points | NO (under) | 37.0% | +170 | 40.9% | **+3.9** | 60.0% of 15 | 25.61 | WSH allows 93% of avg to F | Indoor | Active |
+| 12-16 18:30 | 12h | LAL @ MIN | Walker Kessler | 10+ rebounds | YES (over) | 66.0% | -194 | 69.9% | **+3.9** | 93.3% of 15 | 11.13 | MIN allows 89% of avg to C | Indoor | Active |
+| 12-16 18:30 | 12h | LAL @ MIN | Luka Dončić | 6+ rebounds | NO (under) | 34.0% | +194 | 37.9% | **+3.9** | 46.7% of 15 | 5.74 | MIN allows 83% of avg to G | Indoor | Day-To-Day |
 | 12-16 16:00 | 12h | GS @ IND | Stephen Curry | 6+ threes | YES (over) | 30.0% | +233 | 33.8% | **+3.8** | 42.9% of 14 | 4.93 | IND allows 110% of avg to G | Indoor | Active |
 | 12-16 16:30 | 12h | NYR @ PHI | Mika Zibanejad | 1+ goals | YES (over) | 29.0% | +245 | 32.8% | **+3.8** | 40.0% of 15 |  | 1.02 | Indoor | Active |
+| 12-16 18:30 | 12h | LAL @ MIN | Austin Reaves | 25+ points | NO (under) | 45.0% | +122 | 48.7% | **+3.7** | 53.3% of 15 | 23.96 | MIN allows 91% of avg to G | Indoor | Active |
 | 12-16 16:30 | 12h | DAL @ BKN | Julius Randle | 2+ threes | YES (over) | 51.0% | -104 | 54.6% | **+3.6** | 66.7% of 15 | 1.9 | DAL allows 99% of avg to F | Indoor | Active |
 | 12-16 17:00 | 12h | NY @ NO | Karl-Anthony Towns | 12+ rebounds | YES (over) | 62.0% | -163 | 65.6% | **+3.6** | 66.7% of 15 | 13.16 | NO allows 105% of avg to C | Indoor | Active |
 | 12-16 16:00 | 12h | GS @ IND | Stephen Curry | 35+ points | YES (over) | 21.0% | +376 | 24.5% | **+3.5** | 28.6% of 14 | 29.9 | IND allows 113% of avg to G | Indoor | Active |
