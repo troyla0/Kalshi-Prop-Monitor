@@ -1,8 +1,19 @@
 # Line moves (last 48h)
-Updated 2026-12-16 13:42 PT.
+Updated 2026-12-16 14:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-16 14:39 | GS @ IND | Andrew Nembhard | 2+ threes | 3h → 1h | 56.0 → 52.0 | -4.0 | 54.0 | Market moving toward model (edge shrinking) |
+| 12-16 14:39 | GS @ IND | Tyrese Haliburton | 8+ assists | 3h → 1h | 45.0 → 50.0 | +5.0 | 51.0 | Market moving toward model (edge shrinking) |
+| 12-16 14:39 | GS @ IND | Tyrese Haliburton | 10+ assists | 3h → 1h | 22.0 → 26.0 | +4.0 | 26.7 | Market moving toward model (edge shrinking) |
+| 12-16 14:39 | GS @ IND | Andrew Nembhard | 4+ assists | 3h → 1h | 89.0 → 85.0 | -4.0 | 85.9 | Market moving toward model (edge shrinking) |
+| 12-16 14:39 | GS @ IND | Andrew Nembhard | 6+ assists | 3h → 1h | 67.0 → 58.0 | -9.0 | 62.5 | Market moving away from model (edge growing) |
+| 12-16 14:39 | GS @ IND | Andrew Nembhard | 8+ assists | 3h → 1h | 41.0 → 31.0 | -10.0 | 37.2 | Market moving away from model (edge growing) |
+| 12-16 14:39 | GS @ IND | Andrew Nembhard | 10+ assists | 3h → 1h | 19.0 → 13.0 | -6.0 | 16.7 | Market moving away from model (edge growing) |
+| 12-16 14:39 | GS @ IND | Andrew Nembhard | 10+ points | 3h → 1h | 76.0 → 72.0 | -4.0 | 69.5 | Market moving toward model (edge shrinking) |
+| 12-16 14:39 | GS @ IND | Andrew Nembhard | 15+ points | 3h → 1h | 45.0 → 38.0 | -7.0 | 34.5 | Market moving toward model (edge shrinking) |
+| 12-16 14:39 | GS @ IND | Andrew Nembhard | 20+ points | 3h → 1h | 19.0 → 15.0 | -4.0 | 12.2 | Market moving toward model (edge shrinking) |
+| 12-16 14:39 | WSH @ BOS | Jayson Tatum | 8+ rebounds | 3h → 1h | 54.0 → 50.0 | -4.0 | 51.6 | Market moving toward model (edge shrinking) |
 | 12-16 13:42 | VAN @ ANA | Jackson LaCombe | 2+ assists | 6h → 3h | 23.0 → 27.0 | +4.0 | 26.9 | Market moving toward model (edge shrinking) |
 | 12-16 13:42 | MIL @ HOU | Tyler Herro | 4+ assists | 6h → 3h | 70.0 → 66.0 | -4.0 | 68.3 | Market moving away from model (edge growing) |
 | 12-16 13:42 | MIL @ HOU | Kevin Durant | 25+ points | 6h → 3h | 44.0 → 39.0 | -5.0 | 38.6 | Market moving toward model (edge shrinking) |
@@ -142,17 +153,3 @@ Updated 2026-12-16 13:42 PT.
 | 12-14 15:23 | TOR @ CHA | Scottie Barnes | 25+ points | 3h → 1h | 60.0 → 65.0 | +5.0 | 67.0 | Market moving toward model (edge shrinking) |
 | 12-14 15:23 | TOR @ CHA | Scottie Barnes | 30+ points | 3h → 1h | 35.0 → 40.0 | +5.0 | 42.2 | Market moving toward model (edge shrinking) |
 | 12-14 15:23 | NO @ LAL | Walker Kessler | 4+ assists | 6h → 3h | 25.0 → 21.0 | -4.0 | 24.6 | Market moving away from model (edge growing) |
-| 12-14 14:11 | MIN @ UTAH | Jusuf Nurkić | 6+ assists | 6h → 3h | 56.0 → 51.0 | -5.0 | 55.3 | Market moving away from model (edge growing) |
-| 12-14 14:11 | MIN @ UTAH | Jusuf Nurkić | 8+ assists | 6h → 3h | 28.0 → 24.0 | -4.0 | 30.3 | Market moving away from model (edge growing) |
-| 12-14 14:11 | MIN @ UTAH | Jaren Jackson Jr. | 4+ rebounds | 6h → 3h | 62.0 → 58.0 | -4.0 | 38.5 | Market moving toward model (edge shrinking) |
-| 12-14 14:11 | MIN @ UTAH | Jaren Jackson Jr. | 6+ rebounds | 6h → 3h | 32.0 → 28.0 | -4.0 | 18.4 | Market moving toward model (edge shrinking) |
-| 12-14 14:11 | MIN @ UTAH | Jaren Jackson Jr. | 10+ points | 6h → 3h | 78.0 → 71.0 | -7.0 | 47.2 | Market moving toward model (edge shrinking) |
-| 12-14 14:11 | MIN @ UTAH | Jaren Jackson Jr. | 15+ points | 6h → 3h | 52.0 → 41.0 | -11.0 | 27.1 | Market moving toward model (edge shrinking) |
-| 12-14 14:11 | MIN @ UTAH | Jaren Jackson Jr. | 20+ points | 6h → 3h | 28.0 → 19.0 | -9.0 | 12.4 | Market moving toward model (edge shrinking) |
-| 12-14 14:11 | MIN @ UTAH | Jaren Jackson Jr. | 25+ points | 6h → 3h | 12.0 → 7.0 | -5.0 | 4.4 | Market moving toward model (edge shrinking) |
-| 12-14 14:11 | NY @ HOU | Alperen Sengun | 8+ assists | 6h → 3h | 44.0 → 40.0 | -4.0 | 43.9 | Market moving away from model (edge growing) |
-| 12-14 14:11 | NY @ HOU | Kevin Durant | 6+ assists | 6h → 3h | 23.0 → 27.0 | +4.0 | 29.0 | Market moving toward model (edge shrinking) |
-| 12-14 14:11 | NY @ HOU | Kevin Durant | 15+ points | 6h → 3h | 78.0 → 83.0 | +5.0 | 83.6 | Market moving toward model (edge shrinking) |
-| 12-14 14:11 | NY @ HOU | Kevin Durant | 20+ points | 6h → 3h | 52.0 → 60.0 | +8.0 | 59.7 | Market moving toward model (edge shrinking) |
-| 12-14 14:11 | NY @ HOU | Kevin Durant | 25+ points | 6h → 3h | 27.0 → 34.0 | +7.0 | 30.5 | Market moving toward model (edge shrinking) |
-| 12-14 14:11 | NY @ HOU | Kevin Durant | 30+ points | 6h → 3h | 11.0 → 15.0 | +4.0 | 13.5 | Market moving toward model (edge shrinking) |
