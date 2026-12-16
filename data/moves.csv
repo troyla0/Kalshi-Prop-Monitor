@@ -543,3 +543,9 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-16 14:39,NBA,GS @ IND,2026-12-16 16:00,Tyrese Haliburton,10+ assists,3h,1h,22.0,26.0,4.0,26.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC16GSWIND-INDTHALIBURTON0-10
 2026-12-16 14:39,NBA,GS @ IND,2026-12-16 16:00,Tyrese Haliburton,8+ assists,3h,1h,45.0,50.0,5.0,51.0,Market moving toward model (edge shrinking),KXNBAAST-26DEC16GSWIND-INDTHALIBURTON0-8
 2026-12-16 14:39,NBA,GS @ IND,2026-12-16 16:00,Andrew Nembhard,2+ threes,3h,1h,56.0,52.0,-4.0,54.0,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16GSWIND-INDANEMBHARD2-2
+2026-12-16 15:38,NBA,SA @ TOR,2026-12-16 16:30,Stephon Castle,30+ points,3h,1h,11.0,7.0,-4.0,7.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16SASTOR-SASSCASTLE5-30
+2026-12-16 15:38,NBA,SA @ TOR,2026-12-16 16:30,Stephon Castle,25+ points,3h,1h,26.0,21.0,-5.0,22.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16SASTOR-SASSCASTLE5-25
+2026-12-16 15:38,NBA,SA @ TOR,2026-12-16 16:30,Stephon Castle,20+ points,3h,1h,50.0,42.0,-8.0,46.9,Market moving away from model (edge growing),KXNBAPTS-26DEC16SASTOR-SASSCASTLE5-20
+2026-12-16 15:38,NBA,SA @ TOR,2026-12-16 16:30,Stephon Castle,15+ points,3h,1h,76.0,71.0,-5.0,74.2,Market moving away from model (edge growing),KXNBAPTS-26DEC16SASTOR-SASSCASTLE5-15
+2026-12-16 15:38,NBA,MIA @ MEM,2026-12-16 17:00,Giannis Antetokounmpo,2+ threes,3h,1h,17.0,12.0,-5.0,12.0,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16MIAMEM-MIAGANTETOKOUNMPO7-2
+2026-12-16 15:38,NBA,MIA @ MEM,2026-12-16 17:00,Giannis Antetokounmpo,1+ threes,3h,1h,43.0,38.0,-5.0,41.3,Market moving away from model (edge growing),KXNBA3PT-26DEC16MIAMEM-MIAGANTETOKOUNMPO7-1

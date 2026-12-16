@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2026-12-16 14:39 PT.
+Updated 2026-12-16 15:38 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-16 15:38 | MIA @ MEM | Giannis Antetokounmpo | 1+ threes | 3h → 1h | 43.0 → 38.0 | -5.0 | 41.3 | Market moving away from model (edge growing) |
+| 12-16 15:38 | MIA @ MEM | Giannis Antetokounmpo | 2+ threes | 3h → 1h | 17.0 → 12.0 | -5.0 | 12.0 | Market moving toward model (edge shrinking) |
+| 12-16 15:38 | SA @ TOR | Stephon Castle | 15+ points | 3h → 1h | 76.0 → 71.0 | -5.0 | 74.2 | Market moving away from model (edge growing) |
+| 12-16 15:38 | SA @ TOR | Stephon Castle | 20+ points | 3h → 1h | 50.0 → 42.0 | -8.0 | 46.9 | Market moving away from model (edge growing) |
+| 12-16 15:38 | SA @ TOR | Stephon Castle | 25+ points | 3h → 1h | 26.0 → 21.0 | -5.0 | 22.6 | Market moving toward model (edge shrinking) |
+| 12-16 15:38 | SA @ TOR | Stephon Castle | 30+ points | 3h → 1h | 11.0 → 7.0 | -4.0 | 7.3 | Market moving toward model (edge shrinking) |
 | 12-16 14:39 | GS @ IND | Andrew Nembhard | 2+ threes | 3h → 1h | 56.0 → 52.0 | -4.0 | 54.0 | Market moving toward model (edge shrinking) |
 | 12-16 14:39 | GS @ IND | Tyrese Haliburton | 8+ assists | 3h → 1h | 45.0 → 50.0 | +5.0 | 51.0 | Market moving toward model (edge shrinking) |
 | 12-16 14:39 | GS @ IND | Tyrese Haliburton | 10+ assists | 3h → 1h | 22.0 → 26.0 | +4.0 | 26.7 | Market moving toward model (edge shrinking) |
@@ -149,7 +155,3 @@ Updated 2026-12-16 14:39 PT.
 | 12-14 15:49 | MIA @ CHI | Josh Giddey | 10+ assists | 3h → 1h | 37.0 → 33.0 | -4.0 | 37.2 | Market moving away from model (edge growing) |
 | 12-14 15:49 | MIA @ CHI | Norman Powell | 15+ points | 3h → 1h | 70.0 → 66.0 | -4.0 | 70.7 | Market moving away from model (edge growing) |
 | 12-14 15:49 | MIA @ CHI | Norman Powell | 20+ points | 3h → 1h | 45.0 → 40.0 | -5.0 | 43.3 | Market moving away from model (edge growing) |
-| 12-14 15:23 | TOR @ CHA | Moussa Diabaté | 10+ rebounds | 3h → 1h | 56.0 → 60.0 | +4.0 | 60.4 | Market moving toward model (edge shrinking) |
-| 12-14 15:23 | TOR @ CHA | Scottie Barnes | 25+ points | 3h → 1h | 60.0 → 65.0 | +5.0 | 67.0 | Market moving toward model (edge shrinking) |
-| 12-14 15:23 | TOR @ CHA | Scottie Barnes | 30+ points | 3h → 1h | 35.0 → 40.0 | +5.0 | 42.2 | Market moving toward model (edge shrinking) |
-| 12-14 15:23 | NO @ LAL | Walker Kessler | 4+ assists | 6h → 3h | 25.0 → 21.0 | -4.0 | 24.6 | Market moving away from model (edge growing) |
