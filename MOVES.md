@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-16 09:39 PT.
+Updated 2026-12-16 10:48 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-16 10:48 | SJ @ VGK | Victor Olofsson | 1+ points | 12h → 6h | 53.0 → 57.0 | +4.0 | 58.3 | Market moving toward model (edge shrinking) |
 | 12-16 08:44 | SAC @ OKC | Shai Gilgeous-Alexander | 1+ threes | 12h → 6h | 89.0 → 84.0 | -5.0 | 82.6 | Market moving toward model (edge shrinking) |
 | 12-16 08:44 | SAC @ OKC | Darius Acuff Jr. | 4+ assists | 12h → 6h | 93.0 → 89.0 | -4.0 | 89.9 | Market moving toward model (edge shrinking) |
 | 12-16 08:44 | SAC @ OKC | Darius Acuff Jr. | 6+ assists | 12h → 6h | 72.0 → 67.0 | -5.0 | 66.5 | Market moving toward model (edge shrinking) |
@@ -141,10 +142,3 @@ Updated 2026-12-16 09:39 PT.
 | 12-14 11:29 | NO @ LAL | Michael Porter Jr. | 10+ points | 12h → 6h | 90.0 → 94.0 | +4.0 | 91.8 | Market moving away from model (edge growing) |
 | 12-14 11:29 | NO @ LAL | Michael Porter Jr. | 20+ points | 12h → 6h | 49.0 → 56.0 | +7.0 | 55.8 | Market moving toward model (edge shrinking) |
 | 12-14 11:29 | NO @ LAL | Michael Porter Jr. | 25+ points | 12h → 6h | 23.0 → 28.0 | +5.0 | 27.9 | Market moving toward model (edge shrinking) |
-| 12-14 09:42 | MIN @ UTAH | Keyonte George | 20+ points | 12h → 6h | 44.0 → 48.0 | +4.0 | 49.1 | Market moving toward model (edge shrinking) |
-| 12-14 09:42 | MIA @ CHI | Josh Giddey | 6+ rebounds | 12h → 6h | 65.0 → 61.0 | -4.0 | 60.6 | Market moving toward model (edge shrinking) |
-| 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 10+ rushing yards | 12h → 6h | 53.0 → 62.0 | +9.0 | 56.4 | Market moving away from model (edge growing) |
-| 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 15+ rushing yards | 12h → 6h | 36.0 → 46.0 | +10.0 | 43.0 | Market moving toward model (edge shrinking) |
-| 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 20+ rushing yards | 12h → 6h | 26.0 → 34.0 | +8.0 | 32.5 | Market moving toward model (edge shrinking) |
-| 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 25+ rushing yards | 12h → 6h | 17.0 → 24.0 | +7.0 | 20.4 | Market moving away from model (edge growing) |
-| 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 30+ rushing yards | 12h → 6h | 12.0 → 18.0 | +6.0 | 15.2 | Market moving toward model (edge shrinking) |

@@ -500,3 +500,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Darius Acuff Jr.,6+ assists,12h,6h,72.0,67.0,-5.0,66.5,Market moving toward model (edge shrinking),KXNBAAST-26DEC16SACOKC-SACDACUFF5-6
 2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Darius Acuff Jr.,4+ assists,12h,6h,93.0,89.0,-4.0,89.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC16SACOKC-SACDACUFF5-4
 2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Shai Gilgeous-Alexander,1+ threes,12h,6h,89.0,84.0,-5.0,82.6,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16SACOKC-OKCSGILGEOUSALEXANDER2-1
+2026-12-16 10:48,NHL,SJ @ VGK,2026-12-16 19:00,Victor Olofsson,1+ points,12h,6h,53.0,57.0,4.0,58.3,Market moving toward model (edge shrinking),KXNHLPTS-26DEC16SJVGK-VGKVOLOFSSON95-1
