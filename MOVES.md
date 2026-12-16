@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-16 12:45 PT.
+Updated 2026-12-16 13:42 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-16 13:42 | VAN @ ANA | Jackson LaCombe | 2+ assists | 6h → 3h | 23.0 → 27.0 | +4.0 | 26.9 | Market moving toward model (edge shrinking) |
+| 12-16 13:42 | MIL @ HOU | Tyler Herro | 4+ assists | 6h → 3h | 70.0 → 66.0 | -4.0 | 68.3 | Market moving away from model (edge growing) |
+| 12-16 13:42 | MIL @ HOU | Kevin Durant | 25+ points | 6h → 3h | 44.0 → 39.0 | -5.0 | 38.6 | Market moving toward model (edge shrinking) |
 | 12-16 12:45 | UTAH @ CHI | Norman Powell | 3+ threes | 6h → 3h | 42.0 → 46.0 | +4.0 | 46.3 | Market moving toward model (edge shrinking) |
 | 12-16 12:45 | UTAH @ CHI | Norman Powell | 20+ points | 6h → 3h | 60.0 → 66.0 | +6.0 | 61.9 | Market moving away from model (edge growing) |
 | 12-16 12:45 | UTAH @ CHI | Norman Powell | 25+ points | 6h → 3h | 34.0 → 41.0 | +7.0 | 39.7 | Market moving toward model (edge shrinking) |
@@ -153,11 +156,3 @@ Updated 2026-12-16 12:45 PT.
 | 12-14 14:11 | NY @ HOU | Kevin Durant | 20+ points | 6h → 3h | 52.0 → 60.0 | +8.0 | 59.7 | Market moving toward model (edge shrinking) |
 | 12-14 14:11 | NY @ HOU | Kevin Durant | 25+ points | 6h → 3h | 27.0 → 34.0 | +7.0 | 30.5 | Market moving toward model (edge shrinking) |
 | 12-14 14:11 | NY @ HOU | Kevin Durant | 30+ points | 6h → 3h | 11.0 → 15.0 | +4.0 | 13.5 | Market moving toward model (edge shrinking) |
-| 12-14 12:56 | FLA @ PHI | Sam Reinhart | 1+ assists | 6h → 3h | 38.0 → 42.0 | +4.0 | 41.2 | Market moving toward model (edge shrinking) |
-| 12-14 12:56 | BKN @ DET | Julius Randle | 6+ rebounds | 6h → 3h | 57.0 → 61.0 | +4.0 | 56.0 | Market moving away from model (edge growing) |
-| 12-14 12:56 | BKN @ DET | Julius Randle | 15+ points | 6h → 3h | 81.0 → 86.0 | +5.0 | 86.7 | Market moving toward model (edge shrinking) |
-| 12-14 12:56 | BKN @ DET | Julius Randle | 20+ points | 6h → 3h | 58.0 → 64.0 | +6.0 | 64.9 | Market moving toward model (edge shrinking) |
-| 12-14 12:56 | BKN @ DET | Julius Randle | 25+ points | 6h → 3h | 32.0 → 36.0 | +4.0 | 37.7 | Market moving toward model (edge shrinking) |
-| 12-14 12:56 | TOR @ CHA | Scottie Barnes | 25+ points | 6h → 3h | 56.0 → 60.0 | +4.0 | 63.7 | Market moving toward model (edge shrinking) |
-| 12-14 12:56 | MIL @ DAL | Tyler Herro | 20+ points | 6h → 3h | 59.0 → 64.0 | +5.0 | 59.6 | Market moving away from model (edge growing) |
-| 12-14 12:56 | MIL @ DAL | Tyler Herro | 25+ points | 6h → 3h | 34.0 → 39.0 | +5.0 | 37.5 | Market moving toward model (edge shrinking) |
