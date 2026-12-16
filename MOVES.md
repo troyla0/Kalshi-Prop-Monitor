@@ -1,8 +1,33 @@
 # Line moves (last 48h)
-Updated 2026-12-16 06:54 PT.
+Updated 2026-12-16 07:45 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-16 07:45 | DAL @ BKN | Kyrie Irving | 4+ threes | 12h → 6h | 34.0 → 30.0 | -4.0 | 31.5 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | DAL @ BKN | Kyrie Irving | 2+ rebounds | 12h → 6h | 90.0 → 86.0 | -4.0 | 84.6 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | DAL @ BKN | Kyrie Irving | 4+ rebounds | 12h → 6h | 56.0 → 51.0 | -5.0 | 52.7 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | WSH @ BOS | Jayson Tatum | 8+ assists | 12h → 6h | 44.0 → 40.0 | -4.0 | 36.8 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | WSH @ BOS | Anthony Davis | 2+ assists | 12h → 6h | 73.0 → 69.0 | -4.0 | 67.1 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | WSH @ BOS | Anthony Davis | 4+ assists | 12h → 6h | 28.0 → 24.0 | -4.0 | 27.8 | Market moving away from model (edge growing) |
+| 12-16 07:45 | CLE @ ORL | James Harden | 6+ assists | 12h → 6h | 69.0 → 65.0 | -4.0 | 63.5 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | CLE @ ORL | Donovan Mitchell | 4+ rebounds | 12h → 6h | 66.0 → 62.0 | -4.0 | 63.0 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | GS @ IND | Tyrese Haliburton | 8+ assists | 12h → 6h | 39.0 → 44.0 | +5.0 | 47.3 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | GS @ IND | Andrew Nembhard | 4+ rebounds | 12h → 6h | 35.0 → 31.0 | -4.0 | 26.5 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | Stephon Castle | 4+ rebounds | 12h → 6h | 80.0 → 76.0 | -4.0 | 77.4 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | Stephon Castle | 6+ rebounds | 12h → 6h | 50.0 → 46.0 | -4.0 | 46.5 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | Victor Wembanyama | 10+ rebounds | 12h → 6h | 79.0 → 73.0 | -6.0 | 75.8 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | Victor Wembanyama | 12+ rebounds | 12h → 6h | 61.0 → 53.0 | -8.0 | 55.4 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | Victor Wembanyama | 14+ rebounds | 12h → 6h | 41.0 → 34.0 | -7.0 | 36.7 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | Victor Wembanyama | 16+ rebounds | 12h → 6h | 23.0 → 19.0 | -4.0 | 20.7 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | Victor Wembanyama | 8+ rebounds | 12h → 6h | 91.0 → 87.0 | -4.0 | 88.0 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | Immanuel Quickley | 15+ points | 12h → 6h | 56.0 → 60.0 | +4.0 | 58.5 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | RJ Barrett | 10+ points | 12h → 6h | 79.0 → 83.0 | +4.0 | 85.7 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | RJ Barrett | 15+ points | 12h → 6h | 50.0 → 57.0 | +7.0 | 63.9 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | RJ Barrett | 20+ points | 12h → 6h | 23.0 → 29.0 | +6.0 | 36.1 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | RJ Barrett | 25+ points | 12h → 6h | 8.0 → 12.0 | +4.0 | 14.8 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | Scottie Barnes | 20+ points | 12h → 6h | 84.0 → 80.0 | -4.0 | 81.2 | Market moving toward model (edge shrinking) |
+| 12-16 07:45 | SA @ TOR | Scottie Barnes | 30+ points | 12h → 6h | 40.0 → 36.0 | -4.0 | 38.5 | Market moving away from model (edge growing) |
+| 12-16 07:45 | SA @ TOR | Scottie Barnes | 35+ points | 12h → 6h | 20.0 → 15.0 | -5.0 | 19.7 | Market moving away from model (edge growing) |
 | 12-15 16:39 | SA @ CLE | Stephon Castle | 10+ assists | 3h → 1h | 25.0 → 32.0 | +7.0 | 27.8 | Market moving away from model (edge growing) |
 | 12-15 16:39 | SA @ CLE | Stephon Castle | 6+ assists | 3h → 1h | 75.0 → 79.0 | +4.0 | 76.5 | Market moving away from model (edge growing) |
 | 12-15 16:39 | SA @ CLE | Stephon Castle | 8+ assists | 3h → 1h | 50.0 → 54.0 | +4.0 | 51.7 | Market moving away from model (edge growing) |
