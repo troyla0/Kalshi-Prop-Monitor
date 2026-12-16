@@ -1,8 +1,31 @@
 # Line moves (last 48h)
-Updated 2026-12-16 11:42 PT.
+Updated 2026-12-16 12:45 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-16 12:45 | UTAH @ CHI | Norman Powell | 3+ threes | 6h → 3h | 42.0 → 46.0 | +4.0 | 46.3 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | UTAH @ CHI | Norman Powell | 20+ points | 6h → 3h | 60.0 → 66.0 | +6.0 | 61.9 | Market moving away from model (edge growing) |
+| 12-16 12:45 | UTAH @ CHI | Norman Powell | 25+ points | 6h → 3h | 34.0 → 41.0 | +7.0 | 39.7 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | UTAH @ CHI | Norman Powell | 30+ points | 6h → 3h | 15.0 → 20.0 | +5.0 | 19.3 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | SA @ TOR | RJ Barrett | 2+ threes | 6h → 3h | 38.0 → 43.0 | +5.0 | 46.0 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | SA @ TOR | Victor Wembanyama | 2+ threes | 6h → 3h | 63.0 → 56.0 | -7.0 | 61.5 | Market moving away from model (edge growing) |
+| 12-16 12:45 | SA @ TOR | Victor Wembanyama | 3+ threes | 6h → 3h | 35.0 → 31.0 | -4.0 | 34.5 | Market moving away from model (edge growing) |
+| 12-16 12:45 | SA @ TOR | Immanuel Quickley | 6+ assists | 6h → 3h | 74.0 → 70.0 | -4.0 | 71.6 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | SA @ TOR | RJ Barrett | 4+ assists | 6h → 3h | 41.0 → 45.0 | +4.0 | 51.7 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | SA @ TOR | RJ Barrett | 15+ points | 6h → 3h | 57.0 → 63.0 | +6.0 | 67.9 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | SA @ TOR | RJ Barrett | 20+ points | 6h → 3h | 29.0 → 36.0 | +7.0 | 40.8 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | SA @ TOR | Stephon Castle | 15+ points | 6h → 3h | 70.0 → 76.0 | +6.0 | 78.2 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | SA @ TOR | Stephon Castle | 20+ points | 6h → 3h | 43.0 → 50.0 | +7.0 | 52.2 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | SA @ TOR | Stephon Castle | 25+ points | 6h → 3h | 21.0 → 26.0 | +5.0 | 26.0 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | DAL @ BKN | Cooper Flagg | 3+ threes | 6h → 3h | 33.0 → 29.0 | -4.0 | 29.2 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | DAL @ BKN | Cooper Flagg | 6+ assists | 6h → 3h | 77.0 → 73.0 | -4.0 | 72.1 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | DAL @ BKN | Cooper Flagg | 8+ assists | 6h → 3h | 54.0 → 47.0 | -7.0 | 49.9 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | DAL @ BKN | Cooper Flagg | 25+ points | 6h → 3h | 65.0 → 60.0 | -5.0 | 60.8 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | DAL @ BKN | Cooper Flagg | 30+ points | 6h → 3h | 40.0 → 36.0 | -4.0 | 36.2 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | DAL @ BKN | Kyrie Irving | 20+ points | 6h → 3h | 51.0 → 55.0 | +4.0 | 52.8 | Market moving away from model (edge growing) |
+| 12-16 12:45 | SAC @ OKC | Darius Acuff Jr. | 8+ assists | 6h → 3h | 42.0 → 38.0 | -4.0 | 35.6 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | SAC @ OKC | Domantas Sabonis | 6+ assists | 6h → 3h | 32.0 → 28.0 | -4.0 | 27.7 | Market moving toward model (edge shrinking) |
+| 12-16 12:45 | MIA @ MEM | Giannis Antetokounmpo | 1+ threes | 6h → 3h | 47.0 → 43.0 | -4.0 | 44.6 | Market moving toward model (edge shrinking) |
 | 12-16 11:42 | GS @ IND | Tyrese Haliburton | 6+ assists | 6h → 3h | 69.0 → 73.0 | +4.0 | 73.9 | Market moving toward model (edge shrinking) |
 | 12-16 11:42 | GS @ IND | Pascal Siakam | 25+ points | 6h → 3h | 38.0 → 34.0 | -4.0 | 35.1 | Market moving toward model (edge shrinking) |
 | 12-16 11:42 | WSH @ BOS | Anthony Davis | 10+ rebounds | 6h → 3h | 61.0 → 57.0 | -4.0 | 60.8 | Market moving away from model (edge growing) |

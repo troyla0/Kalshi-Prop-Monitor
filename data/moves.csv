@@ -506,3 +506,26 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-16 11:42,NBA,WSH @ BOS,2026-12-16 16:00,Anthony Davis,10+ rebounds,6h,3h,61.0,57.0,-4.0,60.8,Market moving away from model (edge growing),KXNBAREB-26DEC16WASBOS-WASADAVIS23-10
 2026-12-16 11:42,NBA,GS @ IND,2026-12-16 16:00,Pascal Siakam,25+ points,6h,3h,38.0,34.0,-4.0,35.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16GSWIND-INDPSIAKAM43-25
 2026-12-16 11:42,NBA,GS @ IND,2026-12-16 16:00,Tyrese Haliburton,6+ assists,6h,3h,69.0,73.0,4.0,73.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC16GSWIND-INDTHALIBURTON0-6
+2026-12-16 12:45,NBA,MIA @ MEM,2026-12-16 17:00,Giannis Antetokounmpo,1+ threes,6h,3h,47.0,43.0,-4.0,44.6,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16MIAMEM-MIAGANTETOKOUNMPO7-1
+2026-12-16 12:45,NBA,SAC @ OKC,2026-12-16 17:00,Domantas Sabonis,6+ assists,6h,3h,32.0,28.0,-4.0,27.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC16SACOKC-SACDSABONIS11-6
+2026-12-16 12:45,NBA,SAC @ OKC,2026-12-16 17:00,Darius Acuff Jr.,8+ assists,6h,3h,42.0,38.0,-4.0,35.6,Market moving toward model (edge shrinking),KXNBAAST-26DEC16SACOKC-SACDACUFF5-8
+2026-12-16 12:45,NBA,DAL @ BKN,2026-12-16 16:30,Kyrie Irving,20+ points,6h,3h,51.0,55.0,4.0,52.8,Market moving away from model (edge growing),KXNBAPTS-26DEC16DALBKN-DALKIRVING11-20
+2026-12-16 12:45,NBA,DAL @ BKN,2026-12-16 16:30,Cooper Flagg,30+ points,6h,3h,40.0,36.0,-4.0,36.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16DALBKN-DALCFLAGG32-30
+2026-12-16 12:45,NBA,DAL @ BKN,2026-12-16 16:30,Cooper Flagg,25+ points,6h,3h,65.0,60.0,-5.0,60.8,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16DALBKN-DALCFLAGG32-25
+2026-12-16 12:45,NBA,DAL @ BKN,2026-12-16 16:30,Cooper Flagg,8+ assists,6h,3h,54.0,47.0,-7.0,49.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC16DALBKN-DALCFLAGG32-8
+2026-12-16 12:45,NBA,DAL @ BKN,2026-12-16 16:30,Cooper Flagg,6+ assists,6h,3h,77.0,73.0,-4.0,72.1,Market moving toward model (edge shrinking),KXNBAAST-26DEC16DALBKN-DALCFLAGG32-6
+2026-12-16 12:45,NBA,DAL @ BKN,2026-12-16 16:30,Cooper Flagg,3+ threes,6h,3h,33.0,29.0,-4.0,29.2,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16DALBKN-DALCFLAGG32-3
+2026-12-16 12:45,NBA,SA @ TOR,2026-12-16 16:30,Stephon Castle,25+ points,6h,3h,21.0,26.0,5.0,26.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16SASTOR-SASSCASTLE5-25
+2026-12-16 12:45,NBA,SA @ TOR,2026-12-16 16:30,Stephon Castle,20+ points,6h,3h,43.0,50.0,7.0,52.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16SASTOR-SASSCASTLE5-20
+2026-12-16 12:45,NBA,SA @ TOR,2026-12-16 16:30,Stephon Castle,15+ points,6h,3h,70.0,76.0,6.0,78.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16SASTOR-SASSCASTLE5-15
+2026-12-16 12:45,NBA,SA @ TOR,2026-12-16 16:30,RJ Barrett,20+ points,6h,3h,29.0,36.0,7.0,40.8,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16SASTOR-TORRBARRETT9-20
+2026-12-16 12:45,NBA,SA @ TOR,2026-12-16 16:30,RJ Barrett,15+ points,6h,3h,57.0,63.0,6.0,67.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16SASTOR-TORRBARRETT9-15
+2026-12-16 12:45,NBA,SA @ TOR,2026-12-16 16:30,RJ Barrett,4+ assists,6h,3h,41.0,45.0,4.0,51.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC16SASTOR-TORRBARRETT9-4
+2026-12-16 12:45,NBA,SA @ TOR,2026-12-16 16:30,Immanuel Quickley,6+ assists,6h,3h,74.0,70.0,-4.0,71.6,Market moving toward model (edge shrinking),KXNBAAST-26DEC16SASTOR-TORIQUICKLEY5-6
+2026-12-16 12:45,NBA,SA @ TOR,2026-12-16 16:30,Victor Wembanyama,3+ threes,6h,3h,35.0,31.0,-4.0,34.5,Market moving away from model (edge growing),KXNBA3PT-26DEC16SASTOR-SASVWEMBANYAMA1-3
+2026-12-16 12:45,NBA,SA @ TOR,2026-12-16 16:30,Victor Wembanyama,2+ threes,6h,3h,63.0,56.0,-7.0,61.5,Market moving away from model (edge growing),KXNBA3PT-26DEC16SASTOR-SASVWEMBANYAMA1-2
+2026-12-16 12:45,NBA,SA @ TOR,2026-12-16 16:30,RJ Barrett,2+ threes,6h,3h,38.0,43.0,5.0,46.0,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16SASTOR-TORRBARRETT9-2
+2026-12-16 12:45,NBA,UTAH @ CHI,2026-12-16 17:00,Norman Powell,30+ points,6h,3h,15.0,20.0,5.0,19.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16UTACHI-CHINPOWELL24-30
+2026-12-16 12:45,NBA,UTAH @ CHI,2026-12-16 17:00,Norman Powell,25+ points,6h,3h,34.0,41.0,7.0,39.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16UTACHI-CHINPOWELL24-25
+2026-12-16 12:45,NBA,UTAH @ CHI,2026-12-16 17:00,Norman Powell,20+ points,6h,3h,60.0,66.0,6.0,61.9,Market moving away from model (edge growing),KXNBAPTS-26DEC16UTACHI-CHINPOWELL24-20
+2026-12-16 12:45,NBA,UTAH @ CHI,2026-12-16 17:00,Norman Powell,3+ threes,6h,3h,42.0,46.0,4.0,46.3,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16UTACHI-CHINPOWELL24-3
