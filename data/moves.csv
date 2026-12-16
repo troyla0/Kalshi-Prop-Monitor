@@ -460,3 +460,43 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-16 07:45,NBA,DAL @ BKN,2026-12-16 16:30,Kyrie Irving,4+ rebounds,12h,6h,56.0,51.0,-5.0,52.7,Market moving toward model (edge shrinking),KXNBAREB-26DEC16DALBKN-DALKIRVING11-4
 2026-12-16 07:45,NBA,DAL @ BKN,2026-12-16 16:30,Kyrie Irving,2+ rebounds,12h,6h,90.0,86.0,-4.0,84.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC16DALBKN-DALKIRVING11-2
 2026-12-16 07:45,NBA,DAL @ BKN,2026-12-16 16:30,Kyrie Irving,4+ threes,12h,6h,34.0,30.0,-4.0,31.5,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16DALBKN-DALKIRVING11-4
+2026-12-16 08:44,NBA,NY @ NO,2026-12-16 17:00,Karl-Anthony Towns,8+ rebounds,12h,6h,95.0,90.0,-5.0,91.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC16NYKNOP-NYKKTOWNS32-8
+2026-12-16 08:44,NBA,NY @ NO,2026-12-16 17:00,Jalen Brunson,4+ rebounds,12h,6h,40.0,36.0,-4.0,33.9,Market moving toward model (edge shrinking),KXNBAREB-26DEC16NYKNOP-NYKJBRUNSON11-4
+2026-12-16 08:44,NBA,NY @ NO,2026-12-16 17:00,Karl-Anthony Towns,2+ assists,12h,6h,91.0,87.0,-4.0,87.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC16NYKNOP-NYKKTOWNS32-2
+2026-12-16 08:44,NBA,NY @ NO,2026-12-16 17:00,Jalen Brunson,8+ assists,12h,6h,36.0,32.0,-4.0,32.0,Market moving toward model (edge shrinking),KXNBAAST-26DEC16NYKNOP-NYKJBRUNSON11-8
+2026-12-16 08:44,NBA,NY @ NO,2026-12-16 17:00,Jalen Brunson,4+ assists,12h,6h,91.0,87.0,-4.0,86.6,Market moving toward model (edge shrinking),KXNBAAST-26DEC16NYKNOP-NYKJBRUNSON11-4
+2026-12-16 08:44,NBA,NY @ NO,2026-12-16 17:00,Jalen Brunson,10+ assists,12h,6h,18.0,14.0,-4.0,12.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC16NYKNOP-NYKJBRUNSON11-10
+2026-12-16 08:44,NBA,MIA @ MEM,2026-12-16 17:00,Cedric Coward,30+ points,12h,6h,17.0,13.0,-4.0,12.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16MIAMEM-MEMCCOWARD23-30
+2026-12-16 08:44,NBA,MIA @ MEM,2026-12-16 17:00,Davion Mitchell,6+ assists,12h,6h,83.0,79.0,-4.0,80.0,Market moving toward model (edge shrinking),KXNBAAST-26DEC16MIAMEM-MIADMITCHELL2-6
+2026-12-16 08:44,NBA,MIA @ MEM,2026-12-16 17:00,Giannis Antetokounmpo,4+ threes,12h,6h,6.0,2.0,-4.0,2.0,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16MIAMEM-MIAGANTETOKOUNMPO7-4
+2026-12-16 08:44,NBA,UTAH @ CHI,2026-12-16 17:00,Norman Powell,30+ points,12h,6h,11.0,15.0,4.0,15.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16UTACHI-CHINPOWELL24-30
+2026-12-16 08:44,NBA,UTAH @ CHI,2026-12-16 17:00,Norman Powell,25+ points,12h,6h,27.0,34.0,7.0,34.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16UTACHI-CHINPOWELL24-25
+2026-12-16 08:44,NBA,UTAH @ CHI,2026-12-16 17:00,Norman Powell,20+ points,12h,6h,52.0,60.0,8.0,57.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16UTACHI-CHINPOWELL24-20
+2026-12-16 08:44,NBA,UTAH @ CHI,2026-12-16 17:00,Norman Powell,15+ points,12h,6h,78.0,82.0,4.0,81.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16UTACHI-CHINPOWELL24-15
+2026-12-16 08:44,NBA,UTAH @ CHI,2026-12-16 17:00,Keyonte George,6+ assists,12h,6h,74.0,69.0,-5.0,68.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC16UTACHI-UTAKGEORGE3-6
+2026-12-16 08:44,NBA,UTAH @ CHI,2026-12-16 17:00,Josh Giddey,8+ assists,12h,6h,72.0,66.0,-6.0,63.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC16UTACHI-CHIJGIDDEY3-8
+2026-12-16 08:44,NBA,UTAH @ CHI,2026-12-16 17:00,Josh Giddey,6+ assists,12h,6h,90.0,86.0,-4.0,83.3,Market moving toward model (edge shrinking),KXNBAAST-26DEC16UTACHI-CHIJGIDDEY3-6
+2026-12-16 08:44,NBA,UTAH @ CHI,2026-12-16 17:00,Josh Giddey,12+ assists,12h,6h,27.0,23.0,-4.0,25.2,Market moving away from model (edge growing),KXNBAAST-26DEC16UTACHI-CHIJGIDDEY3-12
+2026-12-16 08:44,NBA,UTAH @ CHI,2026-12-16 17:00,Josh Giddey,10+ assists,12h,6h,47.0,41.0,-6.0,42.6,Market moving toward model (edge shrinking),KXNBAAST-26DEC16UTACHI-CHIJGIDDEY3-10
+2026-12-16 08:44,NBA,UTAH @ CHI,2026-12-16 17:00,Josh Giddey,1+ threes,12h,6h,80.0,76.0,-4.0,75.0,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16UTACHI-CHIJGIDDEY3-1
+2026-12-16 08:44,NBA,MIL @ HOU,2026-12-16 17:30,Tyler Herro,25+ points,12h,6h,35.0,31.0,-4.0,31.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16MILHOU-MILTHERRO11-25
+2026-12-16 08:44,NBA,MIL @ HOU,2026-12-16 17:30,Alperen Sengun,25+ points,12h,6h,33.0,29.0,-4.0,31.5,Market moving away from model (edge growing),KXNBAPTS-26DEC16MILHOU-HOUASENGUN28-25
+2026-12-16 08:44,NBA,MIL @ HOU,2026-12-16 17:30,Tyler Herro,6+ assists,12h,6h,42.0,36.0,-6.0,36.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC16MILHOU-MILTHERRO11-6
+2026-12-16 08:44,NBA,MIL @ HOU,2026-12-16 17:30,Tyler Herro,4+ assists,12h,6h,74.0,70.0,-4.0,70.3,Market moving toward model (edge shrinking),KXNBAAST-26DEC16MILHOU-MILTHERRO11-4
+2026-12-16 08:44,NBA,MIL @ HOU,2026-12-16 17:30,Tyler Herro,2+ assists,12h,6h,97.0,93.0,-4.0,93.5,Market moving toward model (edge shrinking),KXNBAAST-26DEC16MILHOU-MILTHERRO11-2
+2026-12-16 08:44,NBA,MIL @ HOU,2026-12-16 17:30,Alperen Sengun,6+ assists,12h,6h,83.0,76.0,-7.0,74.0,Market moving toward model (edge shrinking),KXNBAAST-26DEC16MILHOU-HOUASENGUN28-6
+2026-12-16 08:44,NBA,MIL @ HOU,2026-12-16 17:30,Alperen Sengun,4+ assists,12h,6h,98.0,93.0,-5.0,89.3,Market moving toward model (edge shrinking),KXNBAAST-26DEC16MILHOU-HOUASENGUN28-4
+2026-12-16 08:44,NBA,MIL @ HOU,2026-12-16 17:30,Tyler Herro,2+ threes,12h,6h,76.0,72.0,-4.0,73.9,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16MILHOU-MILTHERRO11-2
+2026-12-16 08:44,NBA,MIL @ HOU,2026-12-16 17:30,Kevin Durant,1+ threes,12h,6h,88.0,84.0,-4.0,83.6,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16MILHOU-HOUKDURANT7-1
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Shai Gilgeous-Alexander,35+ points,12h,6h,38.0,32.0,-6.0,34.4,Market moving toward model (edge shrinking),KXNBAPTS-26DEC16SACOKC-OKCSGILGEOUSALEXANDER2-35
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Domantas Sabonis,16+ rebounds,12h,6h,25.0,21.0,-4.0,19.9,Market moving toward model (edge shrinking),KXNBAREB-26DEC16SACOKC-SACDSABONIS11-16
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Domantas Sabonis,14+ rebounds,12h,6h,38.0,34.0,-4.0,31.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC16SACOKC-SACDSABONIS11-14
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Domantas Sabonis,12+ rebounds,12h,6h,55.0,51.0,-4.0,53.0,Market moving toward model (edge shrinking),KXNBAREB-26DEC16SACOKC-SACDSABONIS11-12
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Domantas Sabonis,10+ rebounds,12h,6h,73.0,69.0,-4.0,70.0,Market moving toward model (edge shrinking),KXNBAREB-26DEC16SACOKC-SACDSABONIS11-10
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Darius Acuff Jr.,6+ rebounds,12h,6h,24.0,20.0,-4.0,19.8,Market moving toward model (edge shrinking),KXNBAREB-26DEC16SACOKC-SACDACUFF5-6
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Darius Acuff Jr.,4+ rebounds,12h,6h,54.0,50.0,-4.0,51.7,Market moving toward model (edge shrinking),KXNBAREB-26DEC16SACOKC-SACDACUFF5-4
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Shai Gilgeous-Alexander,6+ rebounds,12h,6h,32.0,27.0,-5.0,28.3,Market moving toward model (edge shrinking),KXNBAREB-26DEC16SACOKC-OKCSGILGEOUSALEXANDER2-6
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Shai Gilgeous-Alexander,4+ rebounds,12h,6h,64.0,60.0,-4.0,59.8,Market moving toward model (edge shrinking),KXNBAREB-26DEC16SACOKC-OKCSGILGEOUSALEXANDER2-4
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Darius Acuff Jr.,6+ assists,12h,6h,72.0,67.0,-5.0,66.5,Market moving toward model (edge shrinking),KXNBAAST-26DEC16SACOKC-SACDACUFF5-6
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Darius Acuff Jr.,4+ assists,12h,6h,93.0,89.0,-4.0,89.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC16SACOKC-SACDACUFF5-4
+2026-12-16 08:44,NBA,SAC @ OKC,2026-12-16 17:00,Shai Gilgeous-Alexander,1+ threes,12h,6h,89.0,84.0,-5.0,82.6,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16SACOKC-OKCSGILGEOUSALEXANDER2-1
