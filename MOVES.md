@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-16 01:55 PT.
+Updated 2026-12-16 03:49 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -85,9 +85,3 @@ Updated 2026-12-16 01:55 PT.
 | 12-14 09:42 | PIT @ JAX | Trevor Lawrence | 30+ rushing yards | 12h → 6h | 12.0 → 18.0 | +6.0 | 15.2 | Market moving toward model (edge shrinking) |
 | 12-14 07:58 | WSH @ BOS | Trae Young | 10+ assists | 12h → 6h | 37.0 → 33.0 | -4.0 | 34.2 | Market moving toward model (edge shrinking) |
 | 12-14 07:58 | WSH @ BOS | Trae Young | 8+ assists | 12h → 6h | 62.0 → 58.0 | -4.0 | 56.2 | Market moving toward model (edge shrinking) |
-| 12-14 02:01 | BUF @ OTT | Dylan Cozens | 2+ assists | 12h → 6h | 13.0 → 7.0 | -6.0 | 7.0 | Market moving toward model (edge shrinking) |
-| 12-14 02:01 | BUF @ OTT | Michael Amadio | 1+ assists | 12h → 6h | 32.0 → 28.0 | -4.0 | 27.4 | Market moving toward model (edge shrinking) |
-| 12-14 02:01 | BUF @ OTT | Tim Stutzle | 1+ assists | 12h → 6h | 54.0 → 49.0 | -5.0 | 46.3 | Market moving toward model (edge shrinking) |
-| 12-14 02:01 | BUF @ OTT | Tim Stutzle | 2+ assists | 12h → 6h | 21.0 → 16.0 | -5.0 | 14.7 | Market moving toward model (edge shrinking) |
-| 12-14 02:01 | BUF @ OTT | Dylan Cozens | 1+ points | 12h → 6h | 59.0 → 55.0 | -4.0 | 56.7 | Market moving toward model (edge shrinking) |
-| 12-14 02:01 | BUF @ OTT | Michael Amadio | 1+ points | 12h → 6h | 47.0 → 43.0 | -4.0 | 43.7 | Market moving toward model (edge shrinking) |
