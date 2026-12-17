@@ -1,8 +1,12 @@
 # Line moves (last 48h)
-Updated 2026-12-17 13:42 PT.
+Updated 2026-12-17 14:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-17 14:39 | POR @ IND | Deni Avdija | 8+ assists | 3h → 1h | 40.0 → 36.0 | -4.0 | 32.6 | Market moving toward model (edge shrinking) |
+| 12-17 14:39 | POR @ IND | Andrew Nembhard | 6+ assists | 3h → 1h | 71.0 → 67.0 | -4.0 | 69.8 | Market moving away from model (edge growing) |
+| 12-17 14:39 | POR @ IND | Andrew Nembhard | 8+ assists | 3h → 1h | 45.0 → 39.0 | -6.0 | 42.6 | Market moving away from model (edge growing) |
+| 12-17 14:39 | POR @ IND | Andrew Nembhard | 10+ assists | 3h → 1h | 22.0 → 17.0 | -5.0 | 19.6 | Market moving away from model (edge growing) |
 | 12-17 13:42 | SF @ LAC | Mike Evans | 60+ receiving yards | 6h → 3h | 46.0 → 42.0 | -4.0 | 43.2 | Market moving toward model (edge shrinking) |
 | 12-17 13:42 | SF @ LAC | Brock Purdy | 225+ passing yards | 6h → 3h | 73.0 → 69.0 | -4.0 | 73.4 | Market moving away from model (edge growing) |
 | 12-17 12:43 | DAL @ EDM | Connor McDavid | 1+ points | 6h → 3h | 74.0 → 78.0 | +4.0 | 79.1 | Market moving toward model (edge shrinking) |
@@ -155,4 +159,3 @@ Updated 2026-12-17 13:42 PT.
 | 12-15 16:39 | SA @ CLE | Victor Wembanyama | 25+ points | 3h → 1h | 83.0 → 87.0 | +4.0 | 86.3 | Market moving toward model (edge shrinking) |
 | 12-15 16:39 | SA @ CLE | Victor Wembanyama | 35+ points | 3h → 1h | 42.0 → 46.0 | +4.0 | 48.0 | Market moving toward model (edge shrinking) |
 | 12-15 15:22 | WSH @ DAL | Roope Hintz | 2+ points | 6h → 3h | 23.0 → 19.0 | -4.0 | 22.5 | Market moving away from model (edge growing) |
-| 12-15 13:47 | SA @ CLE | Victor Wembanyama | 35+ points | 6h → 3h | 38.0 → 42.0 | +4.0 | 45.3 | Market moving toward model (edge shrinking) |

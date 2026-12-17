@@ -579,3 +579,7 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-17 12:43,NHL,DAL @ EDM,2026-12-17 17:00,Connor McDavid,1+ points,6h,3h,74.0,78.0,4.0,79.1,Market moving toward model (edge shrinking),KXNHLPTS-26DEC17DALEDM-EDMCMCDAVID97-1
 2026-12-17 13:42,NFL,SF @ LAC,2026-12-17 17:15,Brock Purdy,225+ passing yards,6h,3h,73.0,69.0,-4.0,73.4,Market moving away from model (edge growing),KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-225
 2026-12-17 13:42,NFL,SF @ LAC,2026-12-17 17:15,Mike Evans,60+ receiving yards,6h,3h,46.0,42.0,-4.0,43.2,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC17SFLAC-SFMEVANS5-60
+2026-12-17 14:39,NBA,POR @ IND,2026-12-17 16:00,Andrew Nembhard,10+ assists,3h,1h,22.0,17.0,-5.0,19.6,Market moving away from model (edge growing),KXNBAAST-26DEC17PORIND-INDANEMBHARD2-10
+2026-12-17 14:39,NBA,POR @ IND,2026-12-17 16:00,Andrew Nembhard,8+ assists,3h,1h,45.0,39.0,-6.0,42.6,Market moving away from model (edge growing),KXNBAAST-26DEC17PORIND-INDANEMBHARD2-8
+2026-12-17 14:39,NBA,POR @ IND,2026-12-17 16:00,Andrew Nembhard,6+ assists,3h,1h,71.0,67.0,-4.0,69.8,Market moving away from model (edge growing),KXNBAAST-26DEC17PORIND-INDANEMBHARD2-6
+2026-12-17 14:39,NBA,POR @ IND,2026-12-17 16:00,Deni Avdija,8+ assists,3h,1h,40.0,36.0,-4.0,32.6,Market moving toward model (edge shrinking),KXNBAAST-26DEC17PORIND-PORDAVDIJA8-8
