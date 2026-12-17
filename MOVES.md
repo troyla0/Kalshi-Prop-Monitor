@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-16 19:44 PT.
+Updated 2026-12-16 20:49 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
