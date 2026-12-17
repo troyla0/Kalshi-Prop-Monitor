@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-17 10:47 PT.
+Updated 2026-12-17 11:44 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-17 11:44 | POR @ IND | Ivica Zubac | 10+ points | 6h → 3h | 73.0 → 77.0 | +4.0 | 72.7 | Market moving away from model (edge growing) |
 | 12-17 09:39 | ATL @ DEN | Jamal Murray | 25+ points | 12h → 6h | 50.0 → 43.0 | -7.0 | 45.7 | Market moving toward model (edge shrinking) |
 | 12-17 07:43 | DAL @ PHI | Jaylen Brown | 6+ rebounds | 12h → 6h | 35.0 → 40.0 | +5.0 | 26.5 | Market moving away from model (edge growing) |
 | 12-17 07:43 | DAL @ PHI | Tyrese Maxey | 20+ points | 12h → 6h | 67.0 → 71.0 | +4.0 | 68.8 | Market moving away from model (edge growing) |
