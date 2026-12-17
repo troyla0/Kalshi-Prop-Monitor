@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-16 17:55 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-16 18:50 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -496,69 +496,69 @@ Updated 2026-12-16 17:55 PT. Status changes in the last 48h for star prop player
 | 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 1+ goals | over ↓ | 28% | 31% | +3 | **NOT PRICED YET** |
 | 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 2+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 1+ assists | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 20+ points | over ↓ | 11% | 9% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 15+ points | over ↓ | 34% | 29% | -5 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 10+ points | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 5+ points | over ↓ | 63% | 59% | -4 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 15+ points | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 10+ points | over ↓ | 22% | 19% | -3 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 40+ points | over ↑ | 23% | 21% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 35+ points | over ↑ | 43% | 39% | -4 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 30+ points | over ↑ | 64% | 61% | -3 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 25+ points | over ↑ | 83% | 80% | -3 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 5+ points | over ↓ | 67% | 61% | -6 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 15+ points | over ↓ | 8% | 4% | -4 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 10+ points | over ↓ | 25% | 20% | -5 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 35+ points | over ↓ | 14% | 8% | -6 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 30+ points | over ↓ | 32% | 20% | -12 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 25+ points | over ↓ | 55% | 42% | -13 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 20+ points | over ↓ | 76% | 69% | -7 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 6+ rebounds | over ↓ | 93% | 92% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 8+ rebounds | over ↓ | 82% | 80% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 16+ rebounds | over ↓ | 14% | 12% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 14+ rebounds | over ↓ | 27% | 23% | -4 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 12+ rebounds | over ↓ | 44% | 41% | -3 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 10+ rebounds | over ↓ | 66% | 62% | -4 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 6+ rebounds | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 4+ rebounds | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 2+ rebounds | over ↓ | 69% | 67% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 8+ rebounds | over ↑ | 39% | 40% | +1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 6+ rebounds | over ↑ | 67% | 68% | +1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 4+ rebounds | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 12+ rebounds | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 10+ rebounds | over ↑ | 19% | 20% | +1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 8+ rebounds | over ↓ | 11% | 8% | -3 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 6+ rebounds | over ↓ | 29% | 24% | -5 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 4+ rebounds | over ↓ | 60% | 54% | -6 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 2+ rebounds | over ↓ | 90% | 87% | -3 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 8+ rebounds | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 6+ rebounds | over ↓ | 27% | 25% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 4+ rebounds | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 8+ assists | over ↑ | 46% | 43% | -3 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 6+ assists | over ↑ | 73% | 72% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 4+ assists | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 12+ assists | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 10+ assists | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 8+ assists | over ↓ | 20% | 13% | -7 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 6+ assists | over ↓ | 45% | 35% | -10 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 4+ assists | over ↓ | 77% | 69% | -8 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 2+ assists | over ↓ | 96% | 94% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 5+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 4+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 3+ threes | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 2+ threes | over ↓ | 37% | 34% | -3 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 1+ threes | over ↓ | 70% | 67% | -3 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 6+ threes | over ↑ | 20% | 21% | +1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 5+ threes | over ↑ | 36% | 34% | -2 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 4+ threes | over ↑ | 55% | 52% | -3 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 3+ threes | over ↑ | 73% | 72% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 2+ threes | over ↑ | 88% | 87% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 5+ threes | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 4+ threes | over ↓ | 20% | 17% | -3 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 3+ threes | over ↓ | 40% | 35% | -5 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 2+ threes | over ↓ | 66% | 61% | -5 | priced in |
-| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 1+ threes | over ↓ | 87% | 86% | -1 | **NOT PRICED YET** |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 20+ points | over ↓ | 11% | 9% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 15+ points | over ↓ | 34% | 29% | -5 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 10+ points | over ↓ | 65% | 64% | -1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 5+ points | over ↓ | 63% | 59% | -4 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 15+ points | over ↓ | 6% | 4% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 10+ points | over ↓ | 22% | 19% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 40+ points | over ↑ | 23% | 21% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 35+ points | over ↑ | 43% | 39% | -4 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 30+ points | over ↑ | 64% | 61% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 25+ points | over ↑ | 83% | 80% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 5+ points | over ↓ | 67% | 61% | -6 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 15+ points | over ↓ | 8% | 4% | -4 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 10+ points | over ↓ | 25% | 20% | -5 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 35+ points | over ↓ | 14% | 8% | -6 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 30+ points | over ↓ | 32% | 20% | -12 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 25+ points | over ↓ | 55% | 42% | -13 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 20+ points | over ↓ | 76% | 69% | -7 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 6+ rebounds | over ↓ | 93% | 92% | -1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 8+ rebounds | over ↓ | 82% | 80% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 16+ rebounds | over ↓ | 14% | 12% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 14+ rebounds | over ↓ | 27% | 23% | -4 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 12+ rebounds | over ↓ | 44% | 41% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 10+ rebounds | over ↓ | 66% | 62% | -4 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 6+ rebounds | over ↓ | 7% | 6% | -1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 4+ rebounds | over ↓ | 26% | 26% | +0 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 2+ rebounds | over ↓ | 69% | 67% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 8+ rebounds | over ↑ | 39% | 40% | +1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 6+ rebounds | over ↑ | 67% | 68% | +1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 4+ rebounds | over ↑ | 89% | 89% | +0 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 12+ rebounds | over ↑ | 8% | 8% | +0 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 10+ rebounds | over ↑ | 19% | 20% | +1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 8+ rebounds | over ↓ | 11% | 8% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 6+ rebounds | over ↓ | 29% | 24% | -5 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 4+ rebounds | over ↓ | 60% | 54% | -6 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Jake LaRavia 2+ rebounds | over ↓ | 90% | 87% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 8+ rebounds | over ↓ | 9% | 8% | -1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 6+ rebounds | over ↓ | 27% | 25% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 4+ rebounds | over ↓ | 58% | 57% | -1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 2+ rebounds | over ↓ | 90% | 90% | +0 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 8+ assists | over ↑ | 46% | 43% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 6+ assists | over ↑ | 73% | 72% | -1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 4+ assists | over ↑ | 92% | 92% | +0 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 12+ assists | over ↑ | 10% | 8% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 10+ assists | over ↑ | 22% | 22% | +0 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 8+ assists | over ↓ | 20% | 13% | -7 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 6+ assists | over ↓ | 45% | 35% | -10 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 4+ assists | over ↓ | 77% | 69% | -8 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 2+ assists | over ↓ | 96% | 94% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 5+ threes | over ↓ | 3% | 3% | +0 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 4+ threes | over ↓ | 7% | 6% | -1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 3+ threes | over ↓ | 16% | 14% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 2+ threes | over ↓ | 37% | 34% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Matisse Thybulle 1+ threes | over ↓ | 70% | 67% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 6+ threes | over ↑ | 20% | 21% | +1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 5+ threes | over ↑ | 36% | 34% | -2 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 4+ threes | over ↑ | 55% | 52% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 3+ threes | over ↑ | 73% | 72% | -1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Luka Dončić 2+ threes | over ↑ | 88% | 87% | -1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 5+ threes | over ↓ | 9% | 8% | -1 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 4+ threes | over ↓ | 20% | 17% | -3 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 3+ threes | over ↓ | 40% | 35% | -5 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 2+ threes | over ↓ | 66% | 61% | -5 | game started |
+| 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Austin Reaves 1+ threes | over ↓ | 87% | 86% | -1 | game started |
 | 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 15+ points | over ↓ | 12% | 11% | -1 | game started |
 | 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 10+ points | over ↓ | 37% | 33% | -4 | game started |
 | 12-16 05:58 | MIL @ HOU | Alperen Sengun (HOU, prop): Out → Day-To-Day | Marcus Smart 5+ points | over ↓ | 77% | 72% | -5 | game started |
