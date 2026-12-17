@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-16 18:50 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-16 19:44 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -488,14 +488,14 @@ Updated 2026-12-16 18:50 PT. Status changes in the last 48h for star prop player
 | 12-16 07:45 | GS @ IND | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 5+ threes | over ↓ | 46% | 46% | +0 | game started |
 | 12-16 07:45 | GS @ IND | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 4+ threes | over ↓ | 64% | 65% | +1 | game started |
 | 12-16 07:45 | GS @ IND | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 3+ threes | over ↓ | 78% | 78% | +0 | game started |
-| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 3+ points | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 2+ points | over ↓ | 19% | 20% | +1 | **NOT PRICED YET** |
-| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 1+ points | over ↓ | 53% | 57% | +4 | **NOT PRICED YET** |
-| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 3+ goals | over ↓ | 1% | 1% | +0 | **NOT PRICED YET** |
-| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 2+ goals | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
-| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 1+ goals | over ↓ | 28% | 31% | +3 | **NOT PRICED YET** |
-| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 2+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 1+ assists | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
+| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 3+ points | over ↓ | 6% | 6% | +0 | game started |
+| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 2+ points | over ↓ | 19% | 20% | +1 | game started |
+| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 1+ points | over ↓ | 53% | 57% | +4 | game started |
+| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 3+ goals | over ↓ | 1% | 1% | +0 | game started |
+| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 2+ goals | over ↓ | 5% | 6% | +1 | game started |
+| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 1+ goals | over ↓ | 28% | 31% | +3 | game started |
+| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 2+ assists | over ↓ | 8% | 8% | +0 | game started |
+| 12-16 07:45 | SJ @ VGK | Victor Olofsson (VGK, prop): Active → Day-To-Day | Victor Olofsson 1+ assists | over ↓ | 36% | 35% | -1 | game started |
 | 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 20+ points | over ↓ | 11% | 9% | -2 | game started |
 | 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 15+ points | over ↓ | 34% | 29% | -5 | game started |
 | 12-16 06:54 | LAL @ MIN | Luka Dončić (LAL, prop): Out → Day-To-Day | Walker Kessler 10+ points | over ↓ | 65% | 64% | -1 | game started |
