@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-17 12:43 PT.
+Updated 2026-12-17 13:42 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-17 13:42 | SF @ LAC | Mike Evans | 60+ receiving yards | 6h → 3h | 46.0 → 42.0 | -4.0 | 43.2 | Market moving toward model (edge shrinking) |
+| 12-17 13:42 | SF @ LAC | Brock Purdy | 225+ passing yards | 6h → 3h | 73.0 → 69.0 | -4.0 | 73.4 | Market moving away from model (edge growing) |
 | 12-17 12:43 | DAL @ EDM | Connor McDavid | 1+ points | 6h → 3h | 74.0 → 78.0 | +4.0 | 79.1 | Market moving toward model (edge shrinking) |
 | 12-17 12:43 | DAL @ EDM | Evan Bouchard | 1+ points | 6h → 3h | 62.0 → 66.0 | +4.0 | 67.8 | Market moving toward model (edge shrinking) |
 | 12-17 11:44 | POR @ IND | Ivica Zubac | 10+ points | 6h → 3h | 73.0 → 77.0 | +4.0 | 72.7 | Market moving away from model (edge growing) |
