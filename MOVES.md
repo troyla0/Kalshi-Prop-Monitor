@@ -1,8 +1,15 @@
 # Line moves (last 48h)
-Updated 2026-12-16 15:38 PT.
+Updated 2026-12-16 16:58 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-16 16:58 | MIL @ HOU | Kevin Durant | 4+ assists | 3h → 1h | 62.0 → 58.0 | -4.0 | 59.3 | Market moving toward model (edge shrinking) |
+| 12-16 16:58 | MIL @ HOU | Kevin Durant | 4+ rebounds | 3h → 1h | 76.0 → 72.0 | -4.0 | 67.3 | Market moving toward model (edge shrinking) |
+| 12-16 16:58 | MIL @ HOU | Kevin Durant | 6+ rebounds | 3h → 1h | 46.0 → 41.0 | -5.0 | 38.3 | Market moving toward model (edge shrinking) |
+| 12-16 16:58 | MIL @ HOU | Kevin Durant | 8+ rebounds | 3h → 1h | 20.0 → 16.0 | -4.0 | 17.0 | Market moving toward model (edge shrinking) |
+| 12-16 16:58 | MIL @ HOU | Alperen Sengun | 20+ points | 3h → 1h | 56.0 → 60.0 | +4.0 | 65.0 | Market moving toward model (edge shrinking) |
+| 12-16 16:58 | MIL @ HOU | Alperen Sengun | 25+ points | 3h → 1h | 29.0 → 34.0 | +5.0 | 35.2 | Market moving toward model (edge shrinking) |
+| 12-16 16:58 | MIL @ HOU | Kevin Durant | 20+ points | 3h → 1h | 67.0 → 63.0 | -4.0 | 65.8 | Market moving away from model (edge growing) |
 | 12-16 15:38 | MIA @ MEM | Giannis Antetokounmpo | 1+ threes | 3h → 1h | 43.0 → 38.0 | -5.0 | 41.3 | Market moving away from model (edge growing) |
 | 12-16 15:38 | MIA @ MEM | Giannis Antetokounmpo | 2+ threes | 3h → 1h | 17.0 → 12.0 | -5.0 | 12.0 | Market moving toward model (edge shrinking) |
 | 12-16 15:38 | SA @ TOR | Stephon Castle | 15+ points | 3h → 1h | 76.0 → 71.0 | -5.0 | 74.2 | Market moving away from model (edge growing) |
@@ -151,7 +158,3 @@ Updated 2026-12-16 15:38 PT.
 | 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 15+ points | 3h → 1h | 41.0 → 24.0 | -17.0 | 41.8 | Market moving away from model (edge growing) |
 | 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 20+ points | 3h → 1h | 19.0 → 9.0 | -10.0 | 22.2 | Market moving away from model (edge growing) |
 | 12-14 17:23 | MIN @ UTAH | Jaren Jackson Jr. | 25+ points | 3h → 1h | 7.0 → 3.0 | -4.0 | 9.9 | Market moving away from model (edge growing) |
-| 12-14 15:49 | MIL @ DAL | Tyler Herro | 25+ points | 3h → 1h | 39.0 → 43.0 | +4.0 | 40.2 | Market moving away from model (edge growing) |
-| 12-14 15:49 | MIA @ CHI | Josh Giddey | 10+ assists | 3h → 1h | 37.0 → 33.0 | -4.0 | 37.2 | Market moving away from model (edge growing) |
-| 12-14 15:49 | MIA @ CHI | Norman Powell | 15+ points | 3h → 1h | 70.0 → 66.0 | -4.0 | 70.7 | Market moving away from model (edge growing) |
-| 12-14 15:49 | MIA @ CHI | Norman Powell | 20+ points | 3h → 1h | 45.0 → 40.0 | -5.0 | 43.3 | Market moving away from model (edge growing) |
