@@ -1,8 +1,15 @@
 # Line moves (last 48h)
-Updated 2026-12-17 06:52 PT.
+Updated 2026-12-17 07:43 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-17 07:43 | DAL @ PHI | Jaylen Brown | 6+ rebounds | 12h → 6h | 35.0 → 40.0 | +5.0 | 26.5 | Market moving away from model (edge growing) |
+| 12-17 07:43 | DAL @ PHI | Tyrese Maxey | 20+ points | 12h → 6h | 67.0 → 71.0 | +4.0 | 68.8 | Market moving away from model (edge growing) |
+| 12-17 07:43 | POR @ IND | Pascal Siakam | 3+ threes | 12h → 6h | 31.0 → 27.0 | -4.0 | 28.5 | Market moving toward model (edge shrinking) |
+| 12-17 07:43 | POR @ IND | Andrew Nembhard | 1+ threes | 12h → 6h | 87.0 → 81.0 | -6.0 | 80.3 | Market moving toward model (edge shrinking) |
+| 12-17 07:43 | POR @ IND | Andrew Nembhard | 2+ threes | 12h → 6h | 57.0 → 53.0 | -4.0 | 52.6 | Market moving toward model (edge shrinking) |
+| 12-17 07:43 | POR @ IND | Ivica Zubac | 10+ points | 12h → 6h | 79.0 → 73.0 | -6.0 | 70.4 | Market moving toward model (edge shrinking) |
+| 12-17 07:43 | POR @ IND | Andrew Nembhard | 10+ points | 12h → 6h | 82.0 → 78.0 | -4.0 | 71.5 | Market moving toward model (edge shrinking) |
 | 12-16 17:55 | LAL @ MIN | Austin Reaves | 2+ threes | 3h → 1h | 66.0 → 61.0 | -5.0 | 59.8 | Market moving toward model (edge shrinking) |
 | 12-16 17:55 | LAL @ MIN | Austin Reaves | 3+ threes | 3h → 1h | 40.0 → 35.0 | -5.0 | 34.8 | Market moving toward model (edge shrinking) |
 | 12-16 17:55 | LAL @ MIN | Austin Reaves | 4+ threes | 3h → 1h | 21.0 → 17.0 | -4.0 | 17.2 | Market moving toward model (edge shrinking) |

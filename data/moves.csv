@@ -566,3 +566,10 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-16 17:55,NBA,LAL @ MIN,2026-12-16 18:30,Austin Reaves,4+ threes,3h,1h,21.0,17.0,-4.0,17.2,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16LALMIN-LALAREAVES15-4
 2026-12-16 17:55,NBA,LAL @ MIN,2026-12-16 18:30,Austin Reaves,3+ threes,3h,1h,40.0,35.0,-5.0,34.8,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16LALMIN-LALAREAVES15-3
 2026-12-16 17:55,NBA,LAL @ MIN,2026-12-16 18:30,Austin Reaves,2+ threes,3h,1h,66.0,61.0,-5.0,59.8,Market moving toward model (edge shrinking),KXNBA3PT-26DEC16LALMIN-LALAREAVES15-2
+2026-12-17 07:43,NBA,POR @ IND,2026-12-17 16:00,Andrew Nembhard,10+ points,12h,6h,82.0,78.0,-4.0,71.5,Market moving toward model (edge shrinking),KXNBAPTS-26DEC17PORIND-INDANEMBHARD2-10
+2026-12-17 07:43,NBA,POR @ IND,2026-12-17 16:00,Ivica Zubac,10+ points,12h,6h,79.0,73.0,-6.0,70.4,Market moving toward model (edge shrinking),KXNBAPTS-26DEC17PORIND-INDIZUBAC40-10
+2026-12-17 07:43,NBA,POR @ IND,2026-12-17 16:00,Andrew Nembhard,2+ threes,12h,6h,57.0,53.0,-4.0,52.6,Market moving toward model (edge shrinking),KXNBA3PT-26DEC17PORIND-INDANEMBHARD2-2
+2026-12-17 07:43,NBA,POR @ IND,2026-12-17 16:00,Andrew Nembhard,1+ threes,12h,6h,87.0,81.0,-6.0,80.3,Market moving toward model (edge shrinking),KXNBA3PT-26DEC17PORIND-INDANEMBHARD2-1
+2026-12-17 07:43,NBA,POR @ IND,2026-12-17 16:00,Pascal Siakam,3+ threes,12h,6h,31.0,27.0,-4.0,28.5,Market moving toward model (edge shrinking),KXNBA3PT-26DEC17PORIND-INDPSIAKAM43-3
+2026-12-17 07:43,NBA,DAL @ PHI,2026-12-17 16:00,Tyrese Maxey,20+ points,12h,6h,67.0,71.0,4.0,68.8,Market moving away from model (edge growing),KXNBAPTS-26DEC17DALPHI-PHITMAXEY0-20
+2026-12-17 07:43,NBA,DAL @ PHI,2026-12-17 16:00,Jaylen Brown,6+ rebounds,12h,6h,35.0,40.0,5.0,26.5,Market moving away from model (edge growing),KXNBAREB-26DEC17DALPHI-PHIJBROWN7-6
