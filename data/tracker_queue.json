@@ -7025,5 +7025,48 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "sog|DAL @ EDM|2026-12-17 17:00|mikkorantanen|0.5|over",
+  "ticker": null,
+  "side": "over",
+  "kind": "SAFEST",
+  "source": "book",
+  "start_pt": "2026-12-17 17:00",
+  "added": "2026-12-17T20:43:12.001141+00:00",
+  "result": "Pending",
+  "row": [
+   "12/17/2026",
+   "NHL",
+   "DAL @ EDM",
+   "Shots on Goal",
+   "Mikko Rantanen Over 0.5 Shots on Goal",
+   "Over",
+   "-800",
+   "Sportsbook API",
+   "Sportsbook API",
+   "",
+   "12",
+   "Not Placed",
+   "DK",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 3h before start (game Dec 17 5:00 PM PT). DK -800 (implied 88.9%); books no-vig 87.9% across 5 books; model 86.6%; this side hit in 13 of last 15 games. Price is +1.0 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.62. Auto-added; not placed.",
+   "INDOOR",
+   "https://sportsbook.draftkings.com/event/35204753?outcomes=0QA398296307%232407788400_13L42133Q11830375122Q20"
+  ],
+  "book_pct": 87.9,
+  "books": 5,
+  "grade": {
+   "league": "NHL",
+   "player": "Mikko Rantanen",
+   "line": 0.5,
+   "side": "over",
+   "stat": "shotsTotal"
+  }
  }
 ]

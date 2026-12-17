@@ -575,3 +575,5 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-17 07:43,NBA,DAL @ PHI,2026-12-17 16:00,Jaylen Brown,6+ rebounds,12h,6h,35.0,40.0,5.0,26.5,Market moving away from model (edge growing),KXNBAREB-26DEC17DALPHI-PHIJBROWN7-6
 2026-12-17 09:39,NBA,ATL @ DEN,2026-12-17 18:00,Jamal Murray,25+ points,12h,6h,50.0,43.0,-7.0,45.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC17ATLDEN-DENJMURRAY27-25
 2026-12-17 11:44,NBA,POR @ IND,2026-12-17 16:00,Ivica Zubac,10+ points,6h,3h,73.0,77.0,4.0,72.7,Market moving away from model (edge growing),KXNBAPTS-26DEC17PORIND-INDIZUBAC40-10
+2026-12-17 12:43,NHL,DAL @ EDM,2026-12-17 17:00,Evan Bouchard,1+ points,6h,3h,62.0,66.0,4.0,67.8,Market moving toward model (edge shrinking),KXNHLPTS-26DEC17DALEDM-EDMEBOUCHARD2-1
+2026-12-17 12:43,NHL,DAL @ EDM,2026-12-17 17:00,Connor McDavid,1+ points,6h,3h,74.0,78.0,4.0,79.1,Market moving toward model (edge shrinking),KXNHLPTS-26DEC17DALEDM-EDMCMCDAVID97-1

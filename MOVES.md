@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-17 11:44 PT.
+Updated 2026-12-17 12:43 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-17 12:43 | DAL @ EDM | Connor McDavid | 1+ points | 6h → 3h | 74.0 → 78.0 | +4.0 | 79.1 | Market moving toward model (edge shrinking) |
+| 12-17 12:43 | DAL @ EDM | Evan Bouchard | 1+ points | 6h → 3h | 62.0 → 66.0 | +4.0 | 67.8 | Market moving toward model (edge shrinking) |
 | 12-17 11:44 | POR @ IND | Ivica Zubac | 10+ points | 6h → 3h | 73.0 → 77.0 | +4.0 | 72.7 | Market moving away from model (edge growing) |
 | 12-17 09:39 | ATL @ DEN | Jamal Murray | 25+ points | 12h → 6h | 50.0 → 43.0 | -7.0 | 45.7 | Market moving toward model (edge shrinking) |
 | 12-17 07:43 | DAL @ PHI | Jaylen Brown | 6+ rebounds | 12h → 6h | 35.0 → 40.0 | +5.0 | 26.5 | Market moving away from model (edge growing) |
@@ -152,4 +154,3 @@ Updated 2026-12-17 11:44 PT.
 | 12-15 16:39 | SA @ CLE | Victor Wembanyama | 35+ points | 3h → 1h | 42.0 → 46.0 | +4.0 | 48.0 | Market moving toward model (edge shrinking) |
 | 12-15 15:22 | WSH @ DAL | Roope Hintz | 2+ points | 6h → 3h | 23.0 → 19.0 | -4.0 | 22.5 | Market moving away from model (edge growing) |
 | 12-15 13:47 | SA @ CLE | Victor Wembanyama | 35+ points | 6h → 3h | 38.0 → 42.0 | +4.0 | 45.3 | Market moving toward model (edge shrinking) |
-| 12-15 12:23 | DEN @ POR | Nikola Jokić | 25+ points | 12h → 6h | 52.0 → 56.0 | +4.0 | 53.6 | Market moving away from model (edge growing) |
