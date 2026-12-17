@@ -1,43 +1,43 @@
 # Injury news vs line moves
 
-Updated 2026-12-17 07:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-17 08:46 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 40+ rushing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 30+ rushing yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 30+ rushing yards | over ↓ | 10% | 11% | +1 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 25+ rushing yards | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 20+ rushing yards | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 15+ rushing yards | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 10+ rushing yards | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 10+ rushing yards | over ↓ | 45% | 43% | -2 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 90+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 80+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 70+ receiving yards | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 60+ receiving yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 50+ receiving yards | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 40+ receiving yards | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 40+ receiving yards | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 30+ receiving yards | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 25+ receiving yards | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 20+ receiving yards | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 15+ receiving yards | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 110+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 100+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 10+ receiving yards | over ↓ | 88% | 89% | +1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 10+ receiving yards | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 90+ receiving yards | over ↓ | 20% | 21% | +1 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 80+ receiving yards | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 70+ receiving yards | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 80+ receiving yards | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 70+ receiving yards | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 60+ receiving yards | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 50+ receiving yards | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 40+ receiving yards | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 50+ receiving yards | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 40+ receiving yards | over ↓ | 66% | 68% | +2 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 30+ receiving yards | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 25+ receiving yards | over ↓ | 82% | 83% | +1 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 20+ receiving yards | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 140+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 130+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 120+ receiving yards | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 110+ receiving yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 130+ receiving yards | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 120+ receiving yards | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 110+ receiving yards | over ↓ | 11% | 12% | +1 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 100+ receiving yards | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-17 04:54 | CGY @ TB | Jonathan Huberdeau (CGY, prop): Active → Day-To-Day | Jonathan Huberdeau 2+ goals | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
 | 12-17 04:54 | CGY @ TB | Jonathan Huberdeau (CGY, prop): Active → Day-To-Day | Jonathan Huberdeau 1+ goals | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
