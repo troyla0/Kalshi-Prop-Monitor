@@ -6912,5 +6912,40 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "KXNBAPTS-26DEC17ATLDEN-DENJMURRAY27-15|YES",
+  "ticker": "KXNBAPTS-26DEC17ATLDEN-DENJMURRAY27-15",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-17 18:00",
+  "added": "2026-12-17T13:59:42.914434+00:00",
+  "result": "Pending",
+  "row": [
+   "12/17/2026",
+   "NBA",
+   "ATL @ DEN",
+   "Points",
+   "Jamal Murray 15+ Points",
+   "Over",
+   "-900",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "9",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 12h before start (game Dec 17 6:00 PM PT). YES ask 90\u00a2 (implied 90%); model 89.1%; this side hit in 14 of last 15 games. Edge -0.9 pts. Sportsbooks agree: 90.4% no-vig across 4 books (+0.4 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.4 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC17ATLDEN-DENJMURRAY27-15-YES"
+  ],
+  "book_pct": 90.4,
+  "books": 4
  }
 ]
