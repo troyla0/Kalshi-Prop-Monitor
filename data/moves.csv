@@ -573,3 +573,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-17 07:43,NBA,POR @ IND,2026-12-17 16:00,Pascal Siakam,3+ threes,12h,6h,31.0,27.0,-4.0,28.5,Market moving toward model (edge shrinking),KXNBA3PT-26DEC17PORIND-INDPSIAKAM43-3
 2026-12-17 07:43,NBA,DAL @ PHI,2026-12-17 16:00,Tyrese Maxey,20+ points,12h,6h,67.0,71.0,4.0,68.8,Market moving away from model (edge growing),KXNBAPTS-26DEC17DALPHI-PHITMAXEY0-20
 2026-12-17 07:43,NBA,DAL @ PHI,2026-12-17 16:00,Jaylen Brown,6+ rebounds,12h,6h,35.0,40.0,5.0,26.5,Market moving away from model (edge growing),KXNBAREB-26DEC17DALPHI-PHIJBROWN7-6
+2026-12-17 09:39,NBA,ATL @ DEN,2026-12-17 18:00,Jamal Murray,25+ points,12h,6h,50.0,43.0,-7.0,45.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC17ATLDEN-DENJMURRAY27-25
