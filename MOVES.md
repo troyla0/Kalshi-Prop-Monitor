@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-17 14:39 PT.
+Updated 2026-12-17 15:37 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -158,4 +158,3 @@ Updated 2026-12-17 14:39 PT.
 | 12-15 16:39 | SA @ CLE | Stephon Castle | 20+ points | 3h → 1h | 42.0 → 47.0 | +5.0 | 50.1 | Market moving toward model (edge shrinking) |
 | 12-15 16:39 | SA @ CLE | Victor Wembanyama | 25+ points | 3h → 1h | 83.0 → 87.0 | +4.0 | 86.3 | Market moving toward model (edge shrinking) |
 | 12-15 16:39 | SA @ CLE | Victor Wembanyama | 35+ points | 3h → 1h | 42.0 → 46.0 | +4.0 | 48.0 | Market moving toward model (edge shrinking) |
-| 12-15 15:22 | WSH @ DAL | Roope Hintz | 2+ points | 6h → 3h | 23.0 → 19.0 | -4.0 | 22.5 | Market moving away from model (edge growing) |
