@@ -1,11 +1,13 @@
 # Injury news vs line moves
 
-Updated 2026-12-17 03:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-17 04:54 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-17 04:54 | CGY @ TB | Jonathan Huberdeau (CGY, prop): Active → Day-To-Day | Jonathan Huberdeau 2+ goals | over ↓ | 3% | 3% | +0 | just seen |
+| 12-17 04:54 | CGY @ TB | Jonathan Huberdeau (CGY, prop): Active → Day-To-Day | Jonathan Huberdeau 1+ goals | over ↓ | 17% | 17% | +0 | just seen |
 | 12-16 15:38 | GS @ IND | De'Anthony Melton (GS, prop): Active → Day-To-Day | De'Anthony Melton 20+ points | over ↓ | 11% | 11% | +0 | game started |
 | 12-16 15:38 | GS @ IND | De'Anthony Melton (GS, prop): Active → Day-To-Day | De'Anthony Melton 15+ points | over ↓ | 30% | 30% | +0 | game started |
 | 12-16 15:38 | GS @ IND | De'Anthony Melton (GS, prop): Active → Day-To-Day | De'Anthony Melton 10+ points | over ↓ | 60% | 60% | +0 | game started |
