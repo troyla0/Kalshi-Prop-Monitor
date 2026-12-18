@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-18 06:50 PT.
+Updated 2026-12-18 07:41 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-18 07:41 | OKC @ CHA | Moussa Diabaté | 10+ points | 12h → 6h | 51.0 → 44.0 | -7.0 | 50.0 | Market moving away from model (edge growing) |
 | 12-17 14:39 | POR @ IND | Deni Avdija | 8+ assists | 3h → 1h | 40.0 → 36.0 | -4.0 | 32.6 | Market moving toward model (edge shrinking) |
 | 12-17 14:39 | POR @ IND | Andrew Nembhard | 6+ assists | 3h → 1h | 71.0 → 67.0 | -4.0 | 69.8 | Market moving away from model (edge growing) |
 | 12-17 14:39 | POR @ IND | Andrew Nembhard | 8+ assists | 3h → 1h | 45.0 → 39.0 | -6.0 | 42.6 | Market moving away from model (edge growing) |
