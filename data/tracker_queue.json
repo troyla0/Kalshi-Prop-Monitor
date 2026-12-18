@@ -6928,7 +6928,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-17 18:00",
   "added": "2026-12-17T13:59:42.914434+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/17/2026",
    "NBA",
@@ -6946,7 +6946,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 17 6:00 PM PT). YES ask 90\u00a2 (implied 90%); model 89.1%; this side hit in 14 of last 15 games. Edge -0.9 pts. Sportsbooks agree: 90.4% no-vig across 4 books (+0.4 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.4 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed.",
@@ -6954,7 +6954,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC17ATLDEN-DENJMURRAY27-15-YES"
   ],
   "book_pct": 90.4,
-  "books": 4
+  "books": 4,
+  "settled": "2026-12-18T05:45:45.864287+00:00"
  },
  {
   "key": "KXNBAREB-26DEC17ATLDEN-DENJMURRAY27-2|YES",
@@ -6963,7 +6964,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-17 18:00",
   "added": "2026-12-17T17:39:31.256343+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/17/2026",
    "NBA",
@@ -6981,7 +6982,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 17 6:00 PM PT). YES ask 91\u00a2 (implied 91%); model 91.0%; this side hit in 15 of last 15 games. Edge +0.0 pts. Sportsbooks agree: 91.1% no-vig across 2 books (+0.1 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.1 pts vs price): 10 contracts, $9.10 + $0.06 fee, wins $0.84. Auto-added; not placed.",
@@ -6989,7 +6990,8 @@
    "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC17ATLDEN-DENJMURRAY27-2-YES"
   ],
   "book_pct": 91.1,
-  "books": 2
+  "books": 2,
+  "settled": "2026-12-18T05:45:45.864287+00:00"
  },
  {
   "key": "sog|CAR @ UTA|2026-12-17 18:00|jacksonblake|0.5|over",
@@ -7042,7 +7044,7 @@
   "source": "book",
   "start_pt": "2026-12-17 17:00",
   "added": "2026-12-17T20:43:12.001141+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/17/2026",
    "NHL",
@@ -7060,8 +7062,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "4",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 3h before start (game Dec 17 5:00 PM PT). DK -800 (implied 88.9%); books no-vig 87.9% across 5 books; model 86.6%; this side hit in 13 of last 15 games. Price is +1.0 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.62. Auto-added; not placed.",
    "INDOOR",
@@ -7075,7 +7077,8 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-18T05:45:45.864287+00:00"
  },
  {
   "key": "KXNFLREC-26DEC17SFLAC-SFCMCCAFFREY23-2|YES",
