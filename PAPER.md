@@ -1,6 +1,6 @@
 # Paper trading (pretend money, no real bets)
 
-Updated 2026-12-17 18:50 PT.
+Updated 2026-12-17 19:49 PT.
 
 **Rule being tested:** buy YES on every NHL star prop at the 1-hour snapshot, at the Kalshi ask, sized so each win nets about $10 after Kalshi's fee (whole contracts). Each loss costs the stake plus fee. NFL and NBA are logged with the same rule for comparison. Bets settle from Kalshi's result after the game.
 
@@ -10,51 +10,51 @@ Judge it on **games**, not bets: props in the same game win or lose together. Gi
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| NHL_YES | 285 | 2068 (54 games) | 21.8% | 26¢ | $10,687 | **−$1,659.55** | -15.5% |
+| NHL_YES | 113 | 2240 (60 games) | 21.6% | 26¢ | $11,462 | **−$1,800.40** | -15.7% |
 | NFL_YES | 91 | 1278 (14 games) | 35.3% | 35¢ | $17,106 | **+$351.82** | +2.1% |
-| NBA_YES | 154 | 2581 (54 games) | 43.5% | 46¢ | $73,948 | **−$3,646.46** | -4.9% |
+| NBA_YES | 38 | 2697 (56 games) | 43.5% | 46¢ | $76,946 | **−$3,829.85** | -5.0% |
 
 ## NHL by prop
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| KXNHLAST | 86 | 626 (54 games) | 21.6% | 25¢ | $2,840 | **−$474.68** | -16.7% |
-| KXNHLGOAL | 82 | 605 (54 games) | 15.0% | 17¢ | $1,580 | **−$271.42** | -17.2% |
-| KXNHLPTS | 117 | 837 (54 games) | 26.9% | 32¢ | $6,267 | **−$913.45** | -14.6% |
+| KXNHLAST | 35 | 677 (60 games) | 21.1% | 25¢ | $3,050 | **−$544.58** | -17.9% |
+| KXNHLGOAL | 32 | 655 (60 games) | 15.1% | 17¢ | $1,704 | **−$276.32** | -16.2% |
+| KXNHLPTS | 46 | 908 (60 games) | 26.5% | 32¢ | $6,708 | **−$979.50** | -14.6% |
 
 ## NHL by week
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| Week of 2026-12-14 | 285 | 753 (20 games) | 19.4% | 26¢ | $3,943 | **−$953.24** | -24.2% |
+| Week of 2026-12-14 | 113 | 925 (26 games) | 19.2% | 26¢ | $4,719 | **−$1,094.09** | -23.2% |
 | Week of 2026-12-07 | 0 | 1315 (34 games) | 23.2% | 26¢ | $6,743 | **−$706.31** | -10.5% |
 
 ## Latest settled NHL bets
 
 | Game start (PT) | Game | Player | Prop | Price | Contracts | Stake | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
-| 12-16 19:00 | SJ @ VGK | Macklin Celebrini | 2+ points | 35¢ | 16 | $5.60 | lost | -5.86 |
-| 12-16 19:00 | SJ @ VGK | Macklin Celebrini | 2+ assists | 16¢ | 13 | $2.08 | lost | -2.21 |
-| 12-16 19:00 | SJ @ VGK | Macklin Celebrini | 1+ assists | 50¢ | 21 | $10.50 | won | +10.13 |
-| 12-16 19:00 | SJ @ VGK | Ivar Stenberg | 1+ points | 52¢ | 22 | $11.44 | won | +10.17 |
-| 12-16 19:00 | SJ @ VGK | Ivar Stenberg | 1+ goals | 26¢ | 14 | $3.64 | lost | -3.83 |
-| 12-16 19:00 | SJ @ VGK | William Karlsson | 2+ goals | 5¢ | 11 | $0.55 | lost | -0.59 |
-| 12-16 19:00 | SJ @ VGK | Ivar Stenberg | 2+ points | 18¢ | 13 | $2.34 | won | +10.52 |
-| 12-16 19:00 | SJ @ VGK | William Karlsson | 1+ goals | 29¢ | 15 | $4.35 | lost | -4.57 |
-| 12-16 19:00 | SJ @ VGK | Ivar Stenberg | 1+ assists | 35¢ | 16 | $5.60 | won | +10.14 |
-| 12-16 19:00 | SJ @ VGK | Macklin Celebrini | 1+ points | 69¢ | 34 | $23.46 | won | +10.03 |
-| 12-16 19:00 | SJ @ VGK | Will Smith | 1+ goals | 27¢ | 14 | $3.78 | won | +10.02 |
-| 12-16 19:00 | SJ @ VGK | Macklin Celebrini | 3+ points | 13¢ | 12 | $1.56 | lost | -1.66 |
-| 12-16 19:00 | SJ @ VGK | Jack Eichel | 1+ goals | 41¢ | 18 | $7.38 | lost | -7.69 |
-| 12-16 19:00 | SJ @ VGK | William Karlsson | 2+ points | 15¢ | 12 | $1.80 | lost | -1.91 |
-| 12-16 19:00 | SJ @ VGK | Mitch Marner | 1+ goals | 31¢ | 15 | $4.65 | lost | -4.88 |
-| 12-16 19:00 | SJ @ VGK | Will Smith | 2+ points | 19¢ | 13 | $2.47 | lost | -2.62 |
-| 12-16 19:00 | SJ @ VGK | Mitch Marner | 2+ assists | 24¢ | 14 | $3.36 | lost | -3.54 |
-| 12-16 19:00 | SJ @ VGK | William Karlsson | 1+ points | 50¢ | 21 | $10.50 | lost | -10.87 |
-| 12-16 19:00 | SJ @ VGK | Jack Eichel | 2+ points | 47¢ | 20 | $9.40 | lost | -9.75 |
-| 12-16 19:00 | SJ @ VGK | William Karlsson | 1+ assists | 29¢ | 15 | $4.35 | lost | -4.57 |
-| 12-16 19:00 | SJ @ VGK | Will Smith | 2+ goals | 4¢ | 11 | $0.44 | lost | -0.47 |
-| 12-16 19:00 | SJ @ VGK | Jack Eichel | 3+ points | 20¢ | 13 | $2.60 | lost | -2.75 |
-| 12-16 19:00 | SJ @ VGK | Mitch Marner | 1+ assists | 62¢ | 28 | $17.36 | won | +10.17 |
-| 12-16 19:00 | SJ @ VGK | Will Smith | 1+ points | 55¢ | 24 | $13.20 | won | +10.38 |
-| 12-16 19:00 | SJ @ VGK | Ivar Stenberg | 2+ goals | 4¢ | 11 | $0.44 | lost | -0.47 |
+| 12-17 16:00 | SEA @ CBJ | Jordan Eberle | 1+ points | 49¢ | 21 | $10.29 | lost | -10.66 |
+| 12-17 16:00 | SEA @ CBJ | Matty Beniers | 1+ goals | 25¢ | 14 | $3.50 | lost | -3.69 |
+| 12-17 16:00 | SEA @ CBJ | Brandon Montour | 1+ assists | 35¢ | 16 | $5.60 | won | +10.14 |
+| 12-17 16:00 | SEA @ CBJ | Charlie Coyle | 1+ assists | 37¢ | 17 | $6.29 | lost | -6.57 |
+| 12-17 16:00 | SEA @ CBJ | Brandon Montour | 1+ points | 46¢ | 20 | $9.20 | won | +10.45 |
+| 12-17 16:00 | SEA @ CBJ | Jordan Eberle | 1+ goals | 26¢ | 14 | $3.64 | lost | -3.83 |
+| 12-17 16:00 | SEA @ CBJ | Zach Werenski | 1+ assists | 60¢ | 27 | $16.20 | won | +10.34 |
+| 12-17 16:00 | SEA @ CBJ | Zach Werenski | 1+ goals | 25¢ | 14 | $3.50 | won | +10.31 |
+| 12-17 16:00 | SEA @ CBJ | Brandon Montour | 2+ points | 14¢ | 12 | $1.68 | lost | -1.79 |
+| 12-17 16:00 | SEA @ CBJ | Matty Beniers | 1+ points | 52¢ | 22 | $11.44 | won | +10.17 |
+| 12-17 16:00 | SEA @ CBJ | Brandon Montour | 1+ goals | 17¢ | 13 | $2.21 | lost | -2.34 |
+| 12-17 16:00 | SEA @ CBJ | Zach Werenski | 2+ assists | 23¢ | 14 | $3.22 | lost | -3.40 |
+| 12-17 16:00 | SEA @ CBJ | Matthew Knies | 1+ goals | 29¢ | 15 | $4.35 | won | +10.43 |
+| 12-17 16:00 | SEA @ CBJ | Charlie Coyle | 1+ goals | 28¢ | 15 | $4.20 | lost | -4.42 |
+| 12-17 16:00 | SEA @ CBJ | Zach Werenski | 1+ points | 69¢ | 34 | $23.46 | won | +10.03 |
+| 12-17 16:00 | SEA @ CBJ | Charlie Coyle | 2+ points | 20¢ | 13 | $2.60 | lost | -2.75 |
+| 12-17 16:00 | SEA @ CBJ | Matty Beniers | 2+ goals | 4¢ | 11 | $0.44 | lost | -0.47 |
+| 12-17 16:00 | SEA @ CBJ | Jordan Eberle | 2+ goals | 4¢ | 11 | $0.44 | lost | -0.47 |
+| 12-17 16:00 | SEA @ CBJ | Charlie Coyle | 2+ goals | 4¢ | 11 | $0.44 | lost | -0.47 |
+| 12-17 16:00 | SEA @ CBJ | Jordan Eberle | 1+ assists | 34¢ | 16 | $5.44 | lost | -5.70 |
+| 12-17 16:00 | SEA @ CBJ | Zach Werenski | 2+ points | 34¢ | 16 | $5.44 | won | +10.30 |
+| 12-17 16:00 | SEA @ CBJ | Charlie Coyle | 1+ points | 53¢ | 23 | $12.19 | lost | -12.60 |
+| 12-17 16:00 | SEA @ CBJ | Matty Beniers | 3+ points | 6¢ | 11 | $0.66 | lost | -0.71 |
+| 12-17 16:00 | SEA @ CBJ | Matty Beniers | 2+ points | 20¢ | 13 | $2.60 | lost | -2.75 |
+| 12-17 16:00 | SEA @ CBJ | Brandon Montour | 2+ assists | 8¢ | 11 | $0.88 | lost | -0.94 |
