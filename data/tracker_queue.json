@@ -7001,7 +7001,7 @@
   "source": "book",
   "start_pt": "2026-12-17 18:00",
   "added": "2026-12-17T17:39:31.256343+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/17/2026",
    "NHL",
@@ -7019,8 +7019,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "3",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 6h before start (game Dec 17 6:00 PM PT). DK -900 (implied 90.0%); books no-vig 87.3% across 5 books; model 93.1%; this side hit in 15 of last 15 games. Price is +2.7 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.56. Auto-added; not placed.",
    "INDOOR",
@@ -7034,7 +7034,8 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-18T06:59:29.129983+00:00"
  },
  {
   "key": "sog|DAL @ EDM|2026-12-17 17:00|mikkorantanen|0.5|over",
