@@ -591,3 +591,35 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-18 08:42,NBA,LAC @ MIA,2026-12-18 17:00,Giannis Antetokounmpo,8+ assists,12h,6h,26.0,22.0,-4.0,21.1,Market moving toward model (edge shrinking),KXNBAAST-26DEC18LACMIA-MIAGANTETOKOUNMPO7-8
 2026-12-18 08:42,NBA,HOU @ MEM,2026-12-18 17:00,Kevin Durant,4+ rebounds,12h,6h,70.0,66.0,-4.0,61.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC18HOUMEM-HOUKDURANT7-4
 2026-12-18 08:42,NHL,ANA @ MIN,2026-12-18 17:00,Stian Solberg,2+ assists,12h,6h,5.0,10.0,5.0,7.8,Market moving toward model (edge shrinking),KXNHLAST-26DEC18ANAMIN-ANASSOLBERG50-2
+2026-12-18 12:40,NBA,LAL @ MIN,2026-12-18 17:00,Walker Kessler,15+ points,6h,3h,31.0,27.0,-4.0,22.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC18LALMIN-LALWKESSLER14-15
+2026-12-18 12:40,NBA,LAL @ MIN,2026-12-18 17:00,Austin Reaves,30+ points,6h,3h,31.0,27.0,-4.0,26.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC18LALMIN-LALAREAVES15-30
+2026-12-18 12:40,NBA,LAL @ MIN,2026-12-18 17:00,Austin Reaves,25+ points,6h,3h,52.0,48.0,-4.0,48.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC18LALMIN-LALAREAVES15-25
+2026-12-18 12:40,NBA,HOU @ MEM,2026-12-18 17:00,Cedric Coward,20+ points,6h,3h,57.0,53.0,-4.0,51.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC18HOUMEM-MEMCCOWARD23-20
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,20+ points,6h,3h,18.0,39.0,21.0,27.5,Market moving away from model (edge growing),KXNBAPTS-26DEC18LACMIA-MIADMITCHELL2-20
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,15+ points,6h,3h,43.0,55.0,12.0,53.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC18LACMIA-MIADMITCHELL2-15
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,10+ points,6h,3h,75.0,80.0,5.0,80.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC18LACMIA-MIADMITCHELL2-10
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,6+ rebounds,6h,3h,8.0,53.0,45.0,21.2,Market moving away from model (edge growing),KXNBAREB-26DEC18LACMIA-MIADMITCHELL2-6
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,4+ rebounds,6h,3h,30.0,96.0,66.0,50.7,Market moving away from model (edge growing),KXNBAREB-26DEC18LACMIA-MIADMITCHELL2-4
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,2+ rebounds,6h,3h,74.0,97.0,23.0,70.1,Market moving away from model (edge growing),KXNBAREB-26DEC18LACMIA-MIADMITCHELL2-2
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Giannis Antetokounmpo,8+ assists,6h,3h,22.0,31.0,9.0,27.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC18LACMIA-MIAGANTETOKOUNMPO7-8
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Giannis Antetokounmpo,6+ assists,6h,3h,56.0,60.0,4.0,54.3,Market moving away from model (edge growing),KXNBAAST-26DEC18LACMIA-MIAGANTETOKOUNMPO7-6
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,8+ assists,6h,3h,59.0,63.0,4.0,64.0,Market moving toward model (edge shrinking),KXNBAAST-26DEC18LACMIA-MIADMITCHELL2-8
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,6+ assists,6h,3h,82.0,89.0,7.0,80.9,Market moving away from model (edge growing),KXNBAAST-26DEC18LACMIA-MIADMITCHELL2-6
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,4+ assists,6h,3h,95.0,99.0,4.0,89.0,Market moving away from model (edge growing),KXNBAAST-26DEC18LACMIA-MIADMITCHELL2-4
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,12+ assists,6h,3h,17.0,22.0,5.0,20.1,Market moving toward model (edge shrinking),KXNBAAST-26DEC18LACMIA-MIADMITCHELL2-12
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,10+ assists,6h,3h,34.0,41.0,7.0,39.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC18LACMIA-MIADMITCHELL2-10
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Bam Adebayo,6+ assists,6h,3h,17.0,22.0,5.0,22.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC18LACMIA-MIABADEBAYO13-6
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Bam Adebayo,4+ assists,6h,3h,47.0,54.0,7.0,50.2,Market moving away from model (edge growing),KXNBAAST-26DEC18LACMIA-MIABADEBAYO13-4
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Bam Adebayo,2+ assists,6h,3h,85.0,89.0,4.0,83.2,Market moving away from model (edge growing),KXNBAAST-26DEC18LACMIA-MIABADEBAYO13-2
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,5+ threes,6h,3h,6.0,24.0,18.0,11.3,Market moving away from model (edge growing),KXNBA3PT-26DEC18LACMIA-MIADMITCHELL2-5
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,4+ threes,6h,3h,14.0,35.0,21.0,19.1,Market moving away from model (edge growing),KXNBA3PT-26DEC18LACMIA-MIADMITCHELL2-4
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,3+ threes,6h,3h,30.0,46.0,16.0,36.7,Market moving away from model (edge growing),KXNBA3PT-26DEC18LACMIA-MIADMITCHELL2-3
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,2+ threes,6h,3h,55.0,59.0,4.0,55.4,Market moving away from model (edge growing),KXNBA3PT-26DEC18LACMIA-MIADMITCHELL2-2
+2026-12-18 12:40,NBA,LAC @ MIA,2026-12-18 17:00,Davion Mitchell,1+ threes,6h,3h,83.0,88.0,5.0,82.4,Market moving away from model (edge growing),KXNBA3PT-26DEC18LACMIA-MIADMITCHELL2-1
+2026-12-18 12:40,NBA,CHI @ SA,2026-12-18 17:00,Josh Giddey,15+ points,6h,3h,31.0,26.0,-5.0,24.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC18CHISAS-CHIJGIDDEY3-15
+2026-12-18 12:40,NBA,CHI @ SA,2026-12-18 17:00,Josh Giddey,10+ points,6h,3h,62.0,58.0,-4.0,55.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC18CHISAS-CHIJGIDDEY3-10
+2026-12-18 12:40,NBA,CHI @ SA,2026-12-18 17:00,Victor Wembanyama,35+ points,6h,3h,36.0,32.0,-4.0,38.4,Market moving away from model (edge growing),KXNBAPTS-26DEC18CHISAS-SASVWEMBANYAMA1-35
+2026-12-18 12:40,NBA,CHI @ SA,2026-12-18 17:00,Victor Wembanyama,30+ points,6h,3h,59.0,55.0,-4.0,58.8,Market moving away from model (edge growing),KXNBAPTS-26DEC18CHISAS-SASVWEMBANYAMA1-30
+2026-12-18 12:40,NBA,CHI @ SA,2026-12-18 17:00,Victor Wembanyama,25+ points,6h,3h,84.0,76.0,-8.0,79.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC18CHISAS-SASVWEMBANYAMA1-25
+2026-12-18 12:40,NHL,MTL @ BUF,2026-12-18 16:30,Nick Suzuki,1+ points,6h,3h,63.0,67.0,4.0,64.5,Market moving away from model (edge growing),KXNHLPTS-26DEC18MTLBUF-MTLNSUZUKI14-1
+2026-12-18 12:40,NHL,ANA @ MIN,2026-12-18 17:00,Stian Solberg,2+ assists,6h,3h,10.0,5.0,-5.0,6.2,Market moving toward model (edge shrinking),KXNHLAST-26DEC18ANAMIN-ANASSOLBERG50-2
