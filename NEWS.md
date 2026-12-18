@@ -1,11 +1,500 @@
 # Injury news vs line moves
 
-Updated 2026-12-18 03:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-18 04:55 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 30+ points | over ↑ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 40+ points | over ↑ | 11% | 11% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 15+ points | over ↑ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 10+ points | over ↑ | 25% | 25% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 5+ points | over ↑ | 62% | 62% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 15+ points | over ↑ | 6% | 6% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 10+ points | over ↑ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 5+ points | over ↑ | 63% | 63% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 15+ points | over ↑ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 10+ points | over ↑ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 5+ points | over ↑ | 53% | 53% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 25+ points | over ↑ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 20+ points | over ↑ | 47% | 47% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 15+ points | over ↑ | 74% | 74% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 10+ points | over ↑ | 92% | 92% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 20+ points | over ↑ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 15+ points | over ↑ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 10+ points | over ↑ | 61% | 61% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 35+ points | over ↑ | 24% | 24% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 30+ points | over ↑ | 45% | 45% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 25+ points | over ↑ | 69% | 69% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 20+ points | over ↑ | 88% | 88% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 25+ points | over ↑ | 10% | 10% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 20+ points | over ↑ | 25% | 25% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 15+ points | over ↑ | 52% | 52% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 10+ points | over ↑ | 81% | 81% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 6+ rebounds | over ↑ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 4+ rebounds | over ↑ | 31% | 31% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 2+ rebounds | over ↑ | 72% | 72% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 10+ rebounds | over ↑ | 22% | 22% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 8+ rebounds | over ↑ | 41% | 41% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 6+ rebounds | over ↑ | 66% | 66% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 4+ rebounds | over ↑ | 86% | 86% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 6+ rebounds | over ↑ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 4+ rebounds | over ↑ | 36% | 36% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 2+ rebounds | over ↑ | 77% | 77% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 8+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 6+ rebounds | over ↑ | 42% | 42% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 4+ rebounds | over ↑ | 76% | 76% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 2+ rebounds | over ↑ | 96% | 96% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 8+ rebounds | over ↑ | 48% | 48% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 6+ rebounds | over ↑ | 74% | 74% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 4+ rebounds | over ↑ | 92% | 92% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 12+ rebounds | over ↑ | 14% | 14% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 10+ rebounds | over ↑ | 29% | 29% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 8+ rebounds | over ↑ | 51% | 51% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 6+ rebounds | over ↑ | 77% | 77% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 4+ rebounds | over ↑ | 93% | 93% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 12+ rebounds | over ↑ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 10+ rebounds | over ↑ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 8+ rebounds | over ↑ | 6% | 6% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 6+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 4+ rebounds | over ↑ | 49% | 49% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 2+ rebounds | over ↑ | 87% | 87% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 6+ assists | over ↑ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 4+ assists | over ↑ | 6% | 6% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 2+ assists | over ↑ | 34% | 34% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 6+ assists | over ↑ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 4+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 2+ assists | over ↑ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 6+ assists | over ↑ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 4+ assists | over ↑ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 2+ assists | over ↑ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 8+ assists | over ↑ | 7% | 7% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 6+ assists | over ↑ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 4+ assists | over ↑ | 56% | 56% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 2+ assists | over ↑ | 90% | 90% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 4+ assists | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 2+ assists | over ↑ | 63% | 63% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 8+ assists | over ↑ | 37% | 37% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 6+ assists | over ↑ | 66% | 66% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 4+ assists | over ↑ | 89% | 89% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 10+ assists | over ↑ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 8+ assists | over ↑ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 6+ assists | over ↑ | 41% | 41% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 4+ assists | over ↑ | 74% | 74% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 2+ assists | over ↑ | 96% | 96% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 1+ threes | over ↑ | 95% | 95% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 4+ threes | over ↑ | 14% | 14% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 3+ threes | over ↑ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 2+ threes | over ↑ | 51% | 51% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 1+ threes | over ↑ | 78% | 78% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 4+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 3+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 2+ threes | over ↑ | 26% | 26% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 1+ threes | over ↑ | 60% | 60% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 5+ threes | over ↑ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 4+ threes | over ↑ | 29% | 29% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 3+ threes | over ↑ | 50% | 50% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 2+ threes | over ↑ | 74% | 74% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 1+ threes | over ↑ | 93% | 93% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 4+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 3+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 2+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 1+ threes | over ↑ | 29% | 29% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 6+ threes | over ↑ | 11% | 11% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 5+ threes | over ↑ | 22% | 22% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 4+ threes | over ↑ | 38% | 38% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 3+ threes | over ↑ | 59% | 59% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 2+ threes | over ↑ | 81% | 81% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 5+ threes | over ↑ | 11% | 11% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 4+ threes | over ↑ | 22% | 22% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 3+ threes | over ↑ | 42% | 42% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 2+ threes | over ↑ | 66% | 66% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 1+ threes | over ↑ | 89% | 89% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 30+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 40+ points | over ↓ | 11% | 11% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 15+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 10+ points | over ↓ | 25% | 25% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 5+ points | over ↓ | 62% | 62% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 15+ points | over ↓ | 6% | 6% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 10+ points | over ↓ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 5+ points | over ↓ | 63% | 63% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 15+ points | over ↓ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 10+ points | over ↓ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 5+ points | over ↓ | 53% | 53% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 25+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 20+ points | over ↓ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 15+ points | over ↓ | 47% | 47% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 10+ points | over ↓ | 79% | 79% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 25+ points | over ↓ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 20+ points | over ↓ | 47% | 47% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 15+ points | over ↓ | 74% | 74% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 10+ points | over ↓ | 92% | 92% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 20+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 15+ points | over ↓ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 10+ points | over ↓ | 61% | 61% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 35+ points | over ↓ | 24% | 24% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 30+ points | over ↓ | 45% | 45% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 25+ points | over ↓ | 69% | 69% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 20+ points | over ↓ | 88% | 88% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 6+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 4+ rebounds | over ↓ | 31% | 31% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 2+ rebounds | over ↓ | 72% | 72% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 10+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 8+ rebounds | over ↓ | 41% | 41% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 6+ rebounds | over ↓ | 66% | 66% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 4+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 6+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 4+ rebounds | over ↓ | 36% | 36% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 2+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 6+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 4+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 2+ rebounds | over ↓ | 72% | 72% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 8+ rebounds | over ↓ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 6+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 4+ rebounds | over ↓ | 76% | 76% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 2+ rebounds | over ↓ | 96% | 96% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 8+ rebounds | over ↓ | 48% | 48% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 6+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 4+ rebounds | over ↓ | 92% | 92% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 12+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 10+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 8+ rebounds | over ↓ | 51% | 51% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 6+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 4+ rebounds | over ↓ | 93% | 93% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 12+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 10+ rebounds | over ↓ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 4+ assists | over ↓ | 6% | 6% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 2+ assists | over ↓ | 34% | 34% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 4+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 2+ assists | over ↓ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 4+ assists | over ↓ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 2+ assists | over ↓ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 8+ assists | over ↓ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 6+ assists | over ↓ | 25% | 25% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 4+ assists | over ↓ | 55% | 55% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 2+ assists | over ↓ | 91% | 91% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 8+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 6+ assists | over ↓ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 4+ assists | over ↓ | 56% | 56% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 2+ assists | over ↓ | 90% | 90% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 6+ assists | over ↓ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 4+ assists | over ↓ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 2+ assists | over ↓ | 63% | 63% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 8+ assists | over ↓ | 37% | 37% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 6+ assists | over ↓ | 66% | 66% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 4+ assists | over ↓ | 89% | 89% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 10+ assists | over ↓ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 1+ threes | over ↓ | 95% | 95% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 4+ threes | over ↓ | 14% | 14% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 3+ threes | over ↓ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 2+ threes | over ↓ | 51% | 51% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 1+ threes | over ↓ | 78% | 78% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 4+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 3+ threes | over ↓ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 2+ threes | over ↓ | 26% | 26% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 1+ threes | over ↓ | 60% | 60% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 5+ threes | over ↓ | 11% | 11% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 4+ threes | over ↓ | 21% | 21% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 3+ threes | over ↓ | 40% | 40% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 2+ threes | over ↓ | 64% | 64% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 1+ threes | over ↓ | 88% | 88% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 5+ threes | over ↓ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 4+ threes | over ↓ | 29% | 29% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 3+ threes | over ↓ | 50% | 50% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 2+ threes | over ↓ | 74% | 74% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 1+ threes | over ↓ | 93% | 93% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 4+ threes | over ↓ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 3+ threes | over ↓ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 2+ threes | over ↓ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 1+ threes | over ↓ | 29% | 29% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 6+ threes | over ↓ | 11% | 11% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 5+ threes | over ↓ | 22% | 22% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 4+ threes | over ↓ | 38% | 38% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 3+ threes | over ↓ | 59% | 59% | +0 | just seen |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 2+ threes | over ↓ | 81% | 81% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 5+ points | over ↑ | 84% | 84% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 30+ points | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 25+ points | over ↑ | 35% | 35% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 20+ points | over ↑ | 62% | 62% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 15+ points | over ↑ | 85% | 85% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 20+ points | over ↑ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 15+ points | over ↑ | 30% | 30% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 10+ points | over ↑ | 66% | 66% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 20+ points | over ↑ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 15+ points | over ↑ | 37% | 37% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 10+ points | over ↑ | 73% | 73% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 25+ points | over ↑ | 22% | 22% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 20+ points | over ↑ | 45% | 45% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 15+ points | over ↑ | 74% | 74% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 10+ points | over ↑ | 92% | 92% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 20+ points | over ↑ | 6% | 6% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 15+ points | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 10+ points | over ↑ | 47% | 47% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 8+ rebounds | over ↑ | 26% | 26% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 6+ rebounds | over ↑ | 52% | 52% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 4+ rebounds | over ↑ | 81% | 81% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 2+ rebounds | over ↑ | 97% | 97% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 8+ rebounds | over ↑ | 7% | 7% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 6+ rebounds | over ↑ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 4+ rebounds | over ↑ | 55% | 55% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 2+ rebounds | over ↑ | 89% | 89% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 8+ rebounds | over ↑ | 56% | 56% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 6+ rebounds | over ↑ | 80% | 80% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 4+ rebounds | over ↑ | 94% | 94% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 12+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 10+ rebounds | over ↑ | 34% | 34% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 8+ rebounds | over ↑ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 6+ rebounds | over ↑ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 4+ rebounds | over ↑ | 59% | 59% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 2+ rebounds | over ↑ | 92% | 92% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 8+ rebounds | over ↑ | 22% | 22% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 6+ rebounds | over ↑ | 47% | 47% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 4+ rebounds | over ↑ | 76% | 76% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 2+ rebounds | over ↑ | 96% | 96% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 8+ assists | over ↑ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 6+ assists | over ↑ | 32% | 32% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 4+ assists | over ↑ | 66% | 66% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 2+ assists | over ↑ | 94% | 94% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 4+ assists | over ↑ | 14% | 14% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 2+ assists | over ↑ | 55% | 55% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 4+ assists | over ↑ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Jakob Poeltl 2+ assists | over ↑ | 56% | 56% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 8+ assists | over ↑ | 49% | 49% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 6+ assists | over ↑ | 76% | 76% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 4+ assists | over ↑ | 93% | 93% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 12+ assists | over ↑ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 10+ assists | over ↑ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 6+ assists | over ↑ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 4+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 2+ assists | over ↑ | 33% | 33% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 4+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 3+ threes | over ↑ | 28% | 28% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 2+ threes | over ↑ | 53% | 53% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 1+ threes | over ↑ | 82% | 82% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 5+ threes | over ↑ | 10% | 10% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 4+ threes | over ↑ | 19% | 19% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 3+ threes | over ↑ | 38% | 38% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 2+ threes | over ↑ | 60% | 60% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Ja'Kobe Walter 1+ threes | over ↑ | 86% | 86% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 5+ threes | over ↑ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 4+ threes | over ↑ | 28% | 28% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 3+ threes | over ↑ | 48% | 48% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 2+ threes | over ↑ | 72% | 72% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Immanuel Quickley 1+ threes | over ↑ | 91% | 91% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 4+ threes | over ↑ | 7% | 7% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 3+ threes | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 2+ threes | over ↑ | 38% | 38% | +0 | just seen |
+| 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 1+ threes | over ↑ | 69% | 69% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 25+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 40+ points | over ↓ | 17% | 17% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 35+ points | over ↓ | 35% | 35% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 30+ points | over ↓ | 60% | 60% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 25+ points | over ↓ | 78% | 78% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 20+ points | over ↓ | 93% | 93% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 5+ points | over ↓ | 80% | 80% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 15+ points | over ↓ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 10+ points | over ↓ | 41% | 41% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 20+ points | over ↓ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 15+ points | over ↓ | 48% | 48% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 10+ points | over ↓ | 77% | 77% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 5+ points | over ↓ | 72% | 72% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 15+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 10+ points | over ↓ | 34% | 34% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 25+ points | over ↓ | 14% | 14% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 20+ points | over ↓ | 35% | 35% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 15+ points | over ↓ | 64% | 64% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 10+ points | over ↓ | 89% | 89% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 5+ points | over ↓ | 90% | 90% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 20+ points | over ↓ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 15+ points | over ↓ | 26% | 26% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 10+ points | over ↓ | 59% | 59% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 8+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 6+ rebounds | over ↓ | 25% | 25% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 4+ rebounds | over ↓ | 57% | 57% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 8+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 6+ rebounds | over ↓ | 33% | 33% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 4+ rebounds | over ↓ | 64% | 64% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 2+ rebounds | over ↓ | 92% | 92% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 8+ rebounds | over ↓ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 6+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 4+ rebounds | over ↓ | 36% | 36% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 2+ rebounds | over ↓ | 79% | 79% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 6+ rebounds | over ↓ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 4+ rebounds | over ↓ | 17% | 17% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 2+ rebounds | over ↓ | 58% | 58% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 8+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 6+ rebounds | over ↓ | 19% | 19% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 4+ rebounds | over ↓ | 48% | 48% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 2+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 8+ rebounds | over ↓ | 55% | 55% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 6+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 4+ rebounds | over ↓ | 93% | 93% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 12+ rebounds | over ↓ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 10+ rebounds | over ↓ | 32% | 32% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 8+ assists | over ↓ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 6+ assists | over ↓ | 42% | 42% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 4+ assists | over ↓ | 76% | 76% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 2+ assists | over ↓ | 96% | 96% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 4+ assists | over ↓ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 2+ assists | over ↓ | 50% | 50% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 4+ assists | over ↓ | 11% | 11% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 2+ assists | over ↓ | 50% | 50% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 4+ assists | over ↓ | 10% | 10% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 2+ assists | over ↓ | 52% | 52% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 8+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 6+ assists | over ↓ | 24% | 24% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 4+ assists | over ↓ | 57% | 57% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 2+ assists | over ↓ | 90% | 90% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 4+ assists | over ↓ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Aday Mara 2+ assists | over ↓ | 58% | 58% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 5+ threes | over ↓ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 4+ threes | over ↓ | 17% | 17% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 3+ threes | over ↓ | 34% | 34% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 2+ threes | over ↓ | 59% | 59% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Shai Gilgeous-Alexander 1+ threes | over ↓ | 85% | 85% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 4+ threes | over ↓ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 3+ threes | over ↓ | 22% | 22% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 2+ threes | over ↓ | 44% | 44% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Kenrich Williams 1+ threes | over ↓ | 76% | 76% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 5+ threes | over ↓ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 4+ threes | over ↓ | 24% | 24% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 3+ threes | over ↓ | 42% | 42% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 2+ threes | over ↓ | 68% | 68% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Jared McCain 1+ threes | over ↓ | 89% | 89% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 5+ threes | over ↓ | 5% | 5% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 4+ threes | over ↓ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 3+ threes | over ↓ | 26% | 26% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 2+ threes | over ↓ | 50% | 50% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Bennett Stirtz 1+ threes | over ↓ | 79% | 79% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 4+ threes | over ↓ | 5% | 5% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 3+ threes | over ↓ | 14% | 14% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 2+ threes | over ↓ | 33% | 33% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Isaiah Hartenstein (OKC, prop): Out → Active | Ajay Mitchell 1+ threes | over ↓ | 67% | 67% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 25+ points | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 20+ points | over ↑ | 41% | 41% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 15+ points | over ↑ | 68% | 68% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 10+ points | over ↑ | 90% | 90% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 5+ points | over ↑ | 87% | 87% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 20+ points | over ↑ | 5% | 5% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 15+ points | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 10+ points | over ↑ | 51% | 51% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 5+ points | over ↑ | 74% | 74% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 15+ points | over ↑ | 11% | 11% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 10+ points | over ↑ | 33% | 33% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 25+ points | over ↑ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 20+ points | over ↑ | 23% | 23% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 15+ points | over ↑ | 49% | 49% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 10+ points | over ↑ | 78% | 78% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 20+ points | over ↑ | 9% | 9% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 15+ points | over ↑ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 10+ points | over ↑ | 59% | 59% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 5+ points | over ↑ | 77% | 77% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 15+ points | over ↑ | 17% | 17% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 10+ points | over ↑ | 42% | 42% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 30+ points | over ↑ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 25+ points | over ↑ | 36% | 36% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 20+ points | over ↑ | 61% | 61% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 15+ points | over ↑ | 82% | 82% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 8+ rebounds | over ↑ | 57% | 57% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 6+ rebounds | over ↑ | 80% | 80% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 4+ rebounds | over ↑ | 95% | 95% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 12+ rebounds | over ↑ | 17% | 17% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 10+ rebounds | over ↑ | 34% | 34% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 8+ rebounds | over ↑ | 73% | 73% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 6+ rebounds | over ↑ | 89% | 89% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 14+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 12+ rebounds | over ↑ | 34% | 34% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 10+ rebounds | over ↑ | 55% | 55% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 8+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 6+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 4+ rebounds | over ↑ | 44% | 44% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 2+ rebounds | over ↑ | 82% | 82% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 8+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 6+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 4+ rebounds | over ↑ | 44% | 44% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 2+ rebounds | over ↑ | 83% | 83% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 6+ rebounds | over ↑ | 10% | 10% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 4+ rebounds | over ↑ | 34% | 34% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 2+ rebounds | over ↑ | 75% | 75% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 6+ rebounds | over ↑ | 10% | 10% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 4+ rebounds | over ↑ | 31% | 31% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 2+ rebounds | over ↑ | 70% | 70% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 8+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 6+ rebounds | over ↑ | 38% | 38% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 4+ rebounds | over ↑ | 70% | 70% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 2+ rebounds | over ↑ | 94% | 94% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 6+ assists | over ↑ | 7% | 7% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 4+ assists | over ↑ | 26% | 26% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 2+ assists | over ↑ | 71% | 71% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 4+ assists | over ↑ | 19% | 19% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Moussa Diabaté 2+ assists | over ↑ | 62% | 62% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 6+ assists | over ↑ | 2% | 2% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 4+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 2+ assists | over ↑ | 35% | 35% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 8+ assists | over ↑ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 6+ assists | over ↑ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 4+ assists | over ↑ | 42% | 42% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 2+ assists | over ↑ | 83% | 83% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 8+ assists | over ↑ | 14% | 14% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 6+ assists | over ↑ | 34% | 34% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 4+ assists | over ↑ | 68% | 68% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 2+ assists | over ↑ | 93% | 93% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 6+ assists | over ↑ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 4+ assists | over ↑ | 37% | 37% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 2+ assists | over ↑ | 76% | 76% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 8+ assists | over ↑ | 4% | 4% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 6+ assists | over ↑ | 14% | 14% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 4+ assists | over ↑ | 42% | 42% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 2+ assists | over ↑ | 83% | 83% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 5+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 4+ threes | over ↑ | 24% | 24% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 3+ threes | over ↑ | 45% | 45% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 2+ threes | over ↑ | 68% | 68% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Naz Reid 1+ threes | over ↑ | 90% | 90% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 5+ threes | over ↑ | 5% | 5% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 4+ threes | over ↑ | 13% | 13% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 3+ threes | over ↑ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 2+ threes | over ↑ | 52% | 52% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grant Williams 1+ threes | over ↑ | 80% | 80% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 5+ threes | over ↑ | 19% | 19% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 4+ threes | over ↑ | 34% | 34% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 3+ threes | over ↑ | 55% | 55% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 2+ threes | over ↑ | 78% | 78% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Grayson Allen 1+ threes | over ↑ | 94% | 94% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 4+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 3+ threes | over ↑ | 18% | 18% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 2+ threes | over ↑ | 39% | 39% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Dennis Schröder 1+ threes | over ↑ | 73% | 73% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 5+ threes | over ↑ | 7% | 7% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 4+ threes | over ↑ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 3+ threes | over ↑ | 30% | 30% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 2+ threes | over ↑ | 53% | 53% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Christian Anderson Jr. 1+ threes | over ↑ | 81% | 81% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 6+ threes | over ↑ | 15% | 15% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 5+ threes | over ↑ | 27% | 27% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 4+ threes | over ↑ | 45% | 45% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 3+ threes | over ↑ | 65% | 65% | +0 | just seen |
+| 12-18 04:55 | OKC @ CHA | Coby White (CHA, regular 13%): Active → Out | Brandon Miller 2+ threes | over ↑ | 84% | 84% | +0 | just seen |
 | 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 30+ points | over ↓ | 12% | 12% | +0 | game started |
 | 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 15+ points | over ↓ | 12% | 12% | +0 | game started |
 | 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 10+ points | over ↓ | 35% | 35% | +0 | game started |
