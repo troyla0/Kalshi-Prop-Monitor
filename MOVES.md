@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-18 13:40 PT.
+Updated 2026-12-18 14:38 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-18 14:38 | OKC @ CHA | Moussa Diabaté | 15+ points | 3h → 1h | 16.0 → 11.0 | -5.0 | 14.3 | Market moving away from model (edge growing) |
+| 12-18 14:38 | OKC @ CHA | Moussa Diabaté | 5+ points | 3h → 1h | 84.0 → 80.0 | -4.0 | 84.0 | Market moving away from model (edge growing) |
 | 12-18 12:40 | ANA @ MIN | Stian Solberg | 2+ assists | 6h → 3h | 10.0 → 5.0 | -5.0 | 6.2 | Market moving toward model (edge shrinking) |
 | 12-18 12:40 | MTL @ BUF | Nick Suzuki | 1+ points | 6h → 3h | 63.0 → 67.0 | +4.0 | 64.5 | Market moving away from model (edge growing) |
 | 12-18 12:40 | CHI @ SA | Victor Wembanyama | 25+ points | 6h → 3h | 84.0 → 76.0 | -8.0 | 79.1 | Market moving toward model (edge shrinking) |
@@ -94,6 +96,3 @@ Updated 2026-12-18 13:40 PT.
 | 12-16 14:39 | GS @ IND | Andrew Nembhard | 15+ points | 3h → 1h | 45.0 → 38.0 | -7.0 | 34.5 | Market moving toward model (edge shrinking) |
 | 12-16 14:39 | GS @ IND | Andrew Nembhard | 20+ points | 3h → 1h | 19.0 → 15.0 | -4.0 | 12.2 | Market moving toward model (edge shrinking) |
 | 12-16 14:39 | WSH @ BOS | Jayson Tatum | 8+ rebounds | 3h → 1h | 54.0 → 50.0 | -4.0 | 51.6 | Market moving toward model (edge shrinking) |
-| 12-16 13:42 | VAN @ ANA | Jackson LaCombe | 2+ assists | 6h → 3h | 23.0 → 27.0 | +4.0 | 26.9 | Market moving toward model (edge shrinking) |
-| 12-16 13:42 | MIL @ HOU | Tyler Herro | 4+ assists | 6h → 3h | 70.0 → 66.0 | -4.0 | 68.3 | Market moving away from model (edge growing) |
-| 12-16 13:42 | MIL @ HOU | Kevin Durant | 25+ points | 6h → 3h | 44.0 → 39.0 | -5.0 | 38.6 | Market moving toward model (edge shrinking) |
