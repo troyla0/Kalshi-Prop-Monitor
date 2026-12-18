@@ -1,12 +1,14 @@
 # Current edges
-Updated 2026-12-18 04:55 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-18 05:56 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
 
 | Start (PT) | Snap | Game | Player | Prop | Side | Kalshi | Odds | Model | Edge | Hit rate | Proj avg | Defense vs position | Weather | Injury |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12-18 17:00 | 12h | ANA @ MIN | Stian Solberg | 1+ points | YES (over) | 34.0% | +194 | 41.8% | **+7.8** | 64.3% of 14 |  | 0.856 | Indoor | Active |
 | 12-18 16:00 | 12h | OKC @ CHA | Isaiah Hartenstein | 10+ rebounds | YES (over) | 52.0% | -108 | 58.9% | **+6.9** | 73.3% of 15 | 10.66 | CHA allows 69% of avg to C | Indoor | Active |
+| 12-18 17:00 | 12h | ANA @ MIN | Stian Solberg | 1+ assists | YES (over) | 27.0% | +270 | 33.7% | **+6.7** | 57.1% of 14 |  | 0.856 | Indoor | Active |
 | 12-18 16:30 | 12h | ORL @ BKN | Julius Randle | 20+ points | YES (over) | 61.0% | -156 | 67.3% | **+6.3** | 86.7% of 15 | 21.66 | ORL allows 71% of avg to F | Indoor | Active |
 | 12-18 17:00 | 12h | CHI @ SA | Stephon Castle | 20+ points | YES (over) | 41.0% | +144 | 47.2% | **+6.2** | 60.0% of 15 | 19.81 | CHI allows 98% of avg to G | Indoor | Active |
 | 12-18 16:00 | 12h | NSH @ NYR | Jonathan Marchessault | 1+ goals | YES (over) | 24.0% | +317 | 30.2% | **+6.2** | 46.7% of 15 |  | 0.981 | Indoor | Active |
@@ -15,6 +17,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-18 16:00 | 12h | SEA @ PIT | Brandon Montour | 1+ assists | YES (over) | 36.0% | +178 | 41.8% | **+5.8** | 60.0% of 15 |  | 1.056 | Indoor | Active |
 | 12-18 17:00 | 12h | CHI @ SA | Stephon Castle | 3+ threes | YES (over) | 34.0% | +194 | 39.6% | **+5.6** | 53.3% of 15 | 2.51 | CHI allows 91% of avg to G | Indoor | Active |
 | 12-18 16:00 | 12h | NSH @ NYR | Jonathan Marchessault | 1+ assists | NO (under) | 73.0% | -270 | 78.6% | **+5.6** | 93.3% of 15 |  | 0.981 | Indoor | Active |
+| 12-18 17:00 | 12h | ANA @ MIN | Blake Coleman | 1+ goals | YES (over) | 32.0% | +212 | 37.6% | **+5.6** | 53.3% of 15 |  | 1.132 | Indoor | Active |
 | 12-18 16:30 | 12h | CLE @ DET | James Harden | 25+ points | YES (over) | 15.0% | +567 | 20.4% | **+5.4** | 26.7% of 15 | 20.03 | DET allows 88% of avg to G | Indoor | Active |
 | 12-18 16:30 | 12h | UTAH @ BOS | Jayson Tatum | 8+ rebounds | YES (over) | 51.0% | -104 | 56.4% | **+5.4** | 46.7% of 15 | 8.74 | UTAH allows 95% of avg to F | Indoor | Active (out: Payton Pritchard) |
 | 12-18 16:00 | 12h | SEA @ PIT | Brandon Montour | 1+ points | YES (over) | 47.0% | +113 | 52.3% | **+5.3** | 66.7% of 15 |  | 1.056 | Indoor | Active |
@@ -36,9 +39,11 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-18 17:00 | 12h | LAL @ MIN | Walker Kessler | 15+ points | NO (under) | 73.0% | -270 | 77.3% | **+4.3** | 86.7% of 15 | 10.06 | MIN allows 75% of avg to C | Indoor | Active |
 | 12-18 17:00 | 12h | LAL @ MIN | Austin Reaves | 6+ assists | NO (under) | 54.0% | -117 | 58.3% | **+4.3** | 73.3% of 15 | 4.78 | MIN allows 99% of avg to G | Indoor | Active |
 | 12-18 16:00 | 12h | SEA @ PIT | Matty Beniers | 1+ points | YES (over) | 51.0% | -104 | 55.3% | **+4.3** | 66.7% of 15 |  | 1.056 | Indoor | Active |
+| 12-18 17:00 | 12h | ANA @ MIN | Blake Coleman | 1+ points | YES (over) | 55.0% | -122 | 59.3% | **+4.3** | 73.3% of 15 |  | 1.132 | Indoor | Active |
 | 12-18 17:00 | 12h | SAC @ NO | Domantas Sabonis | 20+ points | YES (over) | 15.0% | +567 | 19.2% | **+4.2** | 26.7% of 15 | 11.31 | NO allows 84% of avg to F | Indoor | Active |
 | 12-18 17:00 | 12h | LAC @ MIA | Bam Adebayo | 2+ threes | YES (over) | 32.0% | +212 | 36.2% | **+4.2** | 46.7% of 15 | 1.05 | LAC allows 19% of avg to C | Indoor | Active |
 | 12-18 16:00 | 12h | NSH @ NYR | Will Cuylle | 2+ goals | YES (over) | 5.0% | +1900 | 9.2% | **+4.2** | 26.7% of 15 |  | 0.982 | Indoor | Active |
+| 12-18 10:00 | 3h | CHI @ OTT | Dylan Cozens | 1+ goals | YES (over) | 28.0% | +257 | 32.1% | **+4.1** | 40.0% of 15 |  | 1.15 | Indoor | Active |
 | 12-18 17:00 | 12h | LAC @ MIA | Bam Adebayo | 6+ rebounds | NO (under) | 16.0% | +525 | 20.1% | **+4.1** | 33.3% of 15 | 8.47 | LAC allows 104% of avg to C | Indoor | Active |
 | 12-18 16:00 | 12h | GS @ TOR | Immanuel Quickley | 10+ assists | YES (over) | 25.0% | +300 | 29.0% | **+4.0** | 40.0% of 15 | 8.78 | GS allows 108% of avg to G | Indoor | Active, 12.2% of team usage out |
 | 12-18 16:00 | 12h | OKC @ CHA | Isaiah Hartenstein | 4+ assists | YES (over) | 44.0% | +127 | 48.0% | **+4.0** | 60.0% of 15 | 3.64 | CHA allows 79% of avg to C | Indoor | Active |
@@ -48,13 +53,13 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-18 17:00 | 12h | SAC @ NO | Darius Acuff Jr. | 8+ assists | NO (under) | 56.0% | -127 | 59.9% | **+3.9** | 80.0% of 15 | 6.25 | NO allows 93% of avg to G | Indoor | Active |
 | 12-18 16:00 | 12h | DET @ PHI | Lucas Raymond | 1+ goals | YES (over) | 29.0% | +245 | 32.9% | **+3.9** | 46.7% of 15 |  | 1.014 | Indoor | Active (out: Michael Rasmussen) |
 | 12-18 17:00 | 12h | CHI @ SA | Josh Giddey | 12+ assists | YES (over) | 12.0% | +733 | 15.8% | **+3.8** | 20.0% of 15 | 8.49 | SA allows 92% of avg to G | Indoor | Active |
-| 12-18 10:00 | 6h | CHI @ OTT | Dylan Cozens | 1+ goals | YES (over) | 29.0% | +245 | 32.7% | **+3.7** | 40.0% of 15 |  | 1.15 | Indoor | Active |
 | 12-18 16:30 | 12h | CLE @ DET | Donovan Mitchell | 20+ points | YES (over) | 68.0% | -213 | 71.7% | **+3.7** | 93.3% of 15 | 25.32 | DET allows 88% of avg to G | Indoor | Active |
 | 12-18 16:00 | 12h | OKC @ CHA | Moussa Diabaté | 10+ points | YES (over) | 51.0% | -104 | 54.7% | **+3.7** | 66.7% of 15 | 12.21 | OKC allows 113% of avg to F | Indoor | Active, 12.9% of team usage out |
 | 12-18 17:00 | 12h | LAC @ MIA | Bam Adebayo | 20+ points | YES (over) | 49.0% | +104 | 52.7% | **+3.7** | 66.7% of 15 | 18.04 | LAC allows 76% of avg to C | Indoor | Active |
 | 12-18 16:30 | 12h | MTL @ BUF | Rasmus Dahlin | 1+ goals | YES (over) | 19.0% | +426 | 22.7% | **+3.7** | 33.3% of 15 |  | 0.954 | Indoor | Active |
 | 12-18 16:00 | 12h | SEA @ PIT | Jordan Eberle | 1+ points | YES (over) | 50.0% | -100 | 53.7% | **+3.7** | 66.7% of 15 |  | 1.056 | Indoor | Active |
 | 12-18 16:00 | 12h | NSH @ NYR | Steven Stamkos | 1+ assists | YES (over) | 39.0% | +156 | 42.7% | **+3.7** | 53.3% of 15 |  | 0.981 | Indoor | Active |
+| 12-18 17:00 | 12h | ANA @ MIN | Stian Solberg | 1+ goals | YES (over) | 11.0% | +809 | 14.7% | **+3.7** | 21.4% of 14 |  | 0.856 | Indoor | Active |
 | 12-18 17:00 | 12h | LAL @ MIN | Luka Dončić | 6+ rebounds | NO (under) | 37.0% | +170 | 40.6% | **+3.6** | 53.3% of 15 | 5.93 | MIN allows 98% of avg to G | Indoor | Day-To-Day |
 | 12-18 16:00 | 12h | NSH @ NYR | Steven Stamkos | 1+ points | YES (over) | 60.0% | -150 | 63.6% | **+3.6** | 80.0% of 15 |  | 0.981 | Indoor | Active |
 | 12-18 16:00 | 12h | NSH @ NYR | Ryan O'Reilly | 2+ points | YES (over) | 25.0% | +300 | 28.6% | **+3.6** | 40.0% of 15 |  | 0.981 | Indoor | Active |
@@ -62,9 +67,12 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-18 16:00 | 12h | OKC @ CHA | Moussa Diabaté | 10+ rebounds | YES (over) | 55.0% | -122 | 58.5% | **+3.5** | 66.7% of 15 | 13.24 | OKC allows 129% of avg to F | Indoor | Active, 12.9% of team usage out |
 | 12-18 16:00 | 12h | NY @ WSH | Jalen Brunson | 30+ points | NO (under) | 66.0% | -194 | 69.4% | **+3.4** | 80.0% of 15 | 24.16 | WSH allows 96% of avg to G | Indoor | Active |
 | 12-18 17:00 | 12h | LAC @ MIA | Davion Mitchell | 8+ assists | YES (over) | 59.0% | -144 | 62.4% | **+3.4** | 73.3% of 15 | 7.92 | LAC allows 77% of avg to G | Indoor | Active |
+| 12-18 17:00 | 12h | ANA @ MIN | Jackson LaCombe | 2+ assists | YES (over) | 13.0% | +669 | 16.4% | **+3.4** | 26.7% of 15 |  | 0.856 | Indoor | Active |
 | 12-18 17:00 | 12h | LAC @ MIA | Giannis Antetokounmpo | 6+ assists | NO (under) | 45.0% | +122 | 48.3% | **+3.3** | 60.0% of 15 | 5.87 | LAC allows 125% of avg to F | Indoor | Active |
 | 12-18 16:00 | 12h | SEA @ PIT | Matty Beniers | 1+ assists | YES (over) | 36.0% | +178 | 39.3% | **+3.3** | 46.7% of 15 |  | 1.056 | Indoor | Active |
 | 12-18 16:00 | 12h | NSH @ NYR | J.T. Miller | 1+ assists | YES (over) | 44.0% | +127 | 47.3% | **+3.3** | 53.3% of 15 |  | 0.982 | Indoor | Active |
+| 12-18 17:00 | 12h | ANA @ MIN | Joel Eriksson Ek | 1+ points | NO (under) | 37.0% | +170 | 40.3% | **+3.3** | 60.0% of 15 |  | 1.132 | Indoor | Active |
+| 12-18 10:00 | 3h | CHI @ OTT | Roman Kantserov | 2+ points | YES (over) | 13.0% | +669 | 16.2% | **+3.2** | 26.7% of 15 |  | 0.888 | Indoor | Active |
 | 12-18 17:00 | 12h | LAC @ MIA | Giannis Antetokounmpo | 14+ rebounds | YES (over) | 36.0% | +178 | 39.2% | **+3.2** | 46.7% of 15 | 15.73 | LAC allows 139% of avg to F | Indoor | Active |
 | 12-18 17:00 | 12h | LAC @ MIA | Bam Adebayo | 2+ assists | NO (under) | 16.0% | +525 | 19.2% | **+3.2** | 26.7% of 15 | 3.52 | LAC allows 99% of avg to C | Indoor | Active |
 | 12-18 16:30 | 12h | MTL @ BUF | Jack Quinn | 1+ assists | NO (under) | 60.0% | -150 | 63.2% | **+3.2** | 73.3% of 15 |  | 0.954 | Indoor | Active |
