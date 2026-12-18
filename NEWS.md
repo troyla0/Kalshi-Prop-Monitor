@@ -1,144 +1,144 @@
 # Injury news vs line moves
 
-Updated 2026-12-17 15:37 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-17 16:07 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 30+ points | over ↓ | 12% | 12% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 15+ points | over ↓ | 12% | 12% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 10+ points | over ↓ | 35% | 35% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 5+ points | over ↓ | 74% | 74% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 30+ points | over ↓ | 21% | 21% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 25+ points | over ↓ | 42% | 42% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 20+ points | over ↓ | 69% | 69% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 15+ points | over ↓ | 90% | 90% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 15+ points | over ↓ | 4% | 4% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 10+ points | over ↓ | 16% | 16% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 5+ points | over ↓ | 55% | 55% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 25+ points | over ↓ | 29% | 29% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 20+ points | over ↓ | 52% | 52% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 15+ points | over ↓ | 81% | 81% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 10+ points | over ↓ | 95% | 95% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 25+ points | over ↓ | 12% | 12% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 20+ points | over ↓ | 32% | 32% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 15+ points | over ↓ | 63% | 63% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 10+ points | over ↓ | 88% | 88% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 20+ points | over ↓ | 13% | 13% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 15+ points | over ↓ | 36% | 36% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 10+ points | over ↓ | 69% | 69% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 6+ rebounds | over ↓ | 3% | 3% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 4+ rebounds | over ↓ | 13% | 13% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 2+ rebounds | over ↓ | 49% | 49% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 2+ rebounds | over ↓ | 98% | 98% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 8+ rebounds | over ↓ | 4% | 4% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 6+ rebounds | over ↓ | 13% | 13% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 4+ rebounds | over ↓ | 41% | 41% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 2+ rebounds | over ↓ | 83% | 83% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 6+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 4+ rebounds | over ↓ | 18% | 18% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 2+ rebounds | over ↓ | 59% | 59% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 12+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 10+ rebounds | over ↓ | 40% | 40% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 8+ rebounds | over ↓ | 63% | 63% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 6+ rebounds | over ↓ | 84% | 84% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 4+ rebounds | over ↓ | 96% | 96% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 10+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 8+ rebounds | over ↓ | 31% | 31% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 6+ rebounds | over ↓ | 60% | 60% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 4+ rebounds | over ↓ | 88% | 88% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 8+ rebounds | over ↓ | 19% | 19% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 6+ rebounds | over ↓ | 43% | 43% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 4+ rebounds | over ↓ | 75% | 75% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 2+ rebounds | over ↓ | 96% | 96% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 4+ assists | over ↓ | 7% | 7% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 2+ assists | over ↓ | 38% | 38% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 10+ assists | over ↓ | 13% | 13% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 8+ assists | over ↓ | 15% | 15% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 6+ assists | over ↓ | 43% | 43% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 4+ assists | over ↓ | 74% | 74% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 2+ assists | over ↓ | 98% | 98% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 4+ assists | over ↓ | 8% | 8% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 2+ assists | over ↓ | 42% | 42% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 8+ assists | over ↓ | 8% | 8% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 6+ assists | over ↓ | 27% | 27% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 4+ assists | over ↓ | 60% | 60% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 2+ assists | over ↓ | 91% | 91% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 8+ assists | over ↓ | 29% | 29% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 6+ assists | over ↓ | 58% | 58% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 4+ assists | over ↓ | 85% | 85% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 2+ assists | over ↓ | 99% | 99% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 8+ assists | over ↓ | 7% | 7% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 6+ assists | over ↓ | 26% | 26% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 4+ assists | over ↓ | 60% | 60% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 2+ assists | over ↓ | 91% | 91% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 5+ threes | over ↓ | 11% | 11% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 4+ threes | over ↓ | 22% | 22% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 3+ threes | over ↓ | 40% | 40% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 2+ threes | over ↓ | 65% | 65% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 1+ threes | over ↓ | 90% | 90% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 4+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 3+ threes | over ↓ | 24% | 24% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 2+ threes | over ↓ | 49% | 49% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 1+ threes | over ↓ | 82% | 82% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 4+ threes | over ↓ | 14% | 14% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 3+ threes | over ↓ | 28% | 28% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 2+ threes | over ↓ | 52% | 52% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 1+ threes | over ↓ | 80% | 80% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 4+ threes | over ↓ | 8% | 8% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 3+ threes | over ↓ | 15% | 15% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 2+ threes | over ↓ | 34% | 34% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 1+ threes | over ↓ | 66% | 66% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 4+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 3+ threes | over ↓ | 7% | 7% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 2+ threes | over ↓ | 21% | 21% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 1+ threes | over ↓ | 54% | 54% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 4+ threes | over ↓ | 11% | 11% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 3+ threes | over ↓ | 25% | 25% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 2+ threes | over ↓ | 49% | 49% | +0 | just seen |
-| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 30+ points | over ↓ | 12% | 12% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 15+ points | over ↓ | 12% | 12% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 10+ points | over ↓ | 35% | 35% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 5+ points | over ↓ | 74% | 74% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 30+ points | over ↓ | 21% | 21% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 25+ points | over ↓ | 42% | 42% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 20+ points | over ↓ | 69% | 69% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 15+ points | over ↓ | 90% | 90% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 15+ points | over ↓ | 4% | 4% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 10+ points | over ↓ | 16% | 16% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 5+ points | over ↓ | 55% | 55% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 25+ points | over ↓ | 29% | 29% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 20+ points | over ↓ | 52% | 52% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 15+ points | over ↓ | 81% | 81% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 10+ points | over ↓ | 95% | 95% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 25+ points | over ↓ | 12% | 12% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 20+ points | over ↓ | 32% | 32% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 15+ points | over ↓ | 63% | 63% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 10+ points | over ↓ | 88% | 88% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 20+ points | over ↓ | 13% | 13% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 15+ points | over ↓ | 36% | 36% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 10+ points | over ↓ | 69% | 69% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 6+ rebounds | over ↓ | 3% | 3% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 4+ rebounds | over ↓ | 13% | 13% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 2+ rebounds | over ↓ | 49% | 49% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 2+ rebounds | over ↓ | 98% | 98% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 8+ rebounds | over ↓ | 4% | 4% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 6+ rebounds | over ↓ | 13% | 13% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 4+ rebounds | over ↓ | 41% | 41% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 2+ rebounds | over ↓ | 83% | 83% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 6+ rebounds | over ↓ | 5% | 5% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 4+ rebounds | over ↓ | 18% | 18% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 2+ rebounds | over ↓ | 59% | 59% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 12+ rebounds | over ↓ | 22% | 22% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 10+ rebounds | over ↓ | 40% | 40% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 8+ rebounds | over ↓ | 63% | 63% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 6+ rebounds | over ↓ | 84% | 84% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 4+ rebounds | over ↓ | 96% | 96% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 10+ rebounds | over ↓ | 14% | 14% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 8+ rebounds | over ↓ | 31% | 31% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 6+ rebounds | over ↓ | 60% | 60% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 4+ rebounds | over ↓ | 88% | 88% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 8+ rebounds | over ↓ | 19% | 19% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 6+ rebounds | over ↓ | 43% | 43% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 4+ rebounds | over ↓ | 75% | 75% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 2+ rebounds | over ↓ | 96% | 96% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 6+ assists | over ↓ | 3% | 3% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 4+ assists | over ↓ | 7% | 7% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 2+ assists | over ↓ | 38% | 38% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 10+ assists | over ↓ | 13% | 13% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 8+ assists | over ↓ | 15% | 15% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 6+ assists | over ↓ | 43% | 43% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 4+ assists | over ↓ | 74% | 74% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 2+ assists | over ↓ | 98% | 98% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 6+ assists | over ↓ | 3% | 3% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 4+ assists | over ↓ | 8% | 8% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 2+ assists | over ↓ | 42% | 42% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 8+ assists | over ↓ | 8% | 8% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 6+ assists | over ↓ | 27% | 27% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 4+ assists | over ↓ | 60% | 60% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 2+ assists | over ↓ | 91% | 91% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 8+ assists | over ↓ | 29% | 29% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 6+ assists | over ↓ | 58% | 58% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 4+ assists | over ↓ | 85% | 85% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 2+ assists | over ↓ | 99% | 99% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 8+ assists | over ↓ | 7% | 7% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 6+ assists | over ↓ | 26% | 26% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 4+ assists | over ↓ | 60% | 60% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 2+ assists | over ↓ | 91% | 91% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 5+ threes | over ↓ | 11% | 11% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 4+ threes | over ↓ | 22% | 22% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 3+ threes | over ↓ | 40% | 40% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 2+ threes | over ↓ | 65% | 65% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Tyrese Maxey 1+ threes | over ↓ | 90% | 90% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 5+ threes | over ↓ | 4% | 4% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 4+ threes | over ↓ | 10% | 10% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 3+ threes | over ↓ | 24% | 24% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 2+ threes | over ↓ | 49% | 49% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | VJ Edgecombe 1+ threes | over ↓ | 82% | 82% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 5+ threes | over ↓ | 7% | 7% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 4+ threes | over ↓ | 14% | 14% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 3+ threes | over ↓ | 28% | 28% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 2+ threes | over ↓ | 52% | 52% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Anfernee Simons 1+ threes | over ↓ | 80% | 80% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 5+ threes | over ↓ | 4% | 4% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 4+ threes | over ↓ | 8% | 8% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 3+ threes | over ↓ | 15% | 15% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 2+ threes | over ↓ | 34% | 34% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Kentavious Caldwell-Pope 1+ threes | over ↓ | 66% | 66% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 4+ threes | over ↓ | 4% | 4% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 3+ threes | over ↓ | 7% | 7% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 2+ threes | over ↓ | 21% | 21% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | Joel Embiid 1+ threes | over ↓ | 54% | 54% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 5+ threes | over ↓ | 4% | 4% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 4+ threes | over ↓ | 11% | 11% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 3+ threes | over ↓ | 25% | 25% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 2+ threes | over ↓ | 49% | 49% | +0 | game started |
+| 12-17 15:37 | DAL @ PHI | Jaylen Brown (PHI, prop): Out → Active | LeBron James 1+ threes | over ↓ | 81% | 81% | +0 | game started |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 40+ rushing yards | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 30+ rushing yards | over ↓ | 10% | 13% | +3 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 25+ rushing yards | over ↓ | 14% | 18% | +4 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 20+ rushing yards | over ↓ | 21% | 24% | +3 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 15+ rushing yards | over ↓ | 31% | 34% | +3 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 10+ rushing yards | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 10+ rushing yards | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 90+ receiving yards | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 80+ receiving yards | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 80+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 70+ receiving yards | over ↓ | 20% | 18% | -2 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 60+ receiving yards | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 60+ receiving yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 50+ receiving yards | over ↓ | 39% | 36% | -3 | priced in |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 40+ receiving yards | over ↓ | 50% | 48% | -2 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 30+ receiving yards | over ↓ | 65% | 62% | -3 | priced in |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 25+ receiving yards | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 20+ receiving yards | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 15+ receiving yards | over ↓ | 82% | 84% | +2 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 30+ receiving yards | over ↓ | 65% | 61% | -4 | priced in |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 25+ receiving yards | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 20+ receiving yards | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 15+ receiving yards | over ↓ | 82% | 83% | +1 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 110+ receiving yards | over ↓ | 5% | 3% | -2 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 100+ receiving yards | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 10+ receiving yards | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 90+ receiving yards | over ↓ | 20% | 21% | +1 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 80+ receiving yards | over ↓ | 29% | 26% | -3 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Deebo Samuel Sr. (SF, prop): Active → Questionable | Deebo Samuel Sr. 10+ receiving yards | over ↓ | 88% | 89% | +1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 90+ receiving yards | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 80+ receiving yards | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 70+ receiving yards | over ↓ | 36% | 34% | -2 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 60+ receiving yards | over ↓ | 46% | 42% | -4 | priced in |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 50+ receiving yards | over ↓ | 54% | 52% | -2 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 40+ receiving yards | over ↓ | 66% | 65% | -1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 40+ receiving yards | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 30+ receiving yards | over ↓ | 78% | 76% | -2 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 25+ receiving yards | over ↓ | 82% | 80% | -2 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 20+ receiving yards | over ↓ | 87% | 85% | -2 | **NOT PRICED YET** |
-| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 140+ receiving yards | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 25+ receiving yards | over ↓ | 82% | 81% | -1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 20+ receiving yards | over ↓ | 87% | 86% | -1 | **NOT PRICED YET** |
+| 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 140+ receiving yards | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 130+ receiving yards | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 120+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 110+ receiving yards | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-17 05:59 | SF @ LAC | Mike Evans (SF, prop): Active → Questionable | Mike Evans 100+ receiving yards | over ↓ | 17% | 15% | -2 | **NOT PRICED YET** |
-| 12-17 04:54 | CGY @ TB | Jonathan Huberdeau (CGY, prop): Active → Day-To-Day | Jonathan Huberdeau 2+ goals | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
-| 12-17 04:54 | CGY @ TB | Jonathan Huberdeau (CGY, prop): Active → Day-To-Day | Jonathan Huberdeau 1+ goals | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-17 04:54 | CGY @ TB | Jonathan Huberdeau (CGY, prop): Active → Day-To-Day | Jonathan Huberdeau 2+ goals | over ↓ | 3% | 2% | -1 | game started |
+| 12-17 04:54 | CGY @ TB | Jonathan Huberdeau (CGY, prop): Active → Day-To-Day | Jonathan Huberdeau 1+ goals | over ↓ | 17% | 16% | -1 | game started |
 | 12-16 15:38 | GS @ IND | De'Anthony Melton (GS, prop): Active → Day-To-Day | De'Anthony Melton 20+ points | over ↓ | 11% | 11% | +0 | game started |
 | 12-16 15:38 | GS @ IND | De'Anthony Melton (GS, prop): Active → Day-To-Day | De'Anthony Melton 15+ points | over ↓ | 30% | 30% | +0 | game started |
 | 12-16 15:38 | GS @ IND | De'Anthony Melton (GS, prop): Active → Day-To-Day | De'Anthony Melton 10+ points | over ↓ | 60% | 60% | +0 | game started |
