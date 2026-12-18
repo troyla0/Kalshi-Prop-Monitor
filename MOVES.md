@@ -1,8 +1,12 @@
 # Line moves (last 48h)
-Updated 2026-12-18 14:38 PT.
+Updated 2026-12-18 15:33 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-18 15:33 | ANA @ MIN | Stian Solberg | 1+ assists | 3h → 1h | 27.0 → 31.0 | +4.0 | 36.7 | Market moving toward model (edge shrinking) |
+| 12-18 15:33 | CHI @ SA | Stephon Castle | 3+ threes | 3h → 1h | 34.0 → 30.0 | -4.0 | 37.6 | Market moving away from model (edge growing) |
+| 12-18 15:33 | HOU @ MEM | Alperen Sengun | 1+ threes | 3h → 1h | 54.0 → 50.0 | -4.0 | 53.9 | Market moving away from model (edge growing) |
+| 12-18 15:33 | HOU @ MEM | Kevin Durant | 6+ rebounds | 3h → 1h | 32.0 → 36.0 | +4.0 | 32.5 | Market moving away from model (edge growing) |
 | 12-18 14:38 | OKC @ CHA | Moussa Diabaté | 15+ points | 3h → 1h | 16.0 → 11.0 | -5.0 | 14.3 | Market moving away from model (edge growing) |
 | 12-18 14:38 | OKC @ CHA | Moussa Diabaté | 5+ points | 3h → 1h | 84.0 → 80.0 | -4.0 | 84.0 | Market moving away from model (edge growing) |
 | 12-18 12:40 | ANA @ MIN | Stian Solberg | 2+ assists | 6h → 3h | 10.0 → 5.0 | -5.0 | 6.2 | Market moving toward model (edge shrinking) |
@@ -85,14 +89,3 @@ Updated 2026-12-18 14:38 PT.
 | 12-16 15:38 | SA @ TOR | Stephon Castle | 20+ points | 3h → 1h | 50.0 → 42.0 | -8.0 | 46.9 | Market moving away from model (edge growing) |
 | 12-16 15:38 | SA @ TOR | Stephon Castle | 25+ points | 3h → 1h | 26.0 → 21.0 | -5.0 | 22.6 | Market moving toward model (edge shrinking) |
 | 12-16 15:38 | SA @ TOR | Stephon Castle | 30+ points | 3h → 1h | 11.0 → 7.0 | -4.0 | 7.3 | Market moving toward model (edge shrinking) |
-| 12-16 14:39 | GS @ IND | Andrew Nembhard | 2+ threes | 3h → 1h | 56.0 → 52.0 | -4.0 | 54.0 | Market moving toward model (edge shrinking) |
-| 12-16 14:39 | GS @ IND | Tyrese Haliburton | 8+ assists | 3h → 1h | 45.0 → 50.0 | +5.0 | 51.0 | Market moving toward model (edge shrinking) |
-| 12-16 14:39 | GS @ IND | Tyrese Haliburton | 10+ assists | 3h → 1h | 22.0 → 26.0 | +4.0 | 26.7 | Market moving toward model (edge shrinking) |
-| 12-16 14:39 | GS @ IND | Andrew Nembhard | 4+ assists | 3h → 1h | 89.0 → 85.0 | -4.0 | 85.9 | Market moving toward model (edge shrinking) |
-| 12-16 14:39 | GS @ IND | Andrew Nembhard | 6+ assists | 3h → 1h | 67.0 → 58.0 | -9.0 | 62.5 | Market moving away from model (edge growing) |
-| 12-16 14:39 | GS @ IND | Andrew Nembhard | 8+ assists | 3h → 1h | 41.0 → 31.0 | -10.0 | 37.2 | Market moving away from model (edge growing) |
-| 12-16 14:39 | GS @ IND | Andrew Nembhard | 10+ assists | 3h → 1h | 19.0 → 13.0 | -6.0 | 16.7 | Market moving away from model (edge growing) |
-| 12-16 14:39 | GS @ IND | Andrew Nembhard | 10+ points | 3h → 1h | 76.0 → 72.0 | -4.0 | 69.5 | Market moving toward model (edge shrinking) |
-| 12-16 14:39 | GS @ IND | Andrew Nembhard | 15+ points | 3h → 1h | 45.0 → 38.0 | -7.0 | 34.5 | Market moving toward model (edge shrinking) |
-| 12-16 14:39 | GS @ IND | Andrew Nembhard | 20+ points | 3h → 1h | 19.0 → 15.0 | -4.0 | 12.2 | Market moving toward model (edge shrinking) |
-| 12-16 14:39 | WSH @ BOS | Jayson Tatum | 8+ rebounds | 3h → 1h | 54.0 → 50.0 | -4.0 | 51.6 | Market moving toward model (edge shrinking) |
