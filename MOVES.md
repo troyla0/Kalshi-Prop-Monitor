@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-18 10:51 PT.
+Updated 2026-12-18 11:47 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -88,8 +88,3 @@ Updated 2026-12-18 10:51 PT.
 | 12-16 12:45 | SAC @ OKC | Darius Acuff Jr. | 8+ assists | 6h → 3h | 42.0 → 38.0 | -4.0 | 35.6 | Market moving toward model (edge shrinking) |
 | 12-16 12:45 | SAC @ OKC | Domantas Sabonis | 6+ assists | 6h → 3h | 32.0 → 28.0 | -4.0 | 27.7 | Market moving toward model (edge shrinking) |
 | 12-16 12:45 | MIA @ MEM | Giannis Antetokounmpo | 1+ threes | 6h → 3h | 47.0 → 43.0 | -4.0 | 44.6 | Market moving toward model (edge shrinking) |
-| 12-16 11:42 | GS @ IND | Tyrese Haliburton | 6+ assists | 6h → 3h | 69.0 → 73.0 | +4.0 | 73.9 | Market moving toward model (edge shrinking) |
-| 12-16 11:42 | GS @ IND | Pascal Siakam | 25+ points | 6h → 3h | 38.0 → 34.0 | -4.0 | 35.1 | Market moving toward model (edge shrinking) |
-| 12-16 11:42 | WSH @ BOS | Anthony Davis | 10+ rebounds | 6h → 3h | 61.0 → 57.0 | -4.0 | 60.8 | Market moving away from model (edge growing) |
-| 12-16 11:42 | WSH @ BOS | Anthony Davis | 12+ rebounds | 6h → 3h | 40.0 → 35.0 | -5.0 | 39.9 | Market moving away from model (edge growing) |
-| 12-16 11:42 | WSH @ BOS | Anthony Davis | 14+ rebounds | 6h → 3h | 23.0 → 19.0 | -4.0 | 18.7 | Market moving toward model (edge shrinking) |
