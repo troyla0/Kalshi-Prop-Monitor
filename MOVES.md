@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-17 16:07 PT.
+Updated 2026-12-17 17:24 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -151,10 +151,3 @@ Updated 2026-12-17 16:07 PT.
 | 12-16 07:45 | SA @ TOR | Scottie Barnes | 20+ points | 12h → 6h | 84.0 → 80.0 | -4.0 | 81.2 | Market moving toward model (edge shrinking) |
 | 12-16 07:45 | SA @ TOR | Scottie Barnes | 30+ points | 12h → 6h | 40.0 → 36.0 | -4.0 | 38.5 | Market moving away from model (edge growing) |
 | 12-16 07:45 | SA @ TOR | Scottie Barnes | 35+ points | 12h → 6h | 20.0 → 15.0 | -5.0 | 19.7 | Market moving away from model (edge growing) |
-| 12-15 16:39 | SA @ CLE | Stephon Castle | 10+ assists | 3h → 1h | 25.0 → 32.0 | +7.0 | 27.8 | Market moving away from model (edge growing) |
-| 12-15 16:39 | SA @ CLE | Stephon Castle | 6+ assists | 3h → 1h | 75.0 → 79.0 | +4.0 | 76.5 | Market moving away from model (edge growing) |
-| 12-15 16:39 | SA @ CLE | Stephon Castle | 8+ assists | 3h → 1h | 50.0 → 54.0 | +4.0 | 51.7 | Market moving away from model (edge growing) |
-| 12-15 16:39 | SA @ CLE | Stephon Castle | 15+ points | 3h → 1h | 70.0 → 75.0 | +5.0 | 75.7 | Market moving toward model (edge shrinking) |
-| 12-15 16:39 | SA @ CLE | Stephon Castle | 20+ points | 3h → 1h | 42.0 → 47.0 | +5.0 | 50.1 | Market moving toward model (edge shrinking) |
-| 12-15 16:39 | SA @ CLE | Victor Wembanyama | 25+ points | 3h → 1h | 83.0 → 87.0 | +4.0 | 86.3 | Market moving toward model (edge shrinking) |
-| 12-15 16:39 | SA @ CLE | Victor Wembanyama | 35+ points | 3h → 1h | 42.0 → 46.0 | +4.0 | 48.0 | Market moving toward model (edge shrinking) |
