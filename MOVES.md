@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-18 08:42 PT.
+Updated 2026-12-18 09:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -94,43 +94,3 @@ Updated 2026-12-18 08:42 PT.
 | 12-16 11:42 | WSH @ BOS | Anthony Davis | 12+ rebounds | 6h → 3h | 40.0 → 35.0 | -5.0 | 39.9 | Market moving away from model (edge growing) |
 | 12-16 11:42 | WSH @ BOS | Anthony Davis | 14+ rebounds | 6h → 3h | 23.0 → 19.0 | -4.0 | 18.7 | Market moving toward model (edge shrinking) |
 | 12-16 10:48 | SJ @ VGK | Victor Olofsson | 1+ points | 12h → 6h | 53.0 → 57.0 | +4.0 | 58.3 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Shai Gilgeous-Alexander | 1+ threes | 12h → 6h | 89.0 → 84.0 | -5.0 | 82.6 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Darius Acuff Jr. | 4+ assists | 12h → 6h | 93.0 → 89.0 | -4.0 | 89.9 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Darius Acuff Jr. | 6+ assists | 12h → 6h | 72.0 → 67.0 | -5.0 | 66.5 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Shai Gilgeous-Alexander | 4+ rebounds | 12h → 6h | 64.0 → 60.0 | -4.0 | 59.8 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Shai Gilgeous-Alexander | 6+ rebounds | 12h → 6h | 32.0 → 27.0 | -5.0 | 28.3 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Darius Acuff Jr. | 4+ rebounds | 12h → 6h | 54.0 → 50.0 | -4.0 | 51.7 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Darius Acuff Jr. | 6+ rebounds | 12h → 6h | 24.0 → 20.0 | -4.0 | 19.8 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Domantas Sabonis | 10+ rebounds | 12h → 6h | 73.0 → 69.0 | -4.0 | 70.0 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Domantas Sabonis | 12+ rebounds | 12h → 6h | 55.0 → 51.0 | -4.0 | 53.0 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Domantas Sabonis | 14+ rebounds | 12h → 6h | 38.0 → 34.0 | -4.0 | 31.4 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Domantas Sabonis | 16+ rebounds | 12h → 6h | 25.0 → 21.0 | -4.0 | 19.9 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | SAC @ OKC | Shai Gilgeous-Alexander | 35+ points | 12h → 6h | 38.0 → 32.0 | -6.0 | 34.4 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIL @ HOU | Kevin Durant | 1+ threes | 12h → 6h | 88.0 → 84.0 | -4.0 | 83.6 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIL @ HOU | Tyler Herro | 2+ threes | 12h → 6h | 76.0 → 72.0 | -4.0 | 73.9 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIL @ HOU | Alperen Sengun | 4+ assists | 12h → 6h | 98.0 → 93.0 | -5.0 | 89.3 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIL @ HOU | Alperen Sengun | 6+ assists | 12h → 6h | 83.0 → 76.0 | -7.0 | 74.0 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIL @ HOU | Tyler Herro | 2+ assists | 12h → 6h | 97.0 → 93.0 | -4.0 | 93.5 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIL @ HOU | Tyler Herro | 4+ assists | 12h → 6h | 74.0 → 70.0 | -4.0 | 70.3 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIL @ HOU | Tyler Herro | 6+ assists | 12h → 6h | 42.0 → 36.0 | -6.0 | 36.4 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIL @ HOU | Alperen Sengun | 25+ points | 12h → 6h | 33.0 → 29.0 | -4.0 | 31.5 | Market moving away from model (edge growing) |
-| 12-16 08:44 | MIL @ HOU | Tyler Herro | 25+ points | 12h → 6h | 35.0 → 31.0 | -4.0 | 31.2 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | UTAH @ CHI | Josh Giddey | 1+ threes | 12h → 6h | 80.0 → 76.0 | -4.0 | 75.0 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | UTAH @ CHI | Josh Giddey | 10+ assists | 12h → 6h | 47.0 → 41.0 | -6.0 | 42.6 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | UTAH @ CHI | Josh Giddey | 12+ assists | 12h → 6h | 27.0 → 23.0 | -4.0 | 25.2 | Market moving away from model (edge growing) |
-| 12-16 08:44 | UTAH @ CHI | Josh Giddey | 6+ assists | 12h → 6h | 90.0 → 86.0 | -4.0 | 83.3 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | UTAH @ CHI | Josh Giddey | 8+ assists | 12h → 6h | 72.0 → 66.0 | -6.0 | 63.9 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | UTAH @ CHI | Keyonte George | 6+ assists | 12h → 6h | 74.0 → 69.0 | -5.0 | 68.4 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | UTAH @ CHI | Norman Powell | 15+ points | 12h → 6h | 78.0 → 82.0 | +4.0 | 81.7 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | UTAH @ CHI | Norman Powell | 20+ points | 12h → 6h | 52.0 → 60.0 | +8.0 | 57.9 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | UTAH @ CHI | Norman Powell | 25+ points | 12h → 6h | 27.0 → 34.0 | +7.0 | 34.7 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | UTAH @ CHI | Norman Powell | 30+ points | 12h → 6h | 11.0 → 15.0 | +4.0 | 15.9 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIA @ MEM | Giannis Antetokounmpo | 4+ threes | 12h → 6h | 6.0 → 2.0 | -4.0 | 2.0 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIA @ MEM | Davion Mitchell | 6+ assists | 12h → 6h | 83.0 → 79.0 | -4.0 | 80.0 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | MIA @ MEM | Cedric Coward | 30+ points | 12h → 6h | 17.0 → 13.0 | -4.0 | 12.6 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | NY @ NO | Jalen Brunson | 10+ assists | 12h → 6h | 18.0 → 14.0 | -4.0 | 12.9 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | NY @ NO | Jalen Brunson | 4+ assists | 12h → 6h | 91.0 → 87.0 | -4.0 | 86.6 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | NY @ NO | Jalen Brunson | 8+ assists | 12h → 6h | 36.0 → 32.0 | -4.0 | 32.0 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | NY @ NO | Karl-Anthony Towns | 2+ assists | 12h → 6h | 91.0 → 87.0 | -4.0 | 87.7 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | NY @ NO | Jalen Brunson | 4+ rebounds | 12h → 6h | 40.0 → 36.0 | -4.0 | 33.9 | Market moving toward model (edge shrinking) |
-| 12-16 08:44 | NY @ NO | Karl-Anthony Towns | 8+ rebounds | 12h → 6h | 95.0 → 90.0 | -5.0 | 91.4 | Market moving toward model (edge shrinking) |
