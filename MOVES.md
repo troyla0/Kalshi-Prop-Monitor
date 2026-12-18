@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-18 09:39 PT.
+Updated 2026-12-18 10:51 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -93,4 +93,3 @@ Updated 2026-12-18 09:39 PT.
 | 12-16 11:42 | WSH @ BOS | Anthony Davis | 10+ rebounds | 6h → 3h | 61.0 → 57.0 | -4.0 | 60.8 | Market moving away from model (edge growing) |
 | 12-16 11:42 | WSH @ BOS | Anthony Davis | 12+ rebounds | 6h → 3h | 40.0 → 35.0 | -5.0 | 39.9 | Market moving away from model (edge growing) |
 | 12-16 11:42 | WSH @ BOS | Anthony Davis | 14+ rebounds | 6h → 3h | 23.0 → 19.0 | -4.0 | 18.7 | Market moving toward model (edge shrinking) |
-| 12-16 10:48 | SJ @ VGK | Victor Olofsson | 1+ points | 12h → 6h | 53.0 → 57.0 | +4.0 | 58.3 | Market moving toward model (edge shrinking) |
