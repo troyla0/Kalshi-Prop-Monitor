@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-19 11:38 PT.
+Updated 2026-12-19 12:38 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-19 12:38 | CHI @ DAL | Josh Giddey | 8+ assists | 6h → 3h | 59.0 → 63.0 | +4.0 | 60.6 | Market moving away from model (edge growing) |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey | 6+ rebounds | 6h → 3h | 67.0 → 72.0 | +5.0 | 70.7 | Market moving toward model (edge shrinking) |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey | 8+ rebounds | 6h → 3h | 41.0 → 46.0 | +5.0 | 48.6 | Market moving toward model (edge shrinking) |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey | 10+ points | 6h → 3h | 68.0 → 74.0 | +6.0 | 67.4 | Market moving away from model (edge growing) |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey | 15+ points | 6h → 3h | 34.0 → 43.0 | +9.0 | 37.7 | Market moving away from model (edge growing) |
 | 12-19 11:38 | UTA @ EDM | Evan Bouchard | 1+ points | 3h → 1h | 69.0 → 73.0 | +4.0 | 73.9 | Market moving toward model (edge shrinking) |
 | 12-19 10:42 | POR @ CHA | Coby White | 2+ threes | 6h → 3h | 75.0 → 71.0 | -4.0 | 70.7 | Market moving toward model (edge shrinking) |
 | 12-19 10:42 | POR @ CHA | Coby White | 3+ threes | 6h → 3h | 52.0 → 47.0 | -5.0 | 47.8 | Market moving toward model (edge shrinking) |
@@ -197,4 +202,3 @@ Updated 2026-12-19 11:38 PT.
 | 12-17 13:42 | SF @ LAC | Brock Purdy | 225+ passing yards | 6h → 3h | 73.0 → 69.0 | -4.0 | 73.4 | Market moving away from model (edge growing) |
 | 12-17 12:43 | DAL @ EDM | Connor McDavid | 1+ points | 6h → 3h | 74.0 → 78.0 | +4.0 | 79.1 | Market moving toward model (edge shrinking) |
 | 12-17 12:43 | DAL @ EDM | Evan Bouchard | 1+ points | 6h → 3h | 62.0 → 66.0 | +4.0 | 67.8 | Market moving toward model (edge shrinking) |
-| 12-17 11:44 | POR @ IND | Ivica Zubac | 10+ points | 6h → 3h | 73.0 → 77.0 | +4.0 | 72.7 | Market moving away from model (edge growing) |

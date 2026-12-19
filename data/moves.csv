@@ -769,3 +769,8 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-19 10:42,NBA,POR @ CHA,2026-12-19 15:00,Coby White,3+ threes,6h,3h,52.0,47.0,-5.0,47.8,Market moving toward model (edge shrinking),KXNBA3PT-26DEC19PORCHA-CHACWHITE3-3
 2026-12-19 10:42,NBA,POR @ CHA,2026-12-19 15:00,Coby White,2+ threes,6h,3h,75.0,71.0,-4.0,70.7,Market moving toward model (edge shrinking),KXNBA3PT-26DEC19PORCHA-CHACWHITE3-2
 2026-12-19 11:38,NHL,UTA @ EDM,2026-12-19 12:30,Evan Bouchard,1+ points,3h,1h,69.0,73.0,4.0,73.9,Market moving toward model (edge shrinking),KXNHLPTS-26DEC19UTAEDM-EDMEBOUCHARD2-1
+2026-12-19 12:38,NBA,CHI @ DAL,2026-12-19 17:00,Josh Giddey,15+ points,6h,3h,34.0,43.0,9.0,37.7,Market moving away from model (edge growing),KXNBAPTS-26DEC19CHIDAL-CHIJGIDDEY3-15
+2026-12-19 12:38,NBA,CHI @ DAL,2026-12-19 17:00,Josh Giddey,10+ points,6h,3h,68.0,74.0,6.0,67.4,Market moving away from model (edge growing),KXNBAPTS-26DEC19CHIDAL-CHIJGIDDEY3-10
+2026-12-19 12:38,NBA,CHI @ DAL,2026-12-19 17:00,Josh Giddey,8+ rebounds,6h,3h,41.0,46.0,5.0,48.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC19CHIDAL-CHIJGIDDEY3-8
+2026-12-19 12:38,NBA,CHI @ DAL,2026-12-19 17:00,Josh Giddey,6+ rebounds,6h,3h,67.0,72.0,5.0,70.7,Market moving toward model (edge shrinking),KXNBAREB-26DEC19CHIDAL-CHIJGIDDEY3-6
+2026-12-19 12:38,NBA,CHI @ DAL,2026-12-19 17:00,Josh Giddey,8+ assists,6h,3h,59.0,63.0,4.0,60.6,Market moving away from model (edge growing),KXNBAAST-26DEC19CHIDAL-CHIJGIDDEY3-8

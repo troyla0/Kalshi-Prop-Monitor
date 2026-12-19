@@ -8948,5 +8948,40 @@
   ],
   "book_pct": 91.4,
   "books": 2
+ },
+ {
+  "key": "KXNFLRSHYDS-26DEC19SEAPHI-SEAZCHARBONNET26-120|NO",
+  "ticker": "KXNFLRSHYDS-26DEC19SEAPHI-SEAZCHARBONNET26-120",
+  "side": "NO",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-19 14:00",
+  "added": "2026-12-19T20:38:12.398278+00:00",
+  "result": "Pending",
+  "row": [
+   "12/19/2026",
+   "NFL",
+   "SEA @ PHI",
+   "Rushing Yards",
+   "Zach Charbonnet Under 119.5 Rushing Yards (No on 120+)",
+   "Under",
+   "-809",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "16",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 1h before start (game Dec 19 2:00 PM PT). NO ask 89\u00a2 (implied 89%); model 88.3%; this side hit in 15 of last 15 games. Edge -0.7 pts. Sportsbooks agree: 88.0% no-vig across 2 books (-1.0 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -1.0 pts vs price): 5 contracts, $4.45 + $0.04 fee, wins $0.51. Auto-added; not placed.",
+   "37F, wind 3 mph (gusts 6), precip 0.0 in/h",
+   "https://kalshi.com/markets/kxnflrshyds#KXNFLRSHYDS-26DEC19SEAPHI-SEAZCHARBONNET26-120-NO"
+  ],
+  "book_pct": 88.0,
+  "books": 2
  }
 ]
