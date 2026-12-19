@@ -8469,5 +8469,40 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "KXNBAPTS-26DEC19PORCHA-PORDAVDIJA8-15|YES",
+  "ticker": "KXNBAPTS-26DEC19PORCHA-PORDAVDIJA8-15",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-19 15:00",
+  "added": "2026-12-19T10:37:29.776426+00:00",
+  "result": "Pending",
+  "row": [
+   "12/19/2026",
+   "NBA",
+   "POR @ CHA",
+   "Points",
+   "Deni Avdija 15+ Points",
+   "Over",
+   "-1011",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "3",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 12h before start (game Dec 19 3:00 PM PT). YES ask 91\u00a2 (implied 91%); model 90.0%; this side hit in 14 of last 15 games. Edge -1.0 pts. Sportsbooks agree: 90.7% no-vig across 3 books (-0.3 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.3 pts vs price): 5 contracts, $4.55 + $0.03 fee, wins $0.42. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC19PORCHA-PORDAVDIJA8-15-YES"
+  ],
+  "book_pct": 90.7,
+  "books": 3
  }
 ]
