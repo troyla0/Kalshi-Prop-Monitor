@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2026-12-19 02:37 PT.
+Updated 2026-12-19 03:36 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-19 03:36 | UTA @ EDM | Connor McDavid | 2+ assists | 12h → 6h | 35.0 → 29.0 | -6.0 | 25.7 | Market moving toward model (edge shrinking) |
+| 12-19 03:36 | UTA @ EDM | Connor McDavid | 3+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 7.0 | Market moving toward model (edge shrinking) |
+| 12-19 03:36 | UTA @ EDM | Connor McDavid | 1+ goals | 12h → 6h | 46.0 → 40.0 | -6.0 | 46.1 | Market moving away from model (edge growing) |
+| 12-19 03:36 | UTA @ EDM | Leon Draisaitl | 1+ goals | 12h → 6h | 48.0 → 44.0 | -4.0 | 48.6 | Market moving away from model (edge growing) |
+| 12-19 03:36 | UTA @ EDM | Connor McDavid | 2+ points | 12h → 6h | 54.0 → 50.0 | -4.0 | 50.0 | Market moving toward model (edge shrinking) |
+| 12-19 03:36 | UTA @ EDM | Evan Bouchard | 1+ points | 12h → 6h | 70.0 → 66.0 | -4.0 | 68.2 | Market moving away from model (edge growing) |
 | 12-18 15:33 | ANA @ MIN | Stian Solberg | 1+ assists | 3h → 1h | 27.0 → 31.0 | +4.0 | 36.7 | Market moving toward model (edge shrinking) |
 | 12-18 15:33 | CHI @ SA | Stephon Castle | 3+ threes | 3h → 1h | 34.0 → 30.0 | -4.0 | 37.6 | Market moving away from model (edge growing) |
 | 12-18 15:33 | HOU @ MEM | Alperen Sengun | 1+ threes | 3h → 1h | 54.0 → 50.0 | -4.0 | 53.9 | Market moving away from model (edge growing) |
