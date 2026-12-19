@@ -1,8 +1,23 @@
 # Line moves (last 48h)
-Updated 2026-12-19 10:02 PT.
+Updated 2026-12-19 10:42 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-19 10:42 | POR @ CHA | Coby White | 2+ threes | 6h → 3h | 75.0 → 71.0 | -4.0 | 70.7 | Market moving toward model (edge shrinking) |
+| 12-19 10:42 | POR @ CHA | Coby White | 3+ threes | 6h → 3h | 52.0 → 47.0 | -5.0 | 47.8 | Market moving toward model (edge shrinking) |
+| 12-19 10:42 | POR @ CHA | Coby White | 5+ threes | 6h → 3h | 18.0 → 14.0 | -4.0 | 15.7 | Market moving toward model (edge shrinking) |
+| 12-19 10:42 | POR @ CHA | Donovan Clingan | 2+ assists | 6h → 3h | 68.0 → 63.0 | -5.0 | 69.2 | Market moving away from model (edge growing) |
+| 12-19 10:42 | POR @ CHA | Donovan Clingan | 4+ assists | 6h → 3h | 25.0 → 21.0 | -4.0 | 20.9 | Market moving toward model (edge shrinking) |
+| 12-19 10:42 | POR @ CHA | Coby White | 2+ assists | 6h → 3h | 95.0 → 90.0 | -5.0 | 89.0 | Market moving toward model (edge shrinking) |
+| 12-19 10:42 | POR @ CHA | Coby White | 4+ assists | 6h → 3h | 66.0 → 62.0 | -4.0 | 62.0 | Market moving toward model (edge shrinking) |
+| 12-19 10:42 | POR @ CHA | Donovan Clingan | 10+ rebounds | 6h → 3h | 65.0 → 61.0 | -4.0 | 63.5 | Market moving away from model (edge growing) |
+| 12-19 10:42 | POR @ CHA | Coby White | 2+ rebounds | 6h → 3h | 87.0 → 83.0 | -4.0 | 83.4 | Market moving toward model (edge shrinking) |
+| 12-19 10:42 | POR @ CHA | Moussa Diabaté | 8+ rebounds | 6h → 3h | 73.0 → 68.0 | -5.0 | 71.2 | Market moving away from model (edge growing) |
+| 12-19 10:42 | POR @ CHA | Moussa Diabaté | 12+ rebounds | 6h → 3h | 32.0 → 27.0 | -5.0 | 31.2 | Market moving away from model (edge growing) |
+| 12-19 10:42 | POR @ CHA | Coby White | 15+ points | 6h → 3h | 82.0 → 75.0 | -7.0 | 75.2 | Market moving toward model (edge shrinking) |
+| 12-19 10:42 | POR @ CHA | Coby White | 20+ points | 6h → 3h | 64.0 → 49.0 | -15.0 | 51.7 | Market moving toward model (edge shrinking) |
+| 12-19 10:42 | POR @ CHA | Coby White | 25+ points | 6h → 3h | 37.0 → 25.0 | -12.0 | 24.8 | Market moving toward model (edge shrinking) |
+| 12-19 10:42 | POR @ CHA | Coby White | 30+ points | 6h → 3h | 19.0 → 13.0 | -6.0 | 12.9 | Market moving toward model (edge shrinking) |
 | 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 1+ assists | 12h → 6h | 99.0 → 42.0 | -57.0 | 45.0 | Market moving toward model (edge shrinking) |
 | 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 2+ assists | 12h → 6h | 99.0 → 11.0 | -88.0 | 11.9 | Market moving toward model (edge shrinking) |
 | 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 1+ assists | 12h → 6h | 99.0 → 60.0 | -39.0 | 63.9 | Market moving toward model (edge shrinking) |

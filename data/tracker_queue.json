@@ -8913,5 +8913,40 @@
   ],
   "book_pct": 89.1,
   "books": 1
+ },
+ {
+  "key": "KXNBAAST-26DEC19PORCHA-CHACWHITE3-2|YES",
+  "ticker": "KXNBAAST-26DEC19PORCHA-CHACWHITE3-2",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-19 15:00",
+  "added": "2026-12-19T18:42:38.526114+00:00",
+  "result": "Pending",
+  "row": [
+   "12/19/2026",
+   "NBA",
+   "POR @ CHA",
+   "Assists",
+   "Coby White 2+ Assists",
+   "Over",
+   "-900",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "15",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 3h before start (game Dec 19 3:00 PM PT). YES ask 90\u00a2 (implied 90%); model 89.0%; this side hit in 14 of last 15 games. Edge -1.0 pts. Sportsbooks agree: 91.4% no-vig across 2 books (+1.4 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.4 pts vs price): 16 contracts, $14.40 + $0.11 fee, wins $1.49. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC19PORCHA-CHACWHITE3-2-YES"
+  ],
+  "book_pct": 91.4,
+  "books": 2
  }
 ]
