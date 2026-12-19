@@ -8216,7 +8216,7 @@
   "source": "book",
   "start_pt": "2026-12-18 18:00",
   "added": "2026-12-18T14:50:26.000893+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/18/2026",
    "NHL",
@@ -8234,8 +8234,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "3",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 12h before start (game Dec 18 6:00 PM PT). DK -1000 (implied 90.9%); books no-vig 87.9% across 5 books; model 90.9%; this side hit in 14 of last 15 games. Price is +3.0 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.50. Auto-added; not placed.",
    "INDOOR",
@@ -8249,7 +8249,8 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-19T06:52:28.382159+00:00"
  },
  {
   "key": "sog|CAR @ COL|2026-12-18 18:00|sebastianaho|0.5|over",
@@ -8259,7 +8260,7 @@
   "source": "book",
   "start_pt": "2026-12-18 18:00",
   "added": "2026-12-18T14:50:26.000893+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/18/2026",
    "NHL",
@@ -8277,8 +8278,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "1",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 12h before start (game Dec 18 6:00 PM PT). DK -1000 (implied 90.9%); books no-vig 87.9% across 5 books; model 93.3%; this side hit in 15 of last 15 games. Price is +3.0 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.50. Auto-added; not placed.",
    "INDOOR",
@@ -8292,7 +8293,8 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-19T06:52:28.382159+00:00"
  },
  {
   "key": "sog|CAR @ COL|2026-12-18 18:00|martinnecas|0.5|over",
@@ -8302,7 +8304,7 @@
   "source": "book",
   "start_pt": "2026-12-18 18:00",
   "added": "2026-12-18T14:50:26.000893+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/18/2026",
    "NHL",
@@ -8320,8 +8322,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "2",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 12h before start (game Dec 18 6:00 PM PT). DK -900 (implied 90.0%); books no-vig 88.9% across 5 books; model 94.0%; this side hit in 15 of last 15 games. Price is +1.1 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.56. Auto-added; not placed.",
    "INDOOR",
@@ -8335,7 +8337,8 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-19T06:52:28.382159+00:00"
  },
  {
   "key": "sog|CAR @ COL|2026-12-18 18:00|jacksonblake|0.5|over",
@@ -8345,7 +8348,7 @@
   "source": "book",
   "start_pt": "2026-12-18 18:00",
   "added": "2026-12-18T14:50:26.000893+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/18/2026",
    "NHL",
@@ -8363,8 +8366,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "6",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 12h before start (game Dec 18 6:00 PM PT). DK -800 (implied 88.9%); books no-vig 86.6% across 5 books; model 93.3%; this side hit in 15 of last 15 games. Price is +2.3 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.62. Auto-added; not placed.",
    "INDOOR",
@@ -8378,6 +8381,7 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-19T06:52:28.382159+00:00"
  }
 ]
