@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-19 04:10 PT.
+Updated 2026-12-19 05:20 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-19 05:20 | BOS @ NJ | Luke Evangelista | 2+ assists | 6h → 3h | 14.0 → 8.0 | -6.0 | 10.3 | Market moving toward model (edge shrinking) |
+| 12-19 05:20 | BOS @ NJ | Nico Hischier | 2+ assists | 6h → 3h | 14.0 → 10.0 | -4.0 | 11.6 | Market moving toward model (edge shrinking) |
+| 12-19 05:20 | BOS @ NJ | Timo Meier | 1+ assists | 6h → 3h | 44.0 → 39.0 | -5.0 | 37.9 | Market moving toward model (edge shrinking) |
 | 12-19 03:36 | UTA @ EDM | Connor McDavid | 2+ assists | 12h → 6h | 35.0 → 29.0 | -6.0 | 25.7 | Market moving toward model (edge shrinking) |
 | 12-19 03:36 | UTA @ EDM | Connor McDavid | 3+ assists | 12h → 6h | 14.0 → 10.0 | -4.0 | 7.0 | Market moving toward model (edge shrinking) |
 | 12-19 03:36 | UTA @ EDM | Connor McDavid | 1+ goals | 12h → 6h | 46.0 → 40.0 | -6.0 | 46.1 | Market moving away from model (edge growing) |

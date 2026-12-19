@@ -635,3 +635,6 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-19 03:36,NHL,UTA @ EDM,2026-12-19 12:30,Connor McDavid,1+ goals,12h,6h,46.0,40.0,-6.0,46.1,Market moving away from model (edge growing),KXNHLGOAL-26DEC19UTAEDM-EDMCMCDAVID97-1
 2026-12-19 03:36,NHL,UTA @ EDM,2026-12-19 12:30,Connor McDavid,3+ assists,12h,6h,14.0,10.0,-4.0,7.0,Market moving toward model (edge shrinking),KXNHLAST-26DEC19UTAEDM-EDMCMCDAVID97-3
 2026-12-19 03:36,NHL,UTA @ EDM,2026-12-19 12:30,Connor McDavid,2+ assists,12h,6h,35.0,29.0,-6.0,25.7,Market moving toward model (edge shrinking),KXNHLAST-26DEC19UTAEDM-EDMCMCDAVID97-2
+2026-12-19 05:20,NHL,BOS @ NJ,2026-12-19 09:00,Timo Meier,1+ assists,6h,3h,44.0,39.0,-5.0,37.9,Market moving toward model (edge shrinking),KXNHLAST-26DEC19BOSNJ-NJTMEIER28-1
+2026-12-19 05:20,NHL,BOS @ NJ,2026-12-19 09:00,Nico Hischier,2+ assists,6h,3h,14.0,10.0,-4.0,11.6,Market moving toward model (edge shrinking),KXNHLAST-26DEC19BOSNJ-NJNHISCHIER13-2
+2026-12-19 05:20,NHL,BOS @ NJ,2026-12-19 09:00,Luke Evangelista,2+ assists,6h,3h,14.0,8.0,-6.0,10.3,Market moving toward model (edge shrinking),KXNHLAST-26DEC19BOSNJ-NJLEVANGELISTA77-2
