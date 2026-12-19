@@ -793,3 +793,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-19 13:35,NBA,LAL @ DEN,2026-12-19 18:00,Austin Reaves,3+ threes,6h,3h,49.0,55.0,6.0,53.3,Market moving toward model (edge shrinking),KXNBA3PT-26DEC19LALDEN-LALAREAVES15-3
 2026-12-19 13:35,NBA,LAL @ DEN,2026-12-19 18:00,Austin Reaves,2+ threes,6h,3h,73.0,77.0,4.0,73.6,Market moving away from model (edge growing),KXNBA3PT-26DEC19LALDEN-LALAREAVES15-2
 2026-12-19 13:35,NBA,POR @ CHA,2026-12-19 15:00,Donovan Clingan,1+ threes,3h,1h,54.0,49.0,-5.0,47.1,Market moving toward model (edge shrinking),KXNBA3PT-26DEC19PORCHA-PORDCLINGAN23-1
+2026-12-19 15:33,NBA,CHI @ DAL,2026-12-19 17:00,Josh Giddey,15+ points,3h,1h,43.0,38.0,-5.0,33.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC19CHIDAL-CHIJGIDDEY3-15

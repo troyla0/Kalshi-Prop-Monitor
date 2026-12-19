@@ -140575,7 +140575,10 @@
 "contracts":19,
 "stake":8.17,
 "fee":0.33,
-"status":"open"
+"status":"won",
+"payout":19.0,
+"pnl":10.5,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140591,7 +140594,10 @@
 "contracts":20,
 "stake":9.2,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.55,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140607,7 +140613,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140623,7 +140632,10 @@
 "contracts":29,
 "stake":18.27,
 "fee":0.48,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-18.75,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140639,7 +140651,10 @@
 "contracts":14,
 "stake":3.5,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.69,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140655,7 +140670,10 @@
 "contracts":20,
 "stake":9.6,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.95,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140671,7 +140689,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.11,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140703,7 +140724,10 @@
 "contracts":15,
 "stake":4.2,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.42,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140735,7 +140759,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140751,7 +140778,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140767,7 +140797,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140783,7 +140816,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140815,7 +140851,10 @@
 "contracts":34,
 "stake":23.46,
 "fee":0.51,
-"status":"open"
+"status":"won",
+"payout":34.0,
+"pnl":10.03,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140831,7 +140870,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140847,7 +140889,10 @@
 "contracts":54,
 "stake":43.2,
 "fee":0.61,
-"status":"open"
+"status":"won",
+"payout":54.0,
+"pnl":10.19,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140863,7 +140908,10 @@
 "contracts":40,
 "stake":29.2,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":40.0,
+"pnl":10.24,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140879,7 +140927,10 @@
 "contracts":20,
 "stake":9.4,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.75,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140895,7 +140946,10 @@
 "contracts":15,
 "stake":4.35,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.57,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140911,7 +140965,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140927,7 +140984,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140943,7 +141003,10 @@
 "contracts":27,
 "stake":16.2,
 "fee":0.46,
-"status":"open"
+"status":"won",
+"payout":27.0,
+"pnl":10.34,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -140975,7 +141038,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141007,7 +141073,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141023,7 +141092,10 @@
 "contracts":20,
 "stake":9.2,
 "fee":0.35,
-"status":"open"
+"status":"won",
+"payout":20.0,
+"pnl":10.45,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141039,7 +141111,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141071,7 +141146,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141087,7 +141165,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141119,7 +141200,10 @@
 "contracts":14,
 "stake":3.22,
 "fee":0.18,
-"status":"open"
+"status":"won",
+"payout":14.0,
+"pnl":10.6,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141135,7 +141219,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141151,7 +141238,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141167,7 +141257,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141183,7 +141276,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141199,7 +141295,10 @@
 "contracts":22,
 "stake":11.44,
 "fee":0.39,
-"status":"open"
+"status":"won",
+"payout":22.0,
+"pnl":10.17,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141215,7 +141314,10 @@
 "contracts":49,
 "stake":38.22,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":49.0,
+"pnl":10.19,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141231,7 +141333,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141247,7 +141352,10 @@
 "contracts":14,
 "stake":3.5,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.69,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141263,7 +141371,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141279,7 +141390,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141295,7 +141409,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -141311,7 +141428,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-19T23:33:10.403967+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -146495,6 +146615,870 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-DALCFLAGG32-30",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-DALCFLAGG32-25",
+"price":0.74,
+"contracts":41,
+"stake":30.34,
+"fee":0.56,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-DALCFLAGG32-20",
+"price":0.89,
+"contracts":98,
+"stake":87.22,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-CHINPOWELL24-4",
+"price":0.34,
+"contracts":16,
+"stake":5.44,
+"fee":0.26,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"10+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-CHIJGIDDEY3-10",
+"price":0.71,
+"contracts":37,
+"stake":26.27,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"10+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-CHIJGIDDEY3-10",
+"price":0.24,
+"contracts":14,
+"stake":3.36,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-DALCFLAGG32-6",
+"price":0.84,
+"contracts":67,
+"stake":56.28,
+"fee":0.64,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-CHIJGIDDEY3-8",
+"price":0.46,
+"contracts":20,
+"stake":9.2,
+"fee":0.35,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"10+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-DALCFLAGG32-10",
+"price":0.23,
+"contracts":14,
+"stake":3.22,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-CHINPOWELL24-4",
+"price":0.26,
+"contracts":14,
+"stake":3.64,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"2+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-CHINPOWELL24-2",
+"price":0.64,
+"contracts":30,
+"stake":19.2,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"40+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-DALCFLAGG32-40",
+"price":0.14,
+"contracts":12,
+"stake":1.68,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-CHINPOWELL24-20",
+"price":0.58,
+"contracts":25,
+"stake":14.5,
+"fee":0.43,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-DALCFLAGG32-8",
+"price":0.45,
+"contracts":19,
+"stake":8.55,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"12+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-CHIJGIDDEY3-12",
+"price":0.19,
+"contracts":13,
+"stake":2.47,
+"fee":0.15,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-DALCFLAGG32-1",
+"price":0.78,
+"contracts":49,
+"stake":38.22,
+"fee":0.59,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"35+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-DALCFLAGG32-35",
+"price":0.3,
+"contracts":15,
+"stake":4.5,
+"fee":0.23,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-CHIJGIDDEY3-15",
+"price":0.38,
+"contracts":17,
+"stake":6.46,
+"fee":0.29,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-CHIJGIDDEY3-4",
+"price":0.89,
+"contracts":98,
+"stake":87.22,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-CHINPOWELL24-2",
+"price":0.76,
+"contracts":45,
+"stake":34.2,
+"fee":0.58,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-CHINPOWELL24-6",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"10+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-CHIJGIDDEY3-10",
+"price":0.37,
+"contracts":17,
+"stake":6.29,
+"fee":0.28,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-CHINPOWELL24-30",
+"price":0.14,
+"contracts":12,
+"stake":1.68,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-DALCFLAGG32-6",
+"price":0.72,
+"contracts":38,
+"stake":27.36,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-CHINPOWELL24-3",
+"price":0.45,
+"contracts":19,
+"stake":8.55,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-CHIJGIDDEY3-3",
+"price":0.18,
+"contracts":13,
+"stake":2.34,
+"fee":0.14,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"12+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-CHIJGIDDEY3-12",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-DALCFLAGG32-4",
+"price":0.96,
+"contracts":269,
+"stake":258.24,
+"fee":0.73,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"12+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-DALCFLAGG32-12",
+"price":0.19,
+"contracts":13,
+"stake":2.47,
+"fee":0.15,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-CHIJGIDDEY3-6",
+"price":0.83,
+"contracts":63,
+"stake":52.29,
+"fee":0.63,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-DALCFLAGG32-4",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-CHINPOWELL24-2",
+"price":0.69,
+"contracts":34,
+"stake":23.46,
+"fee":0.51,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-CHINPOWELL24-1",
+"price":0.9,
+"contracts":107,
+"stake":96.3,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-CHIJGIDDEY3-4",
+"price":0.07,
+"contracts":11,
+"stake":0.77,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-DALCFLAGG32-3",
+"price":0.24,
+"contracts":14,
+"stake":3.36,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-CHINPOWELL24-5",
+"price":0.13,
+"contracts":12,
+"stake":1.56,
+"fee":0.1,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-CHINPOWELL24-25",
+"price":0.32,
+"contracts":16,
+"stake":5.12,
+"fee":0.25,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-DALCFLAGG32-4",
+"price":0.9,
+"contracts":107,
+"stake":96.3,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-DALCFLAGG32-2",
+"price":0.49,
+"contracts":21,
+"stake":10.29,
+"fee":0.37,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-CHINPOWELL24-15",
+"price":0.79,
+"contracts":51,
+"stake":40.29,
+"fee":0.6,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"10+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-DALCFLAGG32-10",
+"price":0.39,
+"contracts":17,
+"stake":6.63,
+"fee":0.29,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-CHIJGIDDEY3-4",
+"price":0.95,
+"contracts":215,
+"stake":204.25,
+"fee":0.72,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-CHIJGIDDEY3-2",
+"price":0.39,
+"contracts":17,
+"stake":6.63,
+"fee":0.29,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC19CHIDAL-CHIJGIDDEY3-20",
+"price":0.15,
+"contracts":12,
+"stake":1.8,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"12+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-DALCFLAGG32-12",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"14+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-DALCFLAGG32-14",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC19CHIDAL-CHIJGIDDEY3-6",
+"price":0.71,
+"contracts":37,
+"stake":26.27,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-DALCFLAGG32-8",
+"price":0.64,
+"contracts":30,
+"stake":19.2,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-CHIJGIDDEY3-8",
+"price":0.61,
+"contracts":27,
+"stake":16.47,
+"fee":0.45,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-CHIJGIDDEY3-1",
+"price":0.73,
+"contracts":40,
+"stake":29.2,
+"fee":0.56,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Cooper Flagg",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-DALCFLAGG32-5",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Josh Giddey",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC19CHIDAL-CHIJGIDDEY3-5",
+"price":0.04,
+"contracts":11,
+"stake":0.44,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-CHINPOWELL24-6",
+"price":0.06,
+"contracts":11,
+"stake":0.66,
+"fee":0.05,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-19T23:33:10.403967+00:00",
+"start_pt":"2026-12-19 17:00",
+"league":"NBA",
+"game":"CHI @ DAL",
+"player":"Norman Powell",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC19CHIDAL-CHINPOWELL24-4",
+"price":0.21,
+"contracts":13,
+"stake":2.73,
+"fee":0.16,
 "status":"open"
 }
 ]
