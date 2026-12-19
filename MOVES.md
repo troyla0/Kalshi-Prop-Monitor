@@ -1,8 +1,15 @@
 # Line moves (last 48h)
-Updated 2026-12-19 07:39 PT.
+Updated 2026-12-19 08:40 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-19 08:40 | UTA @ EDM | Leon Draisaitl | 1+ goals | 6h → 3h | 44.0 → 48.0 | +4.0 | 51.3 | Market moving toward model (edge shrinking) |
+| 12-19 08:40 | UTA @ EDM | Vincent Trocheck | 2+ points | 6h → 3h | 16.0 → 12.0 | -4.0 | 12.9 | Market moving toward model (edge shrinking) |
+| 12-19 08:40 | CHI @ DAL | Cooper Flagg | 1+ threes | 12h → 6h | 82.0 → 78.0 | -4.0 | 79.6 | Market moving toward model (edge shrinking) |
+| 12-19 08:40 | CHI @ DAL | Josh Giddey | 8+ assists | 12h → 6h | 65.0 → 59.0 | -6.0 | 58.5 | Market moving toward model (edge shrinking) |
+| 12-19 08:40 | CHI @ DAL | Norman Powell | 15+ points | 12h → 6h | 83.0 → 79.0 | -4.0 | 78.8 | Market moving toward model (edge shrinking) |
+| 12-19 08:40 | CHI @ DAL | Cooper Flagg | 35+ points | 12h → 6h | 27.0 → 31.0 | +4.0 | 27.5 | Market moving away from model (edge growing) |
+| 12-19 08:40 | CHI @ BUF | Kyle Monangai | 120+ rushing yards | 12h → 6h | 8.0 → 3.0 | -5.0 | 5.9 | Market moving away from model (edge growing) |
 | 12-19 07:05 | LA @ CBJ | Zach Werenski | 1+ assists | 12h → 6h | 58.0 → 52.0 | -6.0 | 49.2 | Market moving toward model (edge shrinking) |
 | 12-19 07:05 | LA @ CBJ | Charlie Coyle | 1+ goals | 12h → 6h | 31.0 → 26.0 | -5.0 | 27.7 | Market moving toward model (edge shrinking) |
 | 12-19 07:05 | LA @ CBJ | Matthew Knies | 1+ goals | 12h → 6h | 32.0 → 28.0 | -4.0 | 30.7 | Market moving away from model (edge growing) |
@@ -153,10 +160,3 @@ Updated 2026-12-19 07:39 PT.
 | 12-17 12:43 | DAL @ EDM | Evan Bouchard | 1+ points | 6h → 3h | 62.0 → 66.0 | +4.0 | 67.8 | Market moving toward model (edge shrinking) |
 | 12-17 11:44 | POR @ IND | Ivica Zubac | 10+ points | 6h → 3h | 73.0 → 77.0 | +4.0 | 72.7 | Market moving away from model (edge growing) |
 | 12-17 09:39 | ATL @ DEN | Jamal Murray | 25+ points | 12h → 6h | 50.0 → 43.0 | -7.0 | 45.7 | Market moving toward model (edge shrinking) |
-| 12-17 07:43 | DAL @ PHI | Jaylen Brown | 6+ rebounds | 12h → 6h | 35.0 → 40.0 | +5.0 | 26.5 | Market moving away from model (edge growing) |
-| 12-17 07:43 | DAL @ PHI | Tyrese Maxey | 20+ points | 12h → 6h | 67.0 → 71.0 | +4.0 | 68.8 | Market moving away from model (edge growing) |
-| 12-17 07:43 | POR @ IND | Pascal Siakam | 3+ threes | 12h → 6h | 31.0 → 27.0 | -4.0 | 28.5 | Market moving toward model (edge shrinking) |
-| 12-17 07:43 | POR @ IND | Andrew Nembhard | 1+ threes | 12h → 6h | 87.0 → 81.0 | -6.0 | 80.3 | Market moving toward model (edge shrinking) |
-| 12-17 07:43 | POR @ IND | Andrew Nembhard | 2+ threes | 12h → 6h | 57.0 → 53.0 | -4.0 | 52.6 | Market moving toward model (edge shrinking) |
-| 12-17 07:43 | POR @ IND | Ivica Zubac | 10+ points | 12h → 6h | 79.0 → 73.0 | -6.0 | 70.4 | Market moving toward model (edge shrinking) |
-| 12-17 07:43 | POR @ IND | Andrew Nembhard | 10+ points | 12h → 6h | 82.0 → 78.0 | -4.0 | 71.5 | Market moving toward model (edge shrinking) |
