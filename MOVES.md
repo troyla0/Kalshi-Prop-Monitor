@@ -1,8 +1,27 @@
 # Line moves (last 48h)
-Updated 2026-12-19 12:38 PT.
+Updated 2026-12-19 13:35 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-19 13:35 | POR @ CHA | Donovan Clingan | 1+ threes | 3h → 1h | 54.0 → 49.0 | -5.0 | 47.1 | Market moving toward model (edge shrinking) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 2+ threes | 6h → 3h | 73.0 → 77.0 | +4.0 | 73.6 | Market moving away from model (edge growing) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 3+ threes | 6h → 3h | 49.0 → 55.0 | +6.0 | 53.3 | Market moving toward model (edge shrinking) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 4+ threes | 6h → 3h | 28.0 → 32.0 | +4.0 | 32.5 | Market moving toward model (edge shrinking) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 4+ assists | 6h → 3h | 83.0 → 90.0 | +7.0 | 85.9 | Market moving away from model (edge growing) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 6+ assists | 6h → 3h | 62.0 → 70.0 | +8.0 | 59.3 | Market moving away from model (edge growing) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 8+ assists | 6h → 3h | 30.0 → 44.0 | +14.0 | 34.4 | Market moving away from model (edge growing) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 10+ assists | 6h → 3h | 15.0 → 21.0 | +6.0 | 16.1 | Market moving away from model (edge growing) |
+| 12-19 13:35 | LAL @ DEN | Walker Kessler | 2+ assists | 6h → 3h | 63.0 → 68.0 | +5.0 | 69.2 | Market moving toward model (edge shrinking) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 2+ rebounds | 6h → 3h | 91.0 → 95.0 | +4.0 | 91.5 | Market moving away from model (edge growing) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 4+ rebounds | 6h → 3h | 65.0 → 69.0 | +4.0 | 64.3 | Market moving away from model (edge growing) |
+| 12-19 13:35 | LAL @ DEN | Jamal Murray | 25+ points | 6h → 3h | 52.0 → 48.0 | -4.0 | 48.8 | Market moving toward model (edge shrinking) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 20+ points | 6h → 3h | 78.0 → 84.0 | +6.0 | 81.4 | Market moving toward model (edge shrinking) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 25+ points | 6h → 3h | 59.0 → 67.0 | +8.0 | 64.7 | Market moving toward model (edge shrinking) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 30+ points | 6h → 3h | 36.0 → 43.0 | +7.0 | 40.6 | Market moving toward model (edge shrinking) |
+| 12-19 13:35 | LAL @ DEN | Austin Reaves | 35+ points | 6h → 3h | 17.0 → 27.0 | +10.0 | 25.5 | Market moving toward model (edge shrinking) |
+| 12-19 13:35 | LAL @ DEN | Walker Kessler | 10+ points | 6h → 3h | 65.0 → 70.0 | +5.0 | 71.9 | Market moving toward model (edge shrinking) |
+| 12-19 13:35 | LAL @ DEN | Walker Kessler | 15+ points | 6h → 3h | 29.0 → 36.0 | +7.0 | 30.1 | Market moving away from model (edge growing) |
+| 12-19 13:35 | CHI @ BUF | Caleb Williams | 1+ passing touchdowns | 6h → 3h | 89.0 → 85.0 | -4.0 | 83.6 | Market moving toward model (edge shrinking) |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey | 8+ assists | 6h → 3h | 59.0 → 63.0 | +4.0 | 60.6 | Market moving away from model (edge growing) |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey | 6+ rebounds | 6h → 3h | 67.0 → 72.0 | +5.0 | 70.7 | Market moving toward model (edge shrinking) |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey | 8+ rebounds | 6h → 3h | 41.0 → 46.0 | +5.0 | 48.6 | Market moving toward model (edge shrinking) |
@@ -200,5 +219,3 @@ Updated 2026-12-19 12:38 PT.
 | 12-17 14:39 | POR @ IND | Andrew Nembhard | 10+ assists | 3h → 1h | 22.0 → 17.0 | -5.0 | 19.6 | Market moving away from model (edge growing) |
 | 12-17 13:42 | SF @ LAC | Mike Evans | 60+ receiving yards | 6h → 3h | 46.0 → 42.0 | -4.0 | 43.2 | Market moving toward model (edge shrinking) |
 | 12-17 13:42 | SF @ LAC | Brock Purdy | 225+ passing yards | 6h → 3h | 73.0 → 69.0 | -4.0 | 73.4 | Market moving away from model (edge growing) |
-| 12-17 12:43 | DAL @ EDM | Connor McDavid | 1+ points | 6h → 3h | 74.0 → 78.0 | +4.0 | 79.1 | Market moving toward model (edge shrinking) |
-| 12-17 12:43 | DAL @ EDM | Evan Bouchard | 1+ points | 6h → 3h | 62.0 → 66.0 | +4.0 | 67.8 | Market moving toward model (edge shrinking) |
