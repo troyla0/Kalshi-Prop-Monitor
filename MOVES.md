@@ -1,8 +1,28 @@
 # Line moves (last 48h)
-Updated 2026-12-19 09:33 PT.
+Updated 2026-12-19 10:02 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 1+ assists | 12h → 6h | 99.0 → 42.0 | -57.0 | 45.0 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 2+ assists | 12h → 6h | 99.0 → 11.0 | -88.0 | 11.9 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 1+ assists | 12h → 6h | 99.0 → 60.0 | -39.0 | 63.9 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 2+ assists | 12h → 6h | 99.0 → 25.0 | -74.0 | 27.5 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 3+ assists | 12h → 6h | 99.0 → 8.0 | -91.0 | 9.9 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Will Smith | 1+ assists | 12h → 6h | 99.0 → 39.0 | -60.0 | 36.9 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Will Smith | 2+ assists | 12h → 6h | 99.0 → 10.0 | -89.0 | 7.3 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 1+ goals | 12h → 6h | 99.0 → 33.0 | -66.0 | 36.4 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 1+ goals | 12h → 6h | 99.0 → 50.0 | -49.0 | 46.0 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Will Smith | 1+ goals | 12h → 6h | 99.0 → 35.0 | -64.0 | 36.4 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 1+ points | 12h → 6h | 99.0 → 61.0 | -38.0 | 64.8 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 2+ points | 12h → 6h | 99.0 → 26.0 | -73.0 | 28.4 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 3+ points | 12h → 6h | 30.0 → 8.0 | -22.0 | 8.0 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 1+ points | 12h → 6h | 99.0 → 77.0 | -22.0 | 78.1 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 2+ points | 12h → 6h | 99.0 → 48.0 | -51.0 | 49.9 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 3+ points | 12h → 6h | 99.0 → 23.0 | -76.0 | 22.3 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 4+ points | 12h → 6h | 99.0 → 11.0 | -88.0 | 9.2 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Will Smith | 1+ points | 12h → 6h | 99.0 → 60.0 | -39.0 | 59.5 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Will Smith | 2+ points | 12h → 6h | 99.0 → 25.0 | -74.0 | 23.5 | Market moving toward model (edge shrinking) |
+| 12-19 10:02 | SJ @ VAN | Will Smith | 3+ points | 12h → 6h | 29.0 → 8.0 | -21.0 | 6.8 | Market moving toward model (edge shrinking) |
 | 12-19 09:33 | LAL @ DEN | Jamal Murray | 6+ assists | 12h → 6h | 54.0 → 58.0 | +4.0 | 52.9 | Market moving away from model (edge growing) |
 | 12-19 09:33 | LAL @ DEN | Austin Reaves | 2+ rebounds | 12h → 6h | 95.0 → 91.0 | -4.0 | 88.2 | Market moving toward model (edge shrinking) |
 | 12-19 09:33 | LAL @ DEN | Luka Dončić | 35+ points | 12h → 6h | 43.0 → 47.0 | +4.0 | 48.0 | Market moving toward model (edge shrinking) |
@@ -162,4 +182,3 @@ Updated 2026-12-19 09:33 PT.
 | 12-17 12:43 | DAL @ EDM | Connor McDavid | 1+ points | 6h → 3h | 74.0 → 78.0 | +4.0 | 79.1 | Market moving toward model (edge shrinking) |
 | 12-17 12:43 | DAL @ EDM | Evan Bouchard | 1+ points | 6h → 3h | 62.0 → 66.0 | +4.0 | 67.8 | Market moving toward model (edge shrinking) |
 | 12-17 11:44 | POR @ IND | Ivica Zubac | 10+ points | 6h → 3h | 73.0 → 77.0 | +4.0 | 72.7 | Market moving away from model (edge growing) |
-| 12-17 09:39 | ATL @ DEN | Jamal Murray | 25+ points | 12h → 6h | 50.0 → 43.0 | -7.0 | 45.7 | Market moving toward model (edge shrinking) |

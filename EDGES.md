@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-19 09:33 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-19 10:02 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -42,8 +42,10 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-19 16:00 | 6h | LA @ CBJ | Artemi Panarin | 1+ points | YES (over) | 66.0% | -194 | 70.0% | **+4.0** | 86.7% of 15 |  | 1.011 | Indoor | Active |
 | 12-19 18:00 | 6h | LAL @ DEN | Walker Kessler | 4+ assists | YES (over) | 20.0% | +400 | 24.0% | **+4.0** | 33.3% of 15 | 2.88 | DEN allows 119% of avg to C | Indoor | Active |
 | 12-19 15:00 | 6h | POR @ CHA | Donovan Clingan | 2+ assists | YES (over) | 68.0% | -213 | 71.9% | **+3.9** | 86.7% of 15 | 2.41 | CHA allows 78% of avg to C | Indoor | Active |
+| 12-19 19:00 | 6h | SJ @ VAN | Macklin Celebrini | 1+ assists | YES (over) | 60.0% | -150 | 63.9% | **+3.9** | 73.3% of 15 |  | 1.15 | Indoor | Active |
 | 12-19 12:30 | 3h | UTA @ EDM | Evan Bouchard | 1+ assists | YES (over) | 63.0% | -170 | 66.8% | **+3.8** | 86.7% of 15 |  | 1.031 | Indoor | Active |
 | 12-19 16:00 | 6h | STL @ WSH | Cole Hutson | 2+ points | YES (over) | 25.0% | +300 | 28.8% | **+3.8** | 40.0% of 15 |  | 1.033 | Indoor | Active |
+| 12-19 19:00 | 6h | SJ @ VAN | Ivar Stenberg | 1+ points | YES (over) | 61.0% | -156 | 64.8% | **+3.8** | 80.0% of 15 |  | 1.15 | Indoor | Active |
 | 12-19 18:00 | 6h | LAL @ DEN | Luka Dončić | 8+ assists | YES (over) | 46.0% | +117 | 49.7% | **+3.7** | 60.0% of 15 | 8.35 | DEN allows 116% of avg to G | Indoor | Active |
 | 12-19 14:00 | 3h | SEA @ PHI | Zach Charbonnet | 30+ receiving yards | NO (under) | 84.0% | -525 | 87.6% | **+3.6** | 100.0% of 15 | 7.79 | PHI allows 39% of avg to RB | 36F, wind 4 mph (gusts 7), precip 0.0 in/h | Questionable |
 | 12-19 12:30 | 3h | UTA @ EDM | Vasily Podkolzin | 1+ points | YES (over) | 46.0% | +117 | 49.6% | **+3.6** | 60.0% of 15 |  | 1.031 | Indoor | Active |
@@ -58,16 +60,17 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-19 16:00 | 6h | TB @ TOR | Anthony Cirelli | 1+ goals | YES (over) | 21.0% | +376 | 24.4% | **+3.4** | 33.3% of 15 |  | 1.033 | Indoor | Active |
 | 12-19 16:00 | 6h | DAL @ WPG | Jason Robertson | 1+ assists | YES (over) | 46.0% | +117 | 49.4% | **+3.4** | 60.0% of 15 |  | 1.0 | Indoor | Active |
 | 12-19 16:00 | 6h | DAL @ WPG | Mikko Rantanen | 1+ goals | YES (over) | 30.0% | +233 | 33.4% | **+3.4** | 40.0% of 15 |  | 1.0 | Indoor | Active |
+| 12-19 19:00 | 6h | SJ @ VAN | Ivar Stenberg | 1+ goals | YES (over) | 33.0% | +203 | 36.4% | **+3.4** | 46.7% of 15 |  | 1.15 | Indoor | Active |
 | 12-19 12:30 | 3h | UTA @ EDM | Leon Draisaitl | 1+ goals | YES (over) | 48.0% | +108 | 51.3% | **+3.3** | 66.7% of 15 |  | 1.031 | Indoor | Active |
 | 12-19 15:00 | 6h | POR @ CHA | Deni Avdija | 8+ rebounds | YES (over) | 44.0% | +127 | 47.3% | **+3.3** | 60.0% of 15 | 8.09 | CHA allows 98% of avg to F | Indoor | Active |
 | 12-19 15:00 | 6h | POR @ CHA | Coby White | 4+ rebounds | NO (under) | 57.0% | -133 | 60.3% | **+3.3** | 73.3% of 15 | 2.97 | POR allows 88% of avg to G | Indoor | Active |
 | 12-19 12:30 | 3h | UTA @ EDM | Logan Cooley | 1+ points | YES (over) | 59.0% | -144 | 62.3% | **+3.3** | 80.0% of 15 |  | 0.896 | Indoor | Active |
 | 12-19 16:00 | 6h | STL @ WSH | Jimmy Snuggerud | 2+ points | YES (over) | 21.0% | +376 | 24.3% | **+3.3** | 33.3% of 15 |  | 1.042 | Indoor | Active |
 | 12-19 17:20 | 6h | CHI @ BUF | Rome Odunze | 90+ receiving yards | NO (under) | 74.0% | -285 | 77.3% | **+3.3** | 84.6% of 13 | 61.82 | BUF allows 77% of avg to WR | 31F, wind 5 mph (gusts 16), precip 0.0 in/h | Active |
-| 12-19 10:00 | 1h | CGY @ FLA | Sam Bennett | 1+ goals | YES (over) | 27.0% | +270 | 30.2% | **+3.2** | 33.3% of 15 |  | 1.098 | Indoor | Active |
 | 12-19 15:00 | 6h | POR @ CHA | Coby White | 25+ points | NO (under) | 64.0% | -178 | 67.2% | **+3.2** | 80.0% of 15 | 20.92 | POR allows 90% of avg to G | Indoor | Active |
 | 12-19 16:00 | 6h | MTL @ MIN | Matt Boldy | 1+ assists | YES (over) | 48.0% | +108 | 51.2% | **+3.2** | 66.7% of 15 |  | 0.96 | Indoor | Active |
 | 12-19 18:00 | 6h | LAL @ DEN | Walker Kessler | 10+ points | YES (over) | 65.0% | -186 | 68.2% | **+3.2** | 86.7% of 15 | 10.63 | DEN allows 86% of avg to C | Indoor | Active |
 | 12-19 15:00 | 6h | POR @ CHA | Donovan Clingan | 12+ rebounds | YES (over) | 41.0% | +144 | 44.1% | **+3.1** | 60.0% of 15 | 9.34 | CHA allows 66% of avg to C | Indoor | Active |
 | 12-19 17:00 | 6h | CHI @ DAL | Josh Giddey | 10+ points | NO (under) | 33.0% | +203 | 36.1% | **+3.1** | 46.7% of 15 | 11.33 | DAL allows 104% of avg to G | Indoor | Active |
 | 12-19 16:00 | 6h | DAL @ WPG | Wyatt Johnston | 1+ points | YES (over) | 62.0% | -163 | 65.0% | **+3.0** | 80.0% of 15 |  | 1.0 | Indoor | Active |
+| 12-19 19:00 | 6h | SJ @ VAN | Ivar Stenberg | 1+ assists | YES (over) | 42.0% | +138 | 45.0% | **+3.0** | 53.3% of 15 |  | 1.15 | Indoor | Active |
