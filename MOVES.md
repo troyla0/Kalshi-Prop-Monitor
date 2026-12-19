@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-18 17:03 PT.
+Updated 2026-12-18 17:56 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -66,13 +66,3 @@ Updated 2026-12-18 17:03 PT.
 | 12-17 07:43 | POR @ IND | Andrew Nembhard | 2+ threes | 12h → 6h | 57.0 → 53.0 | -4.0 | 52.6 | Market moving toward model (edge shrinking) |
 | 12-17 07:43 | POR @ IND | Ivica Zubac | 10+ points | 12h → 6h | 79.0 → 73.0 | -6.0 | 70.4 | Market moving toward model (edge shrinking) |
 | 12-17 07:43 | POR @ IND | Andrew Nembhard | 10+ points | 12h → 6h | 82.0 → 78.0 | -4.0 | 71.5 | Market moving toward model (edge shrinking) |
-| 12-16 17:55 | LAL @ MIN | Austin Reaves | 2+ threes | 3h → 1h | 66.0 → 61.0 | -5.0 | 59.8 | Market moving toward model (edge shrinking) |
-| 12-16 17:55 | LAL @ MIN | Austin Reaves | 3+ threes | 3h → 1h | 40.0 → 35.0 | -5.0 | 34.8 | Market moving toward model (edge shrinking) |
-| 12-16 17:55 | LAL @ MIN | Austin Reaves | 4+ threes | 3h → 1h | 21.0 → 17.0 | -4.0 | 17.2 | Market moving toward model (edge shrinking) |
-| 12-16 17:55 | LAL @ MIN | Austin Reaves | 4+ assists | 3h → 1h | 75.0 → 69.0 | -6.0 | 68.9 | Market moving toward model (edge shrinking) |
-| 12-16 17:55 | LAL @ MIN | Austin Reaves | 6+ assists | 3h → 1h | 44.0 → 35.0 | -9.0 | 33.0 | Market moving toward model (edge shrinking) |
-| 12-16 17:55 | LAL @ MIN | Austin Reaves | 8+ assists | 3h → 1h | 20.0 → 13.0 | -7.0 | 11.3 | Market moving toward model (edge shrinking) |
-| 12-16 17:55 | LAL @ MIN | Austin Reaves | 20+ points | 3h → 1h | 75.0 → 69.0 | -6.0 | 67.7 | Market moving toward model (edge shrinking) |
-| 12-16 17:55 | LAL @ MIN | Austin Reaves | 25+ points | 3h → 1h | 52.0 → 42.0 | -10.0 | 41.6 | Market moving toward model (edge shrinking) |
-| 12-16 17:55 | LAL @ MIN | Austin Reaves | 30+ points | 3h → 1h | 31.0 → 20.0 | -11.0 | 20.2 | Market moving toward model (edge shrinking) |
-| 12-16 17:55 | LAL @ MIN | Austin Reaves | 35+ points | 3h → 1h | 15.0 → 8.0 | -7.0 | 7.9 | Market moving toward model (edge shrinking) |
