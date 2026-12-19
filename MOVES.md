@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-19 10:42 PT.
+Updated 2026-12-19 11:38 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-19 11:38 | UTA @ EDM | Evan Bouchard | 1+ points | 3h → 1h | 69.0 → 73.0 | +4.0 | 73.9 | Market moving toward model (edge shrinking) |
 | 12-19 10:42 | POR @ CHA | Coby White | 2+ threes | 6h → 3h | 75.0 → 71.0 | -4.0 | 70.7 | Market moving toward model (edge shrinking) |
 | 12-19 10:42 | POR @ CHA | Coby White | 3+ threes | 6h → 3h | 52.0 → 47.0 | -5.0 | 47.8 | Market moving toward model (edge shrinking) |
 | 12-19 10:42 | POR @ CHA | Coby White | 5+ threes | 6h → 3h | 18.0 → 14.0 | -4.0 | 15.7 | Market moving toward model (edge shrinking) |
