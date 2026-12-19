@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-19 08:40 PT.
+Updated 2026-12-19 09:33 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-19 09:33 | LAL @ DEN | Jamal Murray | 6+ assists | 12h → 6h | 54.0 → 58.0 | +4.0 | 52.9 | Market moving away from model (edge growing) |
+| 12-19 09:33 | LAL @ DEN | Austin Reaves | 2+ rebounds | 12h → 6h | 95.0 → 91.0 | -4.0 | 88.2 | Market moving toward model (edge shrinking) |
+| 12-19 09:33 | LAL @ DEN | Luka Dončić | 35+ points | 12h → 6h | 43.0 → 47.0 | +4.0 | 48.0 | Market moving toward model (edge shrinking) |
 | 12-19 08:40 | UTA @ EDM | Leon Draisaitl | 1+ goals | 6h → 3h | 44.0 → 48.0 | +4.0 | 51.3 | Market moving toward model (edge shrinking) |
 | 12-19 08:40 | UTA @ EDM | Vincent Trocheck | 2+ points | 6h → 3h | 16.0 → 12.0 | -4.0 | 12.9 | Market moving toward model (edge shrinking) |
 | 12-19 08:40 | CHI @ DAL | Cooper Flagg | 1+ threes | 12h → 6h | 82.0 → 78.0 | -4.0 | 79.6 | Market moving toward model (edge shrinking) |

@@ -730,3 +730,6 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-19 08:40,NBA,CHI @ DAL,2026-12-19 17:00,Cooper Flagg,1+ threes,12h,6h,82.0,78.0,-4.0,79.6,Market moving toward model (edge shrinking),KXNBA3PT-26DEC19CHIDAL-DALCFLAGG32-1
 2026-12-19 08:40,NHL,UTA @ EDM,2026-12-19 12:30,Vincent Trocheck,2+ points,6h,3h,16.0,12.0,-4.0,12.9,Market moving toward model (edge shrinking),KXNHLPTS-26DEC19UTAEDM-UTAVTROCHECK16-2
 2026-12-19 08:40,NHL,UTA @ EDM,2026-12-19 12:30,Leon Draisaitl,1+ goals,6h,3h,44.0,48.0,4.0,51.3,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC19UTAEDM-EDMLDRAISAITL29-1
+2026-12-19 09:33,NBA,LAL @ DEN,2026-12-19 18:00,Luka Dončić,35+ points,12h,6h,43.0,47.0,4.0,48.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC19LALDEN-LALLDONCIC77-35
+2026-12-19 09:33,NBA,LAL @ DEN,2026-12-19 18:00,Austin Reaves,2+ rebounds,12h,6h,95.0,91.0,-4.0,88.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC19LALDEN-LALAREAVES15-2
+2026-12-19 09:33,NBA,LAL @ DEN,2026-12-19 18:00,Jamal Murray,6+ assists,12h,6h,54.0,58.0,4.0,52.9,Market moving away from model (edge growing),KXNBAAST-26DEC19LALDEN-DENJMURRAY27-6
