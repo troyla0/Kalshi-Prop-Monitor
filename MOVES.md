@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-19 13:35 PT.
+Updated 2026-12-19 14:07 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -217,5 +217,3 @@ Updated 2026-12-19 13:35 PT.
 | 12-17 14:39 | POR @ IND | Andrew Nembhard | 6+ assists | 3h → 1h | 71.0 → 67.0 | -4.0 | 69.8 | Market moving away from model (edge growing) |
 | 12-17 14:39 | POR @ IND | Andrew Nembhard | 8+ assists | 3h → 1h | 45.0 → 39.0 | -6.0 | 42.6 | Market moving away from model (edge growing) |
 | 12-17 14:39 | POR @ IND | Andrew Nembhard | 10+ assists | 3h → 1h | 22.0 → 17.0 | -5.0 | 19.6 | Market moving away from model (edge growing) |
-| 12-17 13:42 | SF @ LAC | Mike Evans | 60+ receiving yards | 6h → 3h | 46.0 → 42.0 | -4.0 | 43.2 | Market moving toward model (edge shrinking) |
-| 12-17 13:42 | SF @ LAC | Brock Purdy | 225+ passing yards | 6h → 3h | 73.0 → 69.0 | -4.0 | 73.4 | Market moving away from model (edge growing) |

@@ -1,13 +1,13 @@
 # Injury news vs line moves
 
-Updated 2026-12-19 13:35 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-19 14:07 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
 | 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 20+ points | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 15+ points | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 15+ points | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 10+ points | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 8+ assists | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 6+ assists | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
@@ -17,14 +17,14 @@ Updated 2026-12-19 13:35 PT. Status changes in the last 48h for star prop player
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 25+ points | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 20+ points | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 15+ points | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 6+ rebounds | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 4+ rebounds | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 2+ rebounds | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 6+ rebounds | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 4+ rebounds | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 2+ rebounds | over ↓ | 76% | 78% | +2 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 6+ assists | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 4+ assists | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 2+ assists | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 2+ assists | over ↓ | 66% | 65% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 5+ threes | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 4+ threes | over ↓ | 24% | 25% | +1 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 4+ threes | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 3+ threes | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 2+ threes | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 1+ threes | over ↓ | 89% | 90% | +1 | **NOT PRICED YET** |
@@ -33,21 +33,21 @@ Updated 2026-12-19 13:35 PT. Status changes in the last 48h for star prop player
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 10+ points | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 8+ rebounds | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 6+ rebounds | over ↓ | 89% | 75% | -14 | priced in |
-| 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 4+ rebounds | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 4+ rebounds | over ↓ | 91% | 90% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 12+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 10+ rebounds | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 6+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 4+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 4+ assists | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 2+ assists | over ↓ | 56% | 57% | +1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 4+ threes | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 3+ threes | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 2+ threes | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 1+ threes | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 2+ threes | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 1+ threes | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 20+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 15+ points | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 15+ points | over ↓ | 43% | 41% | -2 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 10+ points | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 12+ rebounds | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 12+ rebounds | over ↓ | 12% | 10% | -2 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 8+ rebounds | over ↓ | 46% | 45% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 6+ rebounds | over ↓ | 72% | 71% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 4+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
@@ -64,10 +64,10 @@ Updated 2026-12-19 13:35 PT. Status changes in the last 48h for star prop player
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 1+ threes | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
 | 12-19 09:33 | UTA @ EDM | Shakir Mukhamadullin (EDM, prop): Active → Day-To-Day | Shakir Mukhamadullin 1+ goals | over ↓ | 5% | 5% | +0 | game started |
 | 12-19 07:05 | SJ @ VAN | Tom Willander (VAN, prop): Active → Day-To-Day | Tom Willander 1+ goals | over ↓ | 99% | 8% | -91 | priced in |
-| 12-19 07:05 | SJ @ VAN | Elias Pettersson (#25) (VAN, prop): Active → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↓ | 99% | 10% | -89 | priced in |
+| 12-19 07:05 | SJ @ VAN | Elias Pettersson (#25) (VAN, prop): Active → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↓ | 99% | 6% | -93 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 15+ points | over ↓ | 5% | 3% | -2 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 10+ points | over ↓ | 20% | 13% | -7 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 5+ points | over ↓ | 59% | 44% | -15 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 5+ points | over ↓ | 59% | 46% | -13 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 20+ points | over ↓ | 8% | 3% | -5 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 15+ points | over ↓ | 18% | 10% | -8 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 10+ points | over ↓ | 47% | 29% | -18 | priced in |
@@ -75,30 +75,30 @@ Updated 2026-12-19 13:35 PT. Status changes in the last 48h for star prop player
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 25+ points | over ↓ | 16% | 12% | -4 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 20+ points | over ↓ | 39% | 28% | -11 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 15+ points | over ↓ | 66% | 59% | -7 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 10+ points | over ↓ | 89% | 84% | -5 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 10+ points | over ↓ | 89% | 83% | -6 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 5+ points | over ↓ | 83% | 84% | +1 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 15+ points | over ↓ | 14% | 15% | +1 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 10+ points | over ↓ | 43% | 48% | +5 | **NOT PRICED YET** |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 5+ points | over ↓ | 80% | 64% | -16 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 5+ points | over ↓ | 80% | 65% | -15 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 20+ points | over ↓ | 6% | 3% | -3 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 15+ points | over ↓ | 15% | 7% | -8 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 10+ points | over ↓ | 41% | 24% | -17 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 25+ points | over ↓ | 11% | 6% | -5 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 20+ points | over ↓ | 25% | 18% | -7 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 15+ points | over ↓ | 51% | 40% | -11 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 10+ points | over ↓ | 79% | 73% | -6 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 15+ points | over ↓ | 51% | 39% | -12 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 10+ points | over ↓ | 79% | 70% | -9 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 8+ rebounds | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 8+ rebounds | over ↓ | 30% | 14% | -16 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 6+ rebounds | over ↓ | 51% | 34% | -17 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 4+ rebounds | over ↓ | 79% | 64% | -15 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 4+ rebounds | over ↓ | 79% | 63% | -16 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 2+ rebounds | over ↓ | 96% | 89% | -7 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 8+ rebounds | over ↓ | 11% | 4% | -7 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 6+ rebounds | over ↓ | 29% | 14% | -15 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 6+ rebounds | over ↓ | 29% | 13% | -16 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 4+ rebounds | over ↓ | 62% | 39% | -23 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 2+ rebounds | over ↓ | 89% | 78% | -11 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 14+ rebounds | over ↓ | 17% | 13% | -4 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 12+ rebounds | over ↓ | 31% | 27% | -4 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 10+ rebounds | over ↓ | 49% | 47% | -2 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 10+ rebounds | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 8+ rebounds | over ↓ | 72% | 68% | -4 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 6+ rebounds | over ↓ | 89% | 86% | -3 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 6+ rebounds | over ↓ | 8% | 4% | -4 | priced in |
@@ -115,65 +115,65 @@ Updated 2026-12-19 13:35 PT. Status changes in the last 48h for star prop player
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 6+ assists | over ↓ | 11% | 6% | -5 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 4+ assists | over ↓ | 35% | 22% | -13 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 2+ assists | over ↓ | 76% | 62% | -14 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 6+ assists | over ↓ | 8% | 5% | -3 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 6+ assists | over ↓ | 8% | 4% | -4 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 4+ assists | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 2+ assists | over ↓ | 35% | 28% | -7 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 6+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 4+ assists | over ↓ | 21% | 18% | -3 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 2+ assists | over ↓ | 58% | 60% | +2 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 6+ assists | over ↓ | 8% | 5% | -3 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 4+ assists | over ↓ | 24% | 21% | -3 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 4+ assists | over ↓ | 24% | 20% | -4 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 2+ assists | over ↓ | 69% | 64% | -5 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 8+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 6+ assists | over ↓ | 14% | 10% | -4 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 4+ assists | over ↓ | 39% | 34% | -5 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 4+ assists | over ↓ | 39% | 35% | -4 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 2+ assists | over ↓ | 85% | 77% | -8 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 5+ threes | over ↓ | 9% | 4% | -5 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 4+ threes | over ↓ | 16% | 10% | -6 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 3+ threes | over ↓ | 31% | 21% | -10 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 2+ threes | over ↓ | 53% | 40% | -13 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 4+ threes | over ↓ | 16% | 9% | -7 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 3+ threes | over ↓ | 31% | 20% | -11 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 2+ threes | over ↓ | 53% | 37% | -16 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 1+ threes | over ↓ | 81% | 72% | -9 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 5+ threes | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 4+ threes | over ↓ | 21% | 17% | -4 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 3+ threes | over ↓ | 40% | 35% | -5 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 2+ threes | over ↓ | 63% | 61% | -2 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 2+ threes | over ↓ | 63% | 60% | -3 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 1+ threes | over ↓ | 88% | 86% | -2 | **NOT PRICED YET** |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 5+ threes | over ↓ | 5% | 2% | -3 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 5+ threes | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 4+ threes | over ↓ | 13% | 7% | -6 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 3+ threes | over ↓ | 28% | 17% | -11 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 2+ threes | over ↓ | 50% | 38% | -12 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 1+ threes | over ↓ | 81% | 71% | -10 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 5+ threes | over ↓ | 18% | 13% | -5 | priced in |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 4+ threes | over ↓ | 33% | 28% | -5 | priced in |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 4+ threes | over ↓ | 33% | 27% | -6 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 3+ threes | over ↓ | 54% | 46% | -8 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 2+ threes | over ↓ | 77% | 72% | -5 | priced in |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 1+ threes | over ↓ | 93% | 90% | -3 | priced in |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 90+ rushing yards | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 80+ rushing yards | over ↓ | 43% | 44% | +1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 75+ rushing yards | over ↓ | 46% | 50% | +4 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 70+ rushing yards | over ↓ | 53% | 54% | +1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 60+ rushing yards | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 50+ rushing yards | over ↓ | 74% | 75% | +1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 40+ rushing yards | over ↓ | 84% | 85% | +1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 150+ rushing yards | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 140+ rushing yards | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 130+ rushing yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 120+ rushing yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 110+ rushing yards | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 100+ rushing yards | over ↓ | 24% | 25% | +1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 50+ receiving yards | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 40+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 30+ receiving yards | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 25+ receiving yards | over ↓ | 25% | 22% | -3 | priced in |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 20+ receiving yards | over ↓ | 34% | 31% | -3 | priced in |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 15+ receiving yards | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 10+ receiving yards | over ↓ | 58% | 55% | -3 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 7+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 6+ receptions | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 5+ receptions | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 4+ receptions | over ↓ | 20% | 18% | -2 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 3+ receptions | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 2+ receptions | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 90+ rushing yards | over ↓ | 33% | 33% | +0 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 80+ rushing yards | over ↓ | 43% | 44% | +1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 75+ rushing yards | over ↓ | 46% | 50% | +4 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 70+ rushing yards | over ↓ | 53% | 54% | +1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 60+ rushing yards | over ↓ | 65% | 65% | +0 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 50+ rushing yards | over ↓ | 74% | 75% | +1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 40+ rushing yards | over ↓ | 84% | 85% | +1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 150+ rushing yards | over ↓ | 6% | 5% | -1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 140+ rushing yards | over ↓ | 8% | 7% | -1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 130+ rushing yards | over ↓ | 9% | 9% | +0 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 120+ rushing yards | over ↓ | 12% | 12% | +0 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 110+ rushing yards | over ↓ | 17% | 18% | +1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 100+ rushing yards | over ↓ | 24% | 25% | +1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 50+ receiving yards | over ↓ | 8% | 6% | -2 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 40+ receiving yards | over ↓ | 9% | 9% | +0 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 30+ receiving yards | over ↓ | 17% | 17% | +0 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 25+ receiving yards | over ↓ | 25% | 22% | -3 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 20+ receiving yards | over ↓ | 34% | 31% | -3 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 15+ receiving yards | over ↓ | 43% | 42% | -1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 10+ receiving yards | over ↓ | 58% | 55% | -3 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 7+ receptions | over ↓ | 4% | 4% | +0 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 6+ receptions | over ↓ | 7% | 6% | -1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 5+ receptions | over ↓ | 10% | 9% | -1 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 4+ receptions | over ↓ | 20% | 18% | -2 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 3+ receptions | over ↓ | 37% | 37% | +0 | game started |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 2+ receptions | over ↓ | 62% | 61% | -1 | game started |
 | 12-18 21:40 | BOS @ NJ | Charlie McAvoy (BOS, prop): Active → Day-To-Day | Charlie McAvoy 2+ goals | over ↓ | 1% | 1% | +0 | game started |
 | 12-18 21:40 | BOS @ NJ | Charlie McAvoy (BOS, prop): Active → Day-To-Day | Charlie McAvoy 1+ goals | over ↓ | 12% | 12% | +0 | game started |
 | 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 30+ points | over ↓ | 8% | 8% | +0 | game started |

@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-19 13:35 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-19 14:07 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -7,12 +7,10 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | Start (PT) | Snap | Game | Player | Prop | Side | Kalshi | Odds | Model | Edge | Hit rate | Proj avg | Defense vs position | Weather | Injury |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 12-19 18:00 | 3h | LAL @ DEN | Austin Reaves | 6+ assists | NO (under) | 31.0% | +223 | 40.7% | **+9.7** | 66.7% of 15 | 5.4 | DEN allows 116% of avg to G | Indoor | Active |
-| 12-19 14:00 | 1h | SEA @ PHI | Jaxon Smith-Njigba | 130+ receiving yards | YES (over) | 33.0% | +203 | 41.2% | **+8.2** | 46.2% of 13 | 119.93 | PHI allows 128% of avg to WR | 37F, wind 3 mph (gusts 6), precip 0.0 in/h | Active |
 | 12-19 16:00 | 3h | STL @ WSH | Robert Thomas | 2+ assists | YES (over) | 17.0% | +488 | 24.5% | **+7.5** | 46.7% of 15 |  | 1.042 | Indoor | Active |
 | 12-19 16:00 | 3h | LA @ CBJ | Artemi Panarin | 1+ assists | YES (over) | 48.0% | +108 | 55.3% | **+7.3** | 80.0% of 15 |  | 1.011 | Indoor | Active |
 | 12-19 17:20 | 3h | CHI @ BUF | Josh Allen | 250+ passing yards | NO (under) | 49.0% | +104 | 56.3% | **+7.3** | 53.8% of 13 | 246.16 | CHI allows 105% of avg to QB | 31F, wind 7 mph (gusts 15), precip 0.0 in/h | Active |
 | 12-19 17:20 | 3h | CHI @ BUF | Kyle Monangai | 70+ rushing yards | YES (over) | 17.0% | +488 | 24.3% | **+7.3** | 37.5% of 8 | 61.27 | BUF allows 81% of avg to RB | 31F, wind 7 mph (gusts 15), precip 0.0 in/h | Active |
-| 12-19 14:00 | 1h | SEA @ PHI | Jaxon Smith-Njigba | 8+ receptions | YES (over) | 40.0% | +150 | 47.0% | **+7.0** | 46.2% of 13 | 6.99 | PHI allows 116% of avg to WR | 37F, wind 3 mph (gusts 6), precip 0.0 in/h | Active |
 | 12-19 17:20 | 3h | CHI @ BUF | Josh Allen | 25+ rushing yards | NO (under) | 26.0% | +285 | 32.7% | **+6.7** | 53.8% of 13 | 36.05 | CHI allows 127% of avg to QB | 31F, wind 7 mph (gusts 15), precip 0.0 in/h | Active |
 | 12-19 16:00 | 3h | DAL @ WPG | Morgan Barron | 1+ goals | YES (over) | 15.0% | +567 | 21.4% | **+6.4** | 40.0% of 15 |  | 0.881 | Indoor | Active |
 | 12-19 15:00 | 1h | POR @ CHA | Donovan Clingan | 2+ assists | YES (over) | 63.0% | -170 | 69.2% | **+6.2** | 86.7% of 15 | 2.41 | CHA allows 78% of avg to C | Indoor | Active |
@@ -41,7 +39,6 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-19 16:00 | 3h | LA @ CBJ | Alex Laferriere | 1+ goals | YES (over) | 30.0% | +233 | 34.4% | **+4.4** | 46.7% of 15 |  | 1.011 | Indoor | Active |
 | 12-19 16:00 | 3h | LA @ CBJ | Luca Del Bel Belluz | 1+ goals | YES (over) | 20.0% | +400 | 24.4% | **+4.4** | 33.3% of 15 |  | 1.012 | Indoor | Active |
 | 12-19 16:00 | 3h | STL @ WSH | Ryan Leonard | 2+ points | YES (over) | 18.0% | +456 | 22.2% | **+4.2** | 33.3% of 15 |  | 1.033 | Indoor | Active |
-| 12-19 14:00 | 1h | SEA @ PHI | Zach Charbonnet | 40+ rushing yards | NO (under) | 16.0% | +525 | 20.1% | **+4.1** | 40.0% of 15 | 93.09 | PHI allows 121% of avg to RB | 37F, wind 3 mph (gusts 6), precip 0.0 in/h | Active, 19.7% of team usage out |
 | 12-19 16:00 | 3h | LA @ CBJ | Artemi Panarin | 1+ points | YES (over) | 66.0% | -194 | 70.0% | **+4.0** | 86.7% of 15 |  | 1.011 | Indoor | Active |
 | 12-19 15:00 | 1h | POR @ CHA | Deni Avdija | 8+ rebounds | YES (over) | 42.0% | +138 | 45.9% | **+3.9** | 60.0% of 15 | 8.09 | CHA allows 98% of avg to F | Indoor | Active |
 | 12-19 17:00 | 3h | CHI @ DAL | Norman Powell | 4+ rebounds | NO (under) | 68.0% | -213 | 71.9% | **+3.9** | 86.7% of 15 | 2.51 | DAL allows 109% of avg to G | Indoor | Day-To-Day |
