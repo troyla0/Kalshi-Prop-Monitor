@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-18 16:06 PT.
+Updated 2026-12-18 17:03 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -76,10 +76,3 @@ Updated 2026-12-18 16:06 PT.
 | 12-16 17:55 | LAL @ MIN | Austin Reaves | 25+ points | 3h → 1h | 52.0 → 42.0 | -10.0 | 41.6 | Market moving toward model (edge shrinking) |
 | 12-16 17:55 | LAL @ MIN | Austin Reaves | 30+ points | 3h → 1h | 31.0 → 20.0 | -11.0 | 20.2 | Market moving toward model (edge shrinking) |
 | 12-16 17:55 | LAL @ MIN | Austin Reaves | 35+ points | 3h → 1h | 15.0 → 8.0 | -7.0 | 7.9 | Market moving toward model (edge shrinking) |
-| 12-16 16:58 | MIL @ HOU | Kevin Durant | 4+ assists | 3h → 1h | 62.0 → 58.0 | -4.0 | 59.3 | Market moving toward model (edge shrinking) |
-| 12-16 16:58 | MIL @ HOU | Kevin Durant | 4+ rebounds | 3h → 1h | 76.0 → 72.0 | -4.0 | 67.3 | Market moving toward model (edge shrinking) |
-| 12-16 16:58 | MIL @ HOU | Kevin Durant | 6+ rebounds | 3h → 1h | 46.0 → 41.0 | -5.0 | 38.3 | Market moving toward model (edge shrinking) |
-| 12-16 16:58 | MIL @ HOU | Kevin Durant | 8+ rebounds | 3h → 1h | 20.0 → 16.0 | -4.0 | 17.0 | Market moving toward model (edge shrinking) |
-| 12-16 16:58 | MIL @ HOU | Alperen Sengun | 20+ points | 3h → 1h | 56.0 → 60.0 | +4.0 | 65.0 | Market moving toward model (edge shrinking) |
-| 12-16 16:58 | MIL @ HOU | Alperen Sengun | 25+ points | 3h → 1h | 29.0 → 34.0 | +5.0 | 35.2 | Market moving toward model (edge shrinking) |
-| 12-16 16:58 | MIL @ HOU | Kevin Durant | 20+ points | 3h → 1h | 67.0 → 63.0 | -4.0 | 65.8 | Market moving away from model (edge growing) |

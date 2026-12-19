@@ -1,218 +1,218 @@
 # Injury news vs line moves
 
-Updated 2026-12-18 16:06 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-18 17:03 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 30+ points | over ↓ | 8% | 8% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 40+ points | over ↓ | 11% | 11% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 15+ points | over ↓ | 10% | 10% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 10+ points | over ↓ | 33% | 33% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 5+ points | over ↓ | 71% | 71% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 15+ points | over ↓ | 5% | 5% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 10+ points | over ↓ | 21% | 21% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 5+ points | over ↓ | 59% | 59% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 15+ points | over ↓ | 5% | 5% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 10+ points | over ↓ | 21% | 21% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 5+ points | over ↓ | 57% | 57% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 25+ points | over ↓ | 21% | 21% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 20+ points | over ↓ | 45% | 45% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 15+ points | over ↓ | 73% | 73% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 10+ points | over ↓ | 92% | 92% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 20+ points | over ↓ | 7% | 7% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 15+ points | over ↓ | 26% | 26% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 10+ points | over ↓ | 60% | 60% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 35+ points | over ↓ | 24% | 24% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 30+ points | over ↓ | 44% | 44% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 25+ points | over ↓ | 68% | 68% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 20+ points | over ↓ | 86% | 86% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 25+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 20+ points | over ↓ | 24% | 24% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 15+ points | over ↓ | 50% | 50% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 10+ points | over ↓ | 81% | 81% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 8+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 6+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 4+ rebounds | over ↓ | 37% | 37% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 2+ rebounds | over ↓ | 76% | 76% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 10+ rebounds | over ↓ | 23% | 23% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 8+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 6+ rebounds | over ↓ | 64% | 64% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 4+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 6+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 4+ rebounds | over ↓ | 47% | 47% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 2+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 8+ rebounds | over ↓ | 17% | 17% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 6+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 4+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 8+ rebounds | over ↓ | 44% | 44% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 6+ rebounds | over ↓ | 72% | 72% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 4+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 12+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 10+ rebounds | over ↓ | 25% | 25% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 8+ rebounds | over ↓ | 49% | 49% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 6+ rebounds | over ↓ | 75% | 75% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 4+ rebounds | over ↓ | 93% | 93% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 12+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 10+ rebounds | over ↓ | 26% | 26% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 8+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 6+ rebounds | over ↓ | 17% | 17% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 4+ rebounds | over ↓ | 46% | 46% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 2+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 4+ assists | over ↓ | 6% | 6% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 2+ assists | over ↓ | 36% | 36% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 4+ assists | over ↓ | 5% | 5% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 2+ assists | over ↓ | 27% | 27% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 4+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 2+ assists | over ↓ | 25% | 25% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 8+ assists | over ↓ | 6% | 6% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 6+ assists | over ↓ | 22% | 22% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 4+ assists | over ↓ | 55% | 55% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 2+ assists | over ↓ | 89% | 89% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 4+ assists | over ↓ | 17% | 17% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 2+ assists | over ↓ | 58% | 58% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 8+ assists | over ↓ | 33% | 33% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 6+ assists | over ↓ | 62% | 62% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 4+ assists | over ↓ | 88% | 88% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 10+ assists | over ↓ | 15% | 15% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 8+ assists | over ↓ | 15% | 15% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 6+ assists | over ↓ | 38% | 38% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 4+ assists | over ↓ | 72% | 72% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 2+ assists | over ↓ | 95% | 95% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 1+ threes | over ↓ | 95% | 95% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 5+ threes | over ↓ | 8% | 8% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 4+ threes | over ↓ | 17% | 17% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 3+ threes | over ↓ | 35% | 35% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 2+ threes | over ↓ | 59% | 59% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 1+ threes | over ↓ | 85% | 85% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 4+ threes | over ↓ | 5% | 5% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 3+ threes | over ↓ | 11% | 11% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 2+ threes | over ↓ | 28% | 28% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 1+ threes | over ↓ | 62% | 62% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 5+ threes | over ↓ | 16% | 16% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 4+ threes | over ↓ | 30% | 30% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 3+ threes | over ↓ | 52% | 52% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 2+ threes | over ↓ | 76% | 76% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 1+ threes | over ↓ | 93% | 93% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 4+ threes | over ↓ | 9% | 9% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 3+ threes | over ↓ | 9% | 9% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 2+ threes | over ↓ | 7% | 7% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 1+ threes | over ↓ | 24% | 24% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 6+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 5+ threes | over ↓ | 20% | 20% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 4+ threes | over ↓ | 38% | 38% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 3+ threes | over ↓ | 60% | 60% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 2+ threes | over ↓ | 81% | 81% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 5+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 4+ threes | over ↓ | 21% | 21% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 3+ threes | over ↓ | 41% | 41% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 2+ threes | over ↓ | 67% | 67% | +0 | just seen |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 1+ threes | over ↓ | 89% | 89% | +0 | just seen |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 15+ points | over ↑ | 18% | 15% | -3 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 10+ points | over ↑ | 41% | 40% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 5+ points | over ↑ | 82% | 77% | -5 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 20+ points | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 25+ points | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 5+ points | over ↑ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 15+ points | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 10+ points | over ↑ | 64% | 64% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 5+ points | over ↑ | 90% | 91% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 20+ points | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 15+ points | over ↑ | 27% | 30% | +3 | priced in |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 10+ points | over ↑ | 60% | 63% | +3 | priced in |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 20+ points | over ↑ | 23% | 24% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 15+ points | over ↑ | 50% | 50% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 10+ points | over ↑ | 77% | 78% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 35+ points | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 30+ points | over ↑ | 40% | 40% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 25+ points | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 20+ points | over ↑ | 85% | 84% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 30+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 25+ points | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 20+ points | over ↑ | 51% | 51% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 15+ points | over ↑ | 78% | 79% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 10+ points | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 8+ rebounds | over ↑ | 24% | 20% | -4 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 6+ rebounds | over ↑ | 48% | 43% | -5 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 4+ rebounds | over ↑ | 74% | 72% | -2 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 2+ rebounds | over ↑ | 98% | 93% | -5 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 14+ rebounds | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 8+ rebounds | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 12+ rebounds | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 10+ rebounds | over ↑ | 42% | 42% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 8+ rebounds | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 6+ rebounds | over ↑ | 86% | 85% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 4+ rebounds | over ↑ | 98% | 96% | -2 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 6+ rebounds | over ↑ | 7% | 8% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 4+ rebounds | over ↑ | 31% | 31% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 2+ rebounds | over ↑ | 72% | 73% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 6+ rebounds | over ↑ | 15% | 14% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 4+ rebounds | over ↑ | 43% | 43% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 2+ rebounds | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 16+ rebounds | over ↑ | 19% | 20% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 14+ rebounds | over ↑ | 35% | 36% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 12+ rebounds | over ↑ | 55% | 56% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 10+ rebounds | over ↑ | 74% | 76% | +2 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 8+ rebounds | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 6+ rebounds | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 4+ rebounds | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 2+ rebounds | over ↑ | 63% | 65% | +2 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 6+ assists | over ↑ | 9% | 3% | -6 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 4+ assists | over ↑ | 11% | 7% | -4 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 2+ assists | over ↑ | 37% | 34% | -3 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 8+ assists | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 10+ assists | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 6+ assists | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 4+ assists | over ↑ | 28% | 28% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 2+ assists | over ↑ | 68% | 68% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 6+ assists | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 4+ assists | over ↑ | 49% | 49% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 2+ assists | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 6+ assists | over ↑ | 5% | 6% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 4+ assists | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 2+ assists | over ↑ | 71% | 70% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 8+ assists | over ↑ | 31% | 31% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 6+ assists | over ↑ | 62% | 62% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 4+ assists | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 2+ assists | over ↑ | 99% | 99% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 8+ assists | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 6+ assists | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 4+ assists | over ↑ | 53% | 53% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 2+ assists | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 4+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 3+ threes | over ↑ | 24% | 22% | -2 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 2+ threes | over ↑ | 47% | 44% | -3 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 1+ threes | over ↑ | 76% | 75% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 4+ threes | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 3+ threes | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 2+ threes | over ↑ | 32% | 30% | -2 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 1+ threes | over ↑ | 66% | 64% | -2 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 4+ threes | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 3+ threes | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 2+ threes | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 1+ threes | over ↑ | 37% | 37% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 5+ threes | over ↑ | 10% | 11% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 4+ threes | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 3+ threes | over ↑ | 42% | 43% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 2+ threes | over ↑ | 67% | 68% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 1+ threes | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 6+ threes | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 5+ threes | over ↑ | 30% | 31% | +1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 4+ threes | over ↑ | 47% | 47% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 3+ threes | over ↑ | 68% | 68% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 2+ threes | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 5+ threes | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 4+ threes | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 3+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 2+ threes | over ↑ | 33% | 32% | -1 | **NOT PRICED YET** |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 1+ threes | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 30+ points | over ↓ | 8% | 8% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 40+ points | over ↓ | 11% | 11% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 15+ points | over ↓ | 10% | 10% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 10+ points | over ↓ | 33% | 33% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 5+ points | over ↓ | 71% | 71% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 15+ points | over ↓ | 5% | 5% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 10+ points | over ↓ | 21% | 21% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 5+ points | over ↓ | 59% | 59% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 15+ points | over ↓ | 5% | 5% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 10+ points | over ↓ | 21% | 21% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 5+ points | over ↓ | 57% | 57% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 25+ points | over ↓ | 21% | 21% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 20+ points | over ↓ | 45% | 45% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 15+ points | over ↓ | 73% | 73% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 10+ points | over ↓ | 92% | 92% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 20+ points | over ↓ | 7% | 7% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 15+ points | over ↓ | 26% | 26% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 10+ points | over ↓ | 60% | 60% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 35+ points | over ↓ | 24% | 24% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 30+ points | over ↓ | 44% | 44% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 25+ points | over ↓ | 68% | 68% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 20+ points | over ↓ | 86% | 86% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 25+ points | over ↓ | 9% | 9% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 20+ points | over ↓ | 24% | 24% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 15+ points | over ↓ | 50% | 50% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 10+ points | over ↓ | 81% | 81% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 8+ rebounds | over ↓ | 6% | 6% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 6+ rebounds | over ↓ | 11% | 11% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 4+ rebounds | over ↓ | 37% | 37% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 2+ rebounds | over ↓ | 76% | 76% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 10+ rebounds | over ↓ | 23% | 23% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 8+ rebounds | over ↓ | 42% | 42% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 6+ rebounds | over ↓ | 64% | 64% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 4+ rebounds | over ↓ | 86% | 86% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 6+ rebounds | over ↓ | 14% | 14% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 4+ rebounds | over ↓ | 47% | 47% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 2+ rebounds | over ↓ | 81% | 81% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 8+ rebounds | over ↓ | 17% | 17% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 6+ rebounds | over ↓ | 42% | 42% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 4+ rebounds | over ↓ | 74% | 74% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 2+ rebounds | over ↓ | 95% | 95% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 8+ rebounds | over ↓ | 44% | 44% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 6+ rebounds | over ↓ | 72% | 72% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 4+ rebounds | over ↓ | 91% | 91% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 12+ rebounds | over ↓ | 11% | 11% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 10+ rebounds | over ↓ | 25% | 25% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 8+ rebounds | over ↓ | 49% | 49% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 6+ rebounds | over ↓ | 75% | 75% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 4+ rebounds | over ↓ | 93% | 93% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 12+ rebounds | over ↓ | 11% | 11% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 10+ rebounds | over ↓ | 26% | 26% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 8+ rebounds | over ↓ | 5% | 5% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 6+ rebounds | over ↓ | 17% | 17% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 4+ rebounds | over ↓ | 46% | 46% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 2+ rebounds | over ↓ | 86% | 86% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 6+ assists | over ↓ | 5% | 5% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 4+ assists | over ↓ | 6% | 6% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 2+ assists | over ↓ | 36% | 36% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 6+ assists | over ↓ | 5% | 5% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 4+ assists | over ↓ | 5% | 5% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 2+ assists | over ↓ | 27% | 27% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 6+ assists | over ↓ | 5% | 5% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 4+ assists | over ↓ | 4% | 4% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 2+ assists | over ↓ | 25% | 25% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 8+ assists | over ↓ | 6% | 6% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 6+ assists | over ↓ | 22% | 22% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 4+ assists | over ↓ | 55% | 55% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 2+ assists | over ↓ | 89% | 89% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 6+ assists | over ↓ | 3% | 3% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 4+ assists | over ↓ | 17% | 17% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 2+ assists | over ↓ | 58% | 58% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 8+ assists | over ↓ | 33% | 33% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 6+ assists | over ↓ | 62% | 62% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 4+ assists | over ↓ | 88% | 88% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 10+ assists | over ↓ | 15% | 15% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 8+ assists | over ↓ | 15% | 15% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 6+ assists | over ↓ | 38% | 38% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 4+ assists | over ↓ | 72% | 72% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 2+ assists | over ↓ | 95% | 95% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 1+ threes | over ↓ | 95% | 95% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 5+ threes | over ↓ | 8% | 8% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 4+ threes | over ↓ | 17% | 17% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 3+ threes | over ↓ | 35% | 35% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 2+ threes | over ↓ | 59% | 59% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 1+ threes | over ↓ | 85% | 85% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 4+ threes | over ↓ | 5% | 5% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 3+ threes | over ↓ | 11% | 11% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 2+ threes | over ↓ | 28% | 28% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 1+ threes | over ↓ | 62% | 62% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 5+ threes | over ↓ | 16% | 16% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 4+ threes | over ↓ | 30% | 30% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 3+ threes | over ↓ | 52% | 52% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 2+ threes | over ↓ | 76% | 76% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 1+ threes | over ↓ | 93% | 93% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 4+ threes | over ↓ | 9% | 9% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 3+ threes | over ↓ | 9% | 9% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 2+ threes | over ↓ | 7% | 7% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 1+ threes | over ↓ | 24% | 24% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 6+ threes | over ↓ | 10% | 10% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 5+ threes | over ↓ | 20% | 20% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 4+ threes | over ↓ | 38% | 38% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 3+ threes | over ↓ | 60% | 60% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 2+ threes | over ↓ | 81% | 81% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 5+ threes | over ↓ | 10% | 10% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 4+ threes | over ↓ | 21% | 21% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 3+ threes | over ↓ | 41% | 41% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 2+ threes | over ↓ | 67% | 67% | +0 | game started |
+| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 1+ threes | over ↓ | 89% | 89% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 15+ points | over ↑ | 18% | 15% | -3 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 10+ points | over ↑ | 41% | 40% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 5+ points | over ↑ | 82% | 77% | -5 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 20+ points | over ↑ | 13% | 13% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 25+ points | over ↑ | 8% | 9% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 5+ points | over ↑ | 90% | 90% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 15+ points | over ↑ | 32% | 32% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 10+ points | over ↑ | 64% | 64% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 5+ points | over ↑ | 90% | 91% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 20+ points | over ↑ | 10% | 9% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 15+ points | over ↑ | 27% | 30% | +3 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 10+ points | over ↑ | 60% | 63% | +3 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 20+ points | over ↑ | 23% | 24% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 15+ points | over ↑ | 50% | 50% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 10+ points | over ↑ | 77% | 78% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 35+ points | over ↑ | 20% | 20% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 30+ points | over ↑ | 40% | 40% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 25+ points | over ↑ | 65% | 65% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 20+ points | over ↑ | 85% | 84% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 30+ points | over ↑ | 11% | 11% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 25+ points | over ↑ | 25% | 26% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 20+ points | over ↑ | 51% | 51% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 15+ points | over ↑ | 78% | 79% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 10+ points | over ↑ | 94% | 94% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 8+ rebounds | over ↑ | 24% | 20% | -4 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 6+ rebounds | over ↑ | 48% | 43% | -5 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 4+ rebounds | over ↑ | 74% | 72% | -2 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 2+ rebounds | over ↑ | 98% | 93% | -5 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 14+ rebounds | over ↑ | 10% | 10% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 8+ rebounds | over ↑ | 6% | 5% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 12+ rebounds | over ↑ | 23% | 22% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 10+ rebounds | over ↑ | 42% | 42% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 8+ rebounds | over ↑ | 65% | 65% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 6+ rebounds | over ↑ | 86% | 85% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 4+ rebounds | over ↑ | 98% | 96% | -2 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 6+ rebounds | over ↑ | 7% | 8% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 4+ rebounds | over ↑ | 31% | 31% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 2+ rebounds | over ↑ | 72% | 73% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 6+ rebounds | over ↑ | 15% | 14% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 4+ rebounds | over ↑ | 43% | 43% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 2+ rebounds | over ↑ | 83% | 83% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 16+ rebounds | over ↑ | 19% | 20% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 14+ rebounds | over ↑ | 35% | 36% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 12+ rebounds | over ↑ | 55% | 56% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 10+ rebounds | over ↑ | 74% | 76% | +2 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 8+ rebounds | over ↑ | 89% | 89% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 6+ rebounds | over ↑ | 4% | 4% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 4+ rebounds | over ↑ | 21% | 21% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 2+ rebounds | over ↑ | 63% | 65% | +2 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 6+ assists | over ↑ | 9% | 3% | -6 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 4+ assists | over ↑ | 11% | 7% | -4 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 2+ assists | over ↑ | 37% | 34% | -3 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 8+ assists | over ↑ | 5% | 5% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 10+ assists | over ↑ | 14% | 14% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 6+ assists | over ↑ | 7% | 7% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 4+ assists | over ↑ | 28% | 28% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 2+ assists | over ↑ | 68% | 68% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 6+ assists | over ↑ | 18% | 18% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 4+ assists | over ↑ | 49% | 49% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 2+ assists | over ↑ | 86% | 86% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 6+ assists | over ↑ | 5% | 6% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 4+ assists | over ↑ | 25% | 26% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 2+ assists | over ↑ | 71% | 70% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 8+ assists | over ↑ | 31% | 31% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 6+ assists | over ↑ | 62% | 62% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 4+ assists | over ↑ | 87% | 87% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 2+ assists | over ↑ | 99% | 99% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 8+ assists | over ↑ | 6% | 6% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 6+ assists | over ↑ | 20% | 20% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 4+ assists | over ↑ | 53% | 53% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 2+ assists | over ↑ | 89% | 89% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 5+ threes | over ↑ | 6% | 5% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 4+ threes | over ↑ | 11% | 10% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 3+ threes | over ↑ | 24% | 22% | -2 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 2+ threes | over ↑ | 47% | 44% | -3 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 1+ threes | over ↑ | 76% | 75% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 4+ threes | over ↑ | 5% | 5% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 3+ threes | over ↑ | 13% | 13% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 2+ threes | over ↑ | 32% | 30% | -2 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 1+ threes | over ↑ | 66% | 64% | -2 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 4+ threes | over ↑ | 3% | 3% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 3+ threes | over ↑ | 4% | 4% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 2+ threes | over ↑ | 11% | 11% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 1+ threes | over ↑ | 37% | 37% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 5+ threes | over ↑ | 10% | 11% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 4+ threes | over ↑ | 23% | 23% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 3+ threes | over ↑ | 42% | 43% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 2+ threes | over ↑ | 67% | 68% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 1+ threes | over ↑ | 89% | 89% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 6+ threes | over ↑ | 18% | 18% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 5+ threes | over ↑ | 30% | 31% | +1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 4+ threes | over ↑ | 47% | 47% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 3+ threes | over ↑ | 68% | 68% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 2+ threes | over ↑ | 86% | 86% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 5+ threes | over ↑ | 3% | 3% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 4+ threes | over ↑ | 4% | 4% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 3+ threes | over ↑ | 12% | 12% | +0 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 2+ threes | over ↑ | 33% | 32% | -1 | game started |
+| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 1+ threes | over ↑ | 66% | 66% | +0 | game started |
 | 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 20+ points | over ↑ | 6% | 6% | +0 | game started |
 | 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 25+ points | over ↑ | 8% | 8% | +0 | game started |
 | 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 10+ points | over ↑ | 96% | 96% | +0 | game started |
@@ -392,303 +392,303 @@ Updated 2026-12-18 16:06 PT. Status changes in the last 48h for star prop player
 | 12-18 10:51 | NY @ WSH | Alex Sarr (WSH, prop): Active → Day-To-Day | Alex Sarr 3+ threes | over ↓ | 13% | 18% | +5 | game started |
 | 12-18 10:51 | NY @ WSH | Alex Sarr (WSH, prop): Active → Day-To-Day | Alex Sarr 2+ threes | over ↓ | 32% | 38% | +6 | game started |
 | 12-18 10:51 | NY @ WSH | Alex Sarr (WSH, prop): Active → Day-To-Day | Alex Sarr 1+ threes | over ↓ | 64% | 70% | +6 | game started |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 20+ points | over ↓ | 24% | 39% | +15 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 15+ points | over ↓ | 49% | 51% | +2 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 10+ points | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 6+ rebounds | over ↓ | 11% | 29% | +18 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 4+ rebounds | over ↓ | 34% | 90% | +56 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 2+ rebounds | over ↓ | 81% | 96% | +15 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 8+ assists | over ↓ | 63% | 67% | +4 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 6+ assists | over ↓ | 91% | 92% | +1 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 4+ assists | over ↓ | 99% | 99% | +0 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 12+ assists | over ↓ | 20% | 22% | +2 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 10+ assists | over ↓ | 41% | 53% | +12 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 5+ threes | over ↓ | 9% | 26% | +17 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 4+ threes | over ↓ | 18% | 33% | +15 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 3+ threes | over ↓ | 30% | 47% | +17 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 2+ threes | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
-| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 1+ threes | over ↓ | 91% | 95% | +4 | **NOT PRICED YET** |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 20+ points | over ↓ | 11% | 8% | -3 | priced in |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 15+ points | over ↓ | 30% | 27% | -3 | priced in |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 10+ points | over ↓ | 65% | 62% | -3 | priced in |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 8+ rebounds | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 6+ rebounds | over ↓ | 75% | 72% | -3 | priced in |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 4+ rebounds | over ↓ | 94% | 91% | -3 | priced in |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 12+ rebounds | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 10+ rebounds | over ↓ | 29% | 26% | -3 | **NOT PRICED YET** |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 4+ assists | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 2+ assists | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 4+ threes | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 3+ threes | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 2+ threes | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 1+ threes | over ↓ | 57% | 56% | -1 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 20+ points | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 15+ points | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 10+ points | over ↓ | 47% | 42% | -5 | priced in |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 5+ points | over ↓ | 80% | 81% | +1 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 6+ rebounds | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 4+ rebounds | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 2+ rebounds | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 6+ assists | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 4+ assists | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 2+ assists | over ↓ | 68% | 70% | +2 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 4+ threes | over ↓ | 15% | 13% | -2 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 3+ threes | over ↓ | 30% | 28% | -2 | **NOT PRICED YET** |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 2+ threes | over ↓ | 55% | 52% | -3 | priced in |
-| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 1+ threes | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 20+ points | over ↓ | 24% | 39% | +15 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 15+ points | over ↓ | 49% | 51% | +2 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 10+ points | over ↓ | 80% | 80% | +0 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 6+ rebounds | over ↓ | 11% | 29% | +18 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 4+ rebounds | over ↓ | 34% | 90% | +56 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 2+ rebounds | over ↓ | 81% | 96% | +15 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 8+ assists | over ↓ | 63% | 67% | +4 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 6+ assists | over ↓ | 91% | 92% | +1 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 4+ assists | over ↓ | 99% | 99% | +0 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 12+ assists | over ↓ | 20% | 22% | +2 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 10+ assists | over ↓ | 41% | 53% | +12 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 5+ threes | over ↓ | 9% | 26% | +17 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 4+ threes | over ↓ | 18% | 33% | +15 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 3+ threes | over ↓ | 30% | 47% | +17 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 2+ threes | over ↓ | 58% | 58% | +0 | game started |
+| 12-18 10:51 | LAC @ MIA | Davion Mitchell (MIA, prop): Active → Day-To-Day | Davion Mitchell 1+ threes | over ↓ | 91% | 95% | +4 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 20+ points | over ↓ | 11% | 8% | -3 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 15+ points | over ↓ | 30% | 27% | -3 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 10+ points | over ↓ | 65% | 62% | -3 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 8+ rebounds | over ↓ | 47% | 47% | +0 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 6+ rebounds | over ↓ | 75% | 72% | -3 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 4+ rebounds | over ↓ | 94% | 91% | -3 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 12+ rebounds | over ↓ | 13% | 12% | -1 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 10+ rebounds | over ↓ | 29% | 26% | -3 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 6+ assists | over ↓ | 3% | 3% | +0 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 4+ assists | over ↓ | 12% | 11% | -1 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 2+ assists | over ↓ | 49% | 50% | +1 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 4+ threes | over ↓ | 4% | 3% | -1 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 3+ threes | over ↓ | 8% | 8% | +0 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 2+ threes | over ↓ | 23% | 22% | -1 | game started |
+| 12-18 09:39 | ORL @ BKN | Wendell Carter Jr. (ORL, prop): Active → Day-To-Day | Wendell Carter Jr. 1+ threes | over ↓ | 57% | 56% | -1 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 20+ points | over ↓ | 8% | 6% | -2 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 15+ points | over ↓ | 20% | 19% | -1 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 10+ points | over ↓ | 47% | 42% | -5 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 5+ points | over ↓ | 80% | 81% | +1 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 6+ rebounds | over ↓ | 6% | 6% | +0 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 4+ rebounds | over ↓ | 22% | 21% | -1 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 2+ rebounds | over ↓ | 64% | 63% | -1 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 6+ assists | over ↓ | 7% | 7% | +0 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 4+ assists | over ↓ | 25% | 26% | +1 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 2+ assists | over ↓ | 68% | 70% | +2 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 5+ threes | over ↓ | 7% | 7% | +0 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 4+ threes | over ↓ | 15% | 13% | -2 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 3+ threes | over ↓ | 30% | 28% | -2 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 2+ threes | over ↓ | 55% | 52% | -3 | game started |
+| 12-18 07:41 | ORL @ BKN | Egor Dëmin (BKN, prop): Active → Day-To-Day | Egor Dëmin 1+ threes | over ↓ | 84% | 83% | -1 | game started |
 | 12-18 06:50 | SEA @ PIT | Blake Lizotte (PIT, prop): Out → Day-To-Day | Blake Lizotte 2+ goals | over ↑ | 2% | 4% | +2 | game started |
 | 12-18 06:50 | SEA @ PIT | Blake Lizotte (PIT, prop): Out → Day-To-Day | Blake Lizotte 1+ goals | over ↑ | 15% | 18% | +3 | game started |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 30+ points | over ↓ | 19% | 23% | +4 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 25+ points | over ↓ | 38% | 50% | +12 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 20+ points | over ↓ | 63% | 73% | +10 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 15+ points | over ↓ | 85% | 88% | +3 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 8+ rebounds | over ↓ | 9% | 13% | +4 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 6+ rebounds | over ↓ | 25% | 32% | +7 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 4+ rebounds | over ↓ | 57% | 61% | +4 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 2+ rebounds | over ↓ | 90% | 94% | +4 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 8+ assists | over ↓ | 13% | 16% | +3 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 6+ assists | over ↓ | 34% | 37% | +3 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 4+ assists | over ↓ | 68% | 66% | -2 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 2+ assists | over ↓ | 94% | 96% | +2 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 5+ threes | over ↓ | 16% | 20% | +4 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 4+ threes | over ↓ | 31% | 32% | +1 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 3+ threes | over ↓ | 51% | 53% | +2 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 2+ threes | over ↓ | 74% | 81% | +7 | **NOT PRICED YET** |
-| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 1+ threes | over ↓ | 93% | 96% | +3 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 40+ points | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 35+ points | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 30+ points | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 25+ points | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 8+ rebounds | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ rebounds | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ rebounds | over ↓ | 90% | 88% | -2 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 10+ rebounds | over ↓ | 16% | 18% | +2 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 8+ assists | over ↓ | 42% | 39% | -3 | priced in |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ assists | over ↓ | 71% | 67% | -4 | priced in |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ assists | over ↓ | 92% | 89% | -3 | priced in |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 12+ assists | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 10+ assists | over ↓ | 21% | 18% | -3 | priced in |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 7+ threes | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ threes | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 5+ threes | over ↓ | 39% | 40% | +1 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ threes | over ↓ | 58% | 59% | +1 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 3+ threes | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
-| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 2+ threes | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 30+ points | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 40+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 15+ points | over ↑ | 9% | 10% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 10+ points | over ↑ | 25% | 33% | +8 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 5+ points | over ↑ | 62% | 71% | +9 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 15+ points | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 10+ points | over ↑ | 23% | 21% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 5+ points | over ↑ | 63% | 59% | -4 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 15+ points | over ↑ | 4% | 5% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 10+ points | over ↑ | 16% | 21% | +5 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 5+ points | over ↑ | 53% | 57% | +4 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 25+ points | over ↑ | 23% | 21% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 20+ points | over ↑ | 47% | 45% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 15+ points | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 10+ points | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 20+ points | over ↑ | 9% | 7% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 15+ points | over ↑ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 10+ points | over ↑ | 61% | 60% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 35+ points | over ↑ | 24% | 24% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 30+ points | over ↑ | 45% | 44% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 25+ points | over ↑ | 69% | 68% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 20+ points | over ↑ | 88% | 86% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 25+ points | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 20+ points | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 15+ points | over ↑ | 52% | 50% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 10+ points | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 6+ rebounds | over ↑ | 9% | 11% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 4+ rebounds | over ↑ | 31% | 37% | +6 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 2+ rebounds | over ↑ | 72% | 76% | +4 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 10+ rebounds | over ↑ | 22% | 23% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 8+ rebounds | over ↑ | 41% | 42% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 6+ rebounds | over ↑ | 66% | 64% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 4+ rebounds | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 6+ rebounds | over ↑ | 12% | 14% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 4+ rebounds | over ↑ | 36% | 47% | +11 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 2+ rebounds | over ↑ | 77% | 81% | +4 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 8+ rebounds | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 6+ rebounds | over ↑ | 42% | 42% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 4+ rebounds | over ↑ | 76% | 74% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 2+ rebounds | over ↑ | 96% | 95% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 8+ rebounds | over ↑ | 48% | 44% | -4 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 6+ rebounds | over ↑ | 74% | 72% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 4+ rebounds | over ↑ | 92% | 91% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 12+ rebounds | over ↑ | 14% | 11% | -3 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 10+ rebounds | over ↑ | 29% | 25% | -4 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 8+ rebounds | over ↑ | 51% | 49% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 6+ rebounds | over ↑ | 77% | 75% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 4+ rebounds | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 12+ rebounds | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 10+ rebounds | over ↑ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 8+ rebounds | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 6+ rebounds | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 4+ rebounds | over ↑ | 49% | 46% | -3 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 2+ rebounds | over ↑ | 87% | 86% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 6+ assists | over ↑ | 2% | 5% | +3 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 4+ assists | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 2+ assists | over ↑ | 34% | 36% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 6+ assists | over ↑ | 2% | 5% | +3 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 4+ assists | over ↑ | 3% | 5% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 2+ assists | over ↑ | 23% | 27% | +4 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 6+ assists | over ↑ | 2% | 5% | +3 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 4+ assists | over ↑ | 2% | 4% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 2+ assists | over ↑ | 16% | 25% | +9 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 8+ assists | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 6+ assists | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 4+ assists | over ↑ | 56% | 55% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 2+ assists | over ↑ | 90% | 89% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 6+ assists | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 4+ assists | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 2+ assists | over ↑ | 63% | 58% | -5 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 8+ assists | over ↑ | 37% | 33% | -4 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 6+ assists | over ↑ | 66% | 62% | -4 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 4+ assists | over ↑ | 89% | 88% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 10+ assists | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 8+ assists | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 6+ assists | over ↑ | 41% | 38% | -3 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 4+ assists | over ↑ | 74% | 72% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 2+ assists | over ↑ | 96% | 95% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 1+ threes | over ↑ | 95% | 95% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 5+ threes | over ↑ | 6% | 8% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 4+ threes | over ↑ | 14% | 17% | +3 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 3+ threes | over ↑ | 27% | 35% | +8 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 2+ threes | over ↑ | 51% | 59% | +8 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 1+ threes | over ↑ | 78% | 85% | +7 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 4+ threes | over ↑ | 4% | 5% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 3+ threes | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 2+ threes | over ↑ | 26% | 28% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 1+ threes | over ↑ | 60% | 62% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 5+ threes | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 4+ threes | over ↑ | 29% | 30% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 3+ threes | over ↑ | 50% | 52% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 2+ threes | over ↑ | 74% | 76% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 1+ threes | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 4+ threes | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 3+ threes | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 2+ threes | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 1+ threes | over ↑ | 29% | 24% | -5 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 6+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 5+ threes | over ↑ | 22% | 20% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 4+ threes | over ↑ | 38% | 38% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 3+ threes | over ↑ | 59% | 60% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 2+ threes | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 5+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 4+ threes | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 3+ threes | over ↑ | 42% | 41% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 2+ threes | over ↑ | 66% | 67% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 1+ threes | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 30+ points | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 40+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 15+ points | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 10+ points | over ↓ | 25% | 33% | +8 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 5+ points | over ↓ | 62% | 71% | +9 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 15+ points | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 10+ points | over ↓ | 23% | 21% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 5+ points | over ↓ | 63% | 59% | -4 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 15+ points | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 10+ points | over ↓ | 16% | 21% | +5 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 5+ points | over ↓ | 53% | 57% | +4 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 25+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 20+ points | over ↓ | 23% | 25% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 15+ points | over ↓ | 47% | 50% | +3 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 10+ points | over ↓ | 79% | 81% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 25+ points | over ↓ | 23% | 21% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 20+ points | over ↓ | 47% | 45% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 15+ points | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 10+ points | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 20+ points | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 15+ points | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 10+ points | over ↓ | 61% | 60% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 35+ points | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 30+ points | over ↓ | 45% | 44% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 25+ points | over ↓ | 69% | 68% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 20+ points | over ↓ | 88% | 86% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 6+ rebounds | over ↓ | 9% | 11% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 4+ rebounds | over ↓ | 31% | 37% | +6 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 2+ rebounds | over ↓ | 72% | 76% | +4 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 10+ rebounds | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 8+ rebounds | over ↓ | 41% | 42% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 6+ rebounds | over ↓ | 66% | 64% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 4+ rebounds | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 6+ rebounds | over ↓ | 12% | 14% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 4+ rebounds | over ↓ | 36% | 47% | +11 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 2+ rebounds | over ↓ | 77% | 81% | +4 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 6+ rebounds | over ↓ | 8% | 10% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 4+ rebounds | over ↓ | 29% | 31% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 2+ rebounds | over ↓ | 72% | 75% | +3 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 8+ rebounds | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 6+ rebounds | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 4+ rebounds | over ↓ | 76% | 74% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 2+ rebounds | over ↓ | 96% | 95% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 8+ rebounds | over ↓ | 48% | 44% | -4 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 6+ rebounds | over ↓ | 74% | 72% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 4+ rebounds | over ↓ | 92% | 91% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 12+ rebounds | over ↓ | 14% | 11% | -3 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 10+ rebounds | over ↓ | 29% | 25% | -4 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 8+ rebounds | over ↓ | 51% | 49% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 6+ rebounds | over ↓ | 77% | 75% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 4+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 12+ rebounds | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 10+ rebounds | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 6+ assists | over ↓ | 2% | 5% | +3 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 4+ assists | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 2+ assists | over ↓ | 34% | 36% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 6+ assists | over ↓ | 2% | 5% | +3 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 4+ assists | over ↓ | 3% | 5% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 2+ assists | over ↓ | 23% | 27% | +4 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 6+ assists | over ↓ | 2% | 5% | +3 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 4+ assists | over ↓ | 2% | 4% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 2+ assists | over ↓ | 16% | 25% | +9 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 8+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 6+ assists | over ↓ | 25% | 27% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 4+ assists | over ↓ | 55% | 57% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 2+ assists | over ↓ | 91% | 90% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 8+ assists | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 6+ assists | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 4+ assists | over ↓ | 56% | 55% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 2+ assists | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 6+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 4+ assists | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 2+ assists | over ↓ | 63% | 58% | -5 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 8+ assists | over ↓ | 37% | 33% | -4 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 6+ assists | over ↓ | 66% | 62% | -4 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 4+ assists | over ↓ | 89% | 88% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 10+ assists | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 1+ threes | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 5+ threes | over ↓ | 6% | 8% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 4+ threes | over ↓ | 14% | 17% | +3 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 3+ threes | over ↓ | 27% | 35% | +8 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 2+ threes | over ↓ | 51% | 59% | +8 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 1+ threes | over ↓ | 78% | 85% | +7 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 4+ threes | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 3+ threes | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 2+ threes | over ↓ | 26% | 28% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 1+ threes | over ↓ | 60% | 62% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 5+ threes | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 4+ threes | over ↓ | 21% | 23% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 3+ threes | over ↓ | 40% | 42% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 2+ threes | over ↓ | 64% | 68% | +4 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 1+ threes | over ↓ | 88% | 89% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 5+ threes | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 4+ threes | over ↓ | 29% | 30% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 3+ threes | over ↓ | 50% | 52% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 2+ threes | over ↓ | 74% | 76% | +2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 1+ threes | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 4+ threes | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 3+ threes | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 2+ threes | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 1+ threes | over ↓ | 29% | 24% | -5 | priced in |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 6+ threes | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 5+ threes | over ↓ | 22% | 20% | -2 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 4+ threes | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 3+ threes | over ↓ | 59% | 60% | +1 | **NOT PRICED YET** |
-| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 2+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 30+ points | over ↓ | 19% | 23% | +4 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 25+ points | over ↓ | 38% | 50% | +12 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 20+ points | over ↓ | 63% | 73% | +10 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 15+ points | over ↓ | 85% | 88% | +3 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 8+ rebounds | over ↓ | 9% | 13% | +4 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 6+ rebounds | over ↓ | 25% | 32% | +7 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 4+ rebounds | over ↓ | 57% | 61% | +4 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 2+ rebounds | over ↓ | 90% | 94% | +4 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 8+ assists | over ↓ | 13% | 16% | +3 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 6+ assists | over ↓ | 34% | 37% | +3 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 4+ assists | over ↓ | 68% | 66% | -2 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 2+ assists | over ↓ | 94% | 96% | +2 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 5+ threes | over ↓ | 16% | 20% | +4 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 4+ threes | over ↓ | 31% | 32% | +1 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 3+ threes | over ↓ | 51% | 53% | +2 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 2+ threes | over ↓ | 74% | 81% | +7 | game started |
+| 12-18 05:56 | PHX @ MIL | Tyler Herro (MIL, prop): Active → Day-To-Day | Tyler Herro 1+ threes | over ↓ | 93% | 96% | +3 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 40+ points | over ↓ | 23% | 23% | +0 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 35+ points | over ↓ | 42% | 41% | -1 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 30+ points | over ↓ | 64% | 63% | -1 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 25+ points | over ↓ | 84% | 83% | -1 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 8+ rebounds | over ↓ | 37% | 37% | +0 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ rebounds | over ↓ | 65% | 65% | +0 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ rebounds | over ↓ | 90% | 88% | -2 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 10+ rebounds | over ↓ | 16% | 18% | +2 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 8+ assists | over ↓ | 42% | 39% | -3 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ assists | over ↓ | 71% | 67% | -4 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ assists | over ↓ | 92% | 89% | -3 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 12+ assists | over ↓ | 9% | 7% | -2 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 10+ assists | over ↓ | 21% | 18% | -3 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 7+ threes | over ↓ | 14% | 14% | +0 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ threes | over ↓ | 24% | 24% | +0 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 5+ threes | over ↓ | 39% | 40% | +1 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ threes | over ↓ | 58% | 59% | +1 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 3+ threes | over ↓ | 78% | 78% | +0 | game started |
+| 12-18 05:56 | LAL @ MIN | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 2+ threes | over ↓ | 91% | 91% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 30+ points | over ↑ | 9% | 8% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 40+ points | over ↑ | 11% | 11% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 15+ points | over ↑ | 9% | 10% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 10+ points | over ↑ | 25% | 33% | +8 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 5+ points | over ↑ | 62% | 71% | +9 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 15+ points | over ↑ | 6% | 5% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 10+ points | over ↑ | 23% | 21% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 5+ points | over ↑ | 63% | 59% | -4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 15+ points | over ↑ | 4% | 5% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 10+ points | over ↑ | 16% | 21% | +5 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 5+ points | over ↑ | 53% | 57% | +4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 25+ points | over ↑ | 23% | 21% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 20+ points | over ↑ | 47% | 45% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 15+ points | over ↑ | 74% | 73% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 10+ points | over ↑ | 92% | 92% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 20+ points | over ↑ | 9% | 7% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 15+ points | over ↑ | 27% | 26% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 10+ points | over ↑ | 61% | 60% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 35+ points | over ↑ | 24% | 24% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 30+ points | over ↑ | 45% | 44% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 25+ points | over ↑ | 69% | 68% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 20+ points | over ↑ | 88% | 86% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 25+ points | over ↑ | 10% | 9% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 20+ points | over ↑ | 25% | 24% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 15+ points | over ↑ | 52% | 50% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 10+ points | over ↑ | 81% | 81% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 6+ rebounds | over ↑ | 9% | 11% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 4+ rebounds | over ↑ | 31% | 37% | +6 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 2+ rebounds | over ↑ | 72% | 76% | +4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 10+ rebounds | over ↑ | 22% | 23% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 8+ rebounds | over ↑ | 41% | 42% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 6+ rebounds | over ↑ | 66% | 64% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 4+ rebounds | over ↑ | 86% | 86% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 6+ rebounds | over ↑ | 12% | 14% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 4+ rebounds | over ↑ | 36% | 47% | +11 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 2+ rebounds | over ↑ | 77% | 81% | +4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 8+ rebounds | over ↑ | 18% | 17% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 6+ rebounds | over ↑ | 42% | 42% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 4+ rebounds | over ↑ | 76% | 74% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 2+ rebounds | over ↑ | 96% | 95% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 8+ rebounds | over ↑ | 48% | 44% | -4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 6+ rebounds | over ↑ | 74% | 72% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 4+ rebounds | over ↑ | 92% | 91% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 12+ rebounds | over ↑ | 14% | 11% | -3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 10+ rebounds | over ↑ | 29% | 25% | -4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 8+ rebounds | over ↑ | 51% | 49% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 6+ rebounds | over ↑ | 77% | 75% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 4+ rebounds | over ↑ | 93% | 93% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 12+ rebounds | over ↑ | 12% | 11% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 10+ rebounds | over ↑ | 27% | 26% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 8+ rebounds | over ↑ | 6% | 5% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 6+ rebounds | over ↑ | 18% | 17% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 4+ rebounds | over ↑ | 49% | 46% | -3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 2+ rebounds | over ↑ | 87% | 86% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 6+ assists | over ↑ | 2% | 5% | +3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 4+ assists | over ↑ | 6% | 6% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 2+ assists | over ↑ | 34% | 36% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 6+ assists | over ↑ | 2% | 5% | +3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 4+ assists | over ↑ | 3% | 5% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Mitchell Robinson 2+ assists | over ↑ | 23% | 27% | +4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 6+ assists | over ↑ | 2% | 5% | +3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 4+ assists | over ↑ | 2% | 4% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 2+ assists | over ↑ | 16% | 25% | +9 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 8+ assists | over ↑ | 7% | 6% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 6+ assists | over ↑ | 23% | 22% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 4+ assists | over ↑ | 56% | 55% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 2+ assists | over ↑ | 90% | 89% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 6+ assists | over ↑ | 4% | 3% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 4+ assists | over ↑ | 18% | 17% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 2+ assists | over ↑ | 63% | 58% | -5 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 8+ assists | over ↑ | 37% | 33% | -4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 6+ assists | over ↑ | 66% | 62% | -4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 4+ assists | over ↑ | 89% | 88% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 10+ assists | over ↑ | 16% | 15% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 8+ assists | over ↑ | 16% | 15% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 6+ assists | over ↑ | 41% | 38% | -3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 4+ assists | over ↑ | 74% | 72% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 2+ assists | over ↑ | 96% | 95% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 1+ threes | over ↑ | 95% | 95% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 5+ threes | over ↑ | 6% | 8% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 4+ threes | over ↑ | 14% | 17% | +3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 3+ threes | over ↑ | 27% | 35% | +8 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 2+ threes | over ↑ | 51% | 59% | +8 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Sam Hauser 1+ threes | over ↑ | 78% | 85% | +7 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 4+ threes | over ↑ | 4% | 5% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 3+ threes | over ↑ | 12% | 11% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 2+ threes | over ↑ | 26% | 28% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jordan Walsh 1+ threes | over ↑ | 60% | 62% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 5+ threes | over ↑ | 15% | 16% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 4+ threes | over ↑ | 29% | 30% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 3+ threes | over ↑ | 50% | 52% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 2+ threes | over ↑ | 74% | 76% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Paul George 1+ threes | over ↑ | 93% | 93% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 4+ threes | over ↑ | 8% | 9% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 3+ threes | over ↑ | 8% | 9% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 2+ threes | over ↑ | 8% | 7% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Neemias Queta 1+ threes | over ↑ | 29% | 24% | -5 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 6+ threes | over ↑ | 11% | 10% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 5+ threes | over ↑ | 22% | 20% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 4+ threes | over ↑ | 38% | 38% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 3+ threes | over ↑ | 59% | 60% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Jayson Tatum 2+ threes | over ↑ | 81% | 81% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 5+ threes | over ↑ | 11% | 10% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 4+ threes | over ↑ | 22% | 21% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 3+ threes | over ↑ | 42% | 41% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 2+ threes | over ↑ | 66% | 67% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Payton Pritchard (BOS, prop): Active → Out | Derrick White 1+ threes | over ↑ | 89% | 89% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 30+ points | over ↓ | 9% | 8% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 40+ points | over ↓ | 11% | 11% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 15+ points | over ↓ | 9% | 10% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 10+ points | over ↓ | 25% | 33% | +8 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 5+ points | over ↓ | 62% | 71% | +9 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 15+ points | over ↓ | 6% | 5% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 10+ points | over ↓ | 23% | 21% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 5+ points | over ↓ | 63% | 59% | -4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 15+ points | over ↓ | 4% | 5% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 10+ points | over ↓ | 16% | 21% | +5 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 5+ points | over ↓ | 53% | 57% | +4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 25+ points | over ↓ | 9% | 9% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 20+ points | over ↓ | 23% | 25% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 15+ points | over ↓ | 47% | 50% | +3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 10+ points | over ↓ | 79% | 81% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 25+ points | over ↓ | 23% | 21% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 20+ points | over ↓ | 47% | 45% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 15+ points | over ↓ | 74% | 73% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 10+ points | over ↓ | 92% | 92% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 20+ points | over ↓ | 9% | 7% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 15+ points | over ↓ | 27% | 26% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 10+ points | over ↓ | 61% | 60% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 35+ points | over ↓ | 24% | 24% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 30+ points | over ↓ | 45% | 44% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 25+ points | over ↓ | 69% | 68% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 20+ points | over ↓ | 88% | 86% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 6+ rebounds | over ↓ | 9% | 11% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 4+ rebounds | over ↓ | 31% | 37% | +6 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 2+ rebounds | over ↓ | 72% | 76% | +4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 10+ rebounds | over ↓ | 22% | 23% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 8+ rebounds | over ↓ | 41% | 42% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 6+ rebounds | over ↓ | 66% | 64% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 4+ rebounds | over ↓ | 86% | 86% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 6+ rebounds | over ↓ | 12% | 14% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 4+ rebounds | over ↓ | 36% | 47% | +11 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 2+ rebounds | over ↓ | 77% | 81% | +4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 6+ rebounds | over ↓ | 8% | 10% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 4+ rebounds | over ↓ | 29% | 31% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 2+ rebounds | over ↓ | 72% | 75% | +3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 8+ rebounds | over ↓ | 18% | 17% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 6+ rebounds | over ↓ | 42% | 42% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 4+ rebounds | over ↓ | 76% | 74% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 2+ rebounds | over ↓ | 96% | 95% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 8+ rebounds | over ↓ | 48% | 44% | -4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 6+ rebounds | over ↓ | 74% | 72% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 4+ rebounds | over ↓ | 92% | 91% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 12+ rebounds | over ↓ | 14% | 11% | -3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 10+ rebounds | over ↓ | 29% | 25% | -4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 8+ rebounds | over ↓ | 51% | 49% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 6+ rebounds | over ↓ | 77% | 75% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 4+ rebounds | over ↓ | 93% | 93% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 12+ rebounds | over ↓ | 12% | 11% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 10+ rebounds | over ↓ | 27% | 26% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 6+ assists | over ↓ | 2% | 5% | +3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 4+ assists | over ↓ | 6% | 6% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 2+ assists | over ↓ | 34% | 36% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 6+ assists | over ↓ | 2% | 5% | +3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 4+ assists | over ↓ | 3% | 5% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Mitchell Robinson 2+ assists | over ↓ | 23% | 27% | +4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 6+ assists | over ↓ | 2% | 5% | +3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 4+ assists | over ↓ | 2% | 4% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 2+ assists | over ↓ | 16% | 25% | +9 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 8+ assists | over ↓ | 8% | 8% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 6+ assists | over ↓ | 25% | 27% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 4+ assists | over ↓ | 55% | 57% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 2+ assists | over ↓ | 91% | 90% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 8+ assists | over ↓ | 7% | 6% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 6+ assists | over ↓ | 23% | 22% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 4+ assists | over ↓ | 56% | 55% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 2+ assists | over ↓ | 90% | 89% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 6+ assists | over ↓ | 4% | 3% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 4+ assists | over ↓ | 18% | 17% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 2+ assists | over ↓ | 63% | 58% | -5 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 8+ assists | over ↓ | 37% | 33% | -4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 6+ assists | over ↓ | 66% | 62% | -4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 4+ assists | over ↓ | 89% | 88% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 10+ assists | over ↓ | 16% | 15% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 1+ threes | over ↓ | 95% | 95% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 5+ threes | over ↓ | 6% | 8% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 4+ threes | over ↓ | 14% | 17% | +3 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 3+ threes | over ↓ | 27% | 35% | +8 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 2+ threes | over ↓ | 51% | 59% | +8 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Sam Hauser 1+ threes | over ↓ | 78% | 85% | +7 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 4+ threes | over ↓ | 4% | 5% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 3+ threes | over ↓ | 12% | 11% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 2+ threes | over ↓ | 26% | 28% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jordan Walsh 1+ threes | over ↓ | 60% | 62% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 5+ threes | over ↓ | 11% | 11% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 4+ threes | over ↓ | 21% | 23% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 3+ threes | over ↓ | 40% | 42% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 2+ threes | over ↓ | 64% | 68% | +4 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Payton Pritchard 1+ threes | over ↓ | 88% | 89% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 5+ threes | over ↓ | 15% | 16% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 4+ threes | over ↓ | 29% | 30% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 3+ threes | over ↓ | 50% | 52% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 2+ threes | over ↓ | 74% | 76% | +2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Paul George 1+ threes | over ↓ | 93% | 93% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 4+ threes | over ↓ | 8% | 9% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 3+ threes | over ↓ | 8% | 9% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 2+ threes | over ↓ | 8% | 7% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Neemias Queta 1+ threes | over ↓ | 29% | 24% | -5 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 6+ threes | over ↓ | 11% | 10% | -1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 5+ threes | over ↓ | 22% | 20% | -2 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 4+ threes | over ↓ | 38% | 38% | +0 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 3+ threes | over ↓ | 59% | 60% | +1 | game started |
+| 12-18 04:55 | UTAH @ BOS | Derrick White (BOS, prop): Out → Active | Jayson Tatum 2+ threes | over ↓ | 81% | 81% | +0 | game started |
 | 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | Allen Graves 5+ points | over ↑ | 84% | 85% | +1 | game started |
 | 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 30+ points | over ↑ | 18% | 16% | -2 | game started |
 | 12-18 04:55 | GS @ TOR | Scottie Barnes (TOR, regular 12%): Active → Out | RJ Barrett 25+ points | over ↑ | 35% | 36% | +1 | game started |
