@@ -1,104 +1,104 @@
 # Injury news vs line moves
 
-Updated 2026-12-19 03:36 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-19 04:10 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 15+ points | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 10+ points | over ↓ | 20% | 20% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 5+ points | over ↓ | 59% | 59% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 20+ points | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 15+ points | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 10+ points | over ↓ | 47% | 47% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 5+ points | over ↓ | 83% | 83% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 25+ points | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 20+ points | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 15+ points | over ↓ | 66% | 66% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 10+ points | over ↓ | 89% | 89% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 5+ points | over ↓ | 83% | 83% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 15+ points | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 10+ points | over ↓ | 43% | 43% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 5+ points | over ↓ | 80% | 80% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 20+ points | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 15+ points | over ↓ | 15% | 15% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 10+ points | over ↓ | 41% | 41% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 25+ points | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 20+ points | over ↓ | 25% | 25% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 15+ points | over ↓ | 51% | 51% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 10+ points | over ↓ | 79% | 79% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 8+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 8+ rebounds | over ↓ | 30% | 30% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 6+ rebounds | over ↓ | 51% | 51% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 4+ rebounds | over ↓ | 79% | 79% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 2+ rebounds | over ↓ | 96% | 96% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 8+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 6+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 4+ rebounds | over ↓ | 62% | 62% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 2+ rebounds | over ↓ | 89% | 89% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 14+ rebounds | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 12+ rebounds | over ↓ | 31% | 31% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 10+ rebounds | over ↓ | 49% | 49% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 8+ rebounds | over ↓ | 72% | 72% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 6+ rebounds | over ↓ | 89% | 89% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 6+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 4+ rebounds | over ↓ | 25% | 25% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 2+ rebounds | over ↓ | 69% | 69% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 12+ rebounds | over ↓ | 19% | 19% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 10+ rebounds | over ↓ | 37% | 37% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 8+ rebounds | over ↓ | 60% | 60% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 6+ rebounds | over ↓ | 82% | 82% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 4+ rebounds | over ↓ | 94% | 94% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 6+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 4+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 2+ rebounds | over ↓ | 84% | 84% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 6+ assists | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 4+ assists | over ↓ | 35% | 35% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 2+ assists | over ↓ | 76% | 76% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 6+ assists | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 4+ assists | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 2+ assists | over ↓ | 35% | 35% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 4+ assists | over ↓ | 21% | 21% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 2+ assists | over ↓ | 58% | 58% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 6+ assists | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 4+ assists | over ↓ | 24% | 24% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 2+ assists | over ↓ | 69% | 69% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 8+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 6+ assists | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 4+ assists | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 2+ assists | over ↓ | 85% | 85% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 5+ threes | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 4+ threes | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 3+ threes | over ↓ | 31% | 31% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 2+ threes | over ↓ | 53% | 53% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 5+ threes | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 4+ threes | over ↓ | 21% | 21% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 3+ threes | over ↓ | 40% | 40% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 2+ threes | over ↓ | 63% | 63% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 1+ threes | over ↓ | 88% | 88% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 5+ threes | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 4+ threes | over ↓ | 13% | 13% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 3+ threes | over ↓ | 28% | 28% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 2+ threes | over ↓ | 50% | 50% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 5+ threes | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 4+ threes | over ↓ | 33% | 33% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 3+ threes | over ↓ | 54% | 54% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 2+ threes | over ↓ | 77% | 77% | +0 | just seen |
-| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 1+ threes | over ↓ | 93% | 93% | +0 | just seen |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 15+ points | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 10+ points | over ↓ | 20% | 21% | +1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 5+ points | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 20+ points | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 15+ points | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 10+ points | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 5+ points | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 25+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 20+ points | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 15+ points | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 10+ points | over ↓ | 89% | 88% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 5+ points | over ↓ | 83% | 82% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 15+ points | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 10+ points | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 5+ points | over ↓ | 80% | 79% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 20+ points | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 15+ points | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 10+ points | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 25+ points | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 20+ points | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 15+ points | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 10+ points | over ↓ | 79% | 78% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 8+ rebounds | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 8+ rebounds | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 6+ rebounds | over ↓ | 51% | 52% | +1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 4+ rebounds | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 2+ rebounds | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 8+ rebounds | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 6+ rebounds | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 4+ rebounds | over ↓ | 62% | 60% | -2 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 2+ rebounds | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 14+ rebounds | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 12+ rebounds | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 10+ rebounds | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 8+ rebounds | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 6+ rebounds | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 6+ rebounds | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 4+ rebounds | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 2+ rebounds | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 12+ rebounds | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 10+ rebounds | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 8+ rebounds | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 6+ rebounds | over ↓ | 82% | 81% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 4+ rebounds | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 6+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 4+ rebounds | over ↓ | 42% | 43% | +1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 2+ rebounds | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 6+ assists | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 4+ assists | over ↓ | 35% | 33% | -2 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 2+ assists | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 6+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 4+ assists | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 2+ assists | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 6+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 4+ assists | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Moussa Diabaté 2+ assists | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 6+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 4+ assists | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 2+ assists | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 8+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 6+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 4+ assists | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 2+ assists | over ↓ | 85% | 84% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 5+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 4+ threes | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 3+ threes | over ↓ | 31% | 32% | +1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 2+ threes | over ↓ | 53% | 54% | +1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Christian Anderson Jr. 1+ threes | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 5+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 4+ threes | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 3+ threes | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 2+ threes | over ↓ | 63% | 64% | +1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Naz Reid 1+ threes | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 5+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 4+ threes | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 3+ threes | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 2+ threes | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grant Williams 1+ threes | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 5+ threes | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 4+ threes | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 3+ threes | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 2+ threes | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
+| 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 1+ threes | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 90+ rushing yards | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 80+ rushing yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 75+ rushing yards | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 70+ rushing yards | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 60+ rushing yards | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 70+ rushing yards | over ↓ | 53% | 52% | -1 | **NOT PRICED YET** |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 60+ rushing yards | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 50+ rushing yards | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 40+ rushing yards | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 40+ rushing yards | over ↓ | 84% | 85% | +1 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 150+ rushing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 140+ rushing yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 130+ rushing yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 130+ rushing yards | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 120+ rushing yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 110+ rushing yards | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 100+ rushing yards | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
@@ -112,7 +112,7 @@ Updated 2026-12-19 03:36 PT. Status changes in the last 48h for star prop player
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 7+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 6+ receptions | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 5+ receptions | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 4+ receptions | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 4+ receptions | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 3+ receptions | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 2+ receptions | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
 | 12-18 21:40 | BOS @ NJ | Charlie McAvoy (BOS, prop): Active → Day-To-Day | Charlie McAvoy 2+ goals | over ↓ | 1% | 1% | +0 | **NOT PRICED YET** |
