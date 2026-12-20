@@ -1,8 +1,15 @@
 # Line moves (last 48h)
-Updated 2026-12-20 12:13 PT.
+Updated 2026-12-20 13:24 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 13:24 | GS @ MIL | Stephen Curry | 4+ rebounds | 6h → 3h | 43.0 → 48.0 | +5.0 | 49.2 | Market moving toward model (edge shrinking) |
+| 12-20 13:24 | GS @ MIL | Stephen Curry | 25+ points | 6h → 3h | 58.0 → 53.0 | -5.0 | 57.4 | Market moving away from model (edge growing) |
+| 12-20 13:24 | DET @ MIN | Amon-Ra St. Brown | 70+ receiving yards | 6h → 3h | 58.0 → 54.0 | -4.0 | 52.1 | Market moving toward model (edge shrinking) |
+| 12-20 13:24 | DET @ MIN | Amon-Ra St. Brown | 80+ receiving yards | 6h → 3h | 48.0 → 44.0 | -4.0 | 41.4 | Market moving toward model (edge shrinking) |
+| 12-20 13:24 | DET @ MIN | Justin Jefferson | 85+ receiving yards | 6h → 3h | 56.0 → 52.0 | -4.0 | 46.4 | Market moving toward model (edge shrinking) |
+| 12-20 13:24 | DET @ MIN | Jared Goff | 225+ passing yards | 6h → 3h | 59.0 → 55.0 | -4.0 | 56.8 | Market moving toward model (edge shrinking) |
+| 12-20 13:24 | DET @ MIN | Kirk Cousins | 150+ passing yards | 6h → 3h | 97.0 → 92.0 | -5.0 | 92.1 | Market moving toward model (edge shrinking) |
 | 12-20 12:13 | ANA @ EDM | Connor McDavid | 3+ points | 6h → 3h | 29.0 → 25.0 | -4.0 | 25.1 | Market moving toward model (edge shrinking) |
 | 12-20 12:13 | SA @ NO | Zion Williamson | 4+ rebounds | 6h → 3h | 84.0 → 79.0 | -5.0 | 81.5 | Market moving toward model (edge shrinking) |
 | 12-20 12:13 | SA @ NO | Zion Williamson | 8+ rebounds | 6h → 3h | 27.0 → 23.0 | -4.0 | 21.4 | Market moving toward model (edge shrinking) |
@@ -274,35 +281,3 @@ Updated 2026-12-20 12:13 PT.
 | 12-18 15:33 | HOU @ MEM | Kevin Durant | 6+ rebounds | 3h → 1h | 32.0 → 36.0 | +4.0 | 32.5 | Market moving away from model (edge growing) |
 | 12-18 14:38 | OKC @ CHA | Moussa Diabaté | 15+ points | 3h → 1h | 16.0 → 11.0 | -5.0 | 14.3 | Market moving away from model (edge growing) |
 | 12-18 14:38 | OKC @ CHA | Moussa Diabaté | 5+ points | 3h → 1h | 84.0 → 80.0 | -4.0 | 84.0 | Market moving away from model (edge growing) |
-| 12-18 12:40 | ANA @ MIN | Stian Solberg | 2+ assists | 6h → 3h | 10.0 → 5.0 | -5.0 | 6.2 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | MTL @ BUF | Nick Suzuki | 1+ points | 6h → 3h | 63.0 → 67.0 | +4.0 | 64.5 | Market moving away from model (edge growing) |
-| 12-18 12:40 | CHI @ SA | Victor Wembanyama | 25+ points | 6h → 3h | 84.0 → 76.0 | -8.0 | 79.1 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | CHI @ SA | Victor Wembanyama | 30+ points | 6h → 3h | 59.0 → 55.0 | -4.0 | 58.8 | Market moving away from model (edge growing) |
-| 12-18 12:40 | CHI @ SA | Victor Wembanyama | 35+ points | 6h → 3h | 36.0 → 32.0 | -4.0 | 38.4 | Market moving away from model (edge growing) |
-| 12-18 12:40 | CHI @ SA | Josh Giddey | 10+ points | 6h → 3h | 62.0 → 58.0 | -4.0 | 55.6 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | CHI @ SA | Josh Giddey | 15+ points | 6h → 3h | 31.0 → 26.0 | -5.0 | 24.9 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 1+ threes | 6h → 3h | 83.0 → 88.0 | +5.0 | 82.4 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 2+ threes | 6h → 3h | 55.0 → 59.0 | +4.0 | 55.4 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 3+ threes | 6h → 3h | 30.0 → 46.0 | +16.0 | 36.7 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 4+ threes | 6h → 3h | 14.0 → 35.0 | +21.0 | 19.1 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 5+ threes | 6h → 3h | 6.0 → 24.0 | +18.0 | 11.3 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Bam Adebayo | 2+ assists | 6h → 3h | 85.0 → 89.0 | +4.0 | 83.2 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Bam Adebayo | 4+ assists | 6h → 3h | 47.0 → 54.0 | +7.0 | 50.2 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Bam Adebayo | 6+ assists | 6h → 3h | 17.0 → 22.0 | +5.0 | 22.7 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 10+ assists | 6h → 3h | 34.0 → 41.0 | +7.0 | 39.4 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 12+ assists | 6h → 3h | 17.0 → 22.0 | +5.0 | 20.1 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 4+ assists | 6h → 3h | 95.0 → 99.0 | +4.0 | 89.0 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 6+ assists | 6h → 3h | 82.0 → 89.0 | +7.0 | 80.9 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 8+ assists | 6h → 3h | 59.0 → 63.0 | +4.0 | 64.0 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAC @ MIA | Giannis Antetokounmpo | 6+ assists | 6h → 3h | 56.0 → 60.0 | +4.0 | 54.3 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Giannis Antetokounmpo | 8+ assists | 6h → 3h | 22.0 → 31.0 | +9.0 | 27.4 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 2+ rebounds | 6h → 3h | 74.0 → 97.0 | +23.0 | 70.1 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 4+ rebounds | 6h → 3h | 30.0 → 96.0 | +66.0 | 50.7 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 6+ rebounds | 6h → 3h | 8.0 → 53.0 | +45.0 | 21.2 | Market moving away from model (edge growing) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 10+ points | 6h → 3h | 75.0 → 80.0 | +5.0 | 80.6 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 15+ points | 6h → 3h | 43.0 → 55.0 | +12.0 | 53.2 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAC @ MIA | Davion Mitchell | 20+ points | 6h → 3h | 18.0 → 39.0 | +21.0 | 27.5 | Market moving away from model (edge growing) |
-| 12-18 12:40 | HOU @ MEM | Cedric Coward | 20+ points | 6h → 3h | 57.0 → 53.0 | -4.0 | 51.3 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAL @ MIN | Austin Reaves | 25+ points | 6h → 3h | 52.0 → 48.0 | -4.0 | 48.1 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAL @ MIN | Austin Reaves | 30+ points | 6h → 3h | 31.0 → 27.0 | -4.0 | 26.2 | Market moving toward model (edge shrinking) |
-| 12-18 12:40 | LAL @ MIN | Walker Kessler | 15+ points | 6h → 3h | 31.0 → 27.0 | -4.0 | 22.1 | Market moving toward model (edge shrinking) |

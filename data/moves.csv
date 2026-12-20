@@ -894,3 +894,10 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-20 12:13,NBA,SA @ NO,2026-12-20 16:00,Zion Williamson,8+ rebounds,6h,3h,27.0,23.0,-4.0,21.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC20SASNOP-NOPZWILLIAMSON1-8
 2026-12-20 12:13,NBA,SA @ NO,2026-12-20 16:00,Zion Williamson,4+ rebounds,6h,3h,84.0,79.0,-5.0,81.5,Market moving toward model (edge shrinking),KXNBAREB-26DEC20SASNOP-NOPZWILLIAMSON1-4
 2026-12-20 12:13,NHL,ANA @ EDM,2026-12-20 16:00,Connor McDavid,3+ points,6h,3h,29.0,25.0,-4.0,25.1,Market moving toward model (edge shrinking),KXNHLPTS-26DEC20ANAEDM-EDMCMCDAVID97-3
+2026-12-20 13:24,NFL,DET @ MIN,2026-12-20 17:20,Kirk Cousins,150+ passing yards,6h,3h,97.0,92.0,-5.0,92.1,Market moving toward model (edge shrinking),KXNFLPASSYDS-26DEC20DETMIN-MINKCOUSINS8-150
+2026-12-20 13:24,NFL,DET @ MIN,2026-12-20 17:20,Jared Goff,225+ passing yards,6h,3h,59.0,55.0,-4.0,56.8,Market moving toward model (edge shrinking),KXNFLPASSYDS-26DEC20DETMIN-DETJGOFF16-225
+2026-12-20 13:24,NFL,DET @ MIN,2026-12-20 17:20,Justin Jefferson,85+ receiving yards,6h,3h,56.0,52.0,-4.0,46.4,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20DETMIN-MINJJEFFERSON18-85
+2026-12-20 13:24,NFL,DET @ MIN,2026-12-20 17:20,Amon-Ra St. Brown,80+ receiving yards,6h,3h,48.0,44.0,-4.0,41.4,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20DETMIN-DETASTBROWN14-80
+2026-12-20 13:24,NFL,DET @ MIN,2026-12-20 17:20,Amon-Ra St. Brown,70+ receiving yards,6h,3h,58.0,54.0,-4.0,52.1,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20DETMIN-DETASTBROWN14-70
+2026-12-20 13:24,NBA,GS @ MIL,2026-12-20 17:00,Stephen Curry,25+ points,6h,3h,58.0,53.0,-5.0,57.4,Market moving away from model (edge growing),KXNBAPTS-26DEC20GSWMIL-GSWSCURRY30-25
+2026-12-20 13:24,NBA,GS @ MIL,2026-12-20 17:00,Stephen Curry,4+ rebounds,6h,3h,43.0,48.0,5.0,49.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC20GSWMIL-GSWSCURRY30-4

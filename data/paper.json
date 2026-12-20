@@ -154103,7 +154103,10 @@
 "contracts":18,
 "stake":7.2,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.51,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154119,7 +154122,10 @@
 "contracts":26,
 "stake":15.34,
 "fee":0.45,
-"status":"open"
+"status":"won",
+"payout":26.0,
+"pnl":10.21,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154135,7 +154141,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154151,7 +154160,10 @@
 "contracts":20,
 "stake":9.6,
 "fee":0.35,
-"status":"open"
+"status":"won",
+"payout":20.0,
+"pnl":10.05,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154167,7 +154179,10 @@
 "contracts":14,
 "stake":3.5,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.69,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154183,7 +154198,10 @@
 "contracts":23,
 "stake":12.19,
 "fee":0.41,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-12.6,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154199,7 +154217,10 @@
 "contracts":38,
 "stake":27.36,
 "fee":0.54,
-"status":"open"
+"status":"won",
+"payout":38.0,
+"pnl":10.1,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154215,7 +154236,10 @@
 "contracts":20,
 "stake":9.6,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.95,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154231,7 +154255,10 @@
 "contracts":16,
 "stake":5.44,
 "fee":0.26,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.7,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154247,7 +154274,10 @@
 "contracts":14,
 "stake":3.78,
 "fee":0.2,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.98,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154263,7 +154293,10 @@
 "contracts":37,
 "stake":26.27,
 "fee":0.54,
-"status":"open"
+"status":"won",
+"payout":37.0,
+"pnl":10.19,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154279,7 +154312,10 @@
 "contracts":16,
 "stake":5.44,
 "fee":0.26,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.7,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154295,7 +154331,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.62,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154311,7 +154350,10 @@
 "contracts":17,
 "stake":6.46,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154327,7 +154369,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.73,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154343,7 +154388,10 @@
 "contracts":17,
 "stake":6.46,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154359,7 +154407,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154375,7 +154426,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"won",
+"payout":18.0,
+"pnl":10.31,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154391,7 +154445,10 @@
 "contracts":15,
 "stake":4.35,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.57,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154407,7 +154464,10 @@
 "contracts":54,
 "stake":43.2,
 "fee":0.61,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-43.81,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154423,7 +154483,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154439,7 +154502,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154455,7 +154521,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.73,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154471,7 +154540,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154487,7 +154559,10 @@
 "contracts":27,
 "stake":16.47,
 "fee":0.45,
-"status":"open"
+"status":"won",
+"payout":27.0,
+"pnl":10.08,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154503,7 +154578,10 @@
 "contracts":23,
 "stake":12.19,
 "fee":0.41,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-12.6,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154519,7 +154597,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.87,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154535,7 +154616,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154551,7 +154635,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154567,7 +154654,10 @@
 "contracts":19,
 "stake":8.55,
 "fee":0.33,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-8.88,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154583,7 +154673,10 @@
 "contracts":27,
 "stake":16.2,
 "fee":0.46,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-16.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154599,7 +154692,10 @@
 "contracts":28,
 "stake":17.36,
 "fee":0.47,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-17.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154615,7 +154711,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154631,7 +154730,10 @@
 "contracts":40,
 "stake":29.2,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":40.0,
+"pnl":10.24,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154647,7 +154749,10 @@
 "contracts":24,
 "stake":13.44,
 "fee":0.42,
-"status":"open"
+"status":"won",
+"payout":24.0,
+"pnl":10.14,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154663,7 +154768,10 @@
 "contracts":21,
 "stake":10.29,
 "fee":0.37,
-"status":"open"
+"status":"won",
+"payout":21.0,
+"pnl":10.34,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154679,7 +154787,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.48,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154695,7 +154806,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.48,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154711,7 +154825,10 @@
 "contracts":18,
 "stake":7.2,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.51,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154727,7 +154844,10 @@
 "contracts":12,
 "stake":1.8,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.91,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154743,7 +154863,10 @@
 "contracts":82,
 "stake":71.34,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":82.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154759,7 +154882,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154775,7 +154901,10 @@
 "contracts":15,
 "stake":4.2,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.42,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154791,7 +154920,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154807,7 +154939,10 @@
 "contracts":14,
 "stake":3.22,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.4,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154823,7 +154958,10 @@
 "contracts":27,
 "stake":16.2,
 "fee":0.46,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-16.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154839,7 +154977,10 @@
 "contracts":45,
 "stake":34.2,
 "fee":0.58,
-"status":"open"
+"status":"won",
+"payout":45.0,
+"pnl":10.22,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154855,7 +154996,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"won",
+"payout":12.0,
+"pnl":10.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154871,7 +155015,10 @@
 "contracts":32,
 "stake":21.44,
 "fee":0.5,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-21.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154887,7 +155034,10 @@
 "contracts":67,
 "stake":56.28,
 "fee":0.64,
-"status":"open"
+"status":"won",
+"payout":67.0,
+"pnl":10.08,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154903,7 +155053,10 @@
 "contracts":67,
 "stake":56.28,
 "fee":0.64,
-"status":"open"
+"status":"won",
+"payout":67.0,
+"pnl":10.08,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154919,7 +155072,10 @@
 "contracts":32,
 "stake":21.44,
 "fee":0.5,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-21.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154935,7 +155091,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.11,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154951,7 +155110,10 @@
 "contracts":37,
 "stake":26.27,
 "fee":0.54,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-26.81,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154967,7 +155129,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154983,7 +155148,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -154999,7 +155167,10 @@
 "contracts":30,
 "stake":19.5,
 "fee":0.48,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-19.98,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155015,7 +155186,10 @@
 "contracts":22,
 "stake":11.44,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155031,7 +155205,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155047,7 +155224,10 @@
 "contracts":18,
 "stake":7.2,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.51,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155063,7 +155243,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155079,7 +155262,10 @@
 "contracts":17,
 "stake":6.12,
 "fee":0.28,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.6,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155095,7 +155281,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155111,7 +155300,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"won",
+"payout":11.0,
+"pnl":10.06,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155127,7 +155319,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155143,7 +155338,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155159,7 +155357,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155175,7 +155376,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155191,7 +155395,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155207,7 +155414,10 @@
 "contracts":89,
 "stake":78.32,
 "fee":0.66,
-"status":"open"
+"status":"won",
+"payout":89.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155223,7 +155433,10 @@
 "contracts":119,
 "stake":108.29,
 "fee":0.69,
-"status":"open"
+"status":"won",
+"payout":119.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155239,7 +155452,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"won",
+"payout":11.0,
+"pnl":10.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155255,7 +155471,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155271,7 +155490,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155287,7 +155509,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"won",
+"payout":11.0,
+"pnl":10.64,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155303,7 +155528,10 @@
 "contracts":36,
 "stake":25.2,
 "fee":0.53,
-"status":"open"
+"status":"won",
+"payout":36.0,
+"pnl":10.27,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155319,7 +155547,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155335,7 +155566,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155351,7 +155585,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.48,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155367,7 +155604,10 @@
 "contracts":77,
 "stake":66.22,
 "fee":0.65,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-66.87,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155383,7 +155623,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155399,7 +155642,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155415,7 +155661,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155431,7 +155680,10 @@
 "contracts":51,
 "stake":40.29,
 "fee":0.6,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-40.89,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155447,7 +155699,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155463,7 +155718,10 @@
 "contracts":51,
 "stake":40.29,
 "fee":0.6,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-40.89,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155479,7 +155737,10 @@
 "contracts":56,
 "stake":45.36,
 "fee":0.61,
-"status":"open"
+"status":"won",
+"payout":56.0,
+"pnl":10.03,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155495,7 +155756,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155511,7 +155775,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155527,7 +155794,10 @@
 "contracts":107,
 "stake":96.3,
 "fee":0.68,
-"status":"open"
+"status":"won",
+"payout":107.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155543,7 +155813,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155559,7 +155832,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155575,7 +155851,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155591,7 +155870,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155703,7 +155985,10 @@
 "contracts":31,
 "stake":20.46,
 "fee":0.49,
-"status":"open"
+"status":"won",
+"payout":31.0,
+"pnl":10.05,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155751,7 +156036,10 @@
 "contracts":20,
 "stake":9.4,
 "fee":0.35,
-"status":"open"
+"status":"won",
+"payout":20.0,
+"pnl":10.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155799,7 +156087,10 @@
 "contracts":22,
 "stake":11.22,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.61,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155815,7 +156106,10 @@
 "contracts":26,
 "stake":15.34,
 "fee":0.45,
-"status":"open"
+"status":"won",
+"payout":26.0,
+"pnl":10.21,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155879,7 +156173,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155895,7 +156192,10 @@
 "contracts":12,
 "stake":1.8,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.91,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155911,7 +156211,10 @@
 "contracts":37,
 "stake":26.27,
 "fee":0.54,
-"status":"open"
+"status":"won",
+"payout":37.0,
+"pnl":10.19,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -155959,7 +156262,10 @@
 "contracts":82,
 "stake":71.34,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":82.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156007,7 +156313,10 @@
 "contracts":17,
 "stake":6.46,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156071,7 +156380,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156199,7 +156511,10 @@
 "contracts":49,
 "stake":38.22,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":49.0,
+"pnl":10.19,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156215,7 +156530,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156231,7 +156549,10 @@
 "contracts":15,
 "stake":4.35,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.57,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156247,7 +156568,10 @@
 "contracts":98,
 "stake":87.22,
 "fee":0.68,
-"status":"open"
+"status":"won",
+"payout":98.0,
+"pnl":10.1,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156263,7 +156587,10 @@
 "contracts":14,
 "stake":3.78,
 "fee":0.2,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.98,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156295,7 +156622,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156359,7 +156689,10 @@
 "contracts":15,
 "stake":4.2,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.42,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156391,7 +156724,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156439,7 +156775,10 @@
 "contracts":24,
 "stake":13.44,
 "fee":0.42,
-"status":"open"
+"status":"won",
+"payout":24.0,
+"pnl":10.14,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156487,7 +156826,10 @@
 "contracts":24,
 "stake":13.44,
 "fee":0.42,
-"status":"open"
+"status":"won",
+"payout":24.0,
+"pnl":10.14,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156503,7 +156845,10 @@
 "contracts":17,
 "stake":6.29,
 "fee":0.28,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.43,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156535,7 +156880,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":41.0,
+"pnl":10.1,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156551,7 +156899,10 @@
 "contracts":43,
 "stake":32.25,
 "fee":0.57,
-"status":"open"
+"status":"won",
+"payout":43.0,
+"pnl":10.18,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156599,7 +156950,10 @@
 "contracts":63,
 "stake":52.29,
 "fee":0.63,
-"status":"open"
+"status":"won",
+"payout":63.0,
+"pnl":10.08,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156615,7 +156969,10 @@
 "contracts":77,
 "stake":66.22,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":77.0,
+"pnl":10.13,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156647,7 +157004,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156679,7 +157039,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156791,7 +157154,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"won",
+"payout":18.0,
+"pnl":10.31,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156807,7 +157173,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156839,7 +157208,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156887,7 +157259,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156919,7 +157294,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156951,7 +157329,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -156999,7 +157380,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157399,7 +157783,10 @@
 "contracts":30,
 "stake":19.2,
 "fee":0.49,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-19.69,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157415,7 +157802,10 @@
 "contracts":63,
 "stake":52.29,
 "fee":0.63,
-"status":"open"
+"status":"won",
+"payout":63.0,
+"pnl":10.08,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157431,7 +157821,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157447,7 +157840,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.48,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157463,7 +157859,10 @@
 "contracts":31,
 "stake":20.46,
 "fee":0.49,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-20.95,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157479,7 +157878,10 @@
 "contracts":14,
 "stake":3.78,
 "fee":0.2,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.98,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157495,7 +157897,10 @@
 "contracts":24,
 "stake":13.2,
 "fee":0.42,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-13.62,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157511,7 +157916,10 @@
 "contracts":30,
 "stake":19.5,
 "fee":0.48,
-"status":"open"
+"status":"won",
+"payout":30.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157527,7 +157935,10 @@
 "contracts":23,
 "stake":12.42,
 "fee":0.4,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-12.82,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157543,7 +157954,10 @@
 "contracts":15,
 "stake":4.35,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.57,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157559,7 +157973,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157575,7 +157992,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.87,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157591,7 +158011,10 @@
 "contracts":17,
 "stake":6.63,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.92,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157607,7 +158030,10 @@
 "contracts":47,
 "stake":36.19,
 "fee":0.59,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-36.78,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157623,7 +158049,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157639,7 +158068,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157655,7 +158087,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157671,7 +158106,10 @@
 "contracts":15,
 "stake":4.35,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.57,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157687,7 +158125,10 @@
 "contracts":14,
 "stake":3.5,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.69,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157703,7 +158144,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157719,7 +158163,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":41.0,
+"pnl":10.1,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157735,7 +158182,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157751,7 +158201,10 @@
 "contracts":16,
 "stake":5.12,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.37,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157767,7 +158220,10 @@
 "contracts":16,
 "stake":5.6,
 "fee":0.26,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.86,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157783,7 +158239,10 @@
 "contracts":20,
 "stake":9.6,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.95,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157799,7 +158258,10 @@
 "contracts":20,
 "stake":9.2,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.55,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157815,7 +158277,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157831,7 +158296,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157847,7 +158315,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157863,7 +158334,10 @@
 "contracts":179,
 "stake":168.26,
 "fee":0.71,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-168.97,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157879,7 +158353,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157895,7 +158372,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157911,7 +158391,10 @@
 "contracts":32,
 "stake":21.44,
 "fee":0.5,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-21.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157927,7 +158410,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157943,7 +158429,10 @@
 "contracts":19,
 "stake":8.36,
 "fee":0.33,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-8.69,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157959,7 +158448,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.73,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157975,7 +158467,10 @@
 "contracts":25,
 "stake":14.5,
 "fee":0.43,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-14.93,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -157991,7 +158486,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.62,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158007,7 +158505,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158023,7 +158524,10 @@
 "contracts":30,
 "stake":19.2,
 "fee":0.49,
-"status":"open"
+"status":"won",
+"payout":30.0,
+"pnl":10.31,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158039,7 +158543,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158055,7 +158562,10 @@
 "contracts":15,
 "stake":4.65,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.88,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158071,7 +158581,10 @@
 "contracts":38,
 "stake":27.36,
 "fee":0.54,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-27.9,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158087,7 +158600,10 @@
 "contracts":45,
 "stake":34.2,
 "fee":0.58,
-"status":"open"
+"status":"won",
+"payout":45.0,
+"pnl":10.22,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158103,7 +158619,10 @@
 "contracts":20,
 "stake":9.2,
 "fee":0.35,
-"status":"open"
+"status":"won",
+"payout":20.0,
+"pnl":10.45,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158119,7 +158638,10 @@
 "contracts":71,
 "stake":60.35,
 "fee":0.64,
-"status":"open"
+"status":"won",
+"payout":71.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158135,7 +158657,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158151,7 +158676,10 @@
 "contracts":33,
 "stake":22.44,
 "fee":0.51,
-"status":"open"
+"status":"won",
+"payout":33.0,
+"pnl":10.05,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158167,7 +158695,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158183,7 +158714,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158199,7 +158733,10 @@
 "contracts":24,
 "stake":13.44,
 "fee":0.42,
-"status":"open"
+"status":"won",
+"payout":24.0,
+"pnl":10.14,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158215,7 +158752,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158231,7 +158771,10 @@
 "contracts":45,
 "stake":34.2,
 "fee":0.58,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-34.78,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158247,7 +158790,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158263,7 +158809,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158279,7 +158828,10 @@
 "contracts":24,
 "stake":13.44,
 "fee":0.42,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-13.86,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158295,7 +158847,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158311,7 +158866,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158327,7 +158885,10 @@
 "contracts":71,
 "stake":60.35,
 "fee":0.64,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-60.99,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158343,7 +158904,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158359,7 +158923,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158375,7 +158942,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158391,7 +158961,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158407,7 +158980,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158423,7 +158999,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158439,7 +159018,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158455,7 +159037,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158471,7 +159056,10 @@
 "contracts":21,
 "stake":10.29,
 "fee":0.37,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-10.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158487,7 +159075,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158503,7 +159094,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.48,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158519,7 +159113,10 @@
 "contracts":67,
 "stake":56.28,
 "fee":0.64,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-56.92,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158535,7 +159132,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158551,7 +159151,10 @@
 "contracts":15,
 "stake":4.65,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.88,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158567,7 +159170,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.62,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158583,7 +159189,10 @@
 "contracts":20,
 "stake":9.2,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.55,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158599,7 +159208,10 @@
 "contracts":89,
 "stake":78.32,
 "fee":0.66,
-"status":"open"
+"status":"won",
+"payout":89.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158615,7 +159227,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158631,7 +159246,10 @@
 "contracts":19,
 "stake":8.55,
 "fee":0.33,
-"status":"open"
+"status":"won",
+"payout":19.0,
+"pnl":10.12,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158647,7 +159265,10 @@
 "contracts":56,
 "stake":45.36,
 "fee":0.61,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-45.97,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158663,7 +159284,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158679,7 +159303,10 @@
 "contracts":24,
 "stake":13.2,
 "fee":0.42,
-"status":"open"
+"status":"won",
+"payout":24.0,
+"pnl":10.38,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158695,7 +159322,10 @@
 "contracts":30,
 "stake":19.5,
 "fee":0.48,
-"status":"open"
+"status":"won",
+"payout":30.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158711,7 +159341,10 @@
 "contracts":71,
 "stake":60.35,
 "fee":0.64,
-"status":"open"
+"status":"won",
+"payout":71.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158727,7 +159360,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":41.0,
+"pnl":10.1,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158743,7 +159379,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158759,7 +159398,10 @@
 "contracts":153,
 "stake":142.29,
 "fee":0.7,
-"status":"open"
+"status":"won",
+"payout":153.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158775,7 +159417,10 @@
 "contracts":21,
 "stake":10.5,
 "fee":0.37,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-10.87,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158791,7 +159436,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":41.0,
+"pnl":10.1,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158807,7 +159455,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158823,7 +159474,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158839,7 +159493,10 @@
 "contracts":15,
 "stake":4.35,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.57,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158855,7 +159512,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.62,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158871,7 +159531,10 @@
 "contracts":15,
 "stake":4.2,
 "fee":0.22,
-"status":"open"
+"status":"won",
+"payout":15.0,
+"pnl":10.58,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158887,7 +159550,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158903,7 +159569,10 @@
 "contracts":54,
 "stake":43.2,
 "fee":0.61,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-43.81,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158919,7 +159588,10 @@
 "contracts":31,
 "stake":20.46,
 "fee":0.49,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-20.95,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158935,7 +159607,10 @@
 "contracts":89,
 "stake":78.32,
 "fee":0.66,
-"status":"open"
+"status":"won",
+"payout":89.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158951,7 +159626,10 @@
 "contracts":16,
 "stake":5.6,
 "fee":0.26,
-"status":"open"
+"status":"won",
+"payout":16.0,
+"pnl":10.14,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158967,7 +159645,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158983,7 +159664,10 @@
 "contracts":28,
 "stake":17.36,
 "fee":0.47,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-17.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -158999,7 +159683,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.73,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159015,7 +159702,10 @@
 "contracts":19,
 "stake":8.55,
 "fee":0.33,
-"status":"open"
+"status":"won",
+"payout":19.0,
+"pnl":10.12,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159031,7 +159721,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159047,7 +159740,10 @@
 "contracts":17,
 "stake":6.46,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159063,7 +159759,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-30.9,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159079,7 +159778,10 @@
 "contracts":12,
 "stake":1.8,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.91,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159095,7 +159797,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159111,7 +159816,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159127,7 +159835,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159143,7 +159854,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159159,7 +159873,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159175,7 +159892,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159191,7 +159911,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159207,7 +159930,10 @@
 "contracts":71,
 "stake":60.35,
 "fee":0.64,
-"status":"open"
+"status":"won",
+"payout":71.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159223,7 +159949,10 @@
 "contracts":27,
 "stake":16.2,
 "fee":0.46,
-"status":"open"
+"status":"won",
+"payout":27.0,
+"pnl":10.34,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159239,7 +159968,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159255,7 +159987,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159287,7 +160022,10 @@
 "contracts":49,
 "stake":38.22,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":49.0,
+"pnl":10.19,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159335,7 +160073,10 @@
 "contracts":23,
 "stake":12.42,
 "fee":0.4,
-"status":"open"
+"status":"won",
+"payout":23.0,
+"pnl":10.18,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159383,7 +160124,10 @@
 "contracts":47,
 "stake":36.19,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":47.0,
+"pnl":10.22,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159495,7 +160239,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159575,7 +160322,10 @@
 "contracts":17,
 "stake":6.12,
 "fee":0.28,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.6,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159607,7 +160357,10 @@
 "contracts":134,
 "stake":123.28,
 "fee":0.7,
-"status":"open"
+"status":"won",
+"payout":134.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159639,7 +160392,10 @@
 "contracts":25,
 "stake":14.25,
 "fee":0.43,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-14.68,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159655,7 +160411,10 @@
 "contracts":54,
 "stake":43.2,
 "fee":0.61,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-43.81,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159671,7 +160430,10 @@
 "contracts":16,
 "stake":5.6,
 "fee":0.26,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.86,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159687,7 +160449,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159735,7 +160500,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159751,7 +160519,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159767,7 +160538,10 @@
 "contracts":32,
 "stake":21.44,
 "fee":0.5,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-21.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159799,7 +160573,10 @@
 "contracts":21,
 "stake":10.29,
 "fee":0.37,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-10.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159895,7 +160672,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159911,7 +160691,10 @@
 "contracts":12,
 "stake":1.8,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.91,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -159991,7 +160774,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -160039,7 +160825,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -160103,7 +160892,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -160119,7 +160911,10 @@
 "contracts":17,
 "stake":6.46,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -160135,7 +160930,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -160183,7 +160981,10 @@
 "contracts":14,
 "stake":3.22,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.4,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -160215,7 +161016,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -160263,7 +161067,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -160295,7 +161102,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -160647,7 +161457,10 @@
 "contracts":37,
 "stake":26.27,
 "fee":0.54,
-"status":"open"
+"status":"won",
+"payout":37.0,
+"pnl":10.19,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -160743,7 +161556,10 @@
 "contracts":63,
 "stake":52.29,
 "fee":0.63,
-"status":"open"
+"status":"won",
+"payout":63.0,
+"pnl":10.08,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -161015,7 +161831,10 @@
 "contracts":22,
 "stake":11.44,
 "fee":0.39,
-"status":"open"
+"status":"won",
+"payout":22.0,
+"pnl":10.17,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -161255,7 +162074,10 @@
 "contracts":119,
 "stake":108.29,
 "fee":0.69,
-"status":"open"
+"status":"won",
+"payout":119.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -161911,7 +162733,10 @@
 "contracts":16,
 "stake":5.6,
 "fee":0.26,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.86,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -161927,7 +162752,10 @@
 "contracts":17,
 "stake":6.63,
 "fee":0.29,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.08,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -161943,7 +162771,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -161959,7 +162790,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -161975,7 +162809,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -161991,7 +162828,10 @@
 "contracts":16,
 "stake":5.44,
 "fee":0.26,
-"status":"open"
+"status":"won",
+"payout":16.0,
+"pnl":10.3,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162007,7 +162847,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162023,7 +162866,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162039,7 +162885,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.73,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162055,7 +162904,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162071,7 +162923,10 @@
 "contracts":77,
 "stake":66.22,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":77.0,
+"pnl":10.13,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162087,7 +162942,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162103,7 +162961,10 @@
 "contracts":12,
 "stake":1.8,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.91,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162119,7 +162980,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162135,7 +162999,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162151,7 +163018,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162167,7 +163037,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162183,7 +163056,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162199,7 +163075,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.48,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162215,7 +163094,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162231,7 +163113,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"won",
+"payout":18.0,
+"pnl":10.31,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162247,7 +163132,10 @@
 "contracts":59,
 "stake":48.38,
 "fee":0.61,
-"status":"open"
+"status":"won",
+"payout":59.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162263,7 +163151,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162279,7 +163170,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162295,7 +163189,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162311,7 +163208,10 @@
 "contracts":14,
 "stake":3.22,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.4,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162327,7 +163227,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162343,7 +163246,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162359,7 +163265,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162375,7 +163284,10 @@
 "contracts":15,
 "stake":4.65,
 "fee":0.23,
-"status":"open"
+"status":"won",
+"payout":15.0,
+"pnl":10.12,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162391,7 +163303,10 @@
 "contracts":17,
 "stake":6.12,
 "fee":0.28,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.4,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162407,7 +163322,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162423,7 +163341,10 @@
 "contracts":15,
 "stake":4.2,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.42,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162439,7 +163360,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.69,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162455,7 +163379,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162471,7 +163398,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162487,7 +163417,10 @@
 "contracts":14,
 "stake":3.78,
 "fee":0.2,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.98,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162503,7 +163436,10 @@
 "contracts":47,
 "stake":36.19,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":47.0,
+"pnl":10.22,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162519,7 +163455,10 @@
 "contracts":27,
 "stake":16.2,
 "fee":0.46,
-"status":"open"
+"status":"won",
+"payout":27.0,
+"pnl":10.34,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162535,7 +163474,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162551,7 +163493,10 @@
 "contracts":25,
 "stake":14.25,
 "fee":0.43,
-"status":"open"
+"status":"won",
+"payout":25.0,
+"pnl":10.32,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162567,7 +163512,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"won",
+"payout":18.0,
+"pnl":10.13,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162583,7 +163531,10 @@
 "contracts":16,
 "stake":5.44,
 "fee":0.26,
-"status":"open"
+"status":"won",
+"payout":16.0,
+"pnl":10.3,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162599,7 +163550,10 @@
 "contracts":20,
 "stake":9.4,
 "fee":0.35,
-"status":"open"
+"status":"won",
+"payout":20.0,
+"pnl":10.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162615,7 +163569,10 @@
 "contracts":179,
 "stake":168.26,
 "fee":0.71,
-"status":"open"
+"status":"won",
+"payout":179.0,
+"pnl":10.03,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162631,7 +163588,10 @@
 "contracts":215,
 "stake":204.25,
 "fee":0.72,
-"status":"open"
+"status":"won",
+"payout":215.0,
+"pnl":10.03,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162647,7 +163607,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162663,7 +163626,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162679,7 +163645,10 @@
 "contracts":25,
 "stake":14.25,
 "fee":0.43,
-"status":"open"
+"status":"won",
+"payout":25.0,
+"pnl":10.32,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162695,7 +163664,10 @@
 "contracts":59,
 "stake":48.38,
 "fee":0.61,
-"status":"open"
+"status":"won",
+"payout":59.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162711,7 +163683,10 @@
 "contracts":24,
 "stake":13.2,
 "fee":0.42,
-"status":"open"
+"status":"won",
+"payout":24.0,
+"pnl":10.38,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162727,7 +163702,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.87,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162743,7 +163721,10 @@
 "contracts":24,
 "stake":13.2,
 "fee":0.42,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-13.62,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162759,7 +163740,10 @@
 "contracts":14,
 "stake":3.78,
 "fee":0.2,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.98,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162775,7 +163759,10 @@
 "contracts":22,
 "stake":11.44,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162791,7 +163778,10 @@
 "contracts":28,
 "stake":17.36,
 "fee":0.47,
-"status":"open"
+"status":"won",
+"payout":28.0,
+"pnl":10.17,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162807,7 +163797,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162823,7 +163816,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162839,7 +163835,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162855,7 +163854,10 @@
 "contracts":51,
 "stake":40.29,
 "fee":0.6,
-"status":"open"
+"status":"won",
+"payout":51.0,
+"pnl":10.11,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162871,7 +163873,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162887,7 +163892,10 @@
 "contracts":25,
 "stake":14.25,
 "fee":0.43,
-"status":"open"
+"status":"won",
+"payout":25.0,
+"pnl":10.32,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162903,7 +163911,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.73,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162919,7 +163930,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162935,7 +163949,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162951,7 +163968,10 @@
 "contracts":17,
 "stake":6.63,
 "fee":0.29,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.08,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162967,7 +163987,10 @@
 "contracts":77,
 "stake":66.22,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":77.0,
+"pnl":10.13,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162983,7 +164006,10 @@
 "contracts":71,
 "stake":60.35,
 "fee":0.64,
-"status":"open"
+"status":"won",
+"payout":71.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -162999,7 +164025,10 @@
 "contracts":134,
 "stake":123.28,
 "fee":0.7,
-"status":"open"
+"status":"won",
+"payout":134.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163015,7 +164044,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163031,7 +164063,10 @@
 "contracts":36,
 "stake":25.2,
 "fee":0.53,
-"status":"open"
+"status":"won",
+"payout":36.0,
+"pnl":10.27,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163047,7 +164082,10 @@
 "contracts":22,
 "stake":11.44,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163063,7 +164101,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163079,7 +164120,10 @@
 "contracts":17,
 "stake":6.12,
 "fee":0.28,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.6,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163095,7 +164139,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"won",
+"payout":14.0,
+"pnl":10.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163111,7 +164158,10 @@
 "contracts":16,
 "stake":5.44,
 "fee":0.26,
-"status":"open"
+"status":"won",
+"payout":16.0,
+"pnl":10.3,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163127,7 +164177,10 @@
 "contracts":32,
 "stake":21.44,
 "fee":0.5,
-"status":"open"
+"status":"won",
+"payout":32.0,
+"pnl":10.06,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163143,7 +164196,10 @@
 "contracts":29,
 "stake":18.27,
 "fee":0.48,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-18.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163159,7 +164215,10 @@
 "contracts":40,
 "stake":29.2,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":40.0,
+"pnl":10.24,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163175,7 +164234,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163191,7 +164253,10 @@
 "contracts":17,
 "stake":6.29,
 "fee":0.28,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.43,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163207,7 +164272,10 @@
 "contracts":25,
 "stake":14.25,
 "fee":0.43,
-"status":"open"
+"status":"won",
+"payout":25.0,
+"pnl":10.32,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163223,7 +164291,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163239,7 +164310,10 @@
 "contracts":82,
 "stake":71.34,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":82.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163255,7 +164329,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.62,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163271,7 +164348,10 @@
 "contracts":30,
 "stake":19.2,
 "fee":0.49,
-"status":"open"
+"status":"won",
+"payout":30.0,
+"pnl":10.31,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163287,7 +164367,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163303,7 +164386,10 @@
 "contracts":26,
 "stake":15.34,
 "fee":0.45,
-"status":"open"
+"status":"won",
+"payout":26.0,
+"pnl":10.21,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163319,7 +164405,10 @@
 "contracts":19,
 "stake":8.17,
 "fee":0.33,
-"status":"open"
+"status":"won",
+"payout":19.0,
+"pnl":10.5,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163335,7 +164424,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163351,7 +164443,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"won",
+"payout":15.0,
+"pnl":10.27,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163367,7 +164462,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"won",
+"payout":12.0,
+"pnl":10.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163383,7 +164481,10 @@
 "contracts":40,
 "stake":29.2,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":40.0,
+"pnl":10.24,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163399,7 +164500,10 @@
 "contracts":16,
 "stake":5.44,
 "fee":0.26,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.7,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163415,7 +164519,10 @@
 "contracts":25,
 "stake":14.5,
 "fee":0.43,
-"status":"open"
+"status":"won",
+"payout":25.0,
+"pnl":10.07,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163431,7 +164538,10 @@
 "contracts":20,
 "stake":9.6,
 "fee":0.35,
-"status":"open"
+"status":"won",
+"payout":20.0,
+"pnl":10.05,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163447,7 +164557,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":41.0,
+"pnl":10.1,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163463,7 +164576,10 @@
 "contracts":49,
 "stake":38.22,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":49.0,
+"pnl":10.19,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163479,7 +164595,10 @@
 "contracts":32,
 "stake":21.44,
 "fee":0.5,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-21.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163495,7 +164614,10 @@
 "contracts":25,
 "stake":14.25,
 "fee":0.43,
-"status":"open"
+"status":"won",
+"payout":25.0,
+"pnl":10.32,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163511,7 +164633,10 @@
 "contracts":17,
 "stake":6.29,
 "fee":0.28,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.57,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163527,7 +164652,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163543,7 +164671,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"won",
+"payout":11.0,
+"pnl":10.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163559,7 +164690,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.79,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163575,7 +164709,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":41.0,
+"pnl":10.1,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163591,7 +164728,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163607,7 +164747,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163623,7 +164766,10 @@
 "contracts":21,
 "stake":10.29,
 "fee":0.37,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-10.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163639,7 +164785,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163655,7 +164804,10 @@
 "contracts":82,
 "stake":71.34,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":82.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163671,7 +164823,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163687,7 +164842,10 @@
 "contracts":23,
 "stake":12.42,
 "fee":0.4,
-"status":"open"
+"status":"won",
+"payout":23.0,
+"pnl":10.18,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163703,7 +164861,10 @@
 "contracts":134,
 "stake":123.28,
 "fee":0.7,
-"status":"open"
+"status":"won",
+"payout":134.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163719,7 +164880,10 @@
 "contracts":38,
 "stake":27.36,
 "fee":0.54,
-"status":"open"
+"status":"won",
+"payout":38.0,
+"pnl":10.1,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163735,7 +164899,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"won",
+"payout":11.0,
+"pnl":10.29,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163751,7 +164918,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163767,7 +164937,10 @@
 "contracts":14,
 "stake":3.64,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163783,7 +164956,10 @@
 "contracts":28,
 "stake":17.36,
 "fee":0.47,
-"status":"open"
+"status":"won",
+"payout":28.0,
+"pnl":10.17,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163799,7 +164975,10 @@
 "contracts":89,
 "stake":78.32,
 "fee":0.66,
-"status":"open"
+"status":"won",
+"payout":89.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163815,7 +164994,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"won",
+"payout":12.0,
+"pnl":10.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163831,7 +165013,10 @@
 "contracts":38,
 "stake":27.36,
 "fee":0.54,
-"status":"open"
+"status":"won",
+"payout":38.0,
+"pnl":10.1,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163847,7 +165032,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163863,7 +165051,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163879,7 +165070,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163895,7 +165089,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.69,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163911,7 +165108,10 @@
 "contracts":20,
 "stake":9.4,
 "fee":0.35,
-"status":"open"
+"status":"won",
+"payout":20.0,
+"pnl":10.25,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163927,7 +165127,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163943,7 +165146,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"won",
+"payout":15.0,
+"pnl":10.27,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163959,7 +165165,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"won",
+"payout":12.0,
+"pnl":10.72,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163975,7 +165184,10 @@
 "contracts":82,
 "stake":71.34,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":82.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -163991,7 +165203,10 @@
 "contracts":34,
 "stake":23.46,
 "fee":0.51,
-"status":"open"
+"status":"won",
+"payout":34.0,
+"pnl":10.03,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164007,7 +165222,10 @@
 "contracts":54,
 "stake":43.2,
 "fee":0.61,
-"status":"open"
+"status":"won",
+"payout":54.0,
+"pnl":10.19,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164023,7 +165241,10 @@
 "contracts":47,
 "stake":36.19,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":47.0,
+"pnl":10.22,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164039,7 +165260,10 @@
 "contracts":71,
 "stake":60.35,
 "fee":0.64,
-"status":"open"
+"status":"won",
+"payout":71.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164055,7 +165279,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164071,7 +165298,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164087,7 +165317,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164103,7 +165336,10 @@
 "contracts":358,
 "stake":347.26,
 "fee":0.73,
-"status":"open"
+"status":"won",
+"payout":358.0,
+"pnl":10.01,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164119,7 +165355,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164135,7 +165374,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164151,7 +165393,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164167,7 +165412,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164183,7 +165431,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164199,7 +165450,10 @@
 "contracts":56,
 "stake":45.36,
 "fee":0.61,
-"status":"open"
+"status":"won",
+"payout":56.0,
+"pnl":10.03,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -164215,7 +165469,10 @@
 "contracts":89,
 "stake":78.32,
 "fee":0.66,
-"status":"open"
+"status":"won",
+"payout":89.0,
+"pnl":10.02,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164231,7 +165488,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164247,7 +165507,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164263,7 +165526,10 @@
 "contracts":20,
 "stake":9.2,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.55,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164279,7 +165545,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164295,7 +165564,10 @@
 "contracts":17,
 "stake":6.12,
 "fee":0.28,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.4,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164311,7 +165583,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164327,7 +165602,10 @@
 "contracts":24,
 "stake":13.44,
 "fee":0.42,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-13.86,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164343,7 +165621,10 @@
 "contracts":21,
 "stake":10.5,
 "fee":0.37,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-10.87,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164359,7 +165640,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164375,7 +165659,10 @@
 "contracts":17,
 "stake":6.46,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164391,7 +165678,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164407,7 +165697,10 @@
 "contracts":16,
 "stake":5.12,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.37,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164423,7 +165716,10 @@
 "contracts":23,
 "stake":12.19,
 "fee":0.41,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-12.6,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164439,7 +165735,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164455,7 +165754,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164471,7 +165773,10 @@
 "contracts":15,
 "stake":4.2,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.42,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164487,7 +165792,10 @@
 "contracts":12,
 "stake":1.8,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.91,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164503,7 +165811,10 @@
 "contracts":16,
 "stake":5.12,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.37,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164519,7 +165830,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164535,7 +165849,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164551,7 +165868,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164567,7 +165887,10 @@
 "contracts":25,
 "stake":14.5,
 "fee":0.43,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-14.93,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164583,7 +165906,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164599,7 +165925,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164615,7 +165944,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164631,7 +165963,10 @@
 "contracts":19,
 "stake":8.36,
 "fee":0.33,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-8.69,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164647,7 +165982,10 @@
 "contracts":14,
 "stake":3.64,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164663,7 +166001,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164679,7 +166020,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164695,7 +166039,10 @@
 "contracts":17,
 "stake":6.12,
 "fee":0.28,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.4,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164711,7 +166058,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164727,7 +166077,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164743,7 +166096,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164759,7 +166115,10 @@
 "contracts":34,
 "stake":23.46,
 "fee":0.51,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-23.97,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164775,7 +166134,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164791,7 +166153,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164807,7 +166172,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164823,7 +166191,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -164839,7 +166210,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-20T21:24:23.029449+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -170839,6 +172213,902 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Lucas Raymond",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20TBDET-DETLRAYMOND23-1",
+"price":0.3,
+"contracts":15,
+"stake":4.5,
+"fee":0.23,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Nikita Kucherov",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20TBDET-TBNKUCHEROV86-1",
+"price":0.59,
+"contracts":26,
+"stake":15.34,
+"fee":0.45,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Jake Guentzel",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20TBDET-TBJGUENTZEL59-2",
+"price":0.3,
+"contracts":15,
+"stake":4.5,
+"fee":0.23,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Nikita Kucherov",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20TBDET-TBNKUCHEROV86-2",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Nikita Kucherov",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20TBDET-TBNKUCHEROV86-1",
+"price":0.74,
+"contracts":41,
+"stake":30.34,
+"fee":0.56,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Lucas Raymond",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20TBDET-DETLRAYMOND23-2",
+"price":0.26,
+"contracts":14,
+"stake":3.64,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Jake Guentzel",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20TBDET-TBJGUENTZEL59-2",
+"price":0.12,
+"contracts":12,
+"stake":1.44,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Jake Guentzel",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20TBDET-TBJGUENTZEL59-2",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Nikita Kucherov",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20TBDET-TBNKUCHEROV86-1",
+"price":0.35,
+"contracts":16,
+"stake":5.6,
+"fee":0.26,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Nikita Kucherov",
+"prop":"4+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20TBDET-TBNKUCHEROV86-4",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Lucas Raymond",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20TBDET-DETLRAYMOND23-1",
+"price":0.64,
+"contracts":30,
+"stake":19.2,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Jake Guentzel",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20TBDET-TBJGUENTZEL59-3",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Nikita Kucherov",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20TBDET-TBNKUCHEROV86-2",
+"price":0.23,
+"contracts":14,
+"stake":3.22,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Nikita Kucherov",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20TBDET-TBNKUCHEROV86-3",
+"price":0.14,
+"contracts":12,
+"stake":1.68,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Lucas Raymond",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20TBDET-DETLRAYMOND23-3",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Jake Guentzel",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20TBDET-TBJGUENTZEL59-1",
+"price":0.39,
+"contracts":17,
+"stake":6.63,
+"fee":0.29,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Jake Guentzel",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20TBDET-TBJGUENTZEL59-1",
+"price":0.44,
+"contracts":19,
+"stake":8.36,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Lucas Raymond",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20TBDET-DETLRAYMOND23-1",
+"price":0.47,
+"contracts":20,
+"stake":9.4,
+"fee":0.35,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Lucas Raymond",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20TBDET-DETLRAYMOND23-2",
+"price":0.14,
+"contracts":12,
+"stake":1.68,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Nikita Kucherov",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20TBDET-TBNKUCHEROV86-2",
+"price":0.39,
+"contracts":17,
+"stake":6.63,
+"fee":0.29,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Lucas Raymond",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20TBDET-DETLRAYMOND23-2",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Jake Guentzel",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20TBDET-TBJGUENTZEL59-1",
+"price":0.66,
+"contracts":31,
+"stake":20.46,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Nikita Kucherov",
+"prop":"3+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20TBDET-TBNKUCHEROV86-3",
+"price":0.07,
+"contracts":11,
+"stake":0.77,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"TB @ DET",
+"player":"Lucas Raymond",
+"prop":"3+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20TBDET-DETLRAYMOND23-3",
+"price":0.04,
+"contracts":11,
+"stake":0.44,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Morgan Barron",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20DALWPG-WPGMBARRON36-1",
+"price":0.16,
+"contracts":13,
+"stake":2.08,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Jason Robertson",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-DALJROBERTSON21-2",
+"price":0.34,
+"contracts":16,
+"stake":5.44,
+"fee":0.26,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Jason Robertson",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20DALWPG-DALJROBERTSON21-1",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Wyatt Johnston",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20DALWPG-DALWJOHNSTON53-2",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Jason Robertson",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20DALWPG-DALJROBERTSON21-2",
+"price":0.16,
+"contracts":13,
+"stake":2.08,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Wyatt Johnston",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-DALWJOHNSTON53-3",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Wyatt Johnston",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20DALWPG-DALWJOHNSTON53-1",
+"price":0.39,
+"contracts":17,
+"stake":6.63,
+"fee":0.29,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Wyatt Johnston",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-DALWJOHNSTON53-1",
+"price":0.64,
+"contracts":30,
+"stake":19.2,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Kyle Connor",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20DALWPG-WPGKCONNOR81-1",
+"price":0.4,
+"contracts":18,
+"stake":7.2,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Kyle Connor",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-WPGKCONNOR81-2",
+"price":0.28,
+"contracts":15,
+"stake":4.2,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Kyle Connor",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-WPGKCONNOR81-3",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Jason Robertson",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-DALJROBERTSON21-3",
+"price":0.12,
+"contracts":12,
+"stake":1.44,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Wyatt Johnston",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-DALWJOHNSTON53-2",
+"price":0.26,
+"contracts":14,
+"stake":3.64,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Jason Robertson",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-DALJROBERTSON21-1",
+"price":0.71,
+"contracts":37,
+"stake":26.27,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Jason Robertson",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20DALWPG-DALJROBERTSON21-2",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Mark Scheifele",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20DALWPG-WPGMSCHEIFELE55-1",
+"price":0.3,
+"contracts":15,
+"stake":4.5,
+"fee":0.23,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Kyle Connor",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20DALWPG-WPGKCONNOR81-2",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Jason Robertson",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20DALWPG-DALJROBERTSON21-1",
+"price":0.41,
+"contracts":18,
+"stake":7.38,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Kyle Connor",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20DALWPG-WPGKCONNOR81-2",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Mark Scheifele",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20DALWPG-WPGMSCHEIFELE55-1",
+"price":0.5,
+"contracts":21,
+"stake":10.5,
+"fee":0.37,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Jason Robertson",
+"prop":"4+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-DALJROBERTSON21-4",
+"price":0.04,
+"contracts":11,
+"stake":0.44,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Mark Scheifele",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-WPGMSCHEIFELE55-2",
+"price":0.27,
+"contracts":14,
+"stake":3.78,
+"fee":0.2,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Kyle Connor",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20DALWPG-WPGKCONNOR81-1",
+"price":0.41,
+"contracts":18,
+"stake":7.38,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Mark Scheifele",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20DALWPG-WPGMSCHEIFELE55-2",
+"price":0.16,
+"contracts":13,
+"stake":2.08,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Mark Scheifele",
+"prop":"3+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20DALWPG-WPGMSCHEIFELE55-3",
+"price":0.04,
+"contracts":11,
+"stake":0.44,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Kyle Connor",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-WPGKCONNOR81-1",
+"price":0.65,
+"contracts":30,
+"stake":19.5,
+"fee":0.48,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Jason Robertson",
+"prop":"3+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20DALWPG-DALJROBERTSON21-3",
+"price":0.04,
+"contracts":11,
+"stake":0.44,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Mark Scheifele",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-WPGMSCHEIFELE55-3",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Wyatt Johnston",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20DALWPG-DALWJOHNSTON53-2",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Mark Scheifele",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC20DALWPG-WPGMSCHEIFELE55-2",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Mark Scheifele",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC20DALWPG-WPGMSCHEIFELE55-1",
+"price":0.65,
+"contracts":30,
+"stake":19.5,
+"fee":0.48,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-20T21:24:23.029449+00:00",
+"start_pt":"2026-12-20 14:00",
+"league":"NHL",
+"game":"DAL @ WPG",
+"player":"Wyatt Johnston",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC20DALWPG-DALWJOHNSTON53-1",
+"price":0.42,
+"contracts":18,
+"stake":7.56,
+"fee":0.31,
 "status":"open"
 }
 ]
