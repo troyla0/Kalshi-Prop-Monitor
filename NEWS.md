@@ -1,119 +1,119 @@
 # Injury news vs line moves
 
-Updated 2026-12-20 14:19 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-20 15:17 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 10+ points | over ↑ | 94% | 94% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 5+ points | over ↑ | 78% | 78% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 15+ points | over ↑ | 14% | 14% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 10+ points | over ↑ | 43% | 43% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 20+ points | over ↑ | 7% | 7% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 15+ points | over ↑ | 24% | 24% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 10+ points | over ↑ | 58% | 58% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 25+ points | over ↑ | 8% | 8% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 20+ points | over ↑ | 21% | 21% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 15+ points | over ↑ | 45% | 45% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 10+ points | over ↑ | 75% | 75% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 35+ points | over ↑ | 20% | 20% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 30+ points | over ↑ | 43% | 43% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 25+ points | over ↑ | 67% | 67% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 20+ points | over ↑ | 86% | 86% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 25+ points | over ↑ | 6% | 6% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 20+ points | over ↑ | 18% | 18% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 15+ points | over ↑ | 44% | 44% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 10+ points | over ↑ | 76% | 76% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 5+ points | over ↑ | 74% | 74% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 15+ points | over ↑ | 12% | 12% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 10+ points | over ↑ | 35% | 35% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 30+ points | over ↑ | 10% | 10% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 25+ points | over ↑ | 24% | 24% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 20+ points | over ↑ | 49% | 49% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 15+ points | over ↑ | 76% | 76% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 8+ rebounds | over ↑ | 4% | 4% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 6+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 4+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 2+ rebounds | over ↑ | 62% | 62% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 6+ rebounds | over ↑ | 7% | 7% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 4+ rebounds | over ↑ | 24% | 24% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 2+ rebounds | over ↑ | 63% | 63% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 6+ rebounds | over ↑ | 13% | 13% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 4+ rebounds | over ↑ | 38% | 38% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 2+ rebounds | over ↑ | 79% | 79% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 8+ rebounds | over ↑ | 90% | 90% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 16+ rebounds | over ↑ | 19% | 19% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 14+ rebounds | over ↑ | 35% | 35% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 12+ rebounds | over ↑ | 55% | 55% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 10+ rebounds | over ↑ | 74% | 74% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 6+ rebounds | over ↑ | 8% | 8% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 4+ rebounds | over ↑ | 30% | 30% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 2+ rebounds | over ↑ | 73% | 73% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 8+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 6+ rebounds | over ↑ | 35% | 35% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 4+ rebounds | over ↑ | 65% | 65% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 2+ rebounds | over ↑ | 88% | 88% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 8+ rebounds | over ↑ | 61% | 61% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 6+ rebounds | over ↑ | 83% | 83% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 4+ rebounds | over ↑ | 95% | 95% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 12+ rebounds | over ↑ | 20% | 20% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 10+ rebounds | over ↑ | 39% | 39% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 4+ assists | over ↑ | 15% | 15% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 2+ assists | over ↑ | 52% | 52% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 6+ assists | over ↑ | 9% | 9% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 4+ assists | over ↑ | 34% | 34% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 2+ assists | over ↑ | 76% | 76% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 4+ assists | over ↑ | 17% | 17% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 2+ assists | over ↑ | 60% | 60% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 8+ assists | over ↑ | 18% | 18% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 6+ assists | over ↑ | 45% | 45% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 4+ assists | over ↑ | 76% | 76% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 2+ assists | over ↑ | 97% | 97% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 8+ assists | over ↑ | 57% | 57% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 6+ assists | over ↑ | 81% | 81% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 4+ assists | over ↑ | 95% | 95% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 12+ assists | over ↑ | 17% | 17% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 10+ assists | over ↑ | 34% | 34% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 8+ assists | over ↑ | 5% | 5% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 6+ assists | over ↑ | 15% | 15% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 4+ assists | over ↑ | 45% | 45% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 2+ assists | over ↑ | 86% | 86% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 5+ threes | over ↑ | 2% | 2% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 4+ threes | over ↑ | 15% | 15% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 3+ threes | over ↑ | 30% | 30% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 2+ threes | over ↑ | 56% | 56% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 1+ threes | over ↑ | 81% | 81% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 4+ threes | over ↑ | 3% | 3% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 3+ threes | over ↑ | 12% | 12% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 2+ threes | over ↑ | 31% | 31% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 1+ threes | over ↑ | 63% | 63% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 6+ threes | over ↑ | 15% | 15% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 5+ threes | over ↑ | 28% | 28% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 4+ threes | over ↑ | 45% | 45% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 3+ threes | over ↑ | 66% | 66% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 2+ threes | over ↑ | 84% | 84% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 4+ threes | over ↑ | 2% | 2% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 3+ threes | over ↑ | 3% | 3% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 2+ threes | over ↑ | 10% | 10% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 1+ threes | over ↑ | 38% | 38% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 4+ threes | over ↑ | 14% | 14% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 3+ threes | over ↑ | 30% | 30% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 2+ threes | over ↑ | 55% | 55% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 1+ threes | over ↑ | 82% | 82% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 4+ threes | over ↑ | 9% | 9% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 3+ threes | over ↑ | 18% | 18% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 2+ threes | over ↑ | 39% | 39% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 1+ threes | over ↑ | 72% | 72% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 4+ threes | over ↑ | 5% | 5% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 3+ threes | over ↑ | 13% | 13% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 2+ threes | over ↑ | 33% | 33% | +0 | just seen |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 1+ threes | over ↑ | 67% | 67% | +0 | just seen |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 10+ points | over ↑ | 94% | 94% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 5+ points | over ↑ | 78% | 78% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 15+ points | over ↑ | 14% | 14% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 10+ points | over ↑ | 43% | 43% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 20+ points | over ↑ | 7% | 7% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 15+ points | over ↑ | 24% | 24% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 10+ points | over ↑ | 58% | 58% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 25+ points | over ↑ | 8% | 8% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 20+ points | over ↑ | 21% | 21% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 15+ points | over ↑ | 45% | 45% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 10+ points | over ↑ | 75% | 75% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 35+ points | over ↑ | 20% | 20% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 30+ points | over ↑ | 43% | 43% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 25+ points | over ↑ | 67% | 67% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 20+ points | over ↑ | 86% | 86% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 25+ points | over ↑ | 6% | 6% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 20+ points | over ↑ | 18% | 18% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 15+ points | over ↑ | 44% | 44% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 10+ points | over ↑ | 76% | 76% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 5+ points | over ↑ | 74% | 74% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 15+ points | over ↑ | 12% | 12% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 10+ points | over ↑ | 35% | 35% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 30+ points | over ↑ | 10% | 10% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 25+ points | over ↑ | 24% | 24% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 20+ points | over ↑ | 49% | 49% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 15+ points | over ↑ | 76% | 76% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 8+ rebounds | over ↑ | 4% | 4% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 6+ rebounds | over ↑ | 5% | 5% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 4+ rebounds | over ↑ | 18% | 18% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 2+ rebounds | over ↑ | 62% | 62% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 6+ rebounds | over ↑ | 7% | 7% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 4+ rebounds | over ↑ | 24% | 24% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 2+ rebounds | over ↑ | 63% | 63% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 6+ rebounds | over ↑ | 13% | 13% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 4+ rebounds | over ↑ | 38% | 38% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 2+ rebounds | over ↑ | 79% | 79% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 8+ rebounds | over ↑ | 90% | 90% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 16+ rebounds | over ↑ | 19% | 19% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 14+ rebounds | over ↑ | 35% | 35% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 12+ rebounds | over ↑ | 55% | 55% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 10+ rebounds | over ↑ | 74% | 74% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 6+ rebounds | over ↑ | 8% | 8% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 4+ rebounds | over ↑ | 30% | 30% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 2+ rebounds | over ↑ | 73% | 73% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 8+ rebounds | over ↑ | 16% | 16% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 6+ rebounds | over ↑ | 35% | 35% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 4+ rebounds | over ↑ | 65% | 65% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 2+ rebounds | over ↑ | 88% | 88% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 8+ rebounds | over ↑ | 61% | 61% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 6+ rebounds | over ↑ | 83% | 83% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 4+ rebounds | over ↑ | 95% | 95% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 12+ rebounds | over ↑ | 20% | 20% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 10+ rebounds | over ↑ | 39% | 39% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 6+ assists | over ↑ | 3% | 3% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 4+ assists | over ↑ | 15% | 15% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 2+ assists | over ↑ | 52% | 52% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 6+ assists | over ↑ | 9% | 9% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 4+ assists | over ↑ | 34% | 34% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 2+ assists | over ↑ | 76% | 76% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 6+ assists | over ↑ | 4% | 4% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 4+ assists | over ↑ | 17% | 17% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 2+ assists | over ↑ | 60% | 60% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 8+ assists | over ↑ | 18% | 18% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 6+ assists | over ↑ | 45% | 45% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 4+ assists | over ↑ | 76% | 76% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 2+ assists | over ↑ | 97% | 97% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 8+ assists | over ↑ | 57% | 57% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 6+ assists | over ↑ | 81% | 81% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 4+ assists | over ↑ | 95% | 95% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 12+ assists | over ↑ | 17% | 17% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 10+ assists | over ↑ | 34% | 34% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 8+ assists | over ↑ | 5% | 5% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 6+ assists | over ↑ | 15% | 15% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 4+ assists | over ↑ | 45% | 45% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 2+ assists | over ↑ | 86% | 86% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 5+ threes | over ↑ | 2% | 2% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 5+ threes | over ↑ | 6% | 6% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 4+ threes | over ↑ | 15% | 15% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 3+ threes | over ↑ | 30% | 30% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 2+ threes | over ↑ | 56% | 56% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 1+ threes | over ↑ | 81% | 81% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 4+ threes | over ↑ | 3% | 3% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 3+ threes | over ↑ | 12% | 12% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 2+ threes | over ↑ | 31% | 31% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 1+ threes | over ↑ | 63% | 63% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 6+ threes | over ↑ | 15% | 15% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 5+ threes | over ↑ | 28% | 28% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 4+ threes | over ↑ | 45% | 45% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 3+ threes | over ↑ | 66% | 66% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 2+ threes | over ↑ | 84% | 84% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 4+ threes | over ↑ | 2% | 2% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 3+ threes | over ↑ | 3% | 3% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 2+ threes | over ↑ | 10% | 10% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 1+ threes | over ↑ | 38% | 38% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 5+ threes | over ↑ | 6% | 6% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 4+ threes | over ↑ | 14% | 14% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 3+ threes | over ↑ | 30% | 30% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 2+ threes | over ↑ | 55% | 55% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 1+ threes | over ↑ | 82% | 82% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 5+ threes | over ↑ | 4% | 4% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 4+ threes | over ↑ | 9% | 9% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 3+ threes | over ↑ | 18% | 18% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 2+ threes | over ↑ | 39% | 39% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 1+ threes | over ↑ | 72% | 72% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 4+ threes | over ↑ | 5% | 5% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 3+ threes | over ↑ | 13% | 13% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 2+ threes | over ↑ | 33% | 33% | +0 | game started |
+| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 1+ threes | over ↑ | 67% | 67% | +0 | game started |
 | 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 20+ points | over ↑ | 5% | 5% | +0 | game started |
 | 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 20+ points | over ↑ | 5% | 5% | +0 | game started |
 | 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 15+ points | over ↑ | 17% | 17% | +0 | game started |
@@ -370,16 +370,16 @@ Updated 2026-12-20 14:19 PT. Status changes in the last 48h for star prop player
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ threes | over ↓ | 50% | 48% | -2 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 1+ threes | over ↓ | 82% | 78% | -4 | priced in |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 90+ receiving yards | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 80+ receiving yards | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 70+ receiving yards | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 60+ receiving yards | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 50+ receiving yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 45+ receiving yards | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 80+ receiving yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 70+ receiving yards | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 60+ receiving yards | over ↓ | 31% | 32% | +1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 50+ receiving yards | over ↓ | 43% | 44% | +1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 45+ receiving yards | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 40+ receiving yards | over ↓ | 56% | 57% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 30+ receiving yards | over ↓ | 69% | 68% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 25+ receiving yards | over ↓ | 77% | 75% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 30+ receiving yards | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 25+ receiving yards | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 20+ receiving yards | over ↓ | 84% | 82% | -2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 15+ receiving yards | over ↓ | 92% | 87% | -5 | priced in |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 15+ receiving yards | over ↓ | 92% | 88% | -4 | priced in |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 120+ receiving yards | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 110+ receiving yards | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 100+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
@@ -395,18 +395,18 @@ Updated 2026-12-20 14:19 PT. Status changes in the last 48h for star prop player
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 15+ points | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 10+ points | over ↓ | 46% | 51% | +5 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 5+ points | over ↓ | 82% | 84% | +2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 20+ points | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 15+ points | over ↓ | 40% | 42% | +2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 10+ points | over ↓ | 71% | 73% | +2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 20+ points | over ↓ | 17% | 19% | +2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 15+ points | over ↓ | 40% | 43% | +3 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 10+ points | over ↓ | 71% | 74% | +3 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 20+ points | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 15+ points | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 10+ points | over ↓ | 69% | 70% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 25+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 20+ points | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 20+ points | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 15+ points | over ↓ | 56% | 54% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 10+ points | over ↓ | 84% | 82% | -2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 20+ points | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 15+ points | over ↓ | 26% | 28% | +2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 20+ points | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 15+ points | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 10+ points | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 8+ rebounds | over ↓ | 31% | 34% | +3 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 6+ rebounds | over ↓ | 55% | 60% | +5 | **NOT PRICED YET** |
@@ -415,55 +415,55 @@ Updated 2026-12-20 14:19 PT. Status changes in the last 48h for star prop player
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 8+ rebounds | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 6+ rebounds | over ↓ | 50% | 48% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 4+ rebounds | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 2+ rebounds | over ↓ | 97% | 96% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 2+ rebounds | over ↓ | 97% | 97% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 6+ rebounds | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ rebounds | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ rebounds | over ↓ | 25% | 22% | -3 | priced in |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ rebounds | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 8+ rebounds | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 6+ rebounds | over ↓ | 18% | 16% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 4+ rebounds | over ↓ | 47% | 43% | -4 | priced in |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 2+ rebounds | over ↓ | 84% | 82% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 2+ rebounds | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 8+ rebounds | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 6+ rebounds | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 6+ rebounds | over ↓ | 78% | 79% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 4+ rebounds | over ↓ | 95% | 94% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 12+ rebounds | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 10+ rebounds | over ↓ | 34% | 32% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 10+ rebounds | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 6+ assists | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ assists | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ assists | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ assists | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 8+ assists | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 6+ assists | over ↓ | 40% | 37% | -3 | priced in |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 4+ assists | over ↓ | 72% | 69% | -3 | priced in |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 2+ assists | over ↓ | 97% | 94% | -3 | priced in |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 8+ assists | over ↓ | 22% | 20% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 8+ assists | over ↓ | 22% | 19% | -3 | priced in |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 6+ assists | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 4+ assists | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 2+ assists | over ↓ | 97% | 96% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 2+ assists | over ↓ | 97% | 97% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 5+ threes | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ threes | over ↓ | 32% | 33% | +1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ threes | over ↓ | 32% | 34% | +2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 3+ threes | over ↓ | 53% | 54% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ threes | over ↓ | 75% | 76% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 1+ threes | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 5+ threes | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 1+ threes | over ↓ | 93% | 92% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 5+ threes | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 4+ threes | over ↓ | 23% | 24% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 3+ threes | over ↓ | 41% | 44% | +3 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 2+ threes | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 1+ threes | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 1+ threes | over ↓ | 89% | 88% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 5+ threes | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 4+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 3+ threes | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 2+ threes | over ↓ | 46% | 47% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 1+ threes | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 25+ points | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 25+ points | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 20+ points | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 15+ points | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 10+ points | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 40+ points | over ↑ | 16% | 17% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 35+ points | over ↑ | 34% | 37% | +3 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 30+ points | over ↑ | 59% | 61% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 25+ points | over ↑ | 78% | 79% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 20+ points | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 15+ points | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 40+ points | over ↑ | 16% | 19% | +3 | priced in |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 35+ points | over ↑ | 34% | 39% | +5 | priced in |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 30+ points | over ↑ | 59% | 63% | +4 | priced in |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 25+ points | over ↑ | 78% | 81% | +3 | priced in |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 20+ points | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 15+ points | over ↑ | 35% | 37% | +2 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 10+ points | over ↑ | 69% | 70% | +1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 20+ points | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 15+ points | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
@@ -472,64 +472,64 @@ Updated 2026-12-20 14:19 PT. Status changes in the last 48h for star prop player
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 15+ points | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 10+ points | over ↑ | 51% | 50% | -1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 5+ points | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 20+ points | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 20+ points | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 15+ points | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 10+ points | over ↑ | 57% | 56% | -1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 8+ rebounds | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 6+ rebounds | over ↑ | 28% | 25% | -3 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 6+ rebounds | over ↑ | 28% | 26% | -2 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 4+ rebounds | over ↑ | 61% | 59% | -2 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ rebounds | over ↑ | 92% | 90% | -2 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 8+ rebounds | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 6+ rebounds | over ↑ | 37% | 38% | +1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 6+ rebounds | over ↑ | 37% | 39% | +2 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 4+ rebounds | over ↑ | 70% | 70% | +0 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 2+ rebounds | over ↑ | 96% | 93% | -3 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 8+ rebounds | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 6+ rebounds | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ rebounds | over ↑ | 40% | 38% | -2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ rebounds | over ↑ | 80% | 81% | +1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 8+ rebounds | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 6+ rebounds | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ rebounds | over ↑ | 40% | 41% | +1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ rebounds | over ↑ | 80% | 82% | +2 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 8+ rebounds | over ↑ | 86% | 83% | -3 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 16+ rebounds | over ↑ | 17% | 14% | -3 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 14+ rebounds | over ↑ | 30% | 28% | -2 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 12+ rebounds | over ↑ | 48% | 45% | -3 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 10+ rebounds | over ↑ | 68% | 65% | -3 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 8+ rebounds | over ↑ | 57% | 58% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 6+ rebounds | over ↑ | 80% | 78% | -2 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 10+ rebounds | over ↑ | 68% | 66% | -2 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 8+ rebounds | over ↑ | 57% | 62% | +5 | priced in |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 6+ rebounds | over ↑ | 80% | 82% | +2 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 4+ rebounds | over ↑ | 96% | 93% | -3 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 12+ rebounds | over ↑ | 20% | 18% | -2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 10+ rebounds | over ↑ | 36% | 34% | -2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 6+ assists | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ assists | over ↑ | 19% | 18% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ assists | over ↑ | 63% | 62% | -1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 12+ rebounds | over ↑ | 20% | 22% | +2 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 10+ rebounds | over ↑ | 36% | 40% | +4 | priced in |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 6+ assists | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ assists | over ↑ | 19% | 20% | +1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ assists | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 8+ assists | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 6+ assists | over ↑ | 52% | 51% | -1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 6+ assists | over ↑ | 52% | 52% | +0 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 4+ assists | over ↑ | 81% | 82% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ assists | over ↑ | 98% | 97% | -1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ assists | over ↑ | 98% | 98% | +0 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 6+ assists | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 4+ assists | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 2+ assists | over ↑ | 59% | 60% | +1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 4+ assists | over ↑ | 19% | 20% | +1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 2+ assists | over ↑ | 59% | 61% | +2 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 8+ assists | over ↑ | 7% | 8% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 6+ assists | over ↑ | 23% | 24% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 4+ assists | over ↑ | 59% | 57% | -2 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 6+ assists | over ↑ | 23% | 25% | +2 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 4+ assists | over ↑ | 59% | 58% | -1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 2+ assists | over ↑ | 90% | 89% | -1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 5+ threes | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ threes | over ↑ | 30% | 30% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 3+ threes | over ↑ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ threes | over ↑ | 30% | 29% | -1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 3+ threes | over ↑ | 51% | 50% | -1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ threes | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 1+ threes | over ↑ | 93% | 92% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 5+ threes | over ↑ | 7% | 8% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 4+ threes | over ↑ | 16% | 17% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 3+ threes | over ↑ | 33% | 36% | +3 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ threes | over ↑ | 58% | 61% | +3 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 1+ threes | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 5+ threes | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 5+ threes | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 4+ threes | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 3+ threes | over ↑ | 33% | 35% | +2 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ threes | over ↑ | 58% | 62% | +4 | priced in |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 1+ threes | over ↑ | 85% | 86% | +1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 5+ threes | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 4+ threes | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 3+ threes | over ↑ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 3+ threes | over ↑ | 37% | 38% | +1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 2+ threes | over ↑ | 61% | 61% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 1+ threes | over ↑ | 86% | 87% | +1 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 1+ threes | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 5+ threes | over ↑ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 4+ threes | over ↑ | 12% | 13% | +1 | **NOT PRICED YET** |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 3+ threes | over ↑ | 26% | 28% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 2+ threes | over ↑ | 50% | 52% | +2 | **NOT PRICED YET** |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 2+ threes | over ↑ | 50% | 53% | +3 | priced in |
 | 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 1+ threes | over ↑ | 80% | 81% | +1 | **NOT PRICED YET** |
 | 12-20 04:10 | NYR @ NYI | Sean Durzi (NYR, prop): Active → Day-To-Day | Sean Durzi 1+ goals | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 3+ points | over ↓ | 17% | 6% | -11 | priced in |
@@ -540,116 +540,116 @@ Updated 2026-12-20 14:19 PT. Status changes in the last 48h for star prop player
 | 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 1+ goals | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
 | 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 2+ assists | over ↓ | 19% | 10% | -9 | priced in |
 | 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 1+ assists | over ↓ | 88% | 38% | -50 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 5+ points | over ↓ | 79% | 78% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 15+ points | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 10+ points | over ↓ | 41% | 43% | +2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 20+ points | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 15+ points | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 10+ points | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 25+ points | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 20+ points | over ↓ | 23% | 21% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 15+ points | over ↓ | 47% | 45% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 10+ points | over ↓ | 76% | 75% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 35+ points | over ↓ | 18% | 20% | +2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 30+ points | over ↓ | 38% | 43% | +5 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 25+ points | over ↓ | 63% | 67% | +4 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 20+ points | over ↓ | 84% | 86% | +2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 25+ points | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 20+ points | over ↑ | 20% | 18% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 15+ points | over ↑ | 46% | 44% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 10+ points | over ↑ | 77% | 76% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 5+ points | over ↓ | 76% | 74% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 15+ points | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 10+ points | over ↓ | 37% | 35% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 30+ points | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 25+ points | over ↓ | 27% | 24% | -3 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 20+ points | over ↓ | 52% | 49% | -3 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 15+ points | over ↓ | 78% | 76% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 6+ rebounds | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 4+ rebounds | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 2+ rebounds | over ↓ | 61% | 62% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 6+ rebounds | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 4+ rebounds | over ↓ | 22% | 24% | +2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 2+ rebounds | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 6+ rebounds | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 4+ rebounds | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 2+ rebounds | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 8+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 16+ rebounds | over ↓ | 23% | 19% | -4 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 14+ rebounds | over ↓ | 39% | 35% | -4 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 12+ rebounds | over ↓ | 58% | 55% | -3 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 10+ rebounds | over ↓ | 77% | 74% | -3 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 6+ rebounds | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 4+ rebounds | over ↑ | 30% | 30% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 2+ rebounds | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 8+ rebounds | over ↓ | 20% | 16% | -4 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 6+ rebounds | over ↓ | 41% | 35% | -6 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 4+ rebounds | over ↓ | 69% | 65% | -4 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 2+ rebounds | over ↓ | 93% | 88% | -5 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 8+ rebounds | over ↓ | 64% | 61% | -3 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 6+ rebounds | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 4+ rebounds | over ↓ | 96% | 95% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 12+ rebounds | over ↓ | 21% | 20% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 10+ rebounds | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 4+ assists | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 2+ assists | over ↓ | 55% | 52% | -3 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 6+ assists | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 4+ assists | over ↓ | 32% | 34% | +2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 2+ assists | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 6+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 4+ assists | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 2+ assists | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 8+ assists | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 6+ assists | over ↓ | 43% | 45% | +2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 4+ assists | over ↓ | 74% | 76% | +2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 2+ assists | over ↓ | 96% | 97% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 8+ assists | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 6+ assists | over ↑ | 80% | 81% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 4+ assists | over ↑ | 95% | 95% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 12+ assists | over ↑ | 16% | 17% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 10+ assists | over ↑ | 33% | 34% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 8+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 6+ assists | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 4+ assists | over ↓ | 47% | 45% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 2+ assists | over ↓ | 87% | 86% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 5+ threes | over ↓ | 9% | 6% | -3 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 4+ threes | over ↓ | 18% | 15% | -3 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 3+ threes | over ↓ | 35% | 30% | -5 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 2+ threes | over ↓ | 60% | 56% | -4 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 1+ threes | over ↓ | 85% | 81% | -4 | priced in |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 4+ threes | over ↓ | 5% | 3% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 3+ threes | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 2+ threes | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 1+ threes | over ↓ | 65% | 63% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 6+ threes | over ↓ | 17% | 15% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 5+ threes | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 4+ threes | over ↓ | 47% | 45% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 3+ threes | over ↓ | 68% | 66% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 2+ threes | over ↓ | 86% | 84% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 4+ threes | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 3+ threes | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 2+ threes | over ↓ | 12% | 10% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 1+ threes | over ↓ | 40% | 38% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 5+ threes | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 4+ threes | over ↑ | 16% | 14% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 3+ threes | over ↑ | 32% | 30% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 2+ threes | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 1+ threes | over ↑ | 84% | 82% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 4+ threes | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 3+ threes | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 2+ threes | over ↓ | 41% | 39% | -2 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 1+ threes | over ↓ | 73% | 72% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 4+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 3+ threes | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 2+ threes | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
-| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 1+ threes | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 2+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 1+ points | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
-| 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 2+ goals | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
-| 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 1+ goals | over ↓ | 20% | 17% | -3 | priced in |
-| 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 1+ assists | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 5+ points | over ↓ | 79% | 78% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 15+ points | over ↓ | 16% | 14% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 10+ points | over ↓ | 41% | 43% | +2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 20+ points | over ↓ | 8% | 7% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 15+ points | over ↓ | 24% | 24% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 10+ points | over ↓ | 58% | 58% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 25+ points | over ↓ | 9% | 8% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 20+ points | over ↓ | 23% | 21% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 15+ points | over ↓ | 47% | 45% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 10+ points | over ↓ | 76% | 75% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 35+ points | over ↓ | 18% | 20% | +2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 30+ points | over ↓ | 38% | 43% | +5 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 25+ points | over ↓ | 63% | 67% | +4 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 20+ points | over ↓ | 84% | 86% | +2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 25+ points | over ↑ | 7% | 6% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 20+ points | over ↑ | 20% | 18% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 15+ points | over ↑ | 46% | 44% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 10+ points | over ↑ | 77% | 76% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 5+ points | over ↓ | 76% | 74% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 15+ points | over ↓ | 13% | 12% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 10+ points | over ↓ | 37% | 35% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 30+ points | over ↓ | 10% | 10% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 25+ points | over ↓ | 27% | 24% | -3 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 20+ points | over ↓ | 52% | 49% | -3 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 15+ points | over ↓ | 78% | 76% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 6+ rebounds | over ↓ | 4% | 5% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 4+ rebounds | over ↓ | 19% | 18% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 2+ rebounds | over ↓ | 61% | 62% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 6+ rebounds | over ↓ | 6% | 7% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 4+ rebounds | over ↓ | 22% | 24% | +2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 2+ rebounds | over ↓ | 64% | 63% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 6+ rebounds | over ↓ | 12% | 13% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 4+ rebounds | over ↓ | 38% | 38% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 2+ rebounds | over ↓ | 79% | 79% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 8+ rebounds | over ↓ | 90% | 90% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 16+ rebounds | over ↓ | 23% | 19% | -4 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 14+ rebounds | over ↓ | 39% | 35% | -4 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 12+ rebounds | over ↓ | 58% | 55% | -3 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 10+ rebounds | over ↓ | 77% | 74% | -3 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 6+ rebounds | over ↑ | 8% | 8% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 4+ rebounds | over ↑ | 30% | 30% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 2+ rebounds | over ↑ | 74% | 73% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 8+ rebounds | over ↓ | 20% | 16% | -4 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 6+ rebounds | over ↓ | 41% | 35% | -6 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 4+ rebounds | over ↓ | 69% | 65% | -4 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 2+ rebounds | over ↓ | 93% | 88% | -5 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 8+ rebounds | over ↓ | 64% | 61% | -3 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 6+ rebounds | over ↓ | 84% | 83% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 4+ rebounds | over ↓ | 96% | 95% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 12+ rebounds | over ↓ | 21% | 20% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 10+ rebounds | over ↓ | 40% | 39% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 6+ assists | over ↓ | 3% | 3% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 4+ assists | over ↓ | 15% | 15% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 2+ assists | over ↓ | 55% | 52% | -3 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 6+ assists | over ↓ | 8% | 9% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 4+ assists | over ↓ | 32% | 34% | +2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 2+ assists | over ↓ | 77% | 76% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 6+ assists | over ↓ | 4% | 4% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 4+ assists | over ↓ | 18% | 17% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 2+ assists | over ↓ | 60% | 60% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 8+ assists | over ↓ | 17% | 18% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 6+ assists | over ↓ | 43% | 45% | +2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 4+ assists | over ↓ | 74% | 76% | +2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 2+ assists | over ↓ | 96% | 97% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 8+ assists | over ↑ | 57% | 57% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 6+ assists | over ↑ | 80% | 81% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 4+ assists | over ↑ | 95% | 95% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 12+ assists | over ↑ | 16% | 17% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 10+ assists | over ↑ | 33% | 34% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 8+ assists | over ↓ | 5% | 5% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 6+ assists | over ↓ | 16% | 15% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 4+ assists | over ↓ | 47% | 45% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 2+ assists | over ↓ | 87% | 86% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 5+ threes | over ↓ | 9% | 6% | -3 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 4+ threes | over ↓ | 18% | 15% | -3 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 3+ threes | over ↓ | 35% | 30% | -5 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 2+ threes | over ↓ | 60% | 56% | -4 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 1+ threes | over ↓ | 85% | 81% | -4 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 4+ threes | over ↓ | 5% | 3% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 3+ threes | over ↓ | 13% | 12% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 2+ threes | over ↓ | 31% | 31% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Pelle Larsson 1+ threes | over ↓ | 65% | 63% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 6+ threes | over ↓ | 17% | 15% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 5+ threes | over ↓ | 29% | 28% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 4+ threes | over ↓ | 47% | 45% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 3+ threes | over ↓ | 68% | 66% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Klay Thompson 2+ threes | over ↓ | 86% | 84% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 4+ threes | over ↓ | 2% | 2% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 3+ threes | over ↓ | 4% | 3% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 2+ threes | over ↓ | 12% | 10% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Giannis Antetokounmpo 1+ threes | over ↓ | 40% | 38% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 5+ threes | over ↑ | 7% | 6% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 4+ threes | over ↑ | 16% | 14% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 3+ threes | over ↑ | 32% | 30% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 2+ threes | over ↑ | 55% | 55% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Davion Mitchell 1+ threes | over ↑ | 84% | 82% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 5+ threes | over ↓ | 4% | 4% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 4+ threes | over ↓ | 8% | 9% | +1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 3+ threes | over ↓ | 19% | 18% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 2+ threes | over ↓ | 41% | 39% | -2 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bobby Portis 1+ threes | over ↓ | 73% | 72% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 4+ threes | over ↓ | 5% | 5% | +0 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 3+ threes | over ↓ | 14% | 13% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 2+ threes | over ↓ | 34% | 33% | -1 | game started |
+| 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Bam Adebayo 1+ threes | over ↓ | 67% | 67% | +0 | game started |
+| 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 2+ points | over ↓ | 11% | 11% | +0 | game started |
+| 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 1+ points | over ↓ | 39% | 39% | +0 | game started |
+| 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 2+ goals | over ↓ | 3% | 4% | +1 | game started |
+| 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 1+ goals | over ↓ | 20% | 17% | -3 | game started |
+| 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 1+ assists | over ↓ | 26% | 25% | -1 | game started |
 | 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 25+ points | over ↓ | 15% | 13% | -2 | game started |
 | 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 20+ points | over ↓ | 38% | 33% | -5 | game started |
 | 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 15+ points | over ↓ | 64% | 61% | -3 | game started |

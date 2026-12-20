@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-20 14:19 PT.
+Updated 2026-12-20 15:17 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -279,5 +279,3 @@ Updated 2026-12-20 14:19 PT.
 | 12-18 15:33 | CHI @ SA | Stephon Castle | 3+ threes | 3h → 1h | 34.0 → 30.0 | -4.0 | 37.6 | Market moving away from model (edge growing) |
 | 12-18 15:33 | HOU @ MEM | Alperen Sengun | 1+ threes | 3h → 1h | 54.0 → 50.0 | -4.0 | 53.9 | Market moving away from model (edge growing) |
 | 12-18 15:33 | HOU @ MEM | Kevin Durant | 6+ rebounds | 3h → 1h | 32.0 → 36.0 | +4.0 | 32.5 | Market moving away from model (edge growing) |
-| 12-18 14:38 | OKC @ CHA | Moussa Diabaté | 15+ points | 3h → 1h | 16.0 → 11.0 | -5.0 | 14.3 | Market moving away from model (edge growing) |
-| 12-18 14:38 | OKC @ CHA | Moussa Diabaté | 5+ points | 3h → 1h | 84.0 → 80.0 | -4.0 | 84.0 | Market moving away from model (edge growing) |
