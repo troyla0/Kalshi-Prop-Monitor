@@ -795,3 +795,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-19 13:35,NBA,POR @ CHA,2026-12-19 15:00,Donovan Clingan,1+ threes,3h,1h,54.0,49.0,-5.0,47.1,Market moving toward model (edge shrinking),KXNBA3PT-26DEC19PORCHA-PORDCLINGAN23-1
 2026-12-19 15:33,NBA,CHI @ DAL,2026-12-19 17:00,Josh Giddey,15+ points,3h,1h,43.0,38.0,-5.0,33.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC19CHIDAL-CHIJGIDDEY3-15
 2026-12-19 15:58,NFL,CHI @ BUF,2026-12-19 17:20,Josh Allen,25+ rushing yards,3h,1h,75.0,71.0,-4.0,64.6,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC19CHIBUF-BUFJALLEN17-25
+2026-12-19 20:43,NHL,CHI @ OTT,2026-12-20 05:00,Tim Stutzle,1+ goals,12h,6h,42.0,46.0,4.0,43.9,Market moving away from model (edge growing),KXNHLGOAL-26DEC20OTTCHI-OTTTSTUTZLE18-1
