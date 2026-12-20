@@ -798,3 +798,7 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-19 20:43,NHL,CHI @ OTT,2026-12-20 05:00,Tim Stutzle,1+ goals,12h,6h,42.0,46.0,4.0,43.9,Market moving away from model (edge growing),KXNHLGOAL-26DEC20OTTCHI-OTTTSTUTZLE18-1
 2026-12-20 00:46,NHL,CHI @ OTT,2026-12-20 05:00,Tim Stutzle,1+ goals,6h,3h,46.0,51.0,5.0,47.2,Market moving away from model (edge growing),KXNHLGOAL-26DEC20OTTCHI-OTTTSTUTZLE18-1
 2026-12-20 00:46,NHL,CHI @ OTT,2026-12-20 05:00,Dylan Cozens,1+ goals,6h,3h,27.0,31.0,4.0,34.1,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC20OTTCHI-OTTDCOZENS24-1
+2026-12-20 01:38,NHL,PHI @ BOS,2026-12-20 10:00,Morgan Geekie,2+ points,12h,6h,22.0,18.0,-4.0,24.1,Market moving away from model (edge growing),KXNHLPTS-26DEC20PHIBOS-BOSMGEEKIE39-2
+2026-12-20 01:38,NHL,PHI @ BOS,2026-12-20 10:00,Morgan Geekie,1+ points,12h,6h,59.0,55.0,-4.0,58.8,Market moving away from model (edge growing),KXNHLPTS-26DEC20PHIBOS-BOSMGEEKIE39-1
+2026-12-20 01:38,NHL,PHI @ BOS,2026-12-20 10:00,JJ Peterka,2+ points,12h,6h,18.0,14.0,-4.0,16.9,Market moving away from model (edge growing),KXNHLPTS-26DEC20PHIBOS-BOSJPETERKA10-2
+2026-12-20 01:38,NHL,PHI @ BOS,2026-12-20 10:00,JJ Peterka,1+ points,12h,6h,54.0,50.0,-4.0,53.9,Market moving away from model (edge growing),KXNHLPTS-26DEC20PHIBOS-BOSJPETERKA10-1
