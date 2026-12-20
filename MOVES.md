@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-20 07:17 PT.
+Updated 2026-12-20 08:25 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 08:25 | SEA @ COL | Jordan Eberle | 2+ points | 12h → 6h | 19.0 → 15.0 | -4.0 | 16.1 | Market moving toward model (edge shrinking) |
+| 12-20 08:25 | DET @ BOS | Jayson Tatum | 6+ assists | 12h → 6h | 55.0 → 59.0 | +4.0 | 61.5 | Market moving toward model (edge shrinking) |
+| 12-20 08:25 | DET @ BOS | Jayson Tatum | 6+ rebounds | 12h → 6h | 80.0 → 76.0 | -4.0 | 79.5 | Market moving away from model (edge growing) |
+| 12-20 08:25 | GS @ MIL | Stephen Curry | 2+ rebounds | 12h → 6h | 88.0 → 84.0 | -4.0 | 81.1 | Market moving toward model (edge shrinking) |
+| 12-20 08:25 | DET @ MIN | Kirk Cousins | 150+ passing yards | 12h → 6h | 93.0 → 97.0 | +4.0 | 93.8 | Market moving away from model (edge growing) |
 | 12-20 07:17 | ANA @ EDM | Connor McDavid | 4+ points | 12h → 6h | 30.0 → 13.0 | -17.0 | 10.0 | Market moving toward model (edge shrinking) |
 | 12-20 07:17 | ANA @ EDM | Connor McDavid | 5+ points | 12h → 6h | 22.0 → 6.0 | -16.0 | 4.0 | Market moving toward model (edge shrinking) |
 | 12-20 07:17 | ANA @ EDM | Leon Draisaitl | 4+ points | 12h → 6h | 26.0 → 10.0 | -16.0 | 8.4 | Market moving toward model (edge shrinking) |
@@ -263,4 +268,3 @@ Updated 2026-12-20 07:17 PT.
 | 12-18 08:42 | PHX @ MIL | Tyler Herro | 4+ assists | 12h → 6h | 70.0 → 66.0 | -4.0 | 65.6 | Market moving toward model (edge shrinking) |
 | 12-18 08:42 | CHI @ SA | Josh Giddey | 4+ rebounds | 12h → 6h | 91.0 → 87.0 | -4.0 | 83.9 | Market moving toward model (edge shrinking) |
 | 12-18 08:42 | CHI @ SA | Victor Wembanyama | 25+ points | 12h → 6h | 80.0 → 84.0 | +4.0 | 84.4 | Market moving toward model (edge shrinking) |
-| 12-18 07:41 | OKC @ CHA | Moussa Diabaté | 10+ points | 12h → 6h | 51.0 → 44.0 | -7.0 | 50.0 | Market moving away from model (edge growing) |
