@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-19 23:53 PT.
+Updated 2026-12-20 00:46 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 00:46 | CHI @ OTT | Dylan Cozens | 1+ goals | 6h → 3h | 27.0 → 31.0 | +4.0 | 34.1 | Market moving toward model (edge shrinking) |
+| 12-20 00:46 | CHI @ OTT | Tim Stutzle | 1+ goals | 6h → 3h | 46.0 → 51.0 | +5.0 | 47.2 | Market moving away from model (edge growing) |
 | 12-19 20:43 | CHI @ OTT | Tim Stutzle | 1+ goals | 12h → 6h | 42.0 → 46.0 | +4.0 | 43.9 | Market moving away from model (edge growing) |
 | 12-19 15:58 | CHI @ BUF | Josh Allen | 25+ rushing yards | 3h → 1h | 75.0 → 71.0 | -4.0 | 64.6 | Market moving toward model (edge shrinking) |
 | 12-19 15:33 | CHI @ DAL | Josh Giddey | 15+ points | 3h → 1h | 43.0 → 38.0 | -5.0 | 33.6 | Market moving toward model (edge shrinking) |
