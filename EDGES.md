@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-20 01:38 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-20 02:37 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -10,6 +10,8 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-20 13:25 | 12h | DEN @ LV | Jonah Coleman | 20+ receiving yards | YES (over) | 24.0% | +317 | 36.1% | **+12.1** | 37.5% of 8 | 23.06 | LV allows 80% of avg to RB | Indoor / dome | Active |
 | 12-20 13:25 | 12h | DAL @ LAR | Kyren Williams | 50+ rushing yards | YES (over) | 34.0% | +194 | 44.6% | **+10.6** | 46.2% of 13 | 52.26 | DAL allows 118% of avg to RB | 67F, wind 9 mph (gusts 12), precip 0.0 in/h | Active |
 | 12-20 10:00 | 6h | BAL @ PIT | Jaylen Warren | 25+ receiving yards | YES (over) | 34.0% | +194 | 44.0% | **+10.0** | 61.5% of 13 | 23.58 | BAL allows 78% of avg to RB | 41F, wind 8 mph (gusts 17), precip 0.0 in/h | Active |
+| 12-20 15:00 | 12h | UTAH @ CLE | Jusuf Nurkić | 6+ assists | YES (over) | 43.0% | +133 | 51.8% | **+8.8** | 80.0% of 10 | 6.31 | CLE allows 73% of avg to C | Indoor | Active |
+| 12-20 14:00 | 12h | DAL @ WPG | Morgan Barron | 1+ goals | YES (over) | 15.0% | +567 | 23.1% | **+8.1** | 46.7% of 15 |  | 0.891 | Indoor | Active |
 | 12-20 10:00 | 6h | PHI @ BOS | Denver Barkey | 1+ assists | YES (over) | 31.0% | +223 | 38.1% | **+7.1** | 60.0% of 15 |  | 0.994 | Indoor | Active |
 | 12-20 10:00 | 6h | NO @ TB | Chris Olave | 7+ receptions | YES (over) | 30.0% | +233 | 36.9% | **+6.9** | 61.5% of 13 | 6.18 | TB allows 99% of avg to WR | 62F, wind 8 mph (gusts 11), precip 0.0 in/h | Active |
 | 12-20 10:00 | 6h | PHI @ BOS | Denver Barkey | 1+ points | YES (over) | 43.0% | +133 | 49.9% | **+6.9** | 66.7% of 15 |  | 0.994 | Indoor | Active |
@@ -23,6 +25,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-20 10:00 | 6h | PHI @ BOS | Morgan Geekie | 2+ points | YES (over) | 18.0% | +456 | 24.1% | **+6.1** | 40.0% of 15 |  | 1.005 | Indoor | Active |
 | 12-20 13:25 | 12h | DAL @ LAR | Matthew Stafford | 250+ passing yards | YES (over) | 41.0% | +144 | 47.0% | **+6.0** | 30.8% of 13 | 230.72 | DAL allows 111% of avg to QB | 67F, wind 9 mph (gusts 12), precip 0.0 in/h | Active |
 | 12-20 13:25 | 12h | DAL @ LAR | Kyren Williams | 5+ receptions | YES (over) | 16.0% | +525 | 22.0% | **+6.0** | 23.1% of 13 | 2.95 | DAL allows 97% of avg to RB | 67F, wind 9 mph (gusts 12), precip 0.0 in/h | Active, 18.5% of team usage out |
+| 12-20 15:00 | 12h | UTAH @ CLE | James Harden | 25+ points | YES (over) | 20.0% | +400 | 25.8% | **+5.8** | 26.7% of 15 | 23.15 | UTAH allows 118% of avg to G | Indoor | Active |
 | 12-20 12:30 | 12h | HOU @ TOR | Alperen Sengun | 1+ threes | YES (over) | 45.0% | +122 | 50.7% | **+5.7** | 66.7% of 15 | 0.97 | TOR allows 178% of avg to C | Indoor | Active |
 | 12-20 12:00 | 12h | WSH @ BKN | Anthony Davis | 12+ rebounds | YES (over) | 38.0% | +163 | 43.7% | **+5.7** | 60.0% of 15 | 10.26 | BKN allows 70% of avg to F | Indoor | Day-To-Day |
 | 12-20 12:00 | 12h | WSH @ BKN | Julius Randle | 2+ threes | YES (over) | 51.0% | -104 | 56.7% | **+5.7** | 73.3% of 15 | 1.9 | WSH allows 86% of avg to F | Indoor | Active |
@@ -31,6 +34,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-20 10:00 | 6h | JAX @ HOU | Parker Washington | 90+ receiving yards | YES (over) | 19.0% | +426 | 24.5% | **+5.5** | 40.0% of 10 | 80.84 | HOU allows 100% of avg to WR | Indoor / dome | Active |
 | 12-20 10:00 | 6h | PHI @ BOS | Morgan Geekie | 1+ assists | YES (over) | 35.0% | +186 | 40.5% | **+5.5** | 53.3% of 15 |  | 1.005 | Indoor | Active |
 | 12-20 13:25 | 12h | DEN @ LV | Brock Bowers | 60+ receiving yards | YES (over) | 54.0% | -117 | 59.4% | **+5.4** | 77.8% of 9 | 77.44 | DEN allows 117% of avg to TE | Indoor / dome | Active |
+| 12-20 15:00 | 12h | UTAH @ CLE | James Harden | 3+ threes | YES (over) | 50.0% | -100 | 55.4% | **+5.4** | 66.7% of 15 | 3.42 | UTAH allows 118% of avg to G | Indoor | Active |
 | 12-20 12:30 | 12h | HOU @ TOR | Immanuel Quickley | 20+ points | NO (under) | 50.0% | -100 | 55.3% | **+5.3** | 73.3% of 15 | 18.5 | HOU allows 101% of avg to G | Indoor | Active, 12.2% of team usage out |
 | 12-20 10:00 | 6h | NO @ TB | Chris Olave | 80+ receiving yards | YES (over) | 40.0% | +150 | 45.2% | **+5.2** | 61.5% of 13 | 88.55 | TB allows 106% of avg to WR | 62F, wind 8 mph (gusts 11), precip 0.0 in/h | Active |
 | 12-20 12:00 | 12h | WSH @ BKN | Trae Young | 10+ assists | YES (over) | 33.0% | +203 | 38.2% | **+5.2** | 53.3% of 15 | 9.21 | BKN allows 99% of avg to G | Indoor | Active |
@@ -48,14 +52,19 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-20 10:00 | 6h | MIA @ GB | Josh Jacobs | 15+ receiving yards | NO (under) | 44.0% | +127 | 48.7% | **+4.7** | 73.3% of 15 | 17.92 | MIA allows 97% of avg to RB | 40F, wind 9 mph (gusts 27), precip 0.0 in/h | Active |
 | 12-20 12:00 | 12h | WSH @ BKN | Julius Randle | 25+ points | YES (over) | 42.0% | +138 | 46.7% | **+4.7** | 60.0% of 15 | 22.77 | WSH allows 76% of avg to F | Indoor | Active |
 | 12-20 12:30 | 12h | HOU @ TOR | Kevin Durant | 4+ rebounds | NO (under) | 31.0% | +223 | 35.6% | **+4.6** | 53.3% of 15 | 4.22 | TOR allows 103% of avg to F | Indoor | Active |
+| 12-20 15:00 | 12h | UTAH @ CLE | Keyonte George | 4+ threes | YES (over) | 23.0% | +335 | 27.6% | **+4.6** | 40.0% of 15 | 2.65 | CLE allows 108% of avg to G | Indoor | Active |
+| 12-20 15:00 | 12h | SAC @ MIA | Domantas Sabonis | 20+ points | YES (over) | 15.0% | +567 | 19.6% | **+4.6** | 33.3% of 15 | 13.28 | MIA allows 94% of avg to F | Indoor | Active |
+| 12-20 14:00 | 12h | DAL @ WPG | Jason Robertson | 2+ points | YES (over) | 34.0% | +194 | 38.6% | **+4.6** | 53.3% of 15 |  | 0.992 | Indoor | Active |
 | 12-20 10:00 | 6h | BAL @ PIT | Jacoby Brissett | 250+ passing yards | NO (under) | 61.0% | -156 | 65.5% | **+4.5** | 33.3% of 12 | 224.88 | PIT allows 101% of avg to QB | 41F, wind 8 mph (gusts 17), precip 0.0 in/h | Active |
 | 12-20 10:00 | 6h | ATL @ WSH | Jacory Croskey-Merritt | 15+ receiving yards | YES (over) | 17.0% | +488 | 21.4% | **+4.4** | 22.2% of 9 | 10.88 | ATL allows 146% of avg to RB | 44F, wind 8 mph (gusts 12), precip 0.0 in/h | Active |
 | 12-20 10:00 | 6h | CIN @ CAR | Joe Burrow | 425+ passing yards | YES (over) | 7.0% | +1329 | 11.4% | **+4.4** | 15.4% of 13 | 301.65 | CAR allows 111% of avg to QB | 47F, wind 8 mph (gusts 12), precip 0.0 in/h | Active |
 | 12-20 12:00 | 12h | WSH @ BKN | Anthony Davis | 4+ assists | YES (over) | 25.0% | +300 | 29.4% | **+4.4** | 40.0% of 15 | 2.83 | BKN allows 99% of avg to F | Indoor | Day-To-Day |
+| 12-20 15:00 | 12h | SAC @ MIA | Domantas Sabonis | 12+ rebounds | YES (over) | 51.0% | -104 | 55.4% | **+4.4** | 66.7% of 15 | 12.41 | MIA allows 103% of avg to F | Indoor | Active |
 | 12-20 10:00 | 6h | MIA @ GB | Christian Watson | 7+ receptions | YES (over) | 24.0% | +317 | 28.3% | **+4.3** | 23.1% of 13 | 4.62 | MIA allows 94% of avg to WR | 40F, wind 9 mph (gusts 27), precip 0.0 in/h | Active |
 | 12-20 10:00 | 6h | CIN @ CAR | Ja'Marr Chase | 150+ receiving yards | YES (over) | 16.0% | +525 | 20.3% | **+4.3** | 23.1% of 13 | 107.98 | CAR allows 118% of avg to WR | 47F, wind 8 mph (gusts 12), precip 0.0 in/h | Active |
 | 12-20 05:00 | 3h | CHI @ OTT | Tim Stutzle | 1+ assists | NO (under) | 48.0% | +108 | 52.2% | **+4.2** | 66.7% of 15 |  | 1.15 | Indoor | Active |
 | 12-20 13:25 | 12h | DEN @ LV | Jonah Coleman | 50+ rushing yards | NO (under) | 27.0% | +270 | 31.2% | **+4.2** | 50.0% of 8 | 72.14 | LV allows 126% of avg to RB | Indoor / dome | Active |
+| 12-20 15:00 | 12h | UTAH @ CLE | James Harden | 4+ rebounds | YES (over) | 63.0% | -170 | 67.2% | **+4.2** | 80.0% of 15 | 4.66 | UTAH allows 107% of avg to G | Indoor | Active |
 | 12-20 05:00 | 3h | CHI @ OTT | Tim Stutzle | 1+ points | NO (under) | 26.0% | +285 | 30.1% | **+4.1** | 46.7% of 15 |  | 1.15 | Indoor | Active |
 | 12-20 10:00 | 6h | MIA @ GB | Matthew Golden | 6+ receptions | YES (over) | 48.0% | +108 | 52.1% | **+4.1** | 53.8% of 13 | 4.64 | MIA allows 94% of avg to WR | 40F, wind 9 mph (gusts 27), precip 0.0 in/h | Active |
 | 12-20 12:00 | 12h | WSH @ BKN | Anthony Davis | 30+ points | YES (over) | 17.0% | +488 | 21.1% | **+4.1** | 33.3% of 15 | 23.03 | BKN allows 91% of avg to F | Indoor | Day-To-Day |
@@ -74,6 +83,9 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-20 10:00 | 6h | MIA @ GB | Christian Watson | 100+ receiving yards | YES (over) | 34.0% | +194 | 37.6% | **+3.6** | 38.5% of 13 | 84.99 | MIA allows 108% of avg to WR | 40F, wind 9 mph (gusts 27), precip 0.0 in/h | Active |
 | 12-20 10:00 | 6h | CLE @ NYG | Isaiah Likely | 6+ receptions | YES (over) | 32.0% | +212 | 35.6% | **+3.6** | 53.8% of 13 | 4.74 | CLE allows 80% of avg to TE | 41F, wind 10 mph (gusts 18), precip 0.0 in/h | Active |
 | 12-20 10:00 | 6h | CIN @ CAR | Joe Burrow | 5+ passing touchdowns | YES (over) | 10.0% | +900 | 13.6% | **+3.6** | 7.7% of 13 | 2.39 | CAR allows 109% of avg to QB | 47F, wind 8 mph (gusts 12), precip 0.0 in/h | Active |
+| 12-20 15:00 | 12h | UTAH @ CLE | Keyonte George | 25+ points | YES (over) | 24.0% | +317 | 27.6% | **+3.6** | 40.0% of 15 | 19.79 | CLE allows 102% of avg to G | Indoor | Active |
+| 12-20 15:00 | 12h | UTAH @ CLE | Donovan Mitchell | 25+ points | YES (over) | 55.0% | -122 | 58.6% | **+3.6** | 66.7% of 15 | 29.41 | UTAH allows 118% of avg to G | Indoor | Active |
+| 12-20 14:00 | 12h | DAL @ WPG | Jason Robertson | 1+ assists | YES (over) | 51.0% | -104 | 54.5% | **+3.5** | 66.7% of 15 |  | 0.992 | Indoor | Active |
 | 12-20 10:00 | 6h | PHI @ BOS | David Pastrnak | 1+ assists | YES (over) | 48.0% | +108 | 51.4% | **+3.4** | 66.7% of 15 |  | 1.005 | Indoor | Active |
 | 12-20 10:00 | 6h | ATL @ WSH | Jacory Croskey-Merritt | 50+ rushing yards | NO (under) | 37.0% | +170 | 40.3% | **+3.3** | 55.6% of 9 | 63.13 | ATL allows 139% of avg to RB | 44F, wind 8 mph (gusts 12), precip 0.0 in/h | Active |
 | 12-20 10:00 | 6h | PHI @ BOS | JJ Peterka | 1+ goals | YES (over) | 26.0% | +285 | 29.3% | **+3.3** | 40.0% of 15 |  | 1.005 | Indoor | Active |
@@ -83,4 +95,5 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-20 10:00 | 6h | JAX @ HOU | Parker Washington | 6+ receptions | YES (over) | 24.0% | +317 | 27.1% | **+3.1** | 40.0% of 10 | 4.18 | HOU allows 76% of avg to WR | Indoor / dome | Active |
 | 12-20 13:25 | 12h | DAL @ LAR | George Pickens | 4+ receptions | NO (under) | 27.0% | +270 | 30.1% | **+3.1** | 33.3% of 12 | 5.41 | LAR allows 92% of avg to WR | 67F, wind 9 mph (gusts 12), precip 0.0 in/h | Active |
 | 12-20 13:25 | 12h | DAL @ LAR | CeeDee Lamb | 7+ receptions | NO (under) | 43.0% | +133 | 46.1% | **+3.1** | 30.8% of 13 | 7.52 | LAR allows 92% of avg to WR | 67F, wind 9 mph (gusts 12), precip 0.0 in/h | Active |
+| 12-20 14:00 | 12h | DAL @ WPG | Wyatt Johnston | 1+ goals | YES (over) | 39.0% | +156 | 42.1% | **+3.1** | 46.7% of 15 |  | 0.992 | Indoor | Active |
 | 12-20 10:00 | 6h | JAX @ HOU | C.J. Stroud | 25+ rushing yards | NO (under) | 80.0% | -400 | 83.0% | **+3.0** | 76.9% of 13 | 18.51 | JAX allows 125% of avg to QB | Indoor / dome | Active |
