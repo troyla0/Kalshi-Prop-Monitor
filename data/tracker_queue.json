@@ -8479,7 +8479,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-19 15:00",
   "added": "2026-12-19T10:37:29.776426+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/19/2026",
    "NBA",
@@ -8497,7 +8497,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 19 3:00 PM PT). YES ask 91\u00a2 (implied 91%); model 90.0%; this side hit in 14 of last 15 games. Edge -1.0 pts. Sportsbooks agree: 90.7% no-vig across 3 books (-0.3 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.3 pts vs price): 5 contracts, $4.55 + $0.03 fee, wins $0.42. Auto-added; not placed.",
@@ -8505,7 +8505,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC19PORCHA-PORDAVDIJA8-15-YES"
   ],
   "book_pct": 90.7,
-  "books": 3
+  "books": 3,
+  "settled": "2026-12-20T02:43:33.225054+00:00"
  },
  {
   "key": "sog|STL @ WSH|2026-12-19 16:00|dylanholloway|0.5|over",
@@ -8643,7 +8644,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-19 15:00",
   "added": "2026-12-19T14:07:51.994014+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/19/2026",
    "NBA",
@@ -8661,7 +8662,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 19 3:00 PM PT). YES ask 86\u00a2 (implied 86%); model 87.0%; this side hit in 15 of last 15 games. Edge +1.0 pts. Sportsbooks agree: 87.8% no-vig across 2 books (+1.8 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.8 pts vs price): 17 contracts, $14.62 + $0.15 fee, wins $2.23. Auto-added; not placed.",
@@ -8669,7 +8670,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC19PORCHA-CHAMDIABATE14-5-YES"
   ],
   "book_pct": 87.8,
-  "books": 2
+  "books": 2,
+  "settled": "2026-12-20T02:43:33.225054+00:00"
  },
  {
   "key": "KXNBAREB-26DEC19PORCHA-CHAMDIABATE14-6|YES",
@@ -8678,7 +8680,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-19 15:00",
   "added": "2026-12-19T14:07:51.994014+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/19/2026",
    "NBA",
@@ -8696,7 +8698,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 19 3:00 PM PT). YES ask 88\u00a2 (implied 88%); model 88.1%; this side hit in 14 of last 15 games. Edge +0.1 pts. Sportsbooks agree: 87.5% no-vig across 4 books (-0.5 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.5 pts vs price): 5 contracts, $4.40 + $0.04 fee, wins $0.56. Auto-added; not placed.",
@@ -8704,7 +8706,8 @@
    "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC19PORCHA-CHAMDIABATE14-6-YES"
   ],
   "book_pct": 87.5,
-  "books": 4
+  "books": 4,
+  "settled": "2026-12-20T02:43:33.225054+00:00"
  },
  {
   "key": "KXNFLPASSTDS-26DEC19CHIBUF-CHICWILLIAMS18-4|NO",
@@ -8923,7 +8926,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-19 15:00",
   "added": "2026-12-19T18:42:38.526114+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/19/2026",
    "NBA",
@@ -8941,7 +8944,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 3h before start (game Dec 19 3:00 PM PT). YES ask 90\u00a2 (implied 90%); model 89.0%; this side hit in 14 of last 15 games. Edge -1.0 pts. Sportsbooks agree: 91.4% no-vig across 2 books (+1.4 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.4 pts vs price): 16 contracts, $14.40 + $0.11 fee, wins $1.49. Auto-added; not placed.",
@@ -8949,7 +8952,8 @@
    "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC19PORCHA-CHACWHITE3-2-YES"
   ],
   "book_pct": 91.4,
-  "books": 2
+  "books": 2,
+  "settled": "2026-12-20T02:43:33.225054+00:00"
  },
  {
   "key": "KXNFLRSHYDS-26DEC19SEAPHI-SEAZCHARBONNET26-120|NO",
@@ -8994,7 +8998,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-19 15:00",
   "added": "2026-12-19T21:35:19.410638+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/19/2026",
    "NBA",
@@ -9012,7 +9016,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 1h before start (game Dec 19 3:00 PM PT). YES ask 90\u00a2 (implied 90%); model 90.5%; this side hit in 15 of last 15 games. Edge +0.5 pts. Sportsbooks agree: 90.4% no-vig across 2 books (+0.4 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.4 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed.",
@@ -9020,7 +9024,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC19PORCHA-CHACWHITE3-10-YES"
   ],
   "book_pct": 90.4,
-  "books": 2
+  "books": 2,
+  "settled": "2026-12-20T02:43:33.225054+00:00"
  },
  {
   "key": "KXNBAPTS-26DEC19LALDEN-DENJMURRAY27-15|YES",
