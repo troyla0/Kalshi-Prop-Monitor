@@ -1,33 +1,33 @@
 # Injury news vs line moves
 
-Updated 2026-12-19 15:58 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-19 16:56 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 20+ points | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 15+ points | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 10+ points | over ↓ | 63% | 62% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 8+ assists | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 6+ assists | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 20+ points | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 15+ points | over ↓ | 30% | 24% | -6 | priced in |
+| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 10+ points | over ↓ | 63% | 58% | -5 | priced in |
+| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 8+ assists | over ↓ | 12% | 10% | -2 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 6+ assists | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 4+ assists | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 2+ assists | over ↓ | 89% | 90% | +1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 30+ points | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 25+ points | over ↓ | 32% | 29% | -3 | priced in |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 20+ points | over ↓ | 58% | 56% | -2 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 15+ points | over ↓ | 80% | 78% | -2 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 6+ rebounds | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 4+ rebounds | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 2+ rebounds | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 20+ points | over ↓ | 58% | 53% | -5 | priced in |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 15+ points | over ↓ | 80% | 79% | -1 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 6+ rebounds | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 4+ rebounds | over ↓ | 35% | 33% | -2 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 2+ rebounds | over ↓ | 76% | 78% | +2 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 6+ assists | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 4+ assists | over ↓ | 22% | 20% | -2 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 2+ assists | over ↓ | 66% | 63% | -3 | priced in |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 5+ threes | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 5+ threes | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 4+ threes | over ↓ | 24% | 26% | +2 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 3+ threes | over ↓ | 45% | 44% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 2+ threes | over ↓ | 70% | 68% | -2 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 1+ threes | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Norman Powell (CHI, prop): Active → Day-To-Day | Norman Powell 1+ threes | over ↓ | 89% | 90% | +1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 20+ points | over ↓ | 13% | 34% | +21 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 15+ points | over ↓ | 33% | 34% | +1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 10+ points | over ↓ | 64% | 80% | +16 | **NOT PRICED YET** |
@@ -44,24 +44,24 @@ Updated 2026-12-19 15:58 PT. Status changes in the last 48h for star prop player
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 3+ threes | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 2+ threes | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Jalen Smith (CHI, prop): Active → Day-To-Day | Jalen Smith 1+ threes | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 20+ points | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 15+ points | over ↓ | 43% | 35% | -8 | priced in |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 10+ points | over ↓ | 74% | 68% | -6 | priced in |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 12+ rebounds | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 8+ rebounds | over ↓ | 46% | 45% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 6+ rebounds | over ↓ | 72% | 71% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 4+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 10+ rebounds | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 20+ points | over ↓ | 16% | 13% | -3 | priced in |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 15+ points | over ↓ | 43% | 36% | -7 | priced in |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 10+ points | over ↓ | 74% | 70% | -4 | priced in |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 12+ rebounds | over ↓ | 12% | 10% | -2 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 8+ rebounds | over ↓ | 46% | 41% | -5 | priced in |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 6+ rebounds | over ↓ | 72% | 70% | -2 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 4+ rebounds | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 10+ rebounds | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 8+ assists | over ↓ | 63% | 60% | -3 | priced in |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 6+ assists | over ↓ | 85% | 83% | -2 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 6+ assists | over ↓ | 85% | 82% | -3 | priced in |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 4+ assists | over ↓ | 96% | 95% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 12+ assists | over ↓ | 21% | 19% | -2 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 12+ assists | over ↓ | 21% | 18% | -3 | priced in |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 10+ assists | over ↓ | 40% | 37% | -3 | priced in |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 5+ threes | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 4+ threes | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 3+ threes | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 3+ threes | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 2+ threes | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 1+ threes | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
+| 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 1+ threes | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
 | 12-19 09:33 | UTA @ EDM | Shakir Mukhamadullin (EDM, prop): Active → Day-To-Day | Shakir Mukhamadullin 1+ goals | over ↓ | 5% | 5% | +0 | game started |
 | 12-19 07:05 | SJ @ VAN | Tom Willander (VAN, prop): Active → Day-To-Day | Tom Willander 1+ goals | over ↓ | 99% | 8% | -91 | priced in |
 | 12-19 07:05 | SJ @ VAN | Elias Pettersson (#25) (VAN, prop): Active → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↓ | 99% | 6% | -93 | priced in |
