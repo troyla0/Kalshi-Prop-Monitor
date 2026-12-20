@@ -1,8 +1,29 @@
 # Line moves (last 48h)
-Updated 2026-12-20 06:28 PT.
+Updated 2026-12-20 07:17 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 07:17 | ANA @ EDM | Connor McDavid | 4+ points | 12h → 6h | 30.0 → 13.0 | -17.0 | 10.0 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | ANA @ EDM | Connor McDavid | 5+ points | 12h → 6h | 22.0 → 6.0 | -16.0 | 4.0 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | ANA @ EDM | Leon Draisaitl | 4+ points | 12h → 6h | 26.0 → 10.0 | -16.0 | 8.4 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NSH @ NJ | Arseny Gritsyuk | 1+ assists | 12h → 6h | 38.0 → 32.0 | -6.0 | 38.2 | Market moving away from model (edge growing) |
+| 12-20 07:17 | NSH @ NJ | Connor Brown | 1+ assists | 12h → 6h | 41.0 → 34.0 | -7.0 | 32.6 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NSH @ NJ | Luke Evangelista | 1+ assists | 12h → 6h | 80.0 → 36.0 | -44.0 | 39.0 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NSH @ NJ | Luke Evangelista | 2+ assists | 12h → 6h | 16.0 → 10.0 | -6.0 | 10.2 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NSH @ NJ | Mavrik Bourque | 1+ assists | 12h → 6h | 90.0 → 26.0 | -64.0 | 31.0 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NSH @ NJ | Luke Evangelista | 1+ points | 12h → 6h | 74.0 → 49.0 | -25.0 | 51.5 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NSH @ NJ | Luke Evangelista | 2+ points | 12h → 6h | 23.0 → 17.0 | -6.0 | 19.1 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NSH @ NJ | Mavrik Bourque | 1+ points | 12h → 6h | 87.0 → 42.0 | -45.0 | 46.6 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NSH @ NJ | Mavrik Bourque | 2+ points | 12h → 6h | 19.0 → 12.0 | -7.0 | 15.0 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NSH @ NJ | Steven Stamkos | 1+ points | 12h → 6h | 64.0 → 59.0 | -5.0 | 62.4 | Market moving away from model (edge growing) |
+| 12-20 07:17 | NYR @ NYI | Will Cuylle | 1+ assists | 12h → 6h | 96.0 → 22.0 | -74.0 | 20.1 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NYR @ NYI | Will Cuylle | 1+ points | 12h → 6h | 84.0 → 39.0 | -45.0 | 40.9 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | NYR @ NYI | Will Cuylle | 2+ points | 12h → 6h | 16.0 → 11.0 | -5.0 | 13.4 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | SA @ NO | Zion Williamson | 4+ rebounds | 12h → 6h | 80.0 → 84.0 | +4.0 | 83.2 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | SA @ NO | Victor Wembanyama | 10+ rebounds | 12h → 6h | 81.0 → 77.0 | -4.0 | 80.6 | Market moving away from model (edge growing) |
+| 12-20 07:17 | SA @ NO | Victor Wembanyama | 16+ rebounds | 12h → 6h | 26.0 → 30.0 | +4.0 | 31.5 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | SA @ NO | Victor Wembanyama | 35+ points | 12h → 6h | 34.0 → 38.0 | +4.0 | 42.1 | Market moving toward model (edge shrinking) |
+| 12-20 07:17 | OKC @ ATL | Shai Gilgeous-Alexander | 35+ points | 12h → 6h | 34.0 → 38.0 | +4.0 | 34.3 | Market moving away from model (edge growing) |
 | 12-20 06:28 | SAC @ MIA | Giannis Antetokounmpo | 25+ points | 12h → 6h | 64.0 → 69.0 | +5.0 | 67.1 | Market moving toward model (edge shrinking) |
 | 12-20 06:28 | SAC @ MIA | Giannis Antetokounmpo | 30+ points | 12h → 6h | 39.0 → 43.0 | +4.0 | 42.2 | Market moving toward model (edge shrinking) |
 | 12-20 06:28 | SAC @ MIA | Giannis Antetokounmpo | 35+ points | 12h → 6h | 19.0 → 23.0 | +4.0 | 20.7 | Market moving away from model (edge growing) |
