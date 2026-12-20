@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-19 21:39 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-19 22:54 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -45,6 +45,8 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-20 10:00 | 12h | ATL @ WSH | Bijan Robinson | 70+ rushing yards | YES (over) | 55.0% | -122 | 58.4% | **+3.4** | 69.2% of 13 | 79.83 | WSH allows 87% of avg to RB | 46F, wind 8 mph (gusts 14), precip 0.0 in/h | Active |
 | 12-20 10:00 | 12h | ATL @ WSH | Jacory Croskey-Merritt | 50+ rushing yards | NO (under) | 37.0% | +170 | 40.3% | **+3.3** | 55.6% of 9 | 63.13 | ATL allows 139% of avg to RB | 46F, wind 8 mph (gusts 14), precip 0.0 in/h | Active |
 | 12-20 10:00 | 12h | IND @ TEN | Jonathan Taylor | 3+ receptions | YES (over) | 57.0% | -133 | 60.3% | **+3.3** | 61.5% of 13 | 3.09 | TEN allows 97% of avg to RB | 54F, wind 9 mph (gusts 17), precip 0.0 in/h | Active |
+| 12-20 10:00 | 12h | PHI @ BOS | Denver Barkey | 1+ goals | YES (over) | 19.0% | +426 | 22.3% | **+3.3** | 26.7% of 15 |  | 0.994 | Indoor | Active |
+| 12-20 10:00 | 12h | PHI @ BOS | JJ Peterka | 1+ goals | YES (over) | 26.0% | +285 | 29.3% | **+3.3** | 40.0% of 15 |  | 1.005 | Indoor | Active |
 | 12-20 10:00 | 12h | JAX @ HOU | Nico Collins | 90+ receiving yards | NO (under) | 73.0% | -270 | 76.2% | **+3.2** | 72.7% of 11 | 73.25 | JAX allows 98% of avg to WR | Indoor / dome | Active |
 | 12-20 10:00 | 12h | JAX @ HOU | Bhayshul Tuten | 2+ receptions | YES (over) | 54.0% | -117 | 57.2% | **+3.2** | 72.7% of 11 | 1.86 | HOU allows 105% of avg to RB | Indoor / dome | Active |
 | 12-20 10:00 | 12h | JAX @ HOU | Parker Washington | 6+ receptions | YES (over) | 24.0% | +317 | 27.1% | **+3.1** | 40.0% of 10 | 4.18 | HOU allows 76% of avg to WR | Indoor / dome | Active |
