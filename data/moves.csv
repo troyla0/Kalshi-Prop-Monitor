@@ -885,3 +885,12 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-20 11:21,NBA,WSH @ BKN,2026-12-20 12:00,Trae Young,20+ points,3h,1h,37.0,33.0,-4.0,29.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC20WASBKN-WASTYOUNG3-20
 2026-12-20 11:21,NBA,HOU @ TOR,2026-12-20 12:30,Immanuel Quickley,6+ rebounds,3h,1h,22.0,27.0,5.0,25.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC20HOUTOR-TORIQUICKLEY5-6
 2026-12-20 11:21,NBA,HOU @ TOR,2026-12-20 12:30,Immanuel Quickley,8+ assists,3h,1h,45.0,41.0,-4.0,43.8,Market moving away from model (edge growing),KXNBAAST-26DEC20HOUTOR-TORIQUICKLEY5-8
+2026-12-20 12:13,NFL,NYJ @ ARI,2026-12-20 13:05,Garrett Wilson,60+ receiving yards,3h,1h,51.0,47.0,-4.0,52.0,Market moving away from model (edge growing),KXNFLRECYDS-26DEC20NYJARI-NYJGWILSON5-60
+2026-12-20 12:13,NBA,OKC @ ATL,2026-12-20 16:00,Isaiah Hartenstein,16+ rebounds,6h,3h,18.0,14.0,-4.0,14.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC20OKCATL-OKCIHARTENSTEIN55-16
+2026-12-20 12:13,NBA,OKC @ ATL,2026-12-20 16:00,Isaiah Hartenstein,14+ rebounds,6h,3h,32.0,28.0,-4.0,26.5,Market moving toward model (edge shrinking),KXNBAREB-26DEC20OKCATL-OKCIHARTENSTEIN55-14
+2026-12-20 12:13,NBA,OKC @ ATL,2026-12-20 16:00,Isaiah Hartenstein,10+ rebounds,6h,3h,69.0,65.0,-4.0,65.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC20OKCATL-OKCIHARTENSTEIN55-10
+2026-12-20 12:13,NBA,SA @ NO,2026-12-20 16:00,Victor Wembanyama,16+ rebounds,6h,3h,30.0,23.0,-7.0,27.5,Market moving away from model (edge growing),KXNBAREB-26DEC20SASNOP-SASVWEMBANYAMA1-16
+2026-12-20 12:13,NBA,SA @ NO,2026-12-20 16:00,Victor Wembanyama,14+ rebounds,6h,3h,44.0,39.0,-5.0,44.7,Market moving away from model (edge growing),KXNBAREB-26DEC20SASNOP-SASVWEMBANYAMA1-14
+2026-12-20 12:13,NBA,SA @ NO,2026-12-20 16:00,Zion Williamson,8+ rebounds,6h,3h,27.0,23.0,-4.0,21.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC20SASNOP-NOPZWILLIAMSON1-8
+2026-12-20 12:13,NBA,SA @ NO,2026-12-20 16:00,Zion Williamson,4+ rebounds,6h,3h,84.0,79.0,-5.0,81.5,Market moving toward model (edge shrinking),KXNBAREB-26DEC20SASNOP-NOPZWILLIAMSON1-4
+2026-12-20 12:13,NHL,ANA @ EDM,2026-12-20 16:00,Connor McDavid,3+ points,6h,3h,29.0,25.0,-4.0,25.1,Market moving toward model (edge shrinking),KXNHLPTS-26DEC20ANAEDM-EDMCMCDAVID97-3

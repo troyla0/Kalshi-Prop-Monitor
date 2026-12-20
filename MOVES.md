@@ -1,8 +1,17 @@
 # Line moves (last 48h)
-Updated 2026-12-20 11:21 PT.
+Updated 2026-12-20 12:13 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 12:13 | ANA @ EDM | Connor McDavid | 3+ points | 6h → 3h | 29.0 → 25.0 | -4.0 | 25.1 | Market moving toward model (edge shrinking) |
+| 12-20 12:13 | SA @ NO | Zion Williamson | 4+ rebounds | 6h → 3h | 84.0 → 79.0 | -5.0 | 81.5 | Market moving toward model (edge shrinking) |
+| 12-20 12:13 | SA @ NO | Zion Williamson | 8+ rebounds | 6h → 3h | 27.0 → 23.0 | -4.0 | 21.4 | Market moving toward model (edge shrinking) |
+| 12-20 12:13 | SA @ NO | Victor Wembanyama | 14+ rebounds | 6h → 3h | 44.0 → 39.0 | -5.0 | 44.7 | Market moving away from model (edge growing) |
+| 12-20 12:13 | SA @ NO | Victor Wembanyama | 16+ rebounds | 6h → 3h | 30.0 → 23.0 | -7.0 | 27.5 | Market moving away from model (edge growing) |
+| 12-20 12:13 | OKC @ ATL | Isaiah Hartenstein | 10+ rebounds | 6h → 3h | 69.0 → 65.0 | -4.0 | 65.6 | Market moving toward model (edge shrinking) |
+| 12-20 12:13 | OKC @ ATL | Isaiah Hartenstein | 14+ rebounds | 6h → 3h | 32.0 → 28.0 | -4.0 | 26.5 | Market moving toward model (edge shrinking) |
+| 12-20 12:13 | OKC @ ATL | Isaiah Hartenstein | 16+ rebounds | 6h → 3h | 18.0 → 14.0 | -4.0 | 14.6 | Market moving toward model (edge shrinking) |
+| 12-20 12:13 | NYJ @ ARI | Garrett Wilson | 60+ receiving yards | 3h → 1h | 51.0 → 47.0 | -4.0 | 52.0 | Market moving away from model (edge growing) |
 | 12-20 11:21 | HOU @ TOR | Immanuel Quickley | 8+ assists | 3h → 1h | 45.0 → 41.0 | -4.0 | 43.8 | Market moving away from model (edge growing) |
 | 12-20 11:21 | HOU @ TOR | Immanuel Quickley | 6+ rebounds | 3h → 1h | 22.0 → 27.0 | +5.0 | 25.6 | Market moving toward model (edge shrinking) |
 | 12-20 11:21 | WSH @ BKN | Trae Young | 20+ points | 3h → 1h | 37.0 → 33.0 | -4.0 | 29.2 | Market moving toward model (edge shrinking) |
