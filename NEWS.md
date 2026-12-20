@@ -1,708 +1,708 @@
 # Injury news vs line moves
 
-Updated 2026-12-19 22:54 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-19 23:53 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 300+ passing yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 275+ passing yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 250+ passing yards | over ↓ | 15% | 15% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 225+ passing yards | over ↓ | 25% | 25% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 200+ passing yards | over ↓ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 175+ passing yards | over ↓ | 52% | 52% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 150+ passing yards | over ↓ | 66% | 66% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 125+ passing yards | over ↓ | 80% | 80% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 100+ passing yards | over ↓ | 89% | 89% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 3+ passing touchdowns | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 2+ passing touchdowns | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 1+ passing touchdowns | over ↓ | 58% | 58% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 80+ rushing yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 70+ rushing yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 60+ rushing yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 50+ rushing yards | over ↓ | 19% | 19% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 40+ rushing yards | over ↓ | 31% | 31% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 30+ rushing yards | over ↓ | 47% | 47% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 25+ rushing yards | over ↓ | 54% | 54% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 20+ rushing yards | over ↓ | 65% | 65% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 15+ rushing yards | over ↓ | 74% | 74% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 10+ rushing yards | over ↓ | 84% | 84% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 60+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 50+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 40+ receiving yards | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 30+ receiving yards | over ↓ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 25+ receiving yards | over ↓ | 34% | 34% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 20+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 15+ receiving yards | over ↓ | 52% | 52% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 10+ receiving yards | over ↓ | 64% | 64% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 70+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 60+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 50+ receiving yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 40+ receiving yards | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 30+ receiving yards | over ↓ | 35% | 35% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 25+ receiving yards | over ↓ | 44% | 44% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 20+ receiving yards | over ↓ | 54% | 54% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 15+ receiving yards | over ↓ | 64% | 64% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 10+ receiving yards | over ↓ | 75% | 75% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 120+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 110+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 100+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 90+ receiving yards | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 80+ receiving yards | over ↓ | 19% | 19% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 70+ receiving yards | over ↓ | 26% | 26% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 60+ receiving yards | over ↓ | 35% | 35% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 50+ receiving yards | over ↓ | 45% | 45% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 40+ receiving yards | over ↓ | 56% | 56% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 30+ receiving yards | over ↓ | 68% | 68% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 25+ receiving yards | over ↓ | 74% | 74% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 20+ receiving yards | over ↓ | 80% | 80% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 80+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 70+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 60+ receiving yards | over ↓ | 15% | 15% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 50+ receiving yards | over ↓ | 21% | 21% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 40+ receiving yards | over ↓ | 31% | 31% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 30+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 25+ receiving yards | over ↓ | 52% | 52% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 20+ receiving yards | over ↓ | 58% | 58% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 15+ receiving yards | over ↓ | 67% | 67% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 10+ receiving yards | over ↓ | 77% | 77% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 6+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 5+ receptions | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 4+ receptions | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 3+ receptions | over ↓ | 29% | 29% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 2+ receptions | over ↓ | 55% | 55% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 8+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 7+ receptions | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 6+ receptions | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 5+ receptions | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 4+ receptions | over ↓ | 32% | 32% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 3+ receptions | over ↓ | 51% | 51% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 2+ receptions | over ↓ | 73% | 73% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 10+ receptions | over ↓ | 3% | 3% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 9+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 8+ receptions | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 7+ receptions | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 6+ receptions | over ↓ | 21% | 21% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 5+ receptions | over ↓ | 34% | 34% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 4+ receptions | over ↓ | 51% | 51% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 3+ receptions | over ↓ | 70% | 70% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 2+ receptions | over ↓ | 87% | 87% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 7+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 6+ receptions | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 5+ receptions | over ↓ | 15% | 15% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 4+ receptions | over ↓ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 3+ receptions | over ↓ | 45% | 45% | +0 | just seen |
-| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 2+ receptions | over ↓ | 68% | 68% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 375+ passing yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 350+ passing yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 325+ passing yards | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 300+ passing yards | over ↓ | 26% | 26% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 275+ passing yards | over ↓ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 250+ passing yards | over ↓ | 51% | 51% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 225+ passing yards | over ↓ | 67% | 67% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 200+ passing yards | over ↓ | 79% | 79% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 175+ passing yards | over ↓ | 87% | 87% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 4+ passing touchdowns | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 3+ passing touchdowns | over ↓ | 21% | 21% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 2+ passing touchdowns | over ↓ | 50% | 50% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 1+ passing touchdowns | over ↓ | 84% | 84% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 80+ rushing yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 70+ rushing yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 60+ rushing yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 50+ rushing yards | over ↓ | 21% | 21% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 40+ rushing yards | over ↓ | 33% | 33% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 30+ rushing yards | over ↓ | 51% | 51% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 25+ rushing yards | over ↓ | 59% | 59% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 20+ rushing yards | over ↓ | 69% | 69% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 15+ rushing yards | over ↓ | 78% | 78% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 50+ rushing yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 40+ rushing yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 30+ rushing yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 25+ rushing yards | over ↓ | 21% | 21% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 20+ rushing yards | over ↓ | 30% | 30% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 15+ rushing yards | over ↓ | 42% | 42% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 10+ rushing yards | over ↓ | 58% | 58% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 90+ rushing yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 80+ rushing yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 70+ rushing yards | over ↓ | 15% | 15% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 60+ rushing yards | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 50+ rushing yards | over ↓ | 32% | 32% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 40+ rushing yards | over ↓ | 47% | 47% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 30+ rushing yards | over ↓ | 63% | 63% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 25+ rushing yards | over ↓ | 72% | 72% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 20+ rushing yards | over ↓ | 81% | 81% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 80+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 70+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 60+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 50+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 40+ receiving yards | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 30+ receiving yards | over ↓ | 25% | 25% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 25+ receiving yards | over ↓ | 30% | 30% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 20+ receiving yards | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 15+ receiving yards | over ↓ | 47% | 47% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 10+ receiving yards | over ↓ | 57% | 57% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 90+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 80+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 70+ receiving yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 60+ receiving yards | over ↓ | 19% | 19% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 50+ receiving yards | over ↓ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 40+ receiving yards | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 30+ receiving yards | over ↓ | 53% | 53% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 25+ receiving yards | over ↓ | 62% | 62% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 20+ receiving yards | over ↓ | 69% | 69% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 15+ receiving yards | over ↓ | 77% | 77% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 10+ receiving yards | over ↓ | 85% | 85% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 60+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 50+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 40+ receiving yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 30+ receiving yards | over ↓ | 23% | 23% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 25+ receiving yards | over ↓ | 29% | 29% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 20+ receiving yards | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 15+ receiving yards | over ↓ | 51% | 51% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 10+ receiving yards | over ↓ | 63% | 63% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 90+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 80+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 70+ receiving yards | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 60+ receiving yards | over ↓ | 20% | 20% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 50+ receiving yards | over ↓ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 40+ receiving yards | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 30+ receiving yards | over ↓ | 52% | 52% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 25+ receiving yards | over ↓ | 61% | 61% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 20+ receiving yards | over ↓ | 68% | 68% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 15+ receiving yards | over ↓ | 76% | 76% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 100+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 10+ receiving yards | over ↓ | 83% | 83% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 90+ receiving yards | over ↓ | 30% | 30% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 80+ receiving yards | over ↓ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 70+ receiving yards | over ↓ | 48% | 48% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 60+ receiving yards | over ↓ | 57% | 57% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 50+ receiving yards | over ↓ | 68% | 68% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 40+ receiving yards | over ↓ | 77% | 77% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 30+ receiving yards | over ↓ | 86% | 86% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 25+ receiving yards | over ↓ | 88% | 88% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 140+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 130+ receiving yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 120+ receiving yards | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 110+ receiving yards | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 100+ receiving yards | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 90+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 80+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 70+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 60+ receiving yards | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 50+ receiving yards | over ↓ | 24% | 24% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 40+ receiving yards | over ↓ | 34% | 34% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 30+ receiving yards | over ↓ | 49% | 49% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 25+ receiving yards | over ↓ | 55% | 55% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 20+ receiving yards | over ↓ | 65% | 65% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 15+ receiving yards | over ↓ | 73% | 73% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 10+ receiving yards | over ↓ | 80% | 80% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 70+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 60+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 50+ receiving yards | over ↓ | 15% | 15% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 40+ receiving yards | over ↓ | 25% | 25% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 30+ receiving yards | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 25+ receiving yards | over ↓ | 49% | 49% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 20+ receiving yards | over ↓ | 58% | 58% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 15+ receiving yards | over ↓ | 68% | 68% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 10+ receiving yards | over ↓ | 78% | 78% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 8+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 7+ receptions | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 6+ receptions | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 5+ receptions | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 4+ receptions | over ↓ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 3+ receptions | over ↓ | 60% | 60% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 2+ receptions | over ↓ | 79% | 79% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 8+ receptions | over ↓ | 3% | 3% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 7+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 6+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 5+ receptions | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 4+ receptions | over ↓ | 30% | 30% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 3+ receptions | over ↓ | 53% | 53% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 2+ receptions | over ↓ | 75% | 75% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 7+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 6+ receptions | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 5+ receptions | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 4+ receptions | over ↓ | 23% | 23% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 3+ receptions | over ↓ | 42% | 42% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 2+ receptions | over ↓ | 66% | 66% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 9+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 8+ receptions | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 7+ receptions | over ↓ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 6+ receptions | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 5+ receptions | over ↓ | 57% | 57% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 4+ receptions | over ↓ | 73% | 73% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 3+ receptions | over ↓ | 86% | 86% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 11+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 10+ receptions | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 8+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 7+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 6+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 5+ receptions | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 4+ receptions | over ↓ | 32% | 32% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 3+ receptions | over ↓ | 52% | 52% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 2+ receptions | over ↓ | 75% | 75% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 4+ receptions | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 3+ receptions | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 2+ receptions | over ↓ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 8+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 7+ receptions | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 6+ receptions | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 5+ receptions | over ↓ | 20% | 20% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 4+ receptions | over ↓ | 34% | 34% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 3+ receptions | over ↓ | 55% | 55% | +0 | just seen |
-| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 2+ receptions | over ↓ | 77% | 77% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 375+ passing yards | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 350+ passing yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 325+ passing yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 300+ passing yards | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 275+ passing yards | over ↓ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 250+ passing yards | over ↓ | 40% | 40% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 225+ passing yards | over ↓ | 56% | 56% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 200+ passing yards | over ↓ | 70% | 70% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 175+ passing yards | over ↓ | 80% | 80% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 150+ passing yards | over ↓ | 89% | 89% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 4+ passing touchdowns | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 3+ passing touchdowns | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 2+ passing touchdowns | over ↓ | 49% | 49% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 1+ passing touchdowns | over ↓ | 84% | 84% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 70+ rushing yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 60+ rushing yards | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 50+ rushing yards | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 40+ rushing yards | over ↓ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 30+ rushing yards | over ↓ | 40% | 40% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 25+ rushing yards | over ↓ | 48% | 48% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 20+ rushing yards | over ↓ | 54% | 54% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 15+ rushing yards | over ↓ | 63% | 63% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 10+ rushing yards | over ↓ | 73% | 73% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 130+ rushing yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 120+ rushing yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 110+ rushing yards | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 100+ rushing yards | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 90+ rushing yards | over ↓ | 29% | 29% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 80+ rushing yards | over ↓ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 70+ rushing yards | over ↓ | 54% | 54% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 60+ rushing yards | over ↓ | 60% | 60% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 50+ rushing yards | over ↓ | 68% | 68% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 40+ rushing yards | over ↓ | 81% | 81% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 30+ rushing yards | over ↓ | 89% | 89% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 60+ rushing yards | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 50+ rushing yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 40+ rushing yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 30+ rushing yards | over ↓ | 20% | 20% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 25+ rushing yards | over ↓ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 20+ rushing yards | over ↓ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 15+ rushing yards | over ↓ | 51% | 51% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 10+ rushing yards | over ↓ | 63% | 63% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 40+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 30+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 25+ receiving yards | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 20+ receiving yards | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 15+ receiving yards | over ↓ | 30% | 30% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 10+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 60+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 50+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 40+ receiving yards | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 30+ receiving yards | over ↓ | 24% | 24% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 25+ receiving yards | over ↓ | 29% | 29% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 20+ receiving yards | over ↓ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 15+ receiving yards | over ↓ | 48% | 48% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 10+ receiving yards | over ↓ | 60% | 60% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 70+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 60+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 50+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 40+ receiving yards | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 30+ receiving yards | over ↓ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 25+ receiving yards | over ↓ | 34% | 34% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 20+ receiving yards | over ↓ | 41% | 41% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 15+ receiving yards | over ↓ | 50% | 50% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 10+ receiving yards | over ↓ | 62% | 62% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 90+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 80+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 70+ receiving yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 60+ receiving yards | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 50+ receiving yards | over ↓ | 26% | 26% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 40+ receiving yards | over ↓ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 30+ receiving yards | over ↓ | 55% | 55% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 25+ receiving yards | over ↓ | 62% | 62% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 20+ receiving yards | over ↓ | 71% | 71% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 15+ receiving yards | over ↓ | 78% | 78% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 10+ receiving yards | over ↓ | 85% | 85% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 110+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 100+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 90+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 80+ receiving yards | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 70+ receiving yards | over ↓ | 23% | 23% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 60+ receiving yards | over ↓ | 31% | 31% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 50+ receiving yards | over ↓ | 41% | 41% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 40+ receiving yards | over ↓ | 54% | 54% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 30+ receiving yards | over ↓ | 65% | 65% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 25+ receiving yards | over ↓ | 72% | 72% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 20+ receiving yards | over ↓ | 77% | 77% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 15+ receiving yards | over ↓ | 83% | 83% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 130+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 120+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 110+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 100+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 90+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 80+ receiving yards | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 70+ receiving yards | over ↓ | 23% | 23% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 60+ receiving yards | over ↓ | 32% | 32% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 50+ receiving yards | over ↓ | 44% | 44% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 40+ receiving yards | over ↓ | 56% | 56% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 30+ receiving yards | over ↓ | 69% | 69% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 25+ receiving yards | over ↓ | 75% | 75% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 20+ receiving yards | over ↓ | 82% | 82% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 5+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 4+ receptions | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 3+ receptions | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 2+ receptions | over ↓ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 7+ receptions | over ↓ | 3% | 3% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 6+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 5+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 4+ receptions | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 3+ receptions | over ↓ | 34% | 34% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 2+ receptions | over ↓ | 56% | 56% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 8+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 7+ receptions | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 6+ receptions | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 5+ receptions | over ↓ | 24% | 24% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 4+ receptions | over ↓ | 41% | 41% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 3+ receptions | over ↓ | 63% | 63% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 2+ receptions | over ↓ | 82% | 82% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 5+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 4+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 3+ receptions | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 2+ receptions | over ↓ | 45% | 45% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 9+ receptions | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 8+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 7+ receptions | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 6+ receptions | over ↓ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 5+ receptions | over ↓ | 41% | 41% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 4+ receptions | over ↓ | 61% | 61% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 3+ receptions | over ↓ | 79% | 79% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 2+ receptions | over ↓ | 91% | 91% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 10+ receptions | over ↓ | 3% | 3% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 9+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 8+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 7+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 6+ receptions | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 5+ receptions | over ↓ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 4+ receptions | over ↓ | 45% | 45% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 3+ receptions | over ↓ | 67% | 67% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 2+ receptions | over ↓ | 83% | 83% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 375+ passing yards | over ↑ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 350+ passing yards | over ↑ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 325+ passing yards | over ↑ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 300+ passing yards | over ↑ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 275+ passing yards | over ↑ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 250+ passing yards | over ↑ | 40% | 40% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 225+ passing yards | over ↑ | 56% | 56% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 200+ passing yards | over ↑ | 70% | 70% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 175+ passing yards | over ↑ | 80% | 80% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 150+ passing yards | over ↑ | 89% | 89% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 4+ passing touchdowns | over ↑ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 3+ passing touchdowns | over ↑ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 2+ passing touchdowns | over ↑ | 49% | 49% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 1+ passing touchdowns | over ↑ | 84% | 84% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 70+ rushing yards | over ↑ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 60+ rushing yards | over ↑ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 50+ rushing yards | over ↑ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 40+ rushing yards | over ↑ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 30+ rushing yards | over ↑ | 40% | 40% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 25+ rushing yards | over ↑ | 48% | 48% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 20+ rushing yards | over ↑ | 54% | 54% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 15+ rushing yards | over ↑ | 63% | 63% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 10+ rushing yards | over ↑ | 73% | 73% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 130+ rushing yards | over ↑ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 120+ rushing yards | over ↑ | 13% | 13% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 110+ rushing yards | over ↑ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 100+ rushing yards | over ↑ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 90+ rushing yards | over ↑ | 29% | 29% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 80+ rushing yards | over ↑ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 70+ rushing yards | over ↑ | 54% | 54% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 60+ rushing yards | over ↑ | 60% | 60% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 50+ rushing yards | over ↑ | 68% | 68% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 40+ rushing yards | over ↑ | 81% | 81% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 30+ rushing yards | over ↑ | 89% | 89% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 60+ rushing yards | over ↑ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 50+ rushing yards | over ↑ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 40+ rushing yards | over ↑ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 30+ rushing yards | over ↑ | 20% | 20% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 25+ rushing yards | over ↑ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 20+ rushing yards | over ↑ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 15+ rushing yards | over ↑ | 51% | 51% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 10+ rushing yards | over ↑ | 63% | 63% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 40+ receiving yards | over ↑ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 30+ receiving yards | over ↑ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 25+ receiving yards | over ↑ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 20+ receiving yards | over ↑ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 15+ receiving yards | over ↑ | 30% | 30% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 10+ receiving yards | over ↑ | 42% | 42% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 60+ receiving yards | over ↑ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 50+ receiving yards | over ↑ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 40+ receiving yards | over ↑ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 30+ receiving yards | over ↑ | 24% | 24% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 25+ receiving yards | over ↑ | 29% | 29% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 20+ receiving yards | over ↑ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 15+ receiving yards | over ↑ | 48% | 48% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 10+ receiving yards | over ↑ | 60% | 60% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 70+ receiving yards | over ↑ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 60+ receiving yards | over ↑ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 50+ receiving yards | over ↑ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 40+ receiving yards | over ↑ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 30+ receiving yards | over ↑ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 25+ receiving yards | over ↑ | 34% | 34% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 20+ receiving yards | over ↑ | 41% | 41% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 15+ receiving yards | over ↑ | 50% | 50% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 10+ receiving yards | over ↑ | 62% | 62% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 90+ receiving yards | over ↑ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 80+ receiving yards | over ↑ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 70+ receiving yards | over ↑ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 60+ receiving yards | over ↑ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 50+ receiving yards | over ↑ | 26% | 26% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 40+ receiving yards | over ↑ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 30+ receiving yards | over ↑ | 55% | 55% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 25+ receiving yards | over ↑ | 62% | 62% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 20+ receiving yards | over ↑ | 71% | 71% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 15+ receiving yards | over ↑ | 78% | 78% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 10+ receiving yards | over ↑ | 85% | 85% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 110+ receiving yards | over ↑ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 100+ receiving yards | over ↑ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 90+ receiving yards | over ↑ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 80+ receiving yards | over ↑ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 70+ receiving yards | over ↑ | 23% | 23% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 60+ receiving yards | over ↑ | 31% | 31% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 50+ receiving yards | over ↑ | 41% | 41% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 40+ receiving yards | over ↑ | 54% | 54% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 30+ receiving yards | over ↑ | 65% | 65% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 25+ receiving yards | over ↑ | 72% | 72% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 20+ receiving yards | over ↑ | 77% | 77% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 15+ receiving yards | over ↑ | 83% | 83% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 90+ receiving yards | over ↑ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 80+ receiving yards | over ↑ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 70+ receiving yards | over ↑ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 60+ receiving yards | over ↑ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 50+ receiving yards | over ↑ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 40+ receiving yards | over ↑ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 30+ receiving yards | over ↑ | 40% | 40% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 25+ receiving yards | over ↑ | 50% | 50% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 20+ receiving yards | over ↑ | 60% | 60% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 15+ receiving yards | over ↑ | 70% | 70% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 10+ receiving yards | over ↑ | 79% | 79% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 130+ receiving yards | over ↑ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 120+ receiving yards | over ↑ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 110+ receiving yards | over ↑ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 100+ receiving yards | over ↑ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 90+ receiving yards | over ↑ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 80+ receiving yards | over ↑ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 70+ receiving yards | over ↑ | 23% | 23% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 60+ receiving yards | over ↑ | 32% | 32% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 50+ receiving yards | over ↑ | 44% | 44% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 40+ receiving yards | over ↑ | 56% | 56% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 30+ receiving yards | over ↑ | 69% | 69% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 25+ receiving yards | over ↑ | 75% | 75% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 20+ receiving yards | over ↑ | 82% | 82% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 5+ receptions | over ↑ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 4+ receptions | over ↑ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 3+ receptions | over ↑ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 2+ receptions | over ↑ | 38% | 38% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 7+ receptions | over ↑ | 3% | 3% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 6+ receptions | over ↑ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 5+ receptions | over ↑ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 4+ receptions | over ↑ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 3+ receptions | over ↑ | 34% | 34% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 2+ receptions | over ↑ | 56% | 56% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 8+ receptions | over ↑ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 7+ receptions | over ↑ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 6+ receptions | over ↑ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 5+ receptions | over ↑ | 24% | 24% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 4+ receptions | over ↑ | 41% | 41% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 3+ receptions | over ↑ | 63% | 63% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 2+ receptions | over ↑ | 82% | 82% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 5+ receptions | over ↑ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 4+ receptions | over ↑ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 3+ receptions | over ↑ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 2+ receptions | over ↑ | 45% | 45% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 9+ receptions | over ↑ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 8+ receptions | over ↑ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 7+ receptions | over ↑ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 6+ receptions | over ↑ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 5+ receptions | over ↑ | 41% | 41% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 4+ receptions | over ↑ | 61% | 61% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 3+ receptions | over ↑ | 79% | 79% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 2+ receptions | over ↑ | 91% | 91% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 10+ receptions | over ↑ | 3% | 3% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 9+ receptions | over ↑ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 8+ receptions | over ↑ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 7+ receptions | over ↑ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 6+ receptions | over ↑ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 5+ receptions | over ↑ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 4+ receptions | over ↑ | 45% | 45% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 3+ receptions | over ↑ | 67% | 67% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 2+ receptions | over ↑ | 83% | 83% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 9+ receptions | over ↑ | 3% | 3% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 8+ receptions | over ↑ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 7+ receptions | over ↑ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 6+ receptions | over ↑ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 5+ receptions | over ↑ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 4+ receptions | over ↑ | 39% | 39% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 3+ receptions | over ↑ | 60% | 60% | +0 | just seen |
-| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 2+ receptions | over ↑ | 80% | 80% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 375+ passing yards | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 350+ passing yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 325+ passing yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 300+ passing yards | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 275+ passing yards | over ↓ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 250+ passing yards | over ↓ | 42% | 42% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 225+ passing yards | over ↓ | 55% | 55% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 200+ passing yards | over ↓ | 69% | 69% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 175+ passing yards | over ↓ | 81% | 81% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 150+ passing yards | over ↓ | 88% | 88% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 4+ passing touchdowns | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 3+ passing touchdowns | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 2+ passing touchdowns | over ↓ | 31% | 31% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 1+ passing touchdowns | over ↓ | 71% | 71% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 60+ rushing yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 50+ rushing yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 40+ rushing yards | over ↓ | 15% | 15% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 30+ rushing yards | over ↓ | 26% | 26% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 25+ rushing yards | over ↓ | 35% | 35% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 20+ rushing yards | over ↓ | 45% | 45% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 15+ rushing yards | over ↓ | 57% | 57% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 10+ rushing yards | over ↓ | 70% | 70% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 5+ rushing yards | over ↓ | 47% | 47% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 30+ rushing yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 25+ rushing yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 20+ rushing yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 15+ rushing yards | over ↓ | 19% | 19% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 10+ rushing yards | over ↓ | 30% | 30% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 90+ rushing yards | over ↓ | 23% | 23% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 80+ rushing yards | over ↓ | 30% | 30% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 70+ rushing yards | over ↓ | 41% | 41% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 60+ rushing yards | over ↓ | 51% | 51% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 50+ rushing yards | over ↓ | 63% | 63% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 40+ rushing yards | over ↓ | 76% | 76% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 140+ rushing yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 130+ rushing yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 120+ rushing yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 110+ rushing yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 100+ rushing yards | over ↓ | 17% | 17% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 50+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 40+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 30+ receiving yards | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 25+ receiving yards | over ↓ | 20% | 20% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 20+ receiving yards | over ↓ | 29% | 29% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 15+ receiving yards | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 10+ receiving yards | over ↓ | 53% | 53% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 50+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 40+ receiving yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 30+ receiving yards | over ↓ | 19% | 19% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 25+ receiving yards | over ↓ | 25% | 25% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 20+ receiving yards | over ↓ | 34% | 34% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 15+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 10+ receiving yards | over ↓ | 56% | 56% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 80+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 70+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 60+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 50+ receiving yards | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 40+ receiving yards | over ↓ | 26% | 26% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 30+ receiving yards | over ↓ | 36% | 36% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 25+ receiving yards | over ↓ | 43% | 43% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 20+ receiving yards | over ↓ | 52% | 52% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 15+ receiving yards | over ↓ | 58% | 58% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 10+ receiving yards | over ↓ | 67% | 67% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 60+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 50+ receiving yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 40+ receiving yards | over ↓ | 18% | 18% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 30+ receiving yards | over ↓ | 31% | 31% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 25+ receiving yards | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 20+ receiving yards | over ↓ | 50% | 50% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 15+ receiving yards | over ↓ | 62% | 62% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 10+ receiving yards | over ↓ | 72% | 72% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 40+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 30+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 25+ receiving yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 20+ receiving yards | over ↓ | 19% | 19% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 15+ receiving yards | over ↓ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 10+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 90+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 80+ receiving yards | over ↓ | 51% | 51% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 70+ receiving yards | over ↓ | 61% | 61% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 60+ receiving yards | over ↓ | 68% | 68% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 50+ receiving yards | over ↓ | 78% | 78% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 40+ receiving yards | over ↓ | 86% | 86% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 170+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 160+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 150+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 140+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 130+ receiving yards | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 120+ receiving yards | over ↓ | 21% | 21% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 110+ receiving yards | over ↓ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 100+ receiving yards | over ↓ | 35% | 35% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 60+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 50+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 40+ receiving yards | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 30+ receiving yards | over ↓ | 29% | 29% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 25+ receiving yards | over ↓ | 37% | 37% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 20+ receiving yards | over ↓ | 47% | 47% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 15+ receiving yards | over ↓ | 59% | 59% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 10+ receiving yards | over ↓ | 71% | 71% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 12+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 11+ receptions | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 10+ receptions | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 9+ receptions | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 8+ receptions | over ↓ | 26% | 26% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 7+ receptions | over ↓ | 39% | 39% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 6+ receptions | over ↓ | 56% | 56% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 5+ receptions | over ↓ | 69% | 69% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 4+ receptions | over ↓ | 83% | 83% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 3+ receptions | over ↓ | 93% | 93% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 5+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 4+ receptions | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 3+ receptions | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 2+ receptions | over ↓ | 45% | 45% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 5+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 4+ receptions | over ↓ | 10% | 10% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 3+ receptions | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 2+ receptions | over ↓ | 45% | 45% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 7+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 6+ receptions | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 5+ receptions | over ↓ | 14% | 14% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 4+ receptions | over ↓ | 26% | 26% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 3+ receptions | over ↓ | 45% | 45% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 2+ receptions | over ↓ | 71% | 71% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 5+ receptions | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 4+ receptions | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 3+ receptions | over ↓ | 26% | 26% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 2+ receptions | over ↓ | 49% | 49% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 8+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 7+ receptions | over ↓ | 7% | 7% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 6+ receptions | over ↓ | 12% | 12% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 5+ receptions | over ↓ | 22% | 22% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 4+ receptions | over ↓ | 37% | 37% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 3+ receptions | over ↓ | 58% | 58% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 2+ receptions | over ↓ | 79% | 79% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 6+ receptions | over ↓ | 3% | 3% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 5+ receptions | over ↓ | 6% | 6% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 4+ receptions | over ↓ | 13% | 13% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 3+ receptions | over ↓ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 2+ receptions | over ↓ | 52% | 52% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 70+ rushing yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 60+ rushing yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 50+ rushing yards | over ↓ | 16% | 16% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 40+ rushing yards | over ↓ | 28% | 28% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 30+ rushing yards | over ↓ | 37% | 37% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 25+ rushing yards | over ↓ | 43% | 43% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 20+ rushing yards | over ↓ | 50% | 50% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 15+ rushing yards | over ↓ | 58% | 58% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 10+ rushing yards | over ↓ | 73% | 73% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 40+ receiving yards | over ↓ | 15% | 15% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 30+ receiving yards | over ↓ | 24% | 24% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 25+ receiving yards | over ↓ | 27% | 27% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 20+ receiving yards | over ↓ | 33% | 33% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 15+ receiving yards | over ↓ | 29% | 29% | +0 | just seen |
-| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 10+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 300+ passing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 275+ passing yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 250+ passing yards | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 225+ passing yards | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 200+ passing yards | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 175+ passing yards | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 150+ passing yards | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 125+ passing yards | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 100+ passing yards | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 3+ passing touchdowns | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 2+ passing touchdowns | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 1+ passing touchdowns | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 80+ rushing yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 70+ rushing yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 60+ rushing yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 50+ rushing yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 40+ rushing yards | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 30+ rushing yards | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 25+ rushing yards | over ↓ | 54% | 55% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 20+ rushing yards | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 15+ rushing yards | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Malik Willis 10+ rushing yards | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 60+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 50+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 40+ receiving yards | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 30+ receiving yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 25+ receiving yards | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 20+ receiving yards | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 15+ receiving yards | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 10+ receiving yards | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 70+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 60+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 50+ receiving yards | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 40+ receiving yards | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 30+ receiving yards | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 25+ receiving yards | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 20+ receiving yards | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 15+ receiving yards | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 10+ receiving yards | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 120+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 110+ receiving yards | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 100+ receiving yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 90+ receiving yards | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 80+ receiving yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 70+ receiving yards | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 60+ receiving yards | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 50+ receiving yards | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 40+ receiving yards | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 30+ receiving yards | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 25+ receiving yards | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 20+ receiving yards | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 80+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 70+ receiving yards | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 60+ receiving yards | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 50+ receiving yards | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 40+ receiving yards | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 30+ receiving yards | over ↓ | 42% | 45% | +3 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 25+ receiving yards | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 20+ receiving yards | over ↓ | 58% | 60% | +2 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 15+ receiving yards | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 10+ receiving yards | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 6+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 5+ receptions | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 4+ receptions | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 3+ receptions | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Kevin Coleman Jr. 2+ receptions | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 8+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 7+ receptions | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 6+ receptions | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 5+ receptions | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 4+ receptions | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 3+ receptions | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Greg Dulcich 2+ receptions | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 10+ receptions | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 9+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 8+ receptions | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 7+ receptions | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 6+ receptions | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 5+ receptions | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 4+ receptions | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 3+ receptions | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Caleb Douglas 2+ receptions | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 7+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 6+ receptions | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 5+ receptions | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 4+ receptions | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 3+ receptions | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Doubtful → Questionable | Chris Bell 2+ receptions | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 375+ passing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 350+ passing yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 325+ passing yards | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 300+ passing yards | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 275+ passing yards | over ↓ | 38% | 39% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 250+ passing yards | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 225+ passing yards | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 200+ passing yards | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 175+ passing yards | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 4+ passing touchdowns | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 3+ passing touchdowns | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 2+ passing touchdowns | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 1+ passing touchdowns | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 80+ rushing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 70+ rushing yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 60+ rushing yards | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 50+ rushing yards | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 40+ rushing yards | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 30+ rushing yards | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 25+ rushing yards | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 20+ rushing yards | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Jawhar Jordan 15+ rushing yards | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 50+ rushing yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 40+ rushing yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 30+ rushing yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 25+ rushing yards | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 20+ rushing yards | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 15+ rushing yards | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | C.J. Stroud 10+ rushing yards | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 90+ rushing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 80+ rushing yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 70+ rushing yards | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 60+ rushing yards | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 50+ rushing yards | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 40+ rushing yards | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 30+ rushing yards | over ↓ | 63% | 64% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 25+ rushing yards | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 20+ rushing yards | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 80+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 70+ receiving yards | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 60+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 50+ receiving yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 40+ receiving yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 30+ receiving yards | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 25+ receiving yards | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 20+ receiving yards | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 15+ receiving yards | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 10+ receiving yards | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 90+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 80+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 70+ receiving yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 60+ receiving yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 50+ receiving yards | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 40+ receiving yards | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 30+ receiving yards | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 25+ receiving yards | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 20+ receiving yards | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 15+ receiving yards | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 10+ receiving yards | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 60+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 50+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 40+ receiving yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 30+ receiving yards | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 25+ receiving yards | over ↓ | 29% | 30% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 20+ receiving yards | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 15+ receiving yards | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 10+ receiving yards | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 90+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 80+ receiving yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 70+ receiving yards | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 60+ receiving yards | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 50+ receiving yards | over ↓ | 28% | 29% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 40+ receiving yards | over ↓ | 39% | 40% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 30+ receiving yards | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 25+ receiving yards | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 20+ receiving yards | over ↓ | 68% | 69% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 15+ receiving yards | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 100+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 10+ receiving yards | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 90+ receiving yards | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 80+ receiving yards | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 70+ receiving yards | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 60+ receiving yards | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 50+ receiving yards | over ↓ | 68% | 67% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 40+ receiving yards | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 30+ receiving yards | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 25+ receiving yards | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 140+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 130+ receiving yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 120+ receiving yards | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 110+ receiving yards | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 100+ receiving yards | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 90+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 80+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 70+ receiving yards | over ↓ | 10% | 11% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 60+ receiving yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 50+ receiving yards | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 40+ receiving yards | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 30+ receiving yards | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 25+ receiving yards | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 20+ receiving yards | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 15+ receiving yards | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 10+ receiving yards | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 70+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 60+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 50+ receiving yards | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 40+ receiving yards | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 30+ receiving yards | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 25+ receiving yards | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 20+ receiving yards | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 15+ receiving yards | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 10+ receiving yards | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 8+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 7+ receptions | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 6+ receptions | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 5+ receptions | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 4+ receptions | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 3+ receptions | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Xavier Hutchinson 2+ receptions | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 8+ receptions | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 7+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 6+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 5+ receptions | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 4+ receptions | over ↓ | 30% | 32% | +2 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 3+ receptions | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Tank Dell 2+ receptions | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 7+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 6+ receptions | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 5+ receptions | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 4+ receptions | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 3+ receptions | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Woody Marks 2+ receptions | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 9+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 8+ receptions | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 7+ receptions | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 6+ receptions | over ↓ | 39% | 40% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 5+ receptions | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 4+ receptions | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 3+ receptions | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 11+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Nico Collins 10+ receptions | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 8+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 7+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 6+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 5+ receptions | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 4+ receptions | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 3+ receptions | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Marvin Harrison Jr. 2+ receptions | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 4+ receptions | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 3+ receptions | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Kayshon Boutte 2+ receptions | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 8+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 7+ receptions | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 6+ receptions | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 5+ receptions | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 4+ receptions | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 3+ receptions | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | JAX @ HOU | David Montgomery (HOU, regular 15%): Injured Reserve → Active | Dalton Schultz 2+ receptions | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 375+ passing yards | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 350+ passing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 325+ passing yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 300+ passing yards | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 275+ passing yards | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 250+ passing yards | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 225+ passing yards | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 200+ passing yards | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 175+ passing yards | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 150+ passing yards | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 4+ passing touchdowns | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 3+ passing touchdowns | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 2+ passing touchdowns | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 1+ passing touchdowns | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 70+ rushing yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 60+ rushing yards | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 50+ rushing yards | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 40+ rushing yards | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 30+ rushing yards | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 25+ rushing yards | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 20+ rushing yards | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 15+ rushing yards | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 10+ rushing yards | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 130+ rushing yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 120+ rushing yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 110+ rushing yards | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 100+ rushing yards | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 90+ rushing yards | over ↓ | 29% | 31% | +2 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 80+ rushing yards | over ↓ | 38% | 39% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 70+ rushing yards | over ↓ | 54% | 52% | -2 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 60+ rushing yards | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 50+ rushing yards | over ↓ | 68% | 71% | +3 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 40+ rushing yards | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 30+ rushing yards | over ↓ | 89% | 88% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 60+ rushing yards | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 50+ rushing yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 40+ rushing yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 30+ rushing yards | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 25+ rushing yards | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 20+ rushing yards | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 15+ rushing yards | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Baker Mayfield 10+ rushing yards | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 40+ receiving yards | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 30+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 25+ receiving yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 20+ receiving yards | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 15+ receiving yards | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 10+ receiving yards | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 60+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 50+ receiving yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 40+ receiving yards | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 30+ receiving yards | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 25+ receiving yards | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 20+ receiving yards | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 15+ receiving yards | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 10+ receiving yards | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 70+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 60+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 50+ receiving yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 40+ receiving yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 30+ receiving yards | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 25+ receiving yards | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 20+ receiving yards | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 15+ receiving yards | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 10+ receiving yards | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 90+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 80+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 70+ receiving yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 60+ receiving yards | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 50+ receiving yards | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 40+ receiving yards | over ↓ | 38% | 39% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 30+ receiving yards | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 25+ receiving yards | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 20+ receiving yards | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 15+ receiving yards | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 10+ receiving yards | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 110+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 100+ receiving yards | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 90+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 80+ receiving yards | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 70+ receiving yards | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 60+ receiving yards | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 50+ receiving yards | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 40+ receiving yards | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 30+ receiving yards | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 25+ receiving yards | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 20+ receiving yards | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 15+ receiving yards | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 130+ receiving yards | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 120+ receiving yards | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 110+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 100+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 90+ receiving yards | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 80+ receiving yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 70+ receiving yards | over ↓ | 23% | 24% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 60+ receiving yards | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 50+ receiving yards | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 40+ receiving yards | over ↓ | 56% | 57% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 30+ receiving yards | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 25+ receiving yards | over ↓ | 75% | 76% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 20+ receiving yards | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 5+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 4+ receptions | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 3+ receptions | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Sean Tucker 2+ receptions | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 7+ receptions | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 6+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 5+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 4+ receptions | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 3+ receptions | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Josh Williams 2+ receptions | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 8+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 7+ receptions | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 6+ receptions | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 5+ receptions | over ↓ | 24% | 25% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 4+ receptions | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 3+ receptions | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Ted Hurst III 2+ receptions | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 5+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 4+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 3+ receptions | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Jalen McMillan 2+ receptions | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 9+ receptions | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 8+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 7+ receptions | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 6+ receptions | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 5+ receptions | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 4+ receptions | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 3+ receptions | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 2+ receptions | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Emeka Egbuka 10+ receptions | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 9+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 8+ receptions | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 7+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 6+ receptions | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 5+ receptions | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 4+ receptions | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 3+ receptions | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Chris Godwin Jr. (TB, prop): Out → Active | Cade Otton 2+ receptions | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 375+ passing yards | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 350+ passing yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 325+ passing yards | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 300+ passing yards | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 275+ passing yards | over ↑ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 250+ passing yards | over ↑ | 40% | 40% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 225+ passing yards | over ↑ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 200+ passing yards | over ↑ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 175+ passing yards | over ↑ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 150+ passing yards | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 4+ passing touchdowns | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 3+ passing touchdowns | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 2+ passing touchdowns | over ↑ | 49% | 50% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 1+ passing touchdowns | over ↑ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 70+ rushing yards | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 60+ rushing yards | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 50+ rushing yards | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 40+ rushing yards | over ↑ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 30+ rushing yards | over ↑ | 40% | 39% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 25+ rushing yards | over ↑ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 20+ rushing yards | over ↑ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 15+ rushing yards | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 10+ rushing yards | over ↑ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 130+ rushing yards | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 120+ rushing yards | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 110+ rushing yards | over ↑ | 17% | 18% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 100+ rushing yards | over ↑ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 90+ rushing yards | over ↑ | 29% | 31% | +2 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 80+ rushing yards | over ↑ | 38% | 39% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 70+ rushing yards | over ↑ | 54% | 52% | -2 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 60+ rushing yards | over ↑ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 50+ rushing yards | over ↑ | 68% | 71% | +3 | priced in |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 40+ rushing yards | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 30+ rushing yards | over ↑ | 89% | 88% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 60+ rushing yards | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 50+ rushing yards | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 40+ rushing yards | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 30+ rushing yards | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 25+ rushing yards | over ↑ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 20+ rushing yards | over ↑ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 15+ rushing yards | over ↑ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Baker Mayfield 10+ rushing yards | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 40+ receiving yards | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 30+ receiving yards | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 25+ receiving yards | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 20+ receiving yards | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 15+ receiving yards | over ↑ | 30% | 29% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 10+ receiving yards | over ↑ | 42% | 41% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 60+ receiving yards | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 50+ receiving yards | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 40+ receiving yards | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 30+ receiving yards | over ↑ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 25+ receiving yards | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 20+ receiving yards | over ↑ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 15+ receiving yards | over ↑ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 10+ receiving yards | over ↑ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 70+ receiving yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 60+ receiving yards | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 50+ receiving yards | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 40+ receiving yards | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 30+ receiving yards | over ↑ | 27% | 26% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 25+ receiving yards | over ↑ | 34% | 33% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 20+ receiving yards | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 15+ receiving yards | over ↑ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 10+ receiving yards | over ↑ | 62% | 61% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 90+ receiving yards | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 80+ receiving yards | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 70+ receiving yards | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 60+ receiving yards | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 50+ receiving yards | over ↑ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 40+ receiving yards | over ↑ | 38% | 39% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 30+ receiving yards | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 25+ receiving yards | over ↑ | 62% | 62% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 20+ receiving yards | over ↑ | 71% | 71% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 15+ receiving yards | over ↑ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 10+ receiving yards | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 110+ receiving yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 100+ receiving yards | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 90+ receiving yards | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 80+ receiving yards | over ↑ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 70+ receiving yards | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 60+ receiving yards | over ↑ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 50+ receiving yards | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 40+ receiving yards | over ↑ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 30+ receiving yards | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 25+ receiving yards | over ↑ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 20+ receiving yards | over ↑ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 15+ receiving yards | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 90+ receiving yards | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 80+ receiving yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 70+ receiving yards | over ↑ | 6% | 7% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 60+ receiving yards | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 50+ receiving yards | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 40+ receiving yards | over ↑ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 30+ receiving yards | over ↑ | 40% | 40% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 25+ receiving yards | over ↑ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 20+ receiving yards | over ↑ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 15+ receiving yards | over ↑ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 10+ receiving yards | over ↑ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 130+ receiving yards | over ↑ | 6% | 4% | -2 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 120+ receiving yards | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 110+ receiving yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 100+ receiving yards | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 90+ receiving yards | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 80+ receiving yards | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 70+ receiving yards | over ↑ | 23% | 24% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 60+ receiving yards | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 50+ receiving yards | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 40+ receiving yards | over ↑ | 56% | 57% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 30+ receiving yards | over ↑ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 25+ receiving yards | over ↑ | 75% | 76% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 20+ receiving yards | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 5+ receptions | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 4+ receptions | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 3+ receptions | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Sean Tucker 2+ receptions | over ↑ | 38% | 37% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 7+ receptions | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 6+ receptions | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 5+ receptions | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 4+ receptions | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 3+ receptions | over ↑ | 34% | 33% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Josh Williams 2+ receptions | over ↑ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 8+ receptions | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 7+ receptions | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 6+ receptions | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 5+ receptions | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 4+ receptions | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 3+ receptions | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Ted Hurst III 2+ receptions | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 5+ receptions | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 4+ receptions | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 3+ receptions | over ↑ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Jalen McMillan 2+ receptions | over ↑ | 45% | 46% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 9+ receptions | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 8+ receptions | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 7+ receptions | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 6+ receptions | over ↑ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 5+ receptions | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 4+ receptions | over ↑ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 3+ receptions | over ↑ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 2+ receptions | over ↑ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Emeka Egbuka 10+ receptions | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 9+ receptions | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 8+ receptions | over ↑ | 5% | 6% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 7+ receptions | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 6+ receptions | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 5+ receptions | over ↑ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 4+ receptions | over ↑ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 3+ receptions | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Cade Otton 2+ receptions | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 9+ receptions | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 8+ receptions | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 7+ receptions | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 6+ receptions | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 5+ receptions | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 4+ receptions | over ↑ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 3+ receptions | over ↑ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | NO @ TB | Bucky Irving (TB, regular 40%): Active → Out | Chris Godwin Jr. 2+ receptions | over ↑ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 375+ passing yards | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 350+ passing yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 325+ passing yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 300+ passing yards | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 275+ passing yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 250+ passing yards | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 225+ passing yards | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 200+ passing yards | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 175+ passing yards | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 150+ passing yards | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 4+ passing touchdowns | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 3+ passing touchdowns | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 2+ passing touchdowns | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 1+ passing touchdowns | over ↓ | 71% | 72% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 60+ rushing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 50+ rushing yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 40+ rushing yards | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 30+ rushing yards | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 25+ rushing yards | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 20+ rushing yards | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 15+ rushing yards | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 10+ rushing yards | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 5+ rushing yards | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 30+ rushing yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 25+ rushing yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 20+ rushing yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 15+ rushing yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Jacoby Brissett 10+ rushing yards | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 90+ rushing yards | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 80+ rushing yards | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 70+ rushing yards | over ↓ | 41% | 40% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 60+ rushing yards | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 50+ rushing yards | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 40+ rushing yards | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 140+ rushing yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 130+ rushing yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 120+ rushing yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 110+ rushing yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 100+ rushing yards | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 50+ receiving yards | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 40+ receiving yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 30+ receiving yards | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 25+ receiving yards | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 20+ receiving yards | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 15+ receiving yards | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 10+ receiving yards | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 50+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 40+ receiving yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 30+ receiving yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 25+ receiving yards | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 20+ receiving yards | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 15+ receiving yards | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 10+ receiving yards | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 80+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 70+ receiving yards | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 60+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 50+ receiving yards | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 40+ receiving yards | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 30+ receiving yards | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 25+ receiving yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 20+ receiving yards | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 15+ receiving yards | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 10+ receiving yards | over ↓ | 67% | 68% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 60+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 50+ receiving yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 40+ receiving yards | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 30+ receiving yards | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 25+ receiving yards | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 20+ receiving yards | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 15+ receiving yards | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 10+ receiving yards | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 40+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 30+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 25+ receiving yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 20+ receiving yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 15+ receiving yards | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 10+ receiving yards | over ↓ | 42% | 40% | -2 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 90+ receiving yards | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 80+ receiving yards | over ↓ | 51% | 52% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 70+ receiving yards | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 60+ receiving yards | over ↓ | 68% | 69% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 50+ receiving yards | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 40+ receiving yards | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 170+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 160+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 150+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 140+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 130+ receiving yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 120+ receiving yards | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 110+ receiving yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 100+ receiving yards | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 60+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 50+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 40+ receiving yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 30+ receiving yards | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 25+ receiving yards | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 20+ receiving yards | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 15+ receiving yards | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 10+ receiving yards | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 12+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 11+ receptions | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 10+ receptions | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 9+ receptions | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 8+ receptions | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 7+ receptions | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 6+ receptions | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 5+ receptions | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 4+ receptions | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Zay Flowers 3+ receptions | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 5+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 4+ receptions | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 3+ receptions | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Matt Hibner 2+ receptions | over ↓ | 45% | 44% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 5+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 4+ receptions | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 3+ receptions | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Josh Cuevas 2+ receptions | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 7+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 6+ receptions | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 5+ receptions | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 4+ receptions | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 3+ receptions | over ↓ | 45% | 44% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Mark Andrews 2+ receptions | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 5+ receptions | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 4+ receptions | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 3+ receptions | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Ja'Kobi Lane 2+ receptions | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 8+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 7+ receptions | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 6+ receptions | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 5+ receptions | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 4+ receptions | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 3+ receptions | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Justice Hill 2+ receptions | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 6+ receptions | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 5+ receptions | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 4+ receptions | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 3+ receptions | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | BAL @ PIT | Rashod Bateman (BAL, prop): Doubtful → Active | Derrick Henry 2+ receptions | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 70+ rushing yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 60+ rushing yards | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 50+ rushing yards | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 40+ rushing yards | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 30+ rushing yards | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 25+ rushing yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 20+ rushing yards | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 15+ rushing yards | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 10+ rushing yards | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 40+ receiving yards | over ↓ | 15% | 17% | +2 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 30+ receiving yards | over ↓ | 24% | 26% | +2 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 25+ receiving yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 20+ receiving yards | over ↓ | 33% | 24% | -9 | priced in |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 15+ receiving yards | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-19 22:54 | CIN @ CAR | Samaje Perine (CIN, prop): Active → Questionable | Samaje Perine 10+ receiving yards | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
 | 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 20+ points | over ↓ | 10% | 8% | -2 | game started |
 | 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 15+ points | over ↓ | 30% | 24% | -6 | game started |
 | 12-19 12:38 | CHI @ DAL | Tre Jones (CHI, prop): Active → Day-To-Day | Tre Jones 10+ points | over ↓ | 63% | 58% | -5 | game started |
