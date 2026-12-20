@@ -876,3 +876,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-20 09:30,NFL,DAL @ LAR,2026-12-20 13:25,George Pickens,50+ receiving yards,6h,3h,65.0,61.0,-4.0,60.7,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20DALLAR-DALGPICKENS3-50
 2026-12-20 09:30,NFL,CIN @ CAR,2026-12-20 10:00,Joe Burrow,200+ passing yards,3h,1h,96.0,92.0,-4.0,90.1,Market moving toward model (edge shrinking),KXNFLPASSYDS-26DEC20CINCAR-CINJBURROW9-200
 2026-12-20 09:30,NFL,CIN @ CAR,2026-12-20 10:00,Tee Higgins,60+ receiving yards,3h,1h,64.0,60.0,-4.0,62.0,Market moving away from model (edge growing),KXNFLRECYDS-26DEC20CINCAR-CINTHIGGINS5-60
+2026-12-20 10:18,NBA,IND @ LAC,2026-12-20 19:00,Pascal Siakam,25+ points,12h,6h,39.0,35.0,-4.0,32.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC20INDLAC-INDPSIAKAM43-25

@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-20 09:30 PT.
+Updated 2026-12-20 10:18 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 10:18 | IND @ LAC | Pascal Siakam | 25+ points | 12h → 6h | 39.0 → 35.0 | -4.0 | 32.6 | Market moving toward model (edge shrinking) |
 | 12-20 09:30 | CIN @ CAR | Tee Higgins | 60+ receiving yards | 3h → 1h | 64.0 → 60.0 | -4.0 | 62.0 | Market moving away from model (edge growing) |
 | 12-20 09:30 | CIN @ CAR | Joe Burrow | 200+ passing yards | 3h → 1h | 96.0 → 92.0 | -4.0 | 90.1 | Market moving toward model (edge shrinking) |
 | 12-20 09:30 | DAL @ LAR | George Pickens | 50+ receiving yards | 6h → 3h | 65.0 → 61.0 | -4.0 | 60.7 | Market moving toward model (edge shrinking) |
