@@ -849,3 +849,30 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-20 08:25,NBA,DET @ BOS,2026-12-20 17:00,Jayson Tatum,6+ rebounds,12h,6h,80.0,76.0,-4.0,79.5,Market moving away from model (edge growing),KXNBAREB-26DEC20DETBOS-BOSJTATUM0-6
 2026-12-20 08:25,NBA,DET @ BOS,2026-12-20 17:00,Jayson Tatum,6+ assists,12h,6h,55.0,59.0,4.0,61.5,Market moving toward model (edge shrinking),KXNBAAST-26DEC20DETBOS-BOSJTATUM0-6
 2026-12-20 08:25,NHL,SEA @ COL,2026-12-20 17:00,Jordan Eberle,2+ points,12h,6h,19.0,15.0,-4.0,16.1,Market moving toward model (edge shrinking),KXNHLPTS-26DEC20SEACOL-SEAJEBERLE7-2
+2026-12-20 09:30,NFL,JAX @ HOU,2026-12-20 10:00,Bhayshul Tuten,100+ rushing yards,3h,1h,18.0,14.0,-4.0,10.7,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC20JACHOU-JACBTUTEN33-100
+2026-12-20 09:30,NFL,JAX @ HOU,2026-12-20 10:00,Bhayshul Tuten,70+ rushing yards,3h,1h,42.0,37.0,-5.0,35.6,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC20JACHOU-JACBTUTEN33-70
+2026-12-20 09:30,NFL,JAX @ HOU,2026-12-20 10:00,Bhayshul Tuten,60+ rushing yards,3h,1h,54.0,47.0,-7.0,51.2,Market moving away from model (edge growing),KXNFLRSHYDS-26DEC20JACHOU-JACBTUTEN33-60
+2026-12-20 09:30,NFL,JAX @ HOU,2026-12-20 10:00,Bhayshul Tuten,50+ rushing yards,3h,1h,65.0,59.0,-6.0,62.4,Market moving away from model (edge growing),KXNFLRSHYDS-26DEC20JACHOU-JACBTUTEN33-50
+2026-12-20 09:30,NFL,JAX @ HOU,2026-12-20 10:00,Bhayshul Tuten,4+ receptions,3h,1h,16.0,12.0,-4.0,10.8,Market moving toward model (edge shrinking),KXNFLREC-26DEC20JACHOU-JACBTUTEN33-4
+2026-12-20 09:30,NFL,JAX @ HOU,2026-12-20 10:00,Bhayshul Tuten,3+ receptions,3h,1h,31.0,27.0,-4.0,26.7,Market moving toward model (edge shrinking),KXNFLREC-26DEC20JACHOU-JACBTUTEN33-3
+2026-12-20 09:30,NFL,JAX @ HOU,2026-12-20 10:00,Bhayshul Tuten,2+ receptions,3h,1h,55.0,51.0,-4.0,55.2,Market moving away from model (edge growing),KXNFLREC-26DEC20JACHOU-JACBTUTEN33-2
+2026-12-20 09:30,NFL,NYJ @ ARI,2026-12-20 13:05,Trey McBride,9+ receptions,6h,3h,29.0,24.0,-5.0,27.4,Market moving away from model (edge growing),KXNFLREC-26DEC20NYJARI-ARITMCBRIDE85-9
+2026-12-20 09:30,NFL,NYJ @ ARI,2026-12-20 13:05,Trey McBride,7+ receptions,6h,3h,53.0,47.0,-6.0,54.7,Market moving away from model (edge growing),KXNFLREC-26DEC20NYJARI-ARITMCBRIDE85-7
+2026-12-20 09:30,NFL,NYJ @ ARI,2026-12-20 13:05,Trey McBride,6+ receptions,6h,3h,68.0,62.0,-6.0,68.5,Market moving away from model (edge growing),KXNFLREC-26DEC20NYJARI-ARITMCBRIDE85-6
+2026-12-20 09:30,NFL,NYJ @ ARI,2026-12-20 13:05,Trey McBride,5+ receptions,6h,3h,79.0,75.0,-4.0,79.7,Market moving away from model (edge growing),KXNFLREC-26DEC20NYJARI-ARITMCBRIDE85-5
+2026-12-20 09:30,NFL,NYJ @ ARI,2026-12-20 13:05,Trey McBride,10+ receptions,6h,3h,20.0,16.0,-4.0,15.1,Market moving toward model (edge shrinking),KXNFLREC-26DEC20NYJARI-ARITMCBRIDE85-10
+2026-12-20 09:30,NFL,ATL @ WSH,2026-12-20 10:00,Drake London,80+ receiving yards,3h,1h,52.0,48.0,-4.0,49.9,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-80
+2026-12-20 09:30,NFL,ATL @ WSH,2026-12-20 10:00,Drake London,70+ receiving yards,3h,1h,60.0,56.0,-4.0,56.3,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-70
+2026-12-20 09:30,NFL,IND @ TEN,2026-12-20 10:00,Tony Pollard,5+ receptions,3h,1h,25.0,21.0,-4.0,22.2,Market moving toward model (edge shrinking),KXNFLREC-26DEC20INDTEN-TENTPOLLARD20-5
+2026-12-20 09:30,NFL,IND @ TEN,2026-12-20 10:00,Tony Pollard,3+ receptions,3h,1h,61.0,57.0,-4.0,54.4,Market moving toward model (edge shrinking),KXNFLREC-26DEC20INDTEN-TENTPOLLARD20-3
+2026-12-20 09:30,NFL,BAL @ PIT,2026-12-20 10:00,Derrick Henry,20+ receiving yards,3h,1h,17.0,21.0,4.0,14.6,Market moving away from model (edge growing),KXNFLRECYDS-26DEC20BALPIT-BALDHENRY22-20
+2026-12-20 09:30,NFL,BAL @ PIT,2026-12-20 10:00,Derrick Henry,15+ receiving yards,3h,1h,27.0,32.0,5.0,28.3,Market moving away from model (edge growing),KXNFLRECYDS-26DEC20BALPIT-BALDHENRY22-15
+2026-12-20 09:30,NFL,BAL @ PIT,2026-12-20 10:00,Derrick Henry,10+ receiving yards,3h,1h,41.0,47.0,6.0,42.4,Market moving away from model (edge growing),KXNFLRECYDS-26DEC20BALPIT-BALDHENRY22-10
+2026-12-20 09:30,NFL,BAL @ PIT,2026-12-20 10:00,Zay Flowers,7+ receptions,3h,1h,37.0,41.0,4.0,36.2,Market moving away from model (edge growing),KXNFLREC-26DEC20BALPIT-BALZFLOWERS4-7
+2026-12-20 09:30,NFL,DAL @ LAR,2026-12-20 13:25,George Pickens,80+ receiving yards,6h,3h,36.0,32.0,-4.0,30.7,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20DALLAR-DALGPICKENS3-80
+2026-12-20 09:30,NFL,DAL @ LAR,2026-12-20 13:25,George Pickens,70+ receiving yards,6h,3h,45.0,41.0,-4.0,39.8,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20DALLAR-DALGPICKENS3-70
+2026-12-20 09:30,NFL,DAL @ LAR,2026-12-20 13:25,George Pickens,65+ receiving yards,6h,3h,50.0,43.0,-7.0,41.8,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20DALLAR-DALGPICKENS3-65
+2026-12-20 09:30,NFL,DAL @ LAR,2026-12-20 13:25,George Pickens,60+ receiving yards,6h,3h,56.0,51.0,-5.0,50.5,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20DALLAR-DALGPICKENS3-60
+2026-12-20 09:30,NFL,DAL @ LAR,2026-12-20 13:25,George Pickens,50+ receiving yards,6h,3h,65.0,61.0,-4.0,60.7,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20DALLAR-DALGPICKENS3-50
+2026-12-20 09:30,NFL,CIN @ CAR,2026-12-20 10:00,Joe Burrow,200+ passing yards,3h,1h,96.0,92.0,-4.0,90.1,Market moving toward model (edge shrinking),KXNFLPASSYDS-26DEC20CINCAR-CINJBURROW9-200
+2026-12-20 09:30,NFL,CIN @ CAR,2026-12-20 10:00,Tee Higgins,60+ receiving yards,3h,1h,64.0,60.0,-4.0,62.0,Market moving away from model (edge growing),KXNFLRECYDS-26DEC20CINCAR-CINTHIGGINS5-60

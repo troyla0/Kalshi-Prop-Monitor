@@ -1,8 +1,35 @@
 # Line moves (last 48h)
-Updated 2026-12-20 08:25 PT.
+Updated 2026-12-20 09:30 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 09:30 | CIN @ CAR | Tee Higgins | 60+ receiving yards | 3h → 1h | 64.0 → 60.0 | -4.0 | 62.0 | Market moving away from model (edge growing) |
+| 12-20 09:30 | CIN @ CAR | Joe Burrow | 200+ passing yards | 3h → 1h | 96.0 → 92.0 | -4.0 | 90.1 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | DAL @ LAR | George Pickens | 50+ receiving yards | 6h → 3h | 65.0 → 61.0 | -4.0 | 60.7 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | DAL @ LAR | George Pickens | 60+ receiving yards | 6h → 3h | 56.0 → 51.0 | -5.0 | 50.5 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | DAL @ LAR | George Pickens | 65+ receiving yards | 6h → 3h | 50.0 → 43.0 | -7.0 | 41.8 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | DAL @ LAR | George Pickens | 70+ receiving yards | 6h → 3h | 45.0 → 41.0 | -4.0 | 39.8 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | DAL @ LAR | George Pickens | 80+ receiving yards | 6h → 3h | 36.0 → 32.0 | -4.0 | 30.7 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | BAL @ PIT | Zay Flowers | 7+ receptions | 3h → 1h | 37.0 → 41.0 | +4.0 | 36.2 | Market moving away from model (edge growing) |
+| 12-20 09:30 | BAL @ PIT | Derrick Henry | 10+ receiving yards | 3h → 1h | 41.0 → 47.0 | +6.0 | 42.4 | Market moving away from model (edge growing) |
+| 12-20 09:30 | BAL @ PIT | Derrick Henry | 15+ receiving yards | 3h → 1h | 27.0 → 32.0 | +5.0 | 28.3 | Market moving away from model (edge growing) |
+| 12-20 09:30 | BAL @ PIT | Derrick Henry | 20+ receiving yards | 3h → 1h | 17.0 → 21.0 | +4.0 | 14.6 | Market moving away from model (edge growing) |
+| 12-20 09:30 | IND @ TEN | Tony Pollard | 3+ receptions | 3h → 1h | 61.0 → 57.0 | -4.0 | 54.4 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | IND @ TEN | Tony Pollard | 5+ receptions | 3h → 1h | 25.0 → 21.0 | -4.0 | 22.2 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | ATL @ WSH | Drake London | 70+ receiving yards | 3h → 1h | 60.0 → 56.0 | -4.0 | 56.3 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | ATL @ WSH | Drake London | 80+ receiving yards | 3h → 1h | 52.0 → 48.0 | -4.0 | 49.9 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | NYJ @ ARI | Trey McBride | 10+ receptions | 6h → 3h | 20.0 → 16.0 | -4.0 | 15.1 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | NYJ @ ARI | Trey McBride | 5+ receptions | 6h → 3h | 79.0 → 75.0 | -4.0 | 79.7 | Market moving away from model (edge growing) |
+| 12-20 09:30 | NYJ @ ARI | Trey McBride | 6+ receptions | 6h → 3h | 68.0 → 62.0 | -6.0 | 68.5 | Market moving away from model (edge growing) |
+| 12-20 09:30 | NYJ @ ARI | Trey McBride | 7+ receptions | 6h → 3h | 53.0 → 47.0 | -6.0 | 54.7 | Market moving away from model (edge growing) |
+| 12-20 09:30 | NYJ @ ARI | Trey McBride | 9+ receptions | 6h → 3h | 29.0 → 24.0 | -5.0 | 27.4 | Market moving away from model (edge growing) |
+| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 2+ receptions | 3h → 1h | 55.0 → 51.0 | -4.0 | 55.2 | Market moving away from model (edge growing) |
+| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 3+ receptions | 3h → 1h | 31.0 → 27.0 | -4.0 | 26.7 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 4+ receptions | 3h → 1h | 16.0 → 12.0 | -4.0 | 10.8 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 50+ rushing yards | 3h → 1h | 65.0 → 59.0 | -6.0 | 62.4 | Market moving away from model (edge growing) |
+| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 60+ rushing yards | 3h → 1h | 54.0 → 47.0 | -7.0 | 51.2 | Market moving away from model (edge growing) |
+| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 70+ rushing yards | 3h → 1h | 42.0 → 37.0 | -5.0 | 35.6 | Market moving toward model (edge shrinking) |
+| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 100+ rushing yards | 3h → 1h | 18.0 → 14.0 | -4.0 | 10.7 | Market moving toward model (edge shrinking) |
 | 12-20 08:25 | SEA @ COL | Jordan Eberle | 2+ points | 12h → 6h | 19.0 → 15.0 | -4.0 | 16.1 | Market moving toward model (edge shrinking) |
 | 12-20 08:25 | DET @ BOS | Jayson Tatum | 6+ assists | 12h → 6h | 55.0 → 59.0 | +4.0 | 61.5 | Market moving toward model (edge shrinking) |
 | 12-20 08:25 | DET @ BOS | Jayson Tatum | 6+ rebounds | 12h → 6h | 80.0 → 76.0 | -4.0 | 79.5 | Market moving away from model (edge growing) |
@@ -261,10 +288,3 @@ Updated 2026-12-20 08:25 PT.
 | 12-18 12:40 | LAL @ MIN | Austin Reaves | 25+ points | 6h → 3h | 52.0 → 48.0 | -4.0 | 48.1 | Market moving toward model (edge shrinking) |
 | 12-18 12:40 | LAL @ MIN | Austin Reaves | 30+ points | 6h → 3h | 31.0 → 27.0 | -4.0 | 26.2 | Market moving toward model (edge shrinking) |
 | 12-18 12:40 | LAL @ MIN | Walker Kessler | 15+ points | 6h → 3h | 31.0 → 27.0 | -4.0 | 22.1 | Market moving toward model (edge shrinking) |
-| 12-18 08:42 | ANA @ MIN | Stian Solberg | 2+ assists | 12h → 6h | 5.0 → 10.0 | +5.0 | 7.8 | Market moving toward model (edge shrinking) |
-| 12-18 08:42 | HOU @ MEM | Kevin Durant | 4+ rebounds | 12h → 6h | 70.0 → 66.0 | -4.0 | 61.2 | Market moving toward model (edge shrinking) |
-| 12-18 08:42 | LAC @ MIA | Giannis Antetokounmpo | 8+ assists | 12h → 6h | 26.0 → 22.0 | -4.0 | 21.1 | Market moving toward model (edge shrinking) |
-| 12-18 08:42 | PHX @ MIL | Devin Booker | 4+ threes | 12h → 6h | 20.0 → 24.0 | +4.0 | 20.9 | Market moving away from model (edge growing) |
-| 12-18 08:42 | PHX @ MIL | Tyler Herro | 4+ assists | 12h → 6h | 70.0 → 66.0 | -4.0 | 65.6 | Market moving toward model (edge shrinking) |
-| 12-18 08:42 | CHI @ SA | Josh Giddey | 4+ rebounds | 12h → 6h | 91.0 → 87.0 | -4.0 | 83.9 | Market moving toward model (edge shrinking) |
-| 12-18 08:42 | CHI @ SA | Victor Wembanyama | 25+ points | 12h → 6h | 80.0 → 84.0 | +4.0 | 84.4 | Market moving toward model (edge shrinking) |
