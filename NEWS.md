@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-19 18:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-19 19:44 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -63,8 +63,8 @@ Updated 2026-12-19 18:43 PT. Status changes in the last 48h for star prop player
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 2+ threes | over ↓ | 41% | 41% | +0 | game started |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 1+ threes | over ↓ | 74% | 74% | +0 | game started |
 | 12-19 09:33 | UTA @ EDM | Shakir Mukhamadullin (EDM, prop): Active → Day-To-Day | Shakir Mukhamadullin 1+ goals | over ↓ | 5% | 5% | +0 | game started |
-| 12-19 07:05 | SJ @ VAN | Tom Willander (VAN, prop): Active → Day-To-Day | Tom Willander 1+ goals | over ↓ | 99% | 8% | -91 | priced in |
-| 12-19 07:05 | SJ @ VAN | Elias Pettersson (#25) (VAN, prop): Active → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↓ | 99% | 6% | -93 | priced in |
+| 12-19 07:05 | SJ @ VAN | Tom Willander (VAN, prop): Active → Day-To-Day | Tom Willander 1+ goals | over ↓ | 99% | 8% | -91 | game started |
+| 12-19 07:05 | SJ @ VAN | Elias Pettersson (#25) (VAN, prop): Active → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↓ | 99% | 6% | -93 | game started |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 15+ points | over ↓ | 5% | 3% | -2 | game started |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 10+ points | over ↓ | 20% | 13% | -7 | game started |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Ryan Kalkbrenner 5+ points | over ↓ | 59% | 46% | -13 | game started |
