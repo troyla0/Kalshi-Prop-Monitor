@@ -1,8 +1,26 @@
 # Line moves (last 48h)
-Updated 2026-12-20 05:26 PT.
+Updated 2026-12-20 06:28 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 06:28 | SAC @ MIA | Giannis Antetokounmpo | 25+ points | 12h → 6h | 64.0 → 69.0 | +5.0 | 67.1 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | SAC @ MIA | Giannis Antetokounmpo | 30+ points | 12h → 6h | 39.0 → 43.0 | +4.0 | 42.2 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | SAC @ MIA | Giannis Antetokounmpo | 35+ points | 12h → 6h | 19.0 → 23.0 | +4.0 | 20.7 | Market moving away from model (edge growing) |
+| 12-20 06:28 | UTAH @ CLE | James Harden | 8+ assists | 12h → 6h | 41.0 → 45.0 | +4.0 | 44.2 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | UTAH @ CLE | James Harden | 4+ rebounds | 12h → 6h | 63.0 → 67.0 | +4.0 | 69.2 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | UTAH @ CLE | Jusuf Nurkić | 10+ rebounds | 12h → 6h | 31.0 → 37.0 | +6.0 | 37.0 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | UTAH @ CLE | Jusuf Nurkić | 12+ rebounds | 12h → 6h | 15.0 → 21.0 | +6.0 | 20.3 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | UTAH @ CLE | Jusuf Nurkić | 6+ rebounds | 12h → 6h | 73.0 → 79.0 | +6.0 | 78.4 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | UTAH @ CLE | Jusuf Nurkić | 8+ rebounds | 12h → 6h | 52.0 → 57.0 | +5.0 | 58.2 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | UTAH @ CLE | James Harden | 20+ points | 12h → 6h | 44.0 → 49.0 | +5.0 | 51.5 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | UTAH @ CLE | James Harden | 25+ points | 12h → 6h | 20.0 → 26.0 | +6.0 | 27.8 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | CIN @ CAR | Joe Burrow | 200+ passing yards | 6h → 3h | 91.0 → 96.0 | +5.0 | 90.8 | Market moving away from model (edge growing) |
+| 12-20 06:28 | BAL @ PIT | Jacoby Brissett | 15+ rushing yards | 6h → 3h | 19.0 → 15.0 | -4.0 | 14.5 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | IND @ TEN | Jonathan Taylor | 10+ receiving yards | 6h → 3h | 78.0 → 74.0 | -4.0 | 74.5 | Market moving toward model (edge shrinking) |
+| 12-20 06:28 | IND @ TEN | Jonathan Taylor | 15+ receiving yards | 6h → 3h | 68.0 → 63.0 | -5.0 | 65.9 | Market moving away from model (edge growing) |
+| 12-20 06:28 | IND @ TEN | Jonathan Taylor | 20+ receiving yards | 6h → 3h | 58.0 → 54.0 | -4.0 | 57.0 | Market moving away from model (edge growing) |
+| 12-20 06:28 | IND @ TEN | Jonathan Taylor | 25+ receiving yards | 6h → 3h | 48.0 → 41.0 | -7.0 | 45.5 | Market moving away from model (edge growing) |
+| 12-20 06:28 | IND @ TEN | Jonathan Taylor | 30+ receiving yards | 6h → 3h | 40.0 → 34.0 | -6.0 | 36.6 | Market moving toward model (edge shrinking) |
 | 12-20 05:26 | DAL @ WPG | Jason Robertson | 3+ points | 12h → 6h | 17.0 → 13.0 | -4.0 | 14.2 | Market moving toward model (edge shrinking) |
 | 12-20 05:26 | DAL @ WPG | Jason Robertson | 4+ points | 12h → 6h | 11.0 → 5.0 | -6.0 | 5.4 | Market moving toward model (edge shrinking) |
 | 12-20 05:26 | TB @ DET | Nikita Kucherov | 4+ points | 12h → 6h | 10.0 → 6.0 | -4.0 | 5.3 | Market moving toward model (edge shrinking) |
