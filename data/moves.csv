@@ -877,3 +877,11 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-20 09:30,NFL,CIN @ CAR,2026-12-20 10:00,Joe Burrow,200+ passing yards,3h,1h,96.0,92.0,-4.0,90.1,Market moving toward model (edge shrinking),KXNFLPASSYDS-26DEC20CINCAR-CINJBURROW9-200
 2026-12-20 09:30,NFL,CIN @ CAR,2026-12-20 10:00,Tee Higgins,60+ receiving yards,3h,1h,64.0,60.0,-4.0,62.0,Market moving away from model (edge growing),KXNFLRECYDS-26DEC20CINCAR-CINTHIGGINS5-60
 2026-12-20 10:18,NBA,IND @ LAC,2026-12-20 19:00,Pascal Siakam,25+ points,12h,6h,39.0,35.0,-4.0,32.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC20INDLAC-INDPSIAKAM43-25
+2026-12-20 11:21,NBA,SAC @ MIA,2026-12-20 15:00,Darius Acuff Jr.,35+ points,6h,3h,15.0,11.0,-4.0,11.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC20SACMIA-SACDACUFF5-35
+2026-12-20 11:21,NBA,SAC @ MIA,2026-12-20 15:00,Darius Acuff Jr.,25+ points,6h,3h,51.0,47.0,-4.0,45.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC20SACMIA-SACDACUFF5-25
+2026-12-20 11:21,NBA,SAC @ MIA,2026-12-20 15:00,Giannis Antetokounmpo,14+ rebounds,6h,3h,41.0,35.0,-6.0,39.3,Market moving away from model (edge growing),KXNBAREB-26DEC20SACMIA-MIAGANTETOKOUNMPO7-14
+2026-12-20 11:21,NBA,SAC @ MIA,2026-12-20 15:00,Giannis Antetokounmpo,12+ rebounds,6h,3h,61.0,56.0,-5.0,58.9,Market moving away from model (edge growing),KXNBAREB-26DEC20SACMIA-MIAGANTETOKOUNMPO7-12
+2026-12-20 11:21,NBA,SAC @ MIA,2026-12-20 15:00,Darius Acuff Jr.,10+ assists,6h,3h,24.0,20.0,-4.0,18.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC20SACMIA-SACDACUFF5-10
+2026-12-20 11:21,NBA,WSH @ BKN,2026-12-20 12:00,Trae Young,20+ points,3h,1h,37.0,33.0,-4.0,29.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC20WASBKN-WASTYOUNG3-20
+2026-12-20 11:21,NBA,HOU @ TOR,2026-12-20 12:30,Immanuel Quickley,6+ rebounds,3h,1h,22.0,27.0,5.0,25.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC20HOUTOR-TORIQUICKLEY5-6
+2026-12-20 11:21,NBA,HOU @ TOR,2026-12-20 12:30,Immanuel Quickley,8+ assists,3h,1h,45.0,41.0,-4.0,43.8,Market moving away from model (edge growing),KXNBAAST-26DEC20HOUTOR-TORIQUICKLEY5-8

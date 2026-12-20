@@ -1,8 +1,16 @@
 # Line moves (last 48h)
-Updated 2026-12-20 10:18 PT.
+Updated 2026-12-20 11:21 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 11:21 | HOU @ TOR | Immanuel Quickley | 8+ assists | 3h → 1h | 45.0 → 41.0 | -4.0 | 43.8 | Market moving away from model (edge growing) |
+| 12-20 11:21 | HOU @ TOR | Immanuel Quickley | 6+ rebounds | 3h → 1h | 22.0 → 27.0 | +5.0 | 25.6 | Market moving toward model (edge shrinking) |
+| 12-20 11:21 | WSH @ BKN | Trae Young | 20+ points | 3h → 1h | 37.0 → 33.0 | -4.0 | 29.2 | Market moving toward model (edge shrinking) |
+| 12-20 11:21 | SAC @ MIA | Darius Acuff Jr. | 10+ assists | 6h → 3h | 24.0 → 20.0 | -4.0 | 18.4 | Market moving toward model (edge shrinking) |
+| 12-20 11:21 | SAC @ MIA | Giannis Antetokounmpo | 12+ rebounds | 6h → 3h | 61.0 → 56.0 | -5.0 | 58.9 | Market moving away from model (edge growing) |
+| 12-20 11:21 | SAC @ MIA | Giannis Antetokounmpo | 14+ rebounds | 6h → 3h | 41.0 → 35.0 | -6.0 | 39.3 | Market moving away from model (edge growing) |
+| 12-20 11:21 | SAC @ MIA | Darius Acuff Jr. | 25+ points | 6h → 3h | 51.0 → 47.0 | -4.0 | 45.6 | Market moving toward model (edge shrinking) |
+| 12-20 11:21 | SAC @ MIA | Darius Acuff Jr. | 35+ points | 6h → 3h | 15.0 → 11.0 | -4.0 | 11.3 | Market moving toward model (edge shrinking) |
 | 12-20 10:18 | IND @ LAC | Pascal Siakam | 25+ points | 12h → 6h | 39.0 → 35.0 | -4.0 | 32.6 | Market moving toward model (edge shrinking) |
 | 12-20 09:30 | CIN @ CAR | Tee Higgins | 60+ receiving yards | 3h → 1h | 64.0 → 60.0 | -4.0 | 62.0 | Market moving away from model (edge growing) |
 | 12-20 09:30 | CIN @ CAR | Joe Burrow | 200+ passing yards | 3h → 1h | 96.0 → 92.0 | -4.0 | 90.1 | Market moving toward model (edge shrinking) |
