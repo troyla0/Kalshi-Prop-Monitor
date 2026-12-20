@@ -10398,5 +10398,40 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "KXNFLRECYDS-26DEC20DETMIN-MINJJEFFERSON18-150|NO",
+  "ticker": "KXNFLRECYDS-26DEC20DETMIN-MINJJEFFERSON18-150",
+  "side": "NO",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-20 17:20",
+  "added": "2026-12-20T13:26:33.770310+00:00",
+  "result": "Pending",
+  "row": [
+   "12/20/2026",
+   "NFL",
+   "DET @ MIN",
+   "Receiving Yards",
+   "Justin Jefferson Under 149.5 Receiving Yards (No on 150+)",
+   "Under",
+   "-669",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "37",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 12h before start (game Dec 20 5:20 PM PT). NO ask 87\u00a2 (implied 87%); model 87.5%; this side hit in 11 of last 12 games. Edge +0.5 pts. Sportsbooks agree: 86.1% no-vig across 6 books (-0.9 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.9 pts vs price): 5 contracts, $4.35 + $0.04 fee, wins $0.61. Auto-added; not placed.",
+   "Indoor / dome",
+   "https://kalshi.com/markets/kxnflrecyds#KXNFLRECYDS-26DEC20DETMIN-MINJJEFFERSON18-150-NO"
+  ],
+  "book_pct": 86.1,
+  "books": 6
  }
 ]
