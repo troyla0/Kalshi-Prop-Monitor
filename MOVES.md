@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-21 10:52 PT.
+Updated 2026-12-21 11:48 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-21 11:48 | STL @ FLA | Matthew Tkachuk | 1+ assists | 6h → 3h | 51.0 → 56.0 | +5.0 | 54.1 | Market moving toward model (edge shrinking) |
+| 12-21 11:48 | NY @ CLE | Karl-Anthony Towns | 2+ threes | 6h → 3h | 57.0 → 53.0 | -4.0 | 53.7 | Market moving toward model (edge shrinking) |
+| 12-21 11:48 | SAC @ ORL | Domantas Sabonis | 16+ rebounds | 6h → 3h | 21.0 → 17.0 | -4.0 | 19.5 | Market moving away from model (edge growing) |
 | 12-21 10:52 | CAR @ VGK | Jack Eichel | 1+ points | 12h → 6h | 70.0 → 66.0 | -4.0 | 65.7 | Market moving toward model (edge shrinking) |
 | 12-21 10:52 | IND @ LAL | Ivica Zubac | 8+ rebounds | 12h → 6h | 84.0 → 80.0 | -4.0 | 78.9 | Market moving toward model (edge shrinking) |
 | 12-21 10:52 | IND @ LAL | Ivica Zubac | 12+ rebounds | 12h → 6h | 51.0 → 44.0 | -7.0 | 45.4 | Market moving toward model (edge shrinking) |
@@ -153,4 +156,3 @@ Updated 2026-12-21 10:52 PT.
 | 12-19 12:38 | CHI @ DAL | Josh Giddey | 8+ rebounds | 6h → 3h | 41.0 → 46.0 | +5.0 | 48.6 | Market moving toward model (edge shrinking) |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey | 10+ points | 6h → 3h | 68.0 → 74.0 | +6.0 | 67.4 | Market moving away from model (edge growing) |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey | 15+ points | 6h → 3h | 34.0 → 43.0 | +9.0 | 37.7 | Market moving away from model (edge growing) |
-| 12-19 11:38 | UTA @ EDM | Evan Bouchard | 1+ points | 3h → 1h | 69.0 → 73.0 | +4.0 | 73.9 | Market moving toward model (edge shrinking) |

@@ -919,3 +919,6 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-21 10:52,NBA,IND @ LAL,2026-12-21 19:00,Ivica Zubac,12+ rebounds,12h,6h,51.0,44.0,-7.0,45.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC21INDLAL-INDIZUBAC40-12
 2026-12-21 10:52,NBA,IND @ LAL,2026-12-21 19:00,Ivica Zubac,8+ rebounds,12h,6h,84.0,80.0,-4.0,78.9,Market moving toward model (edge shrinking),KXNBAREB-26DEC21INDLAL-INDIZUBAC40-8
 2026-12-21 10:52,NHL,CAR @ VGK,2026-12-21 19:00,Jack Eichel,1+ points,12h,6h,70.0,66.0,-4.0,65.7,Market moving toward model (edge shrinking),KXNHLPTS-26DEC21CARVGK-VGKJEICHEL9-1
+2026-12-21 11:48,NBA,SAC @ ORL,2026-12-21 16:00,Domantas Sabonis,16+ rebounds,6h,3h,21.0,17.0,-4.0,19.5,Market moving away from model (edge growing),KXNBAREB-26DEC21SACORL-SACDSABONIS11-16
+2026-12-21 11:48,NBA,NY @ CLE,2026-12-21 16:00,Karl-Anthony Towns,2+ threes,6h,3h,57.0,53.0,-4.0,53.7,Market moving toward model (edge shrinking),KXNBA3PT-26DEC21NYKCLE-NYKKTOWNS32-2
+2026-12-21 11:48,NHL,STL @ FLA,2026-12-21 16:00,Matthew Tkachuk,1+ assists,6h,3h,51.0,56.0,5.0,54.1,Market moving toward model (edge shrinking),KXNHLAST-26DEC21STLFLA-FLAMTKACHUK19-1
