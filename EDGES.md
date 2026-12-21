@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-21 12:44 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-21 13:44 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -8,8 +8,8 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 12-21 16:00 | 3h | STL @ FLA | Robert Thomas | 1+ assists | YES (over) | 48.0% | +108 | 56.4% | **+8.4** | 80.0% of 15 |  | 0.92 | Indoor | Active |
 | 12-21 17:00 | 6h | MIL @ SA | Victor Wembanyama | 12+ rebounds | YES (over) | 54.0% | -117 | 62.3% | **+8.3** | 73.3% of 15 | 14.24 | MIL allows 115% of avg to F | Indoor | Active |
+| 12-21 17:15 | 3h | NE @ KC | Rhamondre Stevenson | 4+ receptions | NO (under) | 53.0% | -113 | 61.0% | **+8.0** | 61.5% of 13 | 3.0 | KC allows 88% of avg to RB | n/a | Active |
 | 12-21 17:00 | 6h | MIL @ SA | Victor Wembanyama | 35+ points | YES (over) | 31.0% | +223 | 38.9% | **+7.9** | 46.7% of 15 | 38.28 | MIL allows 124% of avg to F | Indoor | Active |
-| 12-21 17:15 | 6h | NE @ KC | Rhamondre Stevenson | 4+ receptions | NO (under) | 58.0% | -138 | 65.2% | **+7.2** | 61.5% of 13 | 3.0 | KC allows 88% of avg to RB | 55F, wind 19 mph (gusts 42), precip 0.0 in/h | Active |
 | 12-21 16:30 | 3h | POR @ BKN | Donovan Clingan | 2+ assists | YES (over) | 61.0% | -156 | 68.1% | **+7.1** | 86.7% of 15 | 2.16 | BKN allows 49% of avg to C | Indoor | Active |
 | 12-21 16:00 | 3h | STL @ FLA | Robert Thomas | 2+ points | YES (over) | 24.0% | +317 | 31.0% | **+7.0** | 53.3% of 15 |  | 0.92 | Indoor | Active |
 | 12-21 16:00 | 3h | CBJ @ PHI | Denver Barkey | 1+ assists | YES (over) | 31.0% | +223 | 37.6% | **+6.6** | 60.0% of 15 |  | 1.022 | Indoor | Active |
@@ -21,6 +21,8 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-21 16:00 | 3h | NY @ CLE | Karl-Anthony Towns | 4+ assists | YES (over) | 52.0% | -108 | 57.6% | **+5.6** | 73.3% of 15 | 5.02 | CLE allows 114% of avg to C | Indoor | Active, 15.5% of team usage out |
 | 12-21 19:00 | 6h | IND @ LAL | Pascal Siakam | 4+ assists | NO (under) | 54.0% | -117 | 59.6% | **+5.6** | 73.3% of 15 | 2.42 | LAL allows 70% of avg to F | Indoor | Active |
 | 12-21 16:30 | 3h | POR @ BKN | Deni Avdija | 8+ rebounds | YES (over) | 46.0% | +117 | 51.5% | **+5.5** | 66.7% of 15 | 8.16 | BKN allows 86% of avg to F | Indoor | Active |
+| 12-21 17:15 | 3h | NE @ KC | Patrick Mahomes | 10+ rushing yards | YES (over) | 38.0% | +163 | 43.4% | **+5.4** | 53.8% of 13 | 11.63 | NE allows 104% of avg to QB | n/a | Active |
+| 12-21 17:15 | 3h | NE @ KC | Rhamondre Stevenson | 40+ rushing yards | NO (under) | 33.0% | +203 | 38.3% | **+5.3** | 46.2% of 13 | 48.16 | KC allows 96% of avg to RB | n/a | Active |
 | 12-21 16:00 | 3h | PHI @ CHA | Tyrese Maxey | 30+ points | NO (under) | 72.0% | -257 | 77.1% | **+5.1** | 86.7% of 15 | 22.27 | CHA allows 95% of avg to G | Indoor | Active |
 | 12-21 16:30 | 3h | CHI @ MIA | Davion Mitchell | 15+ points | YES (over) | 43.0% | +133 | 48.0% | **+5.0** | 53.3% of 15 | 12.81 | CHI allows 84% of avg to G | Indoor | Active |
 | 12-21 16:00 | 3h | CBJ @ PHI | Denver Barkey | 1+ points | YES (over) | 44.0% | +127 | 49.0% | **+5.0** | 60.0% of 15 |  | 1.022 | Indoor | Active |
@@ -28,9 +30,9 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-21 16:00 | 3h | PHI @ CHA | Moussa Diabaté | 10+ points | YES (over) | 47.0% | +113 | 51.9% | **+4.9** | 66.7% of 15 | 10.34 | PHI allows 107% of avg to F | Indoor | Active |
 | 12-21 17:00 | 3h | MIL @ SA | Stephon Castle | 8+ assists | YES (over) | 49.0% | +104 | 53.9% | **+4.9** | 66.7% of 15 | 10.1 | MIL allows 113% of avg to G | Indoor | Active, 27.6% of team usage out |
 | 12-21 16:00 | 3h | NY @ CLE | James Harden | 4+ rebounds | YES (over) | 64.0% | -178 | 68.8% | **+4.8** | 86.7% of 15 | 4.42 | NY allows 85% of avg to G | Indoor | Active |
+| 12-21 17:15 | 3h | NE @ KC | Patrick Mahomes | 300+ passing yards | YES (over) | 17.0% | +488 | 21.8% | **+4.8** | 38.5% of 13 | 291.67 | NE allows 113% of avg to QB | n/a | Active |
 | 12-21 19:00 | 6h | CAR @ VGK | William Karlsson | 1+ goals | YES (over) | 21.0% | +376 | 25.8% | **+4.8** | 33.3% of 15 |  | 0.85 | Indoor | Active |
 | 12-21 16:30 | 3h | POR @ BKN | Deni Avdija | 3+ threes | YES (over) | 35.0% | +186 | 39.6% | **+4.6** | 53.3% of 15 | 2.41 | BKN allows 98% of avg to F | Indoor | Active |
-| 12-21 17:15 | 6h | NE @ KC | Rhamondre Stevenson | 40+ rushing yards | NO (under) | 34.0% | +194 | 38.6% | **+4.6** | 46.2% of 13 | 48.16 | KC allows 96% of avg to RB | 55F, wind 19 mph (gusts 42), precip 0.0 in/h | Active |
 | 12-21 17:00 | 6h | MIL @ SA | Victor Wembanyama | 2+ threes | YES (over) | 62.0% | -163 | 66.5% | **+4.5** | 80.0% of 15 | 2.45 | MIL allows 113% of avg to F | Indoor | Active |
 | 12-21 17:00 | 3h | MEM @ NO | Zion Williamson | 2+ threes | YES (over) | 10.0% | +900 | 14.5% | **+4.5** | 26.7% of 15 | 0.64 | MEM allows 86% of avg to F | Indoor | Active |
 | 12-21 19:00 | 6h | IND @ LAL | Pascal Siakam | 4+ rebounds | NO (under) | 25.0% | +300 | 29.5% | **+4.5** | 40.0% of 15 | 3.91 | LAL allows 84% of avg to F | Indoor | Active |
@@ -45,9 +47,9 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-21 16:30 | 3h | POR @ BKN | Julius Randle | 2+ threes | YES (over) | 55.0% | -122 | 59.1% | **+4.1** | 73.3% of 15 | 2.22 | POR allows 108% of avg to F | Indoor | Active, 13.0% of team usage out |
 | 12-21 16:30 | 3h | CHI @ MIA | Josh Giddey | 10+ rebounds | YES (over) | 20.0% | +400 | 24.1% | **+4.1** | 33.3% of 15 | 7.34 | MIA allows 96% of avg to G | Indoor | Active |
 | 12-21 19:30 | 6h | DEN @ LAC | Jamal Murray | 30+ points | YES (over) | 26.0% | +285 | 30.1% | **+4.1** | 33.3% of 15 | 25.18 | LAC allows 95% of avg to G | Indoor | Active |
-| 12-21 17:15 | 6h | NE @ KC | Kenneth Walker III | 120+ rushing yards | YES (over) | 20.0% | +400 | 24.0% | **+4.0** | 30.0% of 10 | 96.86 | NE allows 104% of avg to RB | 55F, wind 19 mph (gusts 42), precip 0.0 in/h | Active |
 | 12-21 16:00 | 3h | CBJ @ PHI | Charlie Coyle | 1+ goals | YES (over) | 26.0% | +285 | 30.0% | **+4.0** | 40.0% of 15 |  | 0.991 | Indoor | Active |
 | 12-21 19:00 | 6h | IND @ LAL | Andrew Nembhard | 2+ rebounds | YES (over) | 74.0% | -285 | 78.0% | **+4.0** | 93.3% of 15 | 2.81 | LAL allows 97% of avg to G | Indoor | Active |
+| 12-21 17:15 | 3h | NE @ KC | Kenneth Walker III | 3+ receptions | YES (over) | 54.0% | -117 | 57.9% | **+3.9** | 70.0% of 10 | 2.97 | NE allows 88% of avg to RB | n/a | Active |
 | 12-21 19:30 | 6h | DEN @ LAC | Nikola Jokić | 1+ threes | YES (over) | 74.0% | -285 | 77.9% | **+3.9** | 93.3% of 15 | 1.18 | LAC allows 56% of avg to C | Indoor | Active |
 | 12-21 16:00 | 3h | SAC @ ORL | Domantas Sabonis | 12+ rebounds | YES (over) | 51.0% | -104 | 54.8% | **+3.8** | 66.7% of 15 | 11.41 | ORL allows 79% of avg to F | Indoor | Active |
 | 12-21 19:00 | 6h | IND @ LAL | Walker Kessler | 4+ assists | YES (over) | 15.0% | +567 | 18.8% | **+3.8** | 26.7% of 15 | 1.89 | IND allows 57% of avg to C | Indoor | Active |
