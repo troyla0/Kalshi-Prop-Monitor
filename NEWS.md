@@ -1,134 +1,146 @@
 # Injury news vs line moves
 
-Updated 2026-12-21 08:51 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-21 09:45 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 25+ points | over ↑ | 19% | 19% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 20+ points | over ↑ | 41% | 41% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 15+ points | over ↑ | 69% | 69% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 10+ points | over ↑ | 89% | 89% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 20+ points | over ↓ | 18% | 18% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 15+ points | over ↓ | 42% | 42% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 10+ points | over ↓ | 72% | 72% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 20+ points | over ↓ | 17% | 17% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 15+ points | over ↓ | 43% | 43% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 10+ points | over ↓ | 74% | 74% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 25+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 20+ points | over ↓ | 23% | 23% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 15+ points | over ↓ | 48% | 48% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 10+ points | over ↓ | 77% | 77% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 20+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 15+ points | over ↓ | 29% | 29% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 10+ points | over ↓ | 61% | 61% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 8+ rebounds | over ↑ | 6% | 6% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 6+ rebounds | over ↑ | 19% | 19% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 4+ rebounds | over ↑ | 49% | 49% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 2+ rebounds | over ↑ | 85% | 85% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 10+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 8+ rebounds | over ↓ | 10% | 10% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 6+ rebounds | over ↓ | 28% | 28% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 4+ rebounds | over ↓ | 58% | 58% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 14+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 12+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 10+ rebounds | over ↓ | 48% | 48% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 8+ rebounds | over ↓ | 69% | 69% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 6+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 8+ rebounds | over ↓ | 30% | 30% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 6+ rebounds | over ↓ | 53% | 53% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 4+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 2+ rebounds | over ↓ | 98% | 98% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 8+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 6+ rebounds | over ↓ | 32% | 32% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 4+ rebounds | over ↓ | 63% | 63% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 2+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 8+ assists | over ↑ | 10% | 10% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 6+ assists | over ↑ | 28% | 28% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 4+ assists | over ↑ | 61% | 61% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 2+ assists | over ↑ | 91% | 91% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 8+ assists | over ↓ | 13% | 13% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 6+ assists | over ↓ | 34% | 34% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 4+ assists | over ↓ | 65% | 65% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 2+ assists | over ↓ | 91% | 91% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 6+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 4+ assists | over ↓ | 20% | 20% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 2+ assists | over ↓ | 63% | 63% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 8+ assists | over ↓ | 6% | 6% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 6+ assists | over ↓ | 19% | 19% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 4+ assists | over ↓ | 49% | 49% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 2+ assists | over ↓ | 85% | 85% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 5+ threes | over ↑ | 11% | 11% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 4+ threes | over ↑ | 22% | 22% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 3+ threes | over ↑ | 42% | 42% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 2+ threes | over ↑ | 65% | 65% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 1+ threes | over ↑ | 88% | 88% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 4+ threes | over ↓ | 14% | 14% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 3+ threes | over ↓ | 30% | 30% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 2+ threes | over ↓ | 54% | 54% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 1+ threes | over ↓ | 82% | 82% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 4+ threes | over ↓ | 6% | 6% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 3+ threes | over ↓ | 15% | 15% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 2+ threes | over ↓ | 36% | 36% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 1+ threes | over ↓ | 69% | 69% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 4+ threes | over ↓ | 9% | 9% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 3+ threes | over ↓ | 20% | 20% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 2+ threes | over ↓ | 43% | 43% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 1+ threes | over ↓ | 74% | 74% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 4+ threes | over ↓ | 7% | 7% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 3+ threes | over ↓ | 17% | 17% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 2+ threes | over ↓ | 40% | 40% | +0 | just seen |
-| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 1+ threes | over ↓ | 71% | 71% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 20+ points | over ↓ | 8% | 8% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 15+ points | over ↓ | 24% | 24% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 10+ points | over ↓ | 55% | 55% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 8+ rebounds | over ↓ | 7% | 7% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 6+ rebounds | over ↓ | 21% | 21% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 4+ rebounds | over ↓ | 53% | 53% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 2+ rebounds | over ↓ | 87% | 87% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 4+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 3+ threes | over ↓ | 18% | 18% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 2+ threes | over ↓ | 39% | 39% | +0 | just seen |
+| 12-21 09:45 | NY @ CLE | Peyton Watson (CLE, prop): Active → Day-To-Day | Peyton Watson 1+ threes | over ↓ | 73% | 73% | +0 | just seen |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 25+ points | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 20+ points | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 15+ points | over ↑ | 69% | 68% | -1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 10+ points | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 20+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 15+ points | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 10+ points | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 20+ points | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 15+ points | over ↓ | 43% | 44% | +1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 10+ points | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 25+ points | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 20+ points | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 15+ points | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 10+ points | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 20+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 15+ points | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 10+ points | over ↓ | 61% | 60% | -1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 8+ rebounds | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 6+ rebounds | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 4+ rebounds | over ↑ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 2+ rebounds | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 10+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 8+ rebounds | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 6+ rebounds | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 4+ rebounds | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 2+ rebounds | over ↓ | 90% | 88% | -2 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 14+ rebounds | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 12+ rebounds | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 10+ rebounds | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 8+ rebounds | over ↓ | 69% | 70% | +1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 6+ rebounds | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 8+ rebounds | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 6+ rebounds | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 4+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 2+ rebounds | over ↓ | 98% | 98% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 8+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 6+ rebounds | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 4+ rebounds | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 2+ rebounds | over ↓ | 91% | 90% | -1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 8+ assists | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 6+ assists | over ↑ | 28% | 27% | -1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 4+ assists | over ↑ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 2+ assists | over ↑ | 91% | 90% | -1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 8+ assists | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 6+ assists | over ↓ | 34% | 32% | -2 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 4+ assists | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 2+ assists | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 6+ assists | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 4+ assists | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 2+ assists | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 8+ assists | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 6+ assists | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 4+ assists | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 2+ assists | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 5+ threes | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 4+ threes | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 3+ threes | over ↑ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 2+ threes | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Tyler Herro 1+ threes | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 4+ threes | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 3+ threes | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 2+ threes | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Ryan Rollins 1+ threes | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 5+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 4+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 3+ threes | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 2+ threes | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kel'el Ware 1+ threes | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 5+ threes | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 4+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 3+ threes | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 2+ threes | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Brayden Burries 1+ threes | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 5+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 4+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 3+ threes | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 2+ threes | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
+| 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 1+ threes | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
 | 12-21 06:58 | UTA @ VAN | Elias Pettersson (#25) (VAN, prop): Out → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↑ | 7% | 5% | -2 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ points | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ points | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ points | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ points | over ↓ | 65% | 66% | +1 | **NOT PRICED YET** |
 | 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ goals | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ goals | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ goals | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ goals | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
 | 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ assists | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ assists | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 80+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 70+ receiving yards | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 60+ receiving yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 50+ receiving yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 40+ receiving yards | over ↓ | 27% | 28% | +1 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 30+ receiving yards | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 25+ receiving yards | over ↓ | 47% | 48% | +1 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 20+ receiving yards | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 15+ receiving yards | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 10+ receiving yards | over ↓ | 75% | 74% | -1 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 60+ receiving yards | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 50+ receiving yards | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 40+ receiving yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 30+ receiving yards | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 25+ receiving yards | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 20+ receiving yards | over ↓ | 57% | 56% | -1 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 15+ receiving yards | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 10+ receiving yards | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 30+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 25+ points | over ↑ | 27% | 27% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 20+ points | over ↑ | 51% | 52% | +1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 15+ points | over ↑ | 76% | 78% | +2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 20+ points | over ↑ | 51% | 53% | +2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 15+ points | over ↑ | 76% | 79% | +3 | priced in |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 10+ points | over ↑ | 93% | 94% | +1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 25+ points | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 25+ points | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 20+ points | over ↑ | 29% | 25% | -4 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 15+ points | over ↑ | 56% | 53% | -3 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 10+ points | over ↑ | 82% | 81% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 30+ points | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 30+ points | over ↑ | 20% | 21% | +1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 25+ points | over ↑ | 44% | 42% | -2 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 20+ points | over ↑ | 70% | 69% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 15+ points | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 20+ points | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 15+ points | over ↑ | 26% | 25% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ points | over ↑ | 59% | 59% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 8+ rebounds | over ↑ | 89% | 90% | +1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 8+ rebounds | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ points | over ↑ | 59% | 58% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 8+ rebounds | over ↑ | 89% | 91% | +2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 8+ rebounds | over ↑ | 23% | 21% | -2 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 6+ rebounds | over ↑ | 47% | 46% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ rebounds | over ↑ | 77% | 76% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 2+ rebounds | over ↑ | 97% | 97% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 8+ rebounds | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 8+ rebounds | over ↑ | 6% | 4% | -2 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 6+ rebounds | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 4+ rebounds | over ↑ | 47% | 47% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ rebounds | over ↑ | 86% | 84% | -2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ rebounds | over ↑ | 86% | 85% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 18+ rebounds | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 16+ rebounds | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 14+ rebounds | over ↑ | 43% | 39% | -4 | **NOT PRICED YET** |
@@ -136,12 +148,12 @@ Updated 2026-12-21 08:51 PT. Status changes in the last 48h for star prop player
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 10+ rebounds | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 8+ rebounds | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 6+ rebounds | over ↑ | 70% | 69% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ rebounds | over ↑ | 89% | 88% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 12+ rebounds | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ rebounds | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 12+ rebounds | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ rebounds | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ assists | over ↑ | 13% | 14% | +1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 8+ assists | over ↑ | 29% | 30% | +1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 6+ assists | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ assists | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 8+ assists | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 6+ assists | over ↑ | 57% | 56% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ assists | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 6+ assists | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ assists | over ↑ | 21% | 23% | +2 | **NOT PRICED YET** |
@@ -162,15 +174,15 @@ Updated 2026-12-21 08:51 PT. Status changes in the last 48h for star prop player
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 5+ threes | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 4+ threes | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 3+ threes | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ threes | over ↑ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ threes | over ↑ | 61% | 60% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 1+ threes | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 5+ threes | over ↑ | 8% | 6% | -2 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 4+ threes | over ↑ | 16% | 13% | -3 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 3+ threes | over ↑ | 32% | 29% | -3 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 2+ threes | over ↑ | 58% | 54% | -4 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 5+ threes | over ↑ | 8% | 5% | -3 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 4+ threes | over ↑ | 16% | 12% | -4 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 3+ threes | over ↑ | 32% | 28% | -4 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 2+ threes | over ↑ | 58% | 53% | -5 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 1+ threes | over ↑ | 83% | 82% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 5+ threes | over ↑ | 6% | 4% | -2 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ threes | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 3+ threes | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 2+ threes | over ↑ | 48% | 49% | +1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 1+ threes | over ↑ | 77% | 77% | +0 | **NOT PRICED YET** |
@@ -1849,4 +1861,3 @@ Updated 2026-12-21 08:51 PT. Status changes in the last 48h for star prop player
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 3+ threes | over ↓ | 19% | 18% | -1 | game started |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 2+ threes | over ↓ | 41% | 41% | +0 | game started |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 1+ threes | over ↓ | 74% | 74% | +0 | game started |
-| 12-19 09:33 | UTA @ EDM | Shakir Mukhamadullin (EDM, prop): Active → Day-To-Day | Shakir Mukhamadullin 1+ goals | over ↓ | 5% | 5% | +0 | game started |

@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-21 08:51 PT.
+Updated 2026-12-21 09:45 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -186,6 +186,3 @@ Updated 2026-12-21 08:51 PT.
 | 12-19 10:02 | SJ @ VAN | Will Smith | 1+ points | 12h → 6h | 99.0 → 60.0 | -39.0 | 59.5 | Market moving toward model (edge shrinking) |
 | 12-19 10:02 | SJ @ VAN | Will Smith | 2+ points | 12h → 6h | 99.0 → 25.0 | -74.0 | 23.5 | Market moving toward model (edge shrinking) |
 | 12-19 10:02 | SJ @ VAN | Will Smith | 3+ points | 12h → 6h | 29.0 → 8.0 | -21.0 | 6.8 | Market moving toward model (edge shrinking) |
-| 12-19 09:33 | LAL @ DEN | Jamal Murray | 6+ assists | 12h → 6h | 54.0 → 58.0 | +4.0 | 52.9 | Market moving away from model (edge growing) |
-| 12-19 09:33 | LAL @ DEN | Austin Reaves | 2+ rebounds | 12h → 6h | 95.0 → 91.0 | -4.0 | 88.2 | Market moving toward model (edge shrinking) |
-| 12-19 09:33 | LAL @ DEN | Luka Dončić | 35+ points | 12h → 6h | 43.0 → 47.0 | +4.0 | 48.0 | Market moving toward model (edge shrinking) |

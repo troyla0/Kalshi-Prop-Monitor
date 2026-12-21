@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-21 08:51 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-21 09:45 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -13,9 +13,9 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-21 16:30 | 6h | POR @ BKN | Donovan Clingan | 2+ assists | YES (over) | 61.0% | -156 | 68.1% | **+7.1** | 86.7% of 15 | 2.16 | BKN allows 49% of avg to C | Indoor | Active |
 | 12-21 16:00 | 6h | CBJ @ PHI | Denver Barkey | 1+ assists | YES (over) | 31.0% | +223 | 38.0% | **+7.0** | 60.0% of 15 |  | 1.022 | Indoor | Active |
 | 12-21 19:00 | 12h | IND @ LAL | Austin Reaves | 25+ points | YES (over) | 44.0% | +127 | 50.6% | **+6.6** | 66.7% of 15 | 28.03 | IND allows 105% of avg to G | Indoor | Active |
-| 12-21 11:00 | 3h | WSH @ TOR | Cole Hutson | 1+ goals | YES (over) | 26.0% | +285 | 32.5% | **+6.5** | 46.7% of 15 |  | 1.043 | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Tyrese Maxey | 1+ threes | NO (under) | 10.0% | +900 | 16.3% | **+6.3** | 33.3% of 15 | 1.67 | CHA allows 92% of avg to G | Indoor | Active |
 | 12-21 16:00 | 6h | STL @ FLA | Robert Thomas | 1+ points | YES (over) | 58.0% | -138 | 64.1% | **+6.1** | 80.0% of 15 |  | 0.92 | Indoor | Active |
+| 12-21 11:00 | 1h | WSH @ TOR | Cole Hutson | 1+ goals | YES (over) | 27.0% | +270 | 32.9% | **+5.9** | 46.7% of 15 |  | 1.043 | Indoor | Active |
 | 12-21 19:00 | 12h | IND @ LAL | Andrew Nembhard | 15+ points | NO (under) | 54.0% | -117 | 59.9% | **+5.9** | 73.3% of 15 | 11.39 | LAL allows 99% of avg to G | Indoor | Active |
 | 12-21 19:00 | 12h | CAR @ VGK | Jackson Blake | 1+ goals | YES (over) | 30.0% | +233 | 35.8% | **+5.8** | 53.3% of 15 |  | 0.973 | Indoor | Active |
 | 12-21 16:00 | 6h | NY @ CLE | Karl-Anthony Towns | 4+ assists | YES (over) | 52.0% | -108 | 57.6% | **+5.6** | 73.3% of 15 | 5.02 | CLE allows 114% of avg to C | Indoor | Active, 15.5% of team usage out |
@@ -27,7 +27,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-21 19:30 | 12h | DEN @ LAC | Nikola Jokić | 8+ rebounds | NO (under) | 17.0% | +488 | 21.7% | **+4.7** | 33.3% of 15 | 8.87 | LAC allows 85% of avg to C | Indoor | Active |
 | 12-21 17:15 | 6h | NE @ KC | Rhamondre Stevenson | 40+ rushing yards | NO (under) | 34.0% | +194 | 38.6% | **+4.6** | 46.2% of 13 | 48.16 | KC allows 96% of avg to RB | 55F, wind 19 mph (gusts 42), precip 0.0 in/h | Active |
 | 12-21 17:00 | 6h | MEM @ NO | Zion Williamson | 20+ points | YES (over) | 61.0% | -156 | 65.6% | **+4.6** | 80.0% of 15 | 22.71 | MEM allows 85% of avg to F | Indoor | Active |
-| 12-21 11:00 | 3h | WSH @ TOR | Ryan Leonard | 1+ assists | YES (over) | 34.0% | +194 | 38.5% | **+4.5** | 53.3% of 15 |  | 1.043 | Indoor | Active |
+| 12-21 11:00 | 1h | WSH @ TOR | Ryan Leonard | 1+ assists | YES (over) | 34.0% | +194 | 38.5% | **+4.5** | 53.3% of 15 |  | 1.043 | Indoor | Active |
 | 12-21 16:30 | 6h | CHI @ MIA | Giannis Antetokounmpo | 14+ rebounds | YES (over) | 41.0% | +144 | 45.5% | **+4.5** | 46.7% of 15 | 14.7 | CHI allows 121% of avg to F | Indoor | Active |
 | 12-21 17:00 | 6h | MIL @ SA | Victor Wembanyama | 2+ threes | YES (over) | 62.0% | -163 | 66.5% | **+4.5** | 80.0% of 15 | 2.45 | MIL allows 113% of avg to F | Indoor | Active |
 | 12-21 19:00 | 12h | IND @ LAL | Pascal Siakam | 4+ rebounds | NO (under) | 25.0% | +300 | 29.5% | **+4.5** | 40.0% of 15 | 3.91 | LAL allows 84% of avg to F | Indoor | Active |
@@ -37,7 +37,6 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-21 17:00 | 6h | MIL @ SA | Tyler Herro | 3+ threes | YES (over) | 42.0% | +138 | 46.4% | **+4.4** | 60.0% of 15 | 2.61 | SA allows 81% of avg to G | Indoor | Day-To-Day |
 | 12-21 16:00 | 6h | PHI @ CHA | Coby White | 4+ threes | YES (over) | 31.0% | +223 | 35.3% | **+4.3** | 46.7% of 15 | 3.32 | PHI allows 97% of avg to G | Indoor | Active |
 | 12-21 19:00 | 12h | IND @ LAL | Walker Kessler | 15+ points | NO (under) | 76.0% | -317 | 80.3% | **+4.3** | 93.3% of 15 | 9.57 | IND allows 77% of avg to C | Indoor | Active |
-| 12-21 11:00 | 3h | WSH @ TOR | Ryan Leonard | 1+ points | YES (over) | 53.0% | -113 | 57.2% | **+4.2** | 73.3% of 15 |  | 1.043 | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Moussa Diabaté | 10+ points | YES (over) | 49.0% | +104 | 53.2% | **+4.2** | 66.7% of 15 | 10.34 | PHI allows 107% of avg to F | Indoor | Active |
 | 12-21 19:00 | 12h | IND @ LAL | Walker Kessler | 10+ rebounds | YES (over) | 65.0% | -186 | 69.2% | **+4.2** | 86.7% of 15 | 9.6 | IND allows 67% of avg to C | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Jaylen Brown | 4+ assists | YES (over) | 31.0% | +223 | 35.1% | **+4.1** | 53.3% of 15 | 2.65 | CHA allows 87% of avg to G | Indoor | Active |
@@ -59,6 +58,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-21 16:00 | 6h | CBJ @ PHI | Zach Werenski | 1+ goals | YES (over) | 24.0% | +317 | 27.6% | **+3.6** | 40.0% of 15 |  | 0.991 | Indoor | Active |
 | 12-21 16:00 | 6h | CBJ @ PHI | Luca Del Bel Belluz | 1+ points | YES (over) | 37.0% | +170 | 40.6% | **+3.6** | 53.3% of 15 |  | 0.991 | Indoor | Active |
 | 12-21 19:00 | 12h | CAR @ VGK | Nikolaj Ehlers | 1+ assists | YES (over) | 40.0% | +150 | 43.6% | **+3.6** | 53.3% of 15 |  | 0.973 | Indoor | Active |
+| 12-21 11:00 | 1h | WSH @ TOR | Ryan Leonard | 1+ points | YES (over) | 55.0% | -122 | 58.5% | **+3.5** | 73.3% of 15 |  | 1.043 | Indoor | Active |
 | 12-21 16:00 | 6h | SAC @ ORL | Domantas Sabonis | 15+ points | YES (over) | 34.0% | +194 | 37.5% | **+3.5** | 46.7% of 15 | 12.33 | ORL allows 77% of avg to F | Indoor | Active |
 | 12-21 16:30 | 6h | CHI @ MIA | Bam Adebayo | 2+ threes | YES (over) | 39.0% | +156 | 42.5% | **+3.5** | 53.3% of 15 | 1.16 | CHI allows 56% of avg to C | Indoor | Active |
 | 12-21 17:00 | 6h | MEM @ NO | Cedric Coward | 4+ threes | YES (over) | 29.0% | +245 | 32.5% | **+3.5** | 40.0% of 15 | 2.76 | NO allows 91% of avg to F | Indoor | Active |
