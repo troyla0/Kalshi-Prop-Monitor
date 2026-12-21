@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-20 15:17 PT.
+Updated 2026-12-20 16:14 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 16:14 | GS @ MIL | Tyler Herro | 2+ rebounds | 3h → 1h | 88.0 → 96.0 | +8.0 | 60.0 | Market moving away from model (edge growing) |
+| 12-20 16:14 | GS @ MIL | Tyler Herro | 4+ rebounds | 3h → 1h | 55.0 → 49.0 | -6.0 | 32.5 | Market moving toward model (edge shrinking) |
+| 12-20 16:14 | GS @ MIL | Tyler Herro | 6+ rebounds | 3h → 1h | 22.0 → 17.0 | -5.0 | 11.1 | Market moving toward model (edge shrinking) |
 | 12-20 13:24 | GS @ MIL | Stephen Curry | 4+ rebounds | 6h → 3h | 43.0 → 48.0 | +5.0 | 49.2 | Market moving toward model (edge shrinking) |
 | 12-20 13:24 | GS @ MIL | Stephen Curry | 25+ points | 6h → 3h | 58.0 → 53.0 | -5.0 | 57.4 | Market moving away from model (edge growing) |
 | 12-20 13:24 | DET @ MIN | Amon-Ra St. Brown | 70+ receiving yards | 6h → 3h | 58.0 → 54.0 | -4.0 | 52.1 | Market moving toward model (edge shrinking) |
@@ -275,7 +278,3 @@ Updated 2026-12-20 15:17 PT.
 | 12-19 03:36 | UTA @ EDM | Leon Draisaitl | 1+ goals | 12h → 6h | 48.0 → 44.0 | -4.0 | 48.6 | Market moving away from model (edge growing) |
 | 12-19 03:36 | UTA @ EDM | Connor McDavid | 2+ points | 12h → 6h | 54.0 → 50.0 | -4.0 | 50.0 | Market moving toward model (edge shrinking) |
 | 12-19 03:36 | UTA @ EDM | Evan Bouchard | 1+ points | 12h → 6h | 70.0 → 66.0 | -4.0 | 68.2 | Market moving away from model (edge growing) |
-| 12-18 15:33 | ANA @ MIN | Stian Solberg | 1+ assists | 3h → 1h | 27.0 → 31.0 | +4.0 | 36.7 | Market moving toward model (edge shrinking) |
-| 12-18 15:33 | CHI @ SA | Stephon Castle | 3+ threes | 3h → 1h | 34.0 → 30.0 | -4.0 | 37.6 | Market moving away from model (edge growing) |
-| 12-18 15:33 | HOU @ MEM | Alperen Sengun | 1+ threes | 3h → 1h | 54.0 → 50.0 | -4.0 | 53.9 | Market moving away from model (edge growing) |
-| 12-18 15:33 | HOU @ MEM | Kevin Durant | 6+ rebounds | 3h → 1h | 32.0 → 36.0 | +4.0 | 32.5 | Market moving away from model (edge growing) |

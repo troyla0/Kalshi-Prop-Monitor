@@ -1,11 +1,211 @@
 # Injury news vs line moves
 
-Updated 2026-12-20 15:17 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-20 16:14 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 375+ passing yards | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 350+ passing yards | over ↑ | 11% | 11% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 325+ passing yards | over ↑ | 17% | 17% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 300+ passing yards | over ↑ | 26% | 26% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 275+ passing yards | over ↑ | 38% | 38% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 250+ passing yards | over ↑ | 53% | 53% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 225+ passing yards | over ↑ | 66% | 66% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 200+ passing yards | over ↑ | 78% | 78% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 175+ passing yards | over ↑ | 86% | 86% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 150+ passing yards | over ↑ | 92% | 92% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 5+ passing touchdowns | over ↑ | 4% | 4% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 4+ passing touchdowns | over ↑ | 11% | 11% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 3+ passing touchdowns | over ↑ | 30% | 30% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 2+ passing touchdowns | over ↑ | 59% | 59% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 1+ passing touchdowns | over ↑ | 87% | 87% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 25+ rushing yards | over ↑ | 4% | 4% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 20+ rushing yards | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 15+ rushing yards | over ↑ | 10% | 10% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 10+ rushing yards | over ↑ | 19% | 19% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 90+ rushing yards | over ↑ | 9% | 9% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 80+ rushing yards | over ↑ | 13% | 13% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 70+ rushing yards | over ↑ | 20% | 20% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 60+ rushing yards | over ↑ | 30% | 30% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 50+ rushing yards | over ↑ | 43% | 43% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 40+ rushing yards | over ↑ | 57% | 57% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 30+ rushing yards | over ↑ | 70% | 70% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 25+ rushing yards | over ↑ | 78% | 78% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 20+ rushing yards | over ↑ | 85% | 85% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 100+ rushing yards | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 90+ rushing yards | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 80+ rushing yards | over ↑ | 7% | 7% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 70+ rushing yards | over ↑ | 11% | 11% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 60+ rushing yards | over ↑ | 18% | 18% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 50+ rushing yards | over ↑ | 28% | 28% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 40+ rushing yards | over ↑ | 41% | 41% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 30+ rushing yards | over ↑ | 57% | 57% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 25+ rushing yards | over ↑ | 66% | 66% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 20+ rushing yards | over ↑ | 75% | 75% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 15+ rushing yards | over ↑ | 83% | 83% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 30+ receiving yards | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 25+ receiving yards | over ↑ | 10% | 10% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 20+ receiving yards | over ↑ | 12% | 12% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 15+ receiving yards | over ↑ | 18% | 18% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 10+ receiving yards | over ↑ | 26% | 26% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 90+ receiving yards | over ↑ | 11% | 11% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 80+ receiving yards | over ↑ | 16% | 16% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 70+ receiving yards | over ↑ | 23% | 23% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 60+ receiving yards | over ↑ | 33% | 33% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 50+ receiving yards | over ↑ | 44% | 44% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 45+ receiving yards | over ↑ | 51% | 51% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 40+ receiving yards | over ↑ | 57% | 57% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 30+ receiving yards | over ↑ | 70% | 70% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 25+ receiving yards | over ↑ | 76% | 76% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 20+ receiving yards | over ↑ | 82% | 82% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 15+ receiving yards | over ↑ | 87% | 87% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 120+ receiving yards | over ↑ | 4% | 4% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 110+ receiving yards | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 100+ receiving yards | over ↑ | 8% | 8% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 90+ receiving yards | over ↑ | 14% | 14% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 80+ receiving yards | over ↑ | 19% | 19% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 70+ receiving yards | over ↑ | 27% | 27% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 60+ receiving yards | over ↑ | 35% | 35% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 50+ receiving yards | over ↑ | 46% | 46% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 40+ receiving yards | over ↑ | 57% | 57% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 30+ receiving yards | over ↑ | 69% | 69% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 25+ receiving yards | over ↑ | 74% | 74% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 20+ receiving yards | over ↑ | 81% | 81% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 15+ receiving yards | over ↑ | 87% | 87% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 110+ receiving yards | over ↑ | 8% | 8% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 100+ receiving yards | over ↑ | 11% | 11% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 60+ receiving yards | over ↑ | 4% | 4% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 50+ receiving yards | over ↑ | 5% | 5% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 40+ receiving yards | over ↑ | 7% | 7% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 30+ receiving yards | over ↑ | 9% | 9% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 25+ receiving yards | over ↑ | 12% | 12% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 20+ receiving yards | over ↑ | 16% | 16% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 15+ receiving yards | over ↑ | 22% | 22% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 10+ receiving yards | over ↑ | 32% | 32% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 50+ receiving yards | over ↑ | 5% | 5% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 40+ receiving yards | over ↑ | 7% | 7% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 30+ receiving yards | over ↑ | 14% | 14% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 25+ receiving yards | over ↑ | 18% | 18% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 20+ receiving yards | over ↑ | 25% | 25% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 15+ receiving yards | over ↑ | 33% | 33% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 10+ receiving yards | over ↑ | 42% | 42% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 60+ receiving yards | over ↑ | 5% | 5% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 50+ receiving yards | over ↑ | 8% | 8% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 40+ receiving yards | over ↑ | 12% | 12% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 30+ receiving yards | over ↑ | 21% | 21% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 25+ receiving yards | over ↑ | 29% | 29% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 20+ receiving yards | over ↑ | 38% | 38% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 15+ receiving yards | over ↑ | 50% | 50% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 10+ receiving yards | over ↑ | 63% | 63% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 4+ receptions | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 3+ receptions | over ↑ | 10% | 10% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 2+ receptions | over ↑ | 25% | 25% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 1+ receptions | over ↑ | 57% | 57% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 9+ receptions | over ↑ | 4% | 4% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 8+ receptions | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 7+ receptions | over ↑ | 9% | 9% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 6+ receptions | over ↑ | 18% | 18% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 5+ receptions | over ↑ | 30% | 30% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 4+ receptions | over ↑ | 48% | 48% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 3+ receptions | over ↑ | 68% | 68% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 2+ receptions | over ↑ | 86% | 86% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 4+ receptions | over ↑ | 4% | 4% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 3+ receptions | over ↑ | 5% | 5% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 2+ receptions | over ↑ | 15% | 15% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 1+ receptions | over ↑ | 39% | 39% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 5+ receptions | over ↑ | 4% | 4% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 4+ receptions | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 3+ receptions | over ↑ | 14% | 14% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 2+ receptions | over ↑ | 32% | 32% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 6+ receptions | over ↑ | 7% | 7% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 5+ receptions | over ↑ | 13% | 13% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 4+ receptions | over ↑ | 24% | 24% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 3+ receptions | over ↑ | 42% | 42% | +0 | just seen |
+| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 2+ receptions | over ↑ | 67% | 67% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 25+ points | over ↑ | 14% | 14% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 15+ points | over ↑ | 16% | 16% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 10+ points | over ↑ | 46% | 46% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 5+ points | over ↑ | 81% | 81% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 20+ points | over ↑ | 32% | 32% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 15+ points | over ↑ | 61% | 61% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 10+ points | over ↑ | 85% | 85% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 25+ points | over ↑ | 13% | 13% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 20+ points | over ↑ | 35% | 35% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 15+ points | over ↑ | 64% | 64% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 10+ points | over ↑ | 86% | 86% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 25+ points | over ↑ | 11% | 11% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 20+ points | over ↑ | 31% | 31% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 15+ points | over ↑ | 59% | 59% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 10+ points | over ↑ | 86% | 86% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 20+ points | over ↑ | 23% | 23% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 15+ points | over ↑ | 49% | 49% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 10+ points | over ↑ | 78% | 78% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 8+ rebounds | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 6+ rebounds | over ↑ | 22% | 22% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 4+ rebounds | over ↑ | 53% | 53% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 2+ rebounds | over ↑ | 86% | 86% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 8+ rebounds | over ↑ | 29% | 29% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 6+ rebounds | over ↑ | 55% | 55% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 4+ rebounds | over ↑ | 82% | 82% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 2+ rebounds | over ↑ | 95% | 95% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 8+ rebounds | over ↑ | 8% | 8% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 6+ rebounds | over ↑ | 27% | 27% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 4+ rebounds | over ↑ | 60% | 60% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 2+ rebounds | over ↑ | 91% | 91% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 8+ rebounds | over ↑ | 15% | 15% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 6+ rebounds | over ↑ | 37% | 37% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 4+ rebounds | over ↑ | 67% | 67% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 2+ rebounds | over ↑ | 93% | 93% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 8+ rebounds | over ↑ | 74% | 74% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 6+ rebounds | over ↑ | 89% | 89% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 14+ rebounds | over ↑ | 17% | 17% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 12+ rebounds | over ↑ | 33% | 33% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 10+ rebounds | over ↑ | 54% | 54% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 8+ assists | over ↑ | 7% | 7% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 6+ assists | over ↑ | 21% | 21% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 4+ assists | over ↑ | 50% | 50% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 2+ assists | over ↑ | 86% | 86% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 8+ assists | over ↑ | 9% | 9% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 6+ assists | over ↑ | 25% | 25% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 4+ assists | over ↑ | 59% | 59% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 2+ assists | over ↑ | 91% | 91% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 8+ assists | over ↑ | 21% | 21% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 6+ assists | over ↑ | 46% | 46% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 4+ assists | over ↑ | 79% | 79% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 2+ assists | over ↑ | 95% | 95% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 4+ assists | over ↑ | 11% | 11% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 2+ assists | over ↑ | 48% | 48% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 6+ assists | over ↑ | 9% | 9% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 4+ assists | over ↑ | 33% | 33% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 2+ assists | over ↑ | 77% | 77% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 4+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 3+ threes | over ↑ | 20% | 20% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 2+ threes | over ↑ | 43% | 43% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 1+ threes | over ↑ | 74% | 74% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 4+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 3+ threes | over ↑ | 20% | 20% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 2+ threes | over ↑ | 45% | 45% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 1+ threes | over ↑ | 77% | 77% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 5+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 4+ threes | over ↑ | 22% | 22% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 3+ threes | over ↑ | 41% | 41% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 2+ threes | over ↑ | 66% | 66% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 1+ threes | over ↑ | 88% | 88% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 4+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 3+ threes | over ↑ | 16% | 16% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 2+ threes | over ↑ | 38% | 38% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 1+ threes | over ↑ | 71% | 71% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 4+ threes | over ↑ | 11% | 11% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 3+ threes | over ↑ | 26% | 26% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 2+ threes | over ↑ | 50% | 50% | +0 | just seen |
+| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 1+ threes | over ↑ | 81% | 81% | +0 | just seen |
 | 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 10+ points | over ↑ | 94% | 94% | +0 | game started |
 | 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 5+ points | over ↑ | 78% | 78% | +0 | game started |
 | 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 15+ points | over ↑ | 14% | 14% | +0 | game started |
@@ -354,34 +554,34 @@ Updated 2026-12-20 15:17 PT. Status changes in the last 48h for star prop player
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 25+ points | over ↓ | 29% | 24% | -5 | priced in |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 20+ points | over ↓ | 52% | 48% | -4 | priced in |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 15+ points | over ↓ | 77% | 72% | -5 | priced in |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 10+ points | over ↓ | 95% | 93% | -2 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 10+ points | over ↓ | 95% | 92% | -3 | priced in |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ rebounds | over ↓ | 98% | 97% | -1 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 8+ rebounds | over ↓ | 23% | 21% | -2 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 6+ rebounds | over ↓ | 48% | 47% | -1 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ rebounds | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ rebounds | over ↓ | 78% | 76% | -2 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 10+ rebounds | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 8+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 6+ assists | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ assists | over ↓ | 57% | 56% | -1 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ assists | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ assists | over ↓ | 91% | 90% | -1 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 5+ threes | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 5+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ threes | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 3+ threes | over ↓ | 26% | 23% | -3 | priced in |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ threes | over ↓ | 50% | 48% | -2 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 3+ threes | over ↓ | 26% | 24% | -2 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ threes | over ↓ | 50% | 47% | -3 | priced in |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 1+ threes | over ↓ | 82% | 78% | -4 | priced in |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 90+ receiving yards | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 80+ receiving yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 70+ receiving yards | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 60+ receiving yards | over ↓ | 31% | 32% | +1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 60+ receiving yards | over ↓ | 31% | 33% | +2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 50+ receiving yards | over ↓ | 43% | 44% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 45+ receiving yards | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 45+ receiving yards | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 40+ receiving yards | over ↓ | 56% | 57% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 30+ receiving yards | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 30+ receiving yards | over ↓ | 69% | 70% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 25+ receiving yards | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 20+ receiving yards | over ↓ | 84% | 82% | -2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 15+ receiving yards | over ↓ | 92% | 88% | -4 | priced in |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 15+ receiving yards | over ↓ | 92% | 87% | -5 | priced in |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 120+ receiving yards | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 110+ receiving yards | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 110+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 100+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Jalen Duren (DET, prop): Active → Day-To-Day | Jalen Duren 20+ points | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Jalen Duren (DET, prop): Active → Day-To-Day | Jalen Duren 15+ points | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
@@ -395,41 +595,41 @@ Updated 2026-12-20 15:17 PT. Status changes in the last 48h for star prop player
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 15+ points | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 10+ points | over ↓ | 46% | 51% | +5 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 5+ points | over ↓ | 82% | 84% | +2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 20+ points | over ↓ | 17% | 19% | +2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 15+ points | over ↓ | 40% | 43% | +3 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 10+ points | over ↓ | 71% | 74% | +3 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 20+ points | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 15+ points | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 10+ points | over ↓ | 69% | 70% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 25+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 20+ points | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 15+ points | over ↓ | 56% | 54% | -2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 10+ points | over ↓ | 84% | 82% | -2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 20+ points | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 15+ points | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 10+ points | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 20+ points | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 15+ points | over ↓ | 40% | 41% | +1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 10+ points | over ↓ | 71% | 72% | +1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 20+ points | over ↓ | 15% | 13% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 15+ points | over ↓ | 38% | 35% | -3 | priced in |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 10+ points | over ↓ | 69% | 67% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 25+ points | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 20+ points | over ↓ | 28% | 25% | -3 | priced in |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 15+ points | over ↓ | 56% | 53% | -3 | priced in |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 10+ points | over ↓ | 84% | 81% | -3 | priced in |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 20+ points | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 15+ points | over ↓ | 26% | 24% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 10+ points | over ↓ | 62% | 60% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 8+ rebounds | over ↓ | 31% | 34% | +3 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 6+ rebounds | over ↓ | 55% | 60% | +5 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 4+ rebounds | over ↓ | 80% | 83% | +3 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 2+ rebounds | over ↓ | 97% | 97% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 8+ rebounds | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 6+ rebounds | over ↓ | 50% | 48% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 6+ rebounds | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 4+ rebounds | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 2+ rebounds | over ↓ | 97% | 97% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 6+ rebounds | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ rebounds | over ↓ | 25% | 22% | -3 | priced in |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ rebounds | over ↓ | 25% | 23% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ rebounds | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 8+ rebounds | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 6+ rebounds | over ↓ | 18% | 16% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 6+ rebounds | over ↓ | 18% | 15% | -3 | priced in |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 4+ rebounds | over ↓ | 47% | 43% | -4 | priced in |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 2+ rebounds | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 2+ rebounds | over ↓ | 84% | 82% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 8+ rebounds | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 6+ rebounds | over ↓ | 78% | 79% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 4+ rebounds | over ↓ | 95% | 94% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 12+ rebounds | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 10+ rebounds | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 6+ assists | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ assists | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 12+ rebounds | over ↓ | 16% | 17% | +1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 10+ rebounds | over ↓ | 34% | 32% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 6+ assists | over ↓ | 6% | 3% | -3 | priced in |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ assists | over ↓ | 21% | 20% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ assists | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 8+ assists | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 6+ assists | over ↓ | 40% | 37% | -3 | priced in |
@@ -440,106 +640,106 @@ Updated 2026-12-20 15:17 PT. Status changes in the last 48h for star prop player
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 4+ assists | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 2+ assists | over ↓ | 97% | 97% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 5+ threes | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ threes | over ↓ | 32% | 34% | +2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ threes | over ↓ | 32% | 33% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 3+ threes | over ↓ | 53% | 54% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ threes | over ↓ | 75% | 76% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 1+ threes | over ↓ | 93% | 92% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ threes | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 1+ threes | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 5+ threes | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 4+ threes | over ↓ | 23% | 24% | +1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 3+ threes | over ↓ | 41% | 44% | +3 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 2+ threes | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 1+ threes | over ↓ | 89% | 88% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 5+ threes | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 4+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 1+ threes | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 5+ threes | over ↓ | 5% | 3% | -2 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 4+ threes | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 3+ threes | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 2+ threes | over ↓ | 46% | 47% | +1 | **NOT PRICED YET** |
+| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 2+ threes | over ↓ | 46% | 45% | -1 | **NOT PRICED YET** |
 | 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 1+ threes | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 25+ points | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 20+ points | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 15+ points | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 10+ points | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 40+ points | over ↑ | 16% | 19% | +3 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 35+ points | over ↑ | 34% | 39% | +5 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 30+ points | over ↑ | 59% | 63% | +4 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 25+ points | over ↑ | 78% | 81% | +3 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 20+ points | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 15+ points | over ↑ | 35% | 37% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 10+ points | over ↑ | 69% | 70% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 20+ points | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 15+ points | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 10+ points | over ↑ | 54% | 55% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 20+ points | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 15+ points | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 10+ points | over ↑ | 51% | 50% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 5+ points | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 20+ points | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 15+ points | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 10+ points | over ↑ | 57% | 56% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 8+ rebounds | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 6+ rebounds | over ↑ | 28% | 26% | -2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 4+ rebounds | over ↑ | 61% | 59% | -2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ rebounds | over ↑ | 92% | 90% | -2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 8+ rebounds | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 6+ rebounds | over ↑ | 37% | 39% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 4+ rebounds | over ↑ | 70% | 70% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 2+ rebounds | over ↑ | 96% | 93% | -3 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 8+ rebounds | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 6+ rebounds | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ rebounds | over ↑ | 40% | 41% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ rebounds | over ↑ | 80% | 82% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 8+ rebounds | over ↑ | 86% | 83% | -3 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 16+ rebounds | over ↑ | 17% | 14% | -3 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 14+ rebounds | over ↑ | 30% | 28% | -2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 12+ rebounds | over ↑ | 48% | 45% | -3 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 10+ rebounds | over ↑ | 68% | 66% | -2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 8+ rebounds | over ↑ | 57% | 62% | +5 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 6+ rebounds | over ↑ | 80% | 82% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 4+ rebounds | over ↑ | 96% | 93% | -3 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 12+ rebounds | over ↑ | 20% | 22% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 10+ rebounds | over ↑ | 36% | 40% | +4 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 6+ assists | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ assists | over ↑ | 19% | 20% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ assists | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 8+ assists | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 6+ assists | over ↑ | 52% | 52% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 4+ assists | over ↑ | 81% | 82% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ assists | over ↑ | 98% | 98% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 6+ assists | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 4+ assists | over ↑ | 19% | 20% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 2+ assists | over ↑ | 59% | 61% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 8+ assists | over ↑ | 7% | 8% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 6+ assists | over ↑ | 23% | 25% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 4+ assists | over ↑ | 59% | 58% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 2+ assists | over ↑ | 90% | 89% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 5+ threes | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ threes | over ↑ | 30% | 29% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 3+ threes | over ↑ | 51% | 50% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ threes | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 1+ threes | over ↑ | 93% | 92% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 5+ threes | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 4+ threes | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 3+ threes | over ↑ | 33% | 35% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ threes | over ↑ | 58% | 62% | +4 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 1+ threes | over ↑ | 85% | 86% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 5+ threes | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 4+ threes | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 3+ threes | over ↑ | 37% | 38% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 2+ threes | over ↑ | 61% | 61% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 1+ threes | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 5+ threes | over ↑ | 5% | 6% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 4+ threes | over ↑ | 12% | 13% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 3+ threes | over ↑ | 26% | 28% | +2 | **NOT PRICED YET** |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 2+ threes | over ↑ | 50% | 53% | +3 | priced in |
-| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 1+ threes | over ↑ | 80% | 81% | +1 | **NOT PRICED YET** |
-| 12-20 04:10 | NYR @ NYI | Sean Durzi (NYR, prop): Active → Day-To-Day | Sean Durzi 1+ goals | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 3+ points | over ↓ | 17% | 6% | -11 | priced in |
-| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 2+ points | over ↓ | 94% | 22% | -72 | priced in |
-| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 1+ points | over ↓ | 76% | 58% | -18 | priced in |
-| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 3+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 2+ goals | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 1+ goals | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
-| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 2+ assists | over ↓ | 19% | 10% | -9 | priced in |
-| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 1+ assists | over ↓ | 88% | 38% | -50 | priced in |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 25+ points | over ↑ | 15% | 16% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 20+ points | over ↑ | 35% | 35% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 15+ points | over ↑ | 63% | 63% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 10+ points | over ↑ | 87% | 87% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 40+ points | over ↑ | 16% | 19% | +3 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 35+ points | over ↑ | 34% | 39% | +5 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 30+ points | over ↑ | 59% | 63% | +4 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 25+ points | over ↑ | 78% | 81% | +3 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 20+ points | over ↑ | 13% | 13% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 15+ points | over ↑ | 35% | 37% | +2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 10+ points | over ↑ | 69% | 70% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 20+ points | over ↑ | 8% | 9% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 15+ points | over ↑ | 24% | 25% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 10+ points | over ↑ | 54% | 55% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 20+ points | over ↑ | 5% | 4% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 15+ points | over ↑ | 18% | 17% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 10+ points | over ↑ | 51% | 50% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 5+ points | over ↑ | 86% | 86% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 20+ points | over ↑ | 8% | 7% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 15+ points | over ↑ | 24% | 25% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 10+ points | over ↑ | 57% | 56% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 8+ rebounds | over ↑ | 10% | 8% | -2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 6+ rebounds | over ↑ | 28% | 26% | -2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 4+ rebounds | over ↑ | 61% | 59% | -2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ rebounds | over ↑ | 92% | 90% | -2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 8+ rebounds | over ↑ | 15% | 16% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 6+ rebounds | over ↑ | 37% | 39% | +2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 4+ rebounds | over ↑ | 70% | 70% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 2+ rebounds | over ↑ | 96% | 93% | -3 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 8+ rebounds | over ↑ | 4% | 4% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 6+ rebounds | over ↑ | 13% | 13% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ rebounds | over ↑ | 40% | 41% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ rebounds | over ↑ | 80% | 82% | +2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 8+ rebounds | over ↑ | 86% | 83% | -3 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 16+ rebounds | over ↑ | 17% | 14% | -3 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 14+ rebounds | over ↑ | 30% | 28% | -2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 12+ rebounds | over ↑ | 48% | 45% | -3 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 10+ rebounds | over ↑ | 68% | 66% | -2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 8+ rebounds | over ↑ | 57% | 62% | +5 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 6+ rebounds | over ↑ | 80% | 82% | +2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 4+ rebounds | over ↑ | 96% | 93% | -3 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 12+ rebounds | over ↑ | 20% | 22% | +2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 10+ rebounds | over ↑ | 36% | 40% | +4 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 6+ assists | over ↑ | 5% | 5% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ assists | over ↑ | 19% | 20% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ assists | over ↑ | 63% | 63% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 8+ assists | over ↑ | 25% | 25% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 6+ assists | over ↑ | 52% | 52% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 4+ assists | over ↑ | 81% | 82% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ assists | over ↑ | 98% | 98% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 6+ assists | over ↑ | 5% | 4% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 4+ assists | over ↑ | 19% | 20% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Aday Mara 2+ assists | over ↑ | 59% | 61% | +2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 8+ assists | over ↑ | 7% | 8% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 6+ assists | over ↑ | 23% | 25% | +2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 4+ assists | over ↑ | 59% | 58% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Isaiah Hartenstein 2+ assists | over ↑ | 90% | 89% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 5+ threes | over ↑ | 15% | 15% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 4+ threes | over ↑ | 30% | 29% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 3+ threes | over ↑ | 51% | 50% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 2+ threes | over ↑ | 74% | 73% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Jared McCain 1+ threes | over ↑ | 93% | 92% | -1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 5+ threes | over ↑ | 7% | 7% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 4+ threes | over ↑ | 16% | 16% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 3+ threes | over ↑ | 33% | 35% | +2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 2+ threes | over ↑ | 58% | 62% | +4 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Shai Gilgeous-Alexander 1+ threes | over ↑ | 85% | 86% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 5+ threes | over ↑ | 9% | 9% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 4+ threes | over ↑ | 19% | 19% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 3+ threes | over ↑ | 37% | 38% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 2+ threes | over ↑ | 61% | 61% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Bennett Stirtz 1+ threes | over ↑ | 86% | 86% | +0 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 5+ threes | over ↑ | 5% | 6% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 4+ threes | over ↑ | 12% | 13% | +1 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 3+ threes | over ↑ | 26% | 28% | +2 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 2+ threes | over ↑ | 50% | 53% | +3 | game started |
+| 12-20 04:10 | OKC @ ATL | Ajay Mitchell (OKC, regular 12%): Active → Out | Kenrich Williams 1+ threes | over ↑ | 80% | 81% | +1 | game started |
+| 12-20 04:10 | NYR @ NYI | Sean Durzi (NYR, prop): Active → Day-To-Day | Sean Durzi 1+ goals | over ↓ | 9% | 8% | -1 | game started |
+| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 3+ points | over ↓ | 17% | 6% | -11 | game started |
+| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 2+ points | over ↓ | 94% | 22% | -72 | game started |
+| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 1+ points | over ↓ | 76% | 58% | -18 | game started |
+| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 3+ goals | over ↓ | 2% | 2% | +0 | game started |
+| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 2+ goals | over ↓ | 7% | 7% | +0 | game started |
+| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 1+ goals | over ↓ | 34% | 33% | -1 | game started |
+| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 2+ assists | over ↓ | 19% | 10% | -9 | game started |
+| 12-20 04:10 | NYR @ NYI | Bo Horvat (NYI, prop): Active → Day-To-Day | Bo Horvat 1+ assists | over ↓ | 88% | 38% | -50 | game started |
 | 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 5+ points | over ↓ | 79% | 78% | -1 | game started |
 | 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 15+ points | over ↓ | 16% | 14% | -2 | game started |
 | 12-20 03:37 | SAC @ MIA | Davion Mitchell (MIA, prop): Out → Day-To-Day | Ryan Conwell 10+ points | over ↓ | 41% | 43% | +2 | game started |
@@ -1595,373 +1795,3 @@ Updated 2026-12-20 15:17 PT. Status changes in the last 48h for star prop player
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 2+ receptions | over ↓ | 62% | 61% | -1 | game started |
 | 12-18 21:40 | BOS @ NJ | Charlie McAvoy (BOS, prop): Active → Day-To-Day | Charlie McAvoy 2+ goals | over ↓ | 1% | 1% | +0 | game started |
 | 12-18 21:40 | BOS @ NJ | Charlie McAvoy (BOS, prop): Active → Day-To-Day | Charlie McAvoy 1+ goals | over ↓ | 12% | 12% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 30+ points | over ↓ | 8% | 8% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 40+ points | over ↓ | 11% | 11% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 15+ points | over ↓ | 10% | 10% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 10+ points | over ↓ | 33% | 33% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 5+ points | over ↓ | 71% | 71% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 15+ points | over ↓ | 5% | 5% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 10+ points | over ↓ | 21% | 21% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 5+ points | over ↓ | 59% | 59% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 15+ points | over ↓ | 5% | 5% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 10+ points | over ↓ | 21% | 21% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 5+ points | over ↓ | 57% | 57% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 25+ points | over ↓ | 21% | 21% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 20+ points | over ↓ | 45% | 45% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 15+ points | over ↓ | 73% | 73% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 10+ points | over ↓ | 92% | 92% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 20+ points | over ↓ | 7% | 7% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 15+ points | over ↓ | 26% | 26% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 10+ points | over ↓ | 60% | 60% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 35+ points | over ↓ | 24% | 24% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 30+ points | over ↓ | 44% | 44% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 25+ points | over ↓ | 68% | 68% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 20+ points | over ↓ | 86% | 86% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 25+ points | over ↓ | 9% | 9% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 20+ points | over ↓ | 24% | 24% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 15+ points | over ↓ | 50% | 50% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 10+ points | over ↓ | 81% | 81% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 8+ rebounds | over ↓ | 6% | 6% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 6+ rebounds | over ↓ | 11% | 11% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 4+ rebounds | over ↓ | 37% | 37% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 2+ rebounds | over ↓ | 76% | 76% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 10+ rebounds | over ↓ | 23% | 23% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 8+ rebounds | over ↓ | 42% | 42% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 6+ rebounds | over ↓ | 64% | 64% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 4+ rebounds | over ↓ | 86% | 86% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 6+ rebounds | over ↓ | 14% | 14% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 4+ rebounds | over ↓ | 47% | 47% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 2+ rebounds | over ↓ | 81% | 81% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 8+ rebounds | over ↓ | 17% | 17% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 6+ rebounds | over ↓ | 42% | 42% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 4+ rebounds | over ↓ | 74% | 74% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 2+ rebounds | over ↓ | 95% | 95% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 8+ rebounds | over ↓ | 44% | 44% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 6+ rebounds | over ↓ | 72% | 72% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 4+ rebounds | over ↓ | 91% | 91% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 12+ rebounds | over ↓ | 11% | 11% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 10+ rebounds | over ↓ | 25% | 25% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 8+ rebounds | over ↓ | 49% | 49% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 6+ rebounds | over ↓ | 75% | 75% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 4+ rebounds | over ↓ | 93% | 93% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 12+ rebounds | over ↓ | 11% | 11% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 10+ rebounds | over ↓ | 26% | 26% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 8+ rebounds | over ↓ | 5% | 5% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 6+ rebounds | over ↓ | 17% | 17% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 4+ rebounds | over ↓ | 46% | 46% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 2+ rebounds | over ↓ | 86% | 86% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 6+ assists | over ↓ | 5% | 5% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 4+ assists | over ↓ | 6% | 6% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 2+ assists | over ↓ | 36% | 36% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 6+ assists | over ↓ | 5% | 5% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 4+ assists | over ↓ | 5% | 5% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Mitchell Robinson 2+ assists | over ↓ | 27% | 27% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 6+ assists | over ↓ | 5% | 5% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 4+ assists | over ↓ | 4% | 4% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 2+ assists | over ↓ | 25% | 25% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 8+ assists | over ↓ | 6% | 6% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 6+ assists | over ↓ | 22% | 22% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 4+ assists | over ↓ | 55% | 55% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 2+ assists | over ↓ | 89% | 89% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 6+ assists | over ↓ | 3% | 3% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 4+ assists | over ↓ | 17% | 17% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 2+ assists | over ↓ | 58% | 58% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 8+ assists | over ↓ | 33% | 33% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 6+ assists | over ↓ | 62% | 62% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 4+ assists | over ↓ | 88% | 88% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 10+ assists | over ↓ | 15% | 15% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 8+ assists | over ↓ | 15% | 15% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 6+ assists | over ↓ | 38% | 38% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 4+ assists | over ↓ | 72% | 72% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 2+ assists | over ↓ | 95% | 95% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 1+ threes | over ↓ | 95% | 95% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 5+ threes | over ↓ | 8% | 8% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 4+ threes | over ↓ | 17% | 17% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 3+ threes | over ↓ | 35% | 35% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 2+ threes | over ↓ | 59% | 59% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Sam Hauser 1+ threes | over ↓ | 85% | 85% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 4+ threes | over ↓ | 5% | 5% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 3+ threes | over ↓ | 11% | 11% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 2+ threes | over ↓ | 28% | 28% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jordan Walsh 1+ threes | over ↓ | 62% | 62% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 5+ threes | over ↓ | 16% | 16% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 4+ threes | over ↓ | 30% | 30% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 3+ threes | over ↓ | 52% | 52% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 2+ threes | over ↓ | 76% | 76% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Paul George 1+ threes | over ↓ | 93% | 93% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 4+ threes | over ↓ | 9% | 9% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 3+ threes | over ↓ | 9% | 9% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 2+ threes | over ↓ | 7% | 7% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Neemias Queta 1+ threes | over ↓ | 24% | 24% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 6+ threes | over ↓ | 10% | 10% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 5+ threes | over ↓ | 20% | 20% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 4+ threes | over ↓ | 38% | 38% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 3+ threes | over ↓ | 60% | 60% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Jayson Tatum 2+ threes | over ↓ | 81% | 81% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 5+ threes | over ↓ | 10% | 10% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 4+ threes | over ↓ | 21% | 21% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 3+ threes | over ↓ | 41% | 41% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 2+ threes | over ↓ | 67% | 67% | +0 | game started |
-| 12-18 16:06 | UTAH @ BOS | Payton Pritchard (BOS, prop): Out → Active | Derrick White 1+ threes | over ↓ | 89% | 89% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 15+ points | over ↑ | 18% | 15% | -3 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 10+ points | over ↑ | 41% | 40% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 5+ points | over ↑ | 82% | 77% | -5 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 20+ points | over ↑ | 13% | 13% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 25+ points | over ↑ | 8% | 9% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 5+ points | over ↑ | 90% | 90% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 15+ points | over ↑ | 32% | 32% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 10+ points | over ↑ | 64% | 64% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 5+ points | over ↑ | 90% | 91% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 20+ points | over ↑ | 10% | 9% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 15+ points | over ↑ | 27% | 30% | +3 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 10+ points | over ↑ | 60% | 63% | +3 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 20+ points | over ↑ | 23% | 24% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 15+ points | over ↑ | 50% | 50% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 10+ points | over ↑ | 77% | 78% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 35+ points | over ↑ | 20% | 20% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 30+ points | over ↑ | 40% | 40% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 25+ points | over ↑ | 65% | 65% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 20+ points | over ↑ | 85% | 84% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 30+ points | over ↑ | 11% | 11% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 25+ points | over ↑ | 25% | 26% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 20+ points | over ↑ | 51% | 51% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 15+ points | over ↑ | 78% | 79% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 10+ points | over ↑ | 94% | 94% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 8+ rebounds | over ↑ | 24% | 20% | -4 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 6+ rebounds | over ↑ | 48% | 43% | -5 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 4+ rebounds | over ↑ | 74% | 72% | -2 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 2+ rebounds | over ↑ | 98% | 93% | -5 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 14+ rebounds | over ↑ | 10% | 10% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 8+ rebounds | over ↑ | 6% | 5% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 12+ rebounds | over ↑ | 23% | 22% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 10+ rebounds | over ↑ | 42% | 42% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 8+ rebounds | over ↑ | 65% | 65% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 6+ rebounds | over ↑ | 86% | 85% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 4+ rebounds | over ↑ | 98% | 96% | -2 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 6+ rebounds | over ↑ | 7% | 8% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 4+ rebounds | over ↑ | 31% | 31% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 2+ rebounds | over ↑ | 72% | 73% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 6+ rebounds | over ↑ | 15% | 14% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 4+ rebounds | over ↑ | 43% | 43% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 2+ rebounds | over ↑ | 83% | 83% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 16+ rebounds | over ↑ | 19% | 20% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 14+ rebounds | over ↑ | 35% | 36% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 12+ rebounds | over ↑ | 55% | 56% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 10+ rebounds | over ↑ | 74% | 76% | +2 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 8+ rebounds | over ↑ | 89% | 89% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 6+ rebounds | over ↑ | 4% | 4% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 4+ rebounds | over ↑ | 21% | 21% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 2+ rebounds | over ↑ | 63% | 65% | +2 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 6+ assists | over ↑ | 9% | 3% | -6 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 4+ assists | over ↑ | 11% | 7% | -4 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 2+ assists | over ↑ | 37% | 34% | -3 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 8+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 10+ assists | over ↑ | 14% | 14% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 6+ assists | over ↑ | 7% | 7% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 4+ assists | over ↑ | 28% | 28% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 2+ assists | over ↑ | 68% | 68% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 6+ assists | over ↑ | 18% | 18% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 4+ assists | over ↑ | 49% | 49% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 2+ assists | over ↑ | 86% | 86% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 6+ assists | over ↑ | 5% | 6% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 4+ assists | over ↑ | 25% | 26% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 2+ assists | over ↑ | 71% | 70% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 8+ assists | over ↑ | 31% | 31% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 6+ assists | over ↑ | 62% | 62% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 4+ assists | over ↑ | 87% | 87% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 2+ assists | over ↑ | 99% | 99% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 8+ assists | over ↑ | 6% | 6% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 6+ assists | over ↑ | 20% | 20% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 4+ assists | over ↑ | 53% | 53% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 2+ assists | over ↑ | 89% | 89% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 5+ threes | over ↑ | 6% | 5% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 4+ threes | over ↑ | 11% | 10% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 3+ threes | over ↑ | 24% | 22% | -2 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 2+ threes | over ↑ | 47% | 44% | -3 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bobby Portis 1+ threes | over ↑ | 76% | 75% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 4+ threes | over ↑ | 5% | 5% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 3+ threes | over ↑ | 13% | 13% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 2+ threes | over ↑ | 32% | 30% | -2 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Pelle Larsson 1+ threes | over ↑ | 66% | 64% | -2 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 4+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 3+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 2+ threes | over ↑ | 11% | 11% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Giannis Antetokounmpo 1+ threes | over ↑ | 37% | 37% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 5+ threes | over ↑ | 10% | 11% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 4+ threes | over ↑ | 23% | 23% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 3+ threes | over ↑ | 42% | 43% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 2+ threes | over ↑ | 67% | 68% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Ryan Conwell 1+ threes | over ↑ | 89% | 89% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 6+ threes | over ↑ | 18% | 18% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 5+ threes | over ↑ | 30% | 31% | +1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 4+ threes | over ↑ | 47% | 47% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 3+ threes | over ↑ | 68% | 68% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Klay Thompson 2+ threes | over ↑ | 86% | 86% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 5+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 4+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 3+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 2+ threes | over ↑ | 33% | 32% | -1 | game started |
-| 12-18 15:33 | LAC @ MIA | Davion Mitchell (MIA, regular 14%): Day-To-Day → Out | Bam Adebayo 1+ threes | over ↑ | 66% | 66% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 20+ points | over ↑ | 6% | 6% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 25+ points | over ↑ | 8% | 8% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 10+ points | over ↑ | 96% | 96% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 25+ points | over ↑ | 15% | 15% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 20+ points | over ↑ | 38% | 38% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 15+ points | over ↑ | 69% | 69% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 10+ points | over ↑ | 90% | 90% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 20+ points | over ↑ | 18% | 18% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 15+ points | over ↑ | 43% | 43% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 10+ points | over ↑ | 76% | 76% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 30+ points | over ↑ | 12% | 12% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 25+ points | over ↑ | 32% | 32% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 20+ points | over ↑ | 57% | 57% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 15+ points | over ↑ | 83% | 83% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 5+ points | over ↑ | 85% | 85% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 15+ points | over ↑ | 16% | 16% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 10+ points | over ↑ | 46% | 46% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 35+ points | over ↑ | 18% | 18% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 30+ points | over ↑ | 37% | 37% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 25+ points | over ↑ | 61% | 61% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 20+ points | over ↑ | 83% | 83% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 8+ rebounds | over ↑ | 4% | 4% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 8+ rebounds | over ↑ | 22% | 22% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 6+ rebounds | over ↑ | 48% | 48% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 4+ rebounds | over ↑ | 79% | 79% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 2+ rebounds | over ↑ | 96% | 96% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 8+ rebounds | over ↑ | 6% | 6% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 6+ rebounds | over ↑ | 19% | 19% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 4+ rebounds | over ↑ | 49% | 49% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 2+ rebounds | over ↑ | 87% | 87% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 8+ rebounds | over ↑ | 91% | 91% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 16+ rebounds | over ↑ | 24% | 24% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 14+ rebounds | over ↑ | 41% | 41% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 12+ rebounds | over ↑ | 61% | 61% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 10+ rebounds | over ↑ | 81% | 81% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 8+ rebounds | over ↑ | 42% | 42% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 6+ rebounds | over ↑ | 70% | 70% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 4+ rebounds | over ↑ | 90% | 90% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 12+ rebounds | over ↑ | 8% | 8% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 10+ rebounds | over ↑ | 21% | 21% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 6+ rebounds | over ↑ | 12% | 12% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 4+ rebounds | over ↑ | 38% | 38% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 2+ rebounds | over ↑ | 81% | 81% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 6+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 4+ assists | over ↑ | 18% | 18% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 2+ assists | over ↑ | 63% | 63% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 8+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 6+ assists | over ↑ | 12% | 12% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 4+ assists | over ↑ | 41% | 41% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 2+ assists | over ↑ | 81% | 81% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 8+ assists | over ↑ | 7% | 7% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 6+ assists | over ↑ | 23% | 23% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 4+ assists | over ↑ | 55% | 55% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 2+ assists | over ↑ | 89% | 89% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 8+ assists | over ↑ | 13% | 13% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 6+ assists | over ↑ | 35% | 35% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 4+ assists | over ↑ | 67% | 67% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 2+ assists | over ↑ | 92% | 92% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 8+ assists | over ↑ | 36% | 36% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 6+ assists | over ↑ | 64% | 64% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 4+ assists | over ↑ | 89% | 89% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 10+ assists | over ↑ | 17% | 17% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 5+ threes | over ↑ | 11% | 11% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 4+ threes | over ↑ | 22% | 22% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 3+ threes | over ↑ | 42% | 42% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 2+ threes | over ↑ | 69% | 69% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | OG Anunoby 1+ threes | over ↑ | 90% | 90% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 5+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 4+ threes | over ↑ | 14% | 14% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 3+ threes | over ↑ | 32% | 32% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 2+ threes | over ↑ | 58% | 58% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Mikal Bridges 1+ threes | over ↑ | 83% | 83% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 5+ threes | over ↑ | 5% | 5% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 4+ threes | over ↑ | 11% | 11% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 3+ threes | over ↑ | 24% | 24% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 2+ threes | over ↑ | 48% | 48% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Karl-Anthony Towns 1+ threes | over ↑ | 80% | 80% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 5+ threes | over ↑ | 5% | 5% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 4+ threes | over ↑ | 10% | 10% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 3+ threes | over ↑ | 24% | 24% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 2+ threes | over ↑ | 47% | 47% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Josh Hart 1+ threes | over ↑ | 78% | 78% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 5+ threes | over ↑ | 10% | 10% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 4+ threes | over ↑ | 22% | 22% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 3+ threes | over ↑ | 43% | 43% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 2+ threes | over ↑ | 65% | 65% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Landry Shamet (NY, regular 13%): Active → Out | Jalen Brunson 1+ threes | over ↑ | 89% | 89% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 30+ points | over ↑ | 12% | 12% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 25+ points | over ↑ | 24% | 24% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 20+ points | over ↑ | 49% | 49% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 15+ points | over ↑ | 76% | 76% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 10+ points | over ↑ | 93% | 93% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 20+ points | over ↑ | 10% | 10% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 15+ points | over ↑ | 29% | 29% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 10+ points | over ↑ | 63% | 63% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 5+ points | over ↑ | 92% | 92% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 25+ points | over ↑ | 17% | 17% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 20+ points | over ↑ | 40% | 40% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 15+ points | over ↑ | 68% | 68% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 10+ points | over ↑ | 89% | 89% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Bilal Coulibaly 15+ points | over ↑ | 10% | 10% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Bilal Coulibaly 10+ points | over ↑ | 32% | 32% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Bilal Coulibaly 5+ points | over ↑ | 76% | 76% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 25+ points | over ↑ | 16% | 16% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 20+ points | over ↑ | 34% | 34% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 15+ points | over ↑ | 63% | 63% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 10+ points | over ↑ | 86% | 86% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 10+ rebounds | over ↑ | 28% | 28% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 12+ rebounds | over ↑ | 13% | 13% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 10+ rebounds | over ↑ | 32% | 32% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 8+ rebounds | over ↑ | 53% | 53% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 6+ rebounds | over ↑ | 75% | 75% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 4+ rebounds | over ↑ | 91% | 91% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 8+ rebounds | over ↑ | 42% | 42% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 6+ rebounds | over ↑ | 64% | 64% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 4+ rebounds | over ↑ | 87% | 87% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 2+ rebounds | over ↑ | 98% | 98% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 6+ rebounds | over ↑ | 7% | 7% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 4+ rebounds | over ↑ | 29% | 29% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 2+ rebounds | over ↑ | 73% | 73% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Bilal Coulibaly 8+ rebounds | over ↑ | 7% | 7% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Bilal Coulibaly 6+ rebounds | over ↑ | 20% | 20% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Bilal Coulibaly 4+ rebounds | over ↑ | 50% | 50% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Bilal Coulibaly 2+ rebounds | over ↑ | 86% | 86% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 8+ rebounds | over ↑ | 20% | 20% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 6+ rebounds | over ↑ | 45% | 45% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 4+ rebounds | over ↑ | 76% | 76% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 2+ rebounds | over ↑ | 93% | 93% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 6+ assists | over ↑ | 11% | 11% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 4+ assists | over ↑ | 38% | 38% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 2+ assists | over ↑ | 81% | 81% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 6+ assists | over ↑ | 4% | 4% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 4+ assists | over ↑ | 11% | 11% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 2+ assists | over ↑ | 50% | 50% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 12+ assists | over ↑ | 16% | 16% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 10+ assists | over ↑ | 35% | 35% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 8+ assists | over ↑ | 57% | 57% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 6+ assists | over ↑ | 81% | 81% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 4+ assists | over ↑ | 94% | 94% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 8+ assists | over ↑ | 8% | 8% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 6+ assists | over ↑ | 24% | 24% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 4+ assists | over ↑ | 57% | 57% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 2+ assists | over ↑ | 90% | 90% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 5+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 4+ threes | over ↑ | 7% | 7% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 3+ threes | over ↑ | 19% | 19% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 2+ threes | over ↑ | 42% | 42% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | AJ Dybantsa 1+ threes | over ↑ | 76% | 76% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 5+ threes | over ↑ | 5% | 5% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 4+ threes | over ↑ | 7% | 7% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 3+ threes | over ↑ | 18% | 18% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 2+ threes | over ↑ | 38% | 38% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Alex Sarr 1+ threes | over ↑ | 70% | 70% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 5+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 4+ threes | over ↑ | 25% | 25% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 3+ threes | over ↑ | 42% | 42% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 2+ threes | over ↑ | 68% | 68% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Trae Young 1+ threes | over ↑ | 91% | 91% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 5+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 4+ threes | over ↑ | 24% | 24% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 3+ threes | over ↑ | 43% | 43% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 2+ threes | over ↑ | 67% | 67% | +0 | game started |
-| 12-18 15:33 | NY @ WSH | Anthony Davis (WSH, regular 15%): Active → Out | Kyshawn George 1+ threes | over ↑ | 90% | 90% | +0 | game started |

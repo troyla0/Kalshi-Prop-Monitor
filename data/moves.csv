@@ -901,3 +901,6 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-20 13:24,NFL,DET @ MIN,2026-12-20 17:20,Amon-Ra St. Brown,70+ receiving yards,6h,3h,58.0,54.0,-4.0,52.1,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC20DETMIN-DETASTBROWN14-70
 2026-12-20 13:24,NBA,GS @ MIL,2026-12-20 17:00,Stephen Curry,25+ points,6h,3h,58.0,53.0,-5.0,57.4,Market moving away from model (edge growing),KXNBAPTS-26DEC20GSWMIL-GSWSCURRY30-25
 2026-12-20 13:24,NBA,GS @ MIL,2026-12-20 17:00,Stephen Curry,4+ rebounds,6h,3h,43.0,48.0,5.0,49.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC20GSWMIL-GSWSCURRY30-4
+2026-12-20 16:14,NBA,GS @ MIL,2026-12-20 17:00,Tyler Herro,6+ rebounds,3h,1h,22.0,17.0,-5.0,11.1,Market moving toward model (edge shrinking),KXNBAREB-26DEC20GSWMIL-MILTHERRO11-6
+2026-12-20 16:14,NBA,GS @ MIL,2026-12-20 17:00,Tyler Herro,4+ rebounds,3h,1h,55.0,49.0,-6.0,32.5,Market moving toward model (edge shrinking),KXNBAREB-26DEC20GSWMIL-MILTHERRO11-4
+2026-12-20 16:14,NBA,GS @ MIL,2026-12-20 17:00,Tyler Herro,2+ rebounds,3h,1h,88.0,96.0,8.0,60.0,Market moving away from model (edge growing),KXNBAREB-26DEC20GSWMIL-MILTHERRO11-2
