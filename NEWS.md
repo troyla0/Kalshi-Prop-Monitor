@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-20 21:00 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-20 22:00 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -1793,5 +1793,3 @@ Updated 2026-12-20 21:00 PT. Status changes in the last 48h for star prop player
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 4+ receptions | over ↓ | 20% | 18% | -2 | game started |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 3+ receptions | over ↓ | 37% | 37% | +0 | game started |
 | 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 2+ receptions | over ↓ | 62% | 61% | -1 | game started |
-| 12-18 21:40 | BOS @ NJ | Charlie McAvoy (BOS, prop): Active → Day-To-Day | Charlie McAvoy 2+ goals | over ↓ | 1% | 1% | +0 | game started |
-| 12-18 21:40 | BOS @ NJ | Charlie McAvoy (BOS, prop): Active → Day-To-Day | Charlie McAvoy 1+ goals | over ↓ | 12% | 12% | +0 | game started |
