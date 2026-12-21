@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-21 05:00 PT.
+Updated 2026-12-21 06:05 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -269,6 +269,3 @@ Updated 2026-12-21 05:00 PT.
 | 12-19 06:07 | POR @ CHA | Coby White | 30+ points | 12h → 6h | 23.0 → 19.0 | -4.0 | 16.6 | Market moving toward model (edge shrinking) |
 | 12-19 06:07 | POR @ CHA | Moussa Diabaté | 10+ points | 12h → 6h | 43.0 → 49.0 | +6.0 | 53.3 | Market moving toward model (edge shrinking) |
 | 12-19 06:07 | POR @ CHA | Moussa Diabaté | 5+ points | 12h → 6h | 81.0 → 86.0 | +5.0 | 87.0 | Market moving toward model (edge shrinking) |
-| 12-19 05:20 | BOS @ NJ | Luke Evangelista | 2+ assists | 6h → 3h | 14.0 → 8.0 | -6.0 | 10.3 | Market moving toward model (edge shrinking) |
-| 12-19 05:20 | BOS @ NJ | Nico Hischier | 2+ assists | 6h → 3h | 14.0 → 10.0 | -4.0 | 11.6 | Market moving toward model (edge shrinking) |
-| 12-19 05:20 | BOS @ NJ | Timo Meier | 1+ assists | 6h → 3h | 44.0 → 39.0 | -5.0 | 37.9 | Market moving toward model (edge shrinking) |
