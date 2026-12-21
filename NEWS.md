@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-20 17:59 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-20 18:56 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -550,24 +550,24 @@ Updated 2026-12-20 17:59 PT. Status changes in the last 48h for star prop player
 | 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 4+ receptions | over ↑ | 23% | 23% | +0 | game started |
 | 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 3+ receptions | over ↑ | 42% | 42% | +0 | game started |
 | 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 2+ receptions | over ↑ | 64% | 64% | +0 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 30+ points | over ↓ | 11% | 9% | -2 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 25+ points | over ↓ | 29% | 24% | -5 | priced in |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 20+ points | over ↓ | 52% | 47% | -5 | priced in |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 15+ points | over ↓ | 77% | 75% | -2 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 10+ points | over ↓ | 95% | 92% | -3 | priced in |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ rebounds | over ↓ | 98% | 97% | -1 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 30+ points | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 25+ points | over ↓ | 29% | 25% | -4 | priced in |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 20+ points | over ↓ | 52% | 51% | -1 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 15+ points | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 10+ points | over ↓ | 95% | 93% | -2 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ rebounds | over ↓ | 98% | 98% | +0 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 8+ rebounds | over ↓ | 23% | 21% | -2 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 6+ rebounds | over ↓ | 48% | 46% | -2 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ rebounds | over ↓ | 78% | 76% | -2 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 10+ rebounds | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 10+ rebounds | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 8+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 6+ assists | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 6+ assists | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ assists | over ↓ | 57% | 56% | -1 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ assists | over ↓ | 91% | 89% | -2 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 5+ threes | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ threes | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 3+ threes | over ↓ | 26% | 23% | -3 | priced in |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ threes | over ↓ | 50% | 47% | -3 | priced in |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 5+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ threes | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 3+ threes | over ↓ | 26% | 24% | -2 | **NOT PRICED YET** |
+| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ threes | over ↓ | 50% | 48% | -2 | **NOT PRICED YET** |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 1+ threes | over ↓ | 82% | 78% | -4 | priced in |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 90+ receiving yards | over ↓ | 12% | 11% | -1 | game started |
 | 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 80+ receiving yards | over ↓ | 16% | 16% | +0 | game started |
