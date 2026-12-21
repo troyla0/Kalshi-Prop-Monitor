@@ -1,47 +1,47 @@
 # Injury news vs line moves
 
-Updated 2026-12-21 06:58 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-21 07:52 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-21 06:58 | UTA @ VAN | Elias Pettersson (#25) (VAN, prop): Out → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↑ | 7% | 7% | +0 | just seen |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ points | over ↓ | 11% | 11% | +0 | just seen |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ points | over ↓ | 30% | 30% | +0 | just seen |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ points | over ↓ | 65% | 65% | +0 | just seen |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ goals | over ↓ | 3% | 3% | +0 | just seen |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ goals | over ↓ | 11% | 11% | +0 | just seen |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ goals | over ↓ | 37% | 37% | +0 | just seen |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ assists | over ↓ | 12% | 12% | +0 | just seen |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ assists | over ↓ | 46% | 46% | +0 | just seen |
+| 12-21 06:58 | UTA @ VAN | Elias Pettersson (#25) (VAN, prop): Out → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ points | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ points | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ goals | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ goals | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ goals | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ assists | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ assists | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 80+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 70+ receiving yards | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 70+ receiving yards | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 60+ receiving yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 50+ receiving yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 40+ receiving yards | over ↓ | 27% | 28% | +1 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 50+ receiving yards | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 40+ receiving yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 30+ receiving yards | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 25+ receiving yards | over ↓ | 47% | 48% | +1 | **NOT PRICED YET** |
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 20+ receiving yards | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 15+ receiving yards | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 10+ receiving yards | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 30+ points | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 10+ receiving yards | over ↓ | 75% | 74% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 30+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 25+ points | over ↑ | 27% | 26% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 20+ points | over ↑ | 51% | 52% | +1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 15+ points | over ↑ | 76% | 76% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 10+ points | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 15+ points | over ↑ | 76% | 78% | +2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 10+ points | over ↑ | 93% | 94% | +1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 25+ points | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 20+ points | over ↑ | 29% | 25% | -4 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 15+ points | over ↑ | 56% | 54% | -2 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 10+ points | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 30+ points | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 25+ points | over ↑ | 44% | 42% | -2 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 20+ points | over ↑ | 70% | 69% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 15+ points | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 20+ points | over ↑ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 15+ points | over ↑ | 88% | 89% | +1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 20+ points | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 15+ points | over ↑ | 26% | 25% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ points | over ↑ | 59% | 59% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 8+ rebounds | over ↑ | 89% | 92% | +3 | priced in |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 8+ rebounds | over ↑ | 89% | 90% | +1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 8+ rebounds | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 6+ rebounds | over ↑ | 47% | 46% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ rebounds | over ↑ | 77% | 76% | -1 | **NOT PRICED YET** |
@@ -49,35 +49,35 @@ Updated 2026-12-21 06:58 PT. Status changes in the last 48h for star prop player
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 8+ rebounds | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 6+ rebounds | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 4+ rebounds | over ↑ | 47% | 47% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ rebounds | over ↑ | 86% | 85% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 18+ rebounds | over ↑ | 13% | 14% | +1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 16+ rebounds | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 14+ rebounds | over ↑ | 43% | 42% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 12+ rebounds | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 10+ rebounds | over ↑ | 81% | 82% | +1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ rebounds | over ↑ | 86% | 84% | -2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 18+ rebounds | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 16+ rebounds | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 14+ rebounds | over ↑ | 43% | 40% | -3 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 12+ rebounds | over ↑ | 63% | 62% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 10+ rebounds | over ↑ | 81% | 83% | +2 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 8+ rebounds | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 6+ rebounds | over ↑ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 6+ rebounds | over ↑ | 70% | 70% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ rebounds | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 12+ rebounds | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ rebounds | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ assists | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 8+ assists | over ↑ | 29% | 31% | +2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ assists | over ↑ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 8+ assists | over ↑ | 29% | 30% | +1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 6+ assists | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ assists | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 6+ assists | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ assists | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 2+ assists | over ↑ | 64% | 63% | -1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ assists | over ↑ | 21% | 23% | +2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 2+ assists | over ↑ | 64% | 66% | +2 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 8+ assists | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 6+ assists | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 6+ assists | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 4+ assists | over ↑ | 45% | 45% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ assists | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 8+ assists | over ↑ | 8% | 6% | -2 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 6+ assists | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 4+ assists | over ↑ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 4+ assists | over ↑ | 53% | 52% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 2+ assists | over ↑ | 88% | 86% | -2 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 5+ threes | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ threes | over ↑ | 24% | 23% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 3+ threes | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 3+ threes | over ↑ | 44% | 43% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 2+ threes | over ↑ | 68% | 68% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 1+ threes | over ↑ | 90% | 89% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 5+ threes | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
@@ -87,13 +87,13 @@ Updated 2026-12-21 06:58 PT. Status changes in the last 48h for star prop player
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 1+ threes | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 5+ threes | over ↑ | 8% | 6% | -2 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 4+ threes | over ↑ | 16% | 14% | -2 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 3+ threes | over ↑ | 32% | 30% | -2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 3+ threes | over ↑ | 32% | 31% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 2+ threes | over ↑ | 58% | 57% | -1 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 1+ threes | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ threes | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 3+ threes | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 2+ threes | over ↑ | 48% | 49% | +1 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 5+ threes | over ↑ | 6% | 4% | -2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 3+ threes | over ↑ | 24% | 26% | +2 | **NOT PRICED YET** |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 2+ threes | over ↑ | 48% | 50% | +2 | **NOT PRICED YET** |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 1+ threes | over ↑ | 77% | 77% | +0 | **NOT PRICED YET** |
 | 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 375+ passing yards | over ↑ | 6% | 6% | +0 | game started |
 | 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 350+ passing yards | over ↑ | 11% | 11% | +0 | game started |
@@ -1771,5 +1771,3 @@ Updated 2026-12-21 06:58 PT. Status changes in the last 48h for star prop player
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 2+ threes | over ↓ | 41% | 41% | +0 | game started |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 1+ threes | over ↓ | 74% | 74% | +0 | game started |
 | 12-19 09:33 | UTA @ EDM | Shakir Mukhamadullin (EDM, prop): Active → Day-To-Day | Shakir Mukhamadullin 1+ goals | over ↓ | 5% | 5% | +0 | game started |
-| 12-19 07:05 | SJ @ VAN | Tom Willander (VAN, prop): Active → Day-To-Day | Tom Willander 1+ goals | over ↓ | 99% | 8% | -91 | game started |
-| 12-19 07:05 | SJ @ VAN | Elias Pettersson (#25) (VAN, prop): Active → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↓ | 99% | 6% | -93 | game started |
