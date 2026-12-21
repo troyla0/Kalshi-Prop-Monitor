@@ -1,11 +1,81 @@
 # Injury news vs line moves
 
-Updated 2026-12-21 03:50 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-21 05:00 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 30+ points | over ↑ | 11% | 11% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 25+ points | over ↑ | 27% | 27% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 20+ points | over ↑ | 51% | 51% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 15+ points | over ↑ | 76% | 76% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 10+ points | over ↑ | 93% | 93% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 25+ points | over ↑ | 10% | 10% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 20+ points | over ↑ | 29% | 29% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 15+ points | over ↑ | 56% | 56% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 10+ points | over ↑ | 82% | 82% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 30+ points | over ↑ | 20% | 20% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 25+ points | over ↑ | 44% | 44% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 20+ points | over ↑ | 70% | 70% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 15+ points | over ↑ | 88% | 88% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 20+ points | over ↑ | 8% | 8% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 15+ points | over ↑ | 26% | 26% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ points | over ↑ | 59% | 59% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 8+ rebounds | over ↑ | 89% | 89% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 8+ rebounds | over ↑ | 23% | 23% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 6+ rebounds | over ↑ | 47% | 47% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ rebounds | over ↑ | 77% | 77% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 2+ rebounds | over ↑ | 97% | 97% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 8+ rebounds | over ↑ | 6% | 6% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 6+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 4+ rebounds | over ↑ | 47% | 47% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ rebounds | over ↑ | 86% | 86% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 18+ rebounds | over ↑ | 13% | 13% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 16+ rebounds | over ↑ | 25% | 25% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 14+ rebounds | over ↑ | 43% | 43% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 12+ rebounds | over ↑ | 63% | 63% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 10+ rebounds | over ↑ | 81% | 81% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 8+ rebounds | over ↑ | 44% | 44% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 6+ rebounds | over ↑ | 70% | 70% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ rebounds | over ↑ | 89% | 89% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 12+ rebounds | over ↑ | 10% | 10% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ rebounds | over ↑ | 23% | 23% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ assists | over ↑ | 13% | 13% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 8+ assists | over ↑ | 29% | 29% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 6+ assists | over ↑ | 57% | 57% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ assists | over ↑ | 82% | 82% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 6+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ assists | over ↑ | 21% | 21% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 2+ assists | over ↑ | 64% | 64% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 8+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 6+ assists | over ↑ | 16% | 16% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 4+ assists | over ↑ | 45% | 45% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ assists | over ↑ | 83% | 83% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 8+ assists | over ↑ | 8% | 8% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 6+ assists | over ↑ | 22% | 22% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 4+ assists | over ↑ | 53% | 53% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 2+ assists | over ↑ | 88% | 88% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 5+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ threes | over ↑ | 24% | 24% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 3+ threes | over ↑ | 44% | 44% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 2+ threes | over ↑ | 68% | 68% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 1+ threes | over ↑ | 90% | 90% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 5+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 4+ threes | over ↑ | 18% | 18% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 3+ threes | over ↑ | 35% | 35% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ threes | over ↑ | 61% | 61% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 1+ threes | over ↑ | 85% | 85% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 5+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 4+ threes | over ↑ | 16% | 16% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 3+ threes | over ↑ | 32% | 32% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 2+ threes | over ↑ | 58% | 58% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 1+ threes | over ↑ | 83% | 83% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 3+ threes | over ↑ | 24% | 24% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 2+ threes | over ↑ | 48% | 48% | +0 | just seen |
+| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 1+ threes | over ↑ | 77% | 77% | +0 | just seen |
 | 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 375+ passing yards | over ↑ | 6% | 6% | +0 | game started |
 | 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 350+ passing yards | over ↑ | 11% | 11% | +0 | game started |
 | 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 325+ passing yards | over ↑ | 17% | 17% | +0 | game started |
