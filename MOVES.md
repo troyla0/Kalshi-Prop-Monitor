@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-21 13:44 PT.
+Updated 2026-12-21 14:44 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-21 14:44 | IND @ LAL | Andrew Nembhard | 6+ assists | 6h → 3h | 77.0 → 81.0 | +4.0 | 79.0 | Market moving toward model (edge shrinking) |
+| 12-21 14:44 | IND @ LAL | Andrew Nembhard | 8+ assists | 6h → 3h | 54.0 → 60.0 | +6.0 | 56.3 | Market moving away from model (edge growing) |
+| 12-21 14:44 | IND @ LAL | Andrew Nembhard | 10+ assists | 6h → 3h | 31.0 → 35.0 | +4.0 | 31.4 | Market moving away from model (edge growing) |
+| 12-21 14:44 | IND @ LAL | Ivica Zubac | 10+ rebounds | 6h → 3h | 65.0 → 61.0 | -4.0 | 62.7 | Market moving toward model (edge shrinking) |
+| 12-21 14:44 | IND @ LAL | Ivica Zubac | 12+ rebounds | 6h → 3h | 44.0 → 40.0 | -4.0 | 42.7 | Market moving away from model (edge growing) |
 | 12-21 13:44 | NE @ KC | Rhamondre Stevenson | 3+ receptions | 6h → 3h | 63.0 → 67.0 | +4.0 | 65.2 | Market moving toward model (edge shrinking) |
 | 12-21 13:44 | NE @ KC | Rhamondre Stevenson | 4+ receptions | 6h → 3h | 43.0 → 48.0 | +5.0 | 39.0 | Market moving away from model (edge growing) |
 | 12-21 13:44 | NE @ KC | Rhamondre Stevenson | 5+ receptions | 6h → 3h | 26.0 → 30.0 | +4.0 | 21.3 | Market moving away from model (edge growing) |
