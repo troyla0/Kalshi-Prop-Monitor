@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-21 02:00 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-21 02:56 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -1767,29 +1767,3 @@ Updated 2026-12-21 02:00 PT. Status changes in the last 48h for star prop player
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 3+ threes | over ↓ | 54% | 46% | -8 | game started |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 2+ threes | over ↓ | 77% | 72% | -5 | game started |
 | 12-19 03:36 | POR @ CHA | Coby White (CHA, prop): Out → Active | Grayson Allen 1+ threes | over ↓ | 93% | 90% | -3 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 90+ rushing yards | over ↓ | 33% | 33% | +0 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 80+ rushing yards | over ↓ | 43% | 44% | +1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 75+ rushing yards | over ↓ | 46% | 50% | +4 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 70+ rushing yards | over ↓ | 53% | 54% | +1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 60+ rushing yards | over ↓ | 65% | 65% | +0 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 50+ rushing yards | over ↓ | 74% | 75% | +1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 40+ rushing yards | over ↓ | 84% | 85% | +1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 150+ rushing yards | over ↓ | 6% | 5% | -1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 140+ rushing yards | over ↓ | 8% | 7% | -1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 130+ rushing yards | over ↓ | 9% | 9% | +0 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 120+ rushing yards | over ↓ | 12% | 12% | +0 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 110+ rushing yards | over ↓ | 17% | 18% | +1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 100+ rushing yards | over ↓ | 24% | 25% | +1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 50+ receiving yards | over ↓ | 8% | 6% | -2 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 40+ receiving yards | over ↓ | 9% | 9% | +0 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 30+ receiving yards | over ↓ | 17% | 17% | +0 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 25+ receiving yards | over ↓ | 25% | 22% | -3 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 20+ receiving yards | over ↓ | 34% | 31% | -3 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 15+ receiving yards | over ↓ | 43% | 42% | -1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 10+ receiving yards | over ↓ | 58% | 55% | -3 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 7+ receptions | over ↓ | 4% | 4% | +0 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 6+ receptions | over ↓ | 7% | 6% | -1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 5+ receptions | over ↓ | 10% | 9% | -1 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 4+ receptions | over ↓ | 20% | 18% | -2 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 3+ receptions | over ↓ | 37% | 37% | +0 | game started |
-| 12-19 02:37 | SEA @ PHI | Zach Charbonnet (SEA, prop): Active → Questionable | Zach Charbonnet 2+ receptions | over ↓ | 62% | 61% | -1 | game started |
