@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2026-12-21 14:44 PT.
+Updated 2026-12-21 15:40 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-21 15:40 | POR @ BKN | Julius Randle | 25+ points | 3h → 1h | 51.0 → 47.0 | -4.0 | 47.3 | Market moving toward model (edge shrinking) |
+| 12-21 15:40 | MEM @ NO | Cedric Coward | 4+ assists | 3h → 1h | 55.0 → 51.0 | -4.0 | 50.4 | Market moving toward model (edge shrinking) |
+| 12-21 15:40 | MEM @ NO | Cedric Coward | 6+ assists | 3h → 1h | 22.0 → 18.0 | -4.0 | 17.4 | Market moving toward model (edge shrinking) |
+| 12-21 15:40 | MEM @ NO | Cedric Coward | 10+ rebounds | 3h → 1h | 28.0 → 24.0 | -4.0 | 28.4 | Market moving away from model (edge growing) |
+| 12-21 15:40 | MEM @ NO | Cedric Coward | 6+ rebounds | 3h → 1h | 75.0 → 71.0 | -4.0 | 72.1 | Market moving toward model (edge shrinking) |
+| 12-21 15:40 | MEM @ NO | Cedric Coward | 8+ rebounds | 3h → 1h | 50.0 → 45.0 | -5.0 | 49.3 | Market moving away from model (edge growing) |
 | 12-21 14:44 | IND @ LAL | Andrew Nembhard | 6+ assists | 6h → 3h | 77.0 → 81.0 | +4.0 | 79.0 | Market moving toward model (edge shrinking) |
 | 12-21 14:44 | IND @ LAL | Andrew Nembhard | 8+ assists | 6h → 3h | 54.0 → 60.0 | +6.0 | 56.3 | Market moving away from model (edge growing) |
 | 12-21 14:44 | IND @ LAL | Andrew Nembhard | 10+ assists | 6h → 3h | 31.0 → 35.0 | +4.0 | 31.4 | Market moving away from model (edge growing) |
@@ -159,4 +165,3 @@ Updated 2026-12-21 14:44 PT.
 | 12-20 00:46 | CHI @ OTT | Tim Stutzle | 1+ goals | 6h → 3h | 46.0 → 51.0 | +5.0 | 47.2 | Market moving away from model (edge growing) |
 | 12-19 20:43 | CHI @ OTT | Tim Stutzle | 1+ goals | 12h → 6h | 42.0 → 46.0 | +4.0 | 43.9 | Market moving away from model (edge growing) |
 | 12-19 15:58 | CHI @ BUF | Josh Allen | 25+ rushing yards | 3h → 1h | 75.0 → 71.0 | -4.0 | 64.6 | Market moving toward model (edge shrinking) |
-| 12-19 15:33 | CHI @ DAL | Josh Giddey | 15+ points | 3h → 1h | 43.0 → 38.0 | -5.0 | 33.6 | Market moving toward model (edge shrinking) |
