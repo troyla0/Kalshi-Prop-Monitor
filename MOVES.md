@@ -1,8 +1,24 @@
 # Line moves (last 48h)
-Updated 2026-12-21 11:48 PT.
+Updated 2026-12-21 12:44 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-21 12:44 | CHI @ MIA | Giannis Antetokounmpo | 12+ rebounds | 6h → 3h | 62.0 → 58.0 | -4.0 | 60.2 | Market moving away from model (edge growing) |
+| 12-21 12:44 | CHI @ MIA | Davion Mitchell | 15+ points | 6h → 3h | 48.0 → 43.0 | -5.0 | 48.0 | Market moving away from model (edge growing) |
+| 12-21 12:44 | CHI @ MIA | Giannis Antetokounmpo | 30+ points | 6h → 3h | 48.0 → 44.0 | -4.0 | 44.3 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 4+ assists | 6h → 3h | 59.0 → 66.0 | +7.0 | 65.2 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 6+ assists | 6h → 3h | 25.0 → 33.0 | +8.0 | 29.2 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 8+ assists | 6h → 3h | 7.0 → 12.0 | +5.0 | 10.1 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 4+ rebounds | 6h → 3h | 85.0 → 89.0 | +4.0 | 87.8 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 6+ rebounds | 6h → 3h | 63.0 → 68.0 | +5.0 | 65.1 | Market moving away from model (edge growing) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 8+ rebounds | 6h → 3h | 36.0 → 42.0 | +6.0 | 41.3 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 10+ rebounds | 6h → 3h | 16.0 → 20.0 | +4.0 | 17.1 | Market moving away from model (edge growing) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 15+ points | 6h → 3h | 86.0 → 91.0 | +5.0 | 91.3 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 20+ points | 6h → 3h | 65.0 → 75.0 | +10.0 | 75.1 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 25+ points | 6h → 3h | 40.0 → 51.0 | +11.0 | 49.7 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | POR @ BKN | Julius Randle | 30+ points | 6h → 3h | 18.0 → 29.0 | +11.0 | 23.8 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | MEM @ NO | Cedric Coward | 8+ rebounds | 6h → 3h | 54.0 → 50.0 | -4.0 | 50.9 | Market moving toward model (edge shrinking) |
+| 12-21 12:44 | MEM @ NO | Cedric Coward | 20+ points | 6h → 3h | 55.0 → 50.0 | -5.0 | 51.6 | Market moving toward model (edge shrinking) |
 | 12-21 11:48 | STL @ FLA | Matthew Tkachuk | 1+ assists | 6h → 3h | 51.0 → 56.0 | +5.0 | 54.1 | Market moving toward model (edge shrinking) |
 | 12-21 11:48 | NY @ CLE | Karl-Anthony Towns | 2+ threes | 6h → 3h | 57.0 → 53.0 | -4.0 | 53.7 | Market moving toward model (edge shrinking) |
 | 12-21 11:48 | SAC @ ORL | Domantas Sabonis | 16+ rebounds | 6h → 3h | 21.0 → 17.0 | -4.0 | 19.5 | Market moving away from model (edge growing) |
@@ -151,8 +167,3 @@ Updated 2026-12-21 11:48 PT.
 | 12-19 13:35 | LAL @ DEN | Walker Kessler | 10+ points | 6h → 3h | 65.0 → 70.0 | +5.0 | 71.9 | Market moving toward model (edge shrinking) |
 | 12-19 13:35 | LAL @ DEN | Walker Kessler | 15+ points | 6h → 3h | 29.0 → 36.0 | +7.0 | 30.1 | Market moving away from model (edge growing) |
 | 12-19 13:35 | CHI @ BUF | Caleb Williams | 1+ passing touchdowns | 6h → 3h | 89.0 → 85.0 | -4.0 | 83.6 | Market moving toward model (edge shrinking) |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey | 8+ assists | 6h → 3h | 59.0 → 63.0 | +4.0 | 60.6 | Market moving away from model (edge growing) |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey | 6+ rebounds | 6h → 3h | 67.0 → 72.0 | +5.0 | 70.7 | Market moving toward model (edge shrinking) |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey | 8+ rebounds | 6h → 3h | 41.0 → 46.0 | +5.0 | 48.6 | Market moving toward model (edge shrinking) |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey | 10+ points | 6h → 3h | 68.0 → 74.0 | +6.0 | 67.4 | Market moving away from model (edge growing) |
-| 12-19 12:38 | CHI @ DAL | Josh Giddey | 15+ points | 6h → 3h | 34.0 → 43.0 | +9.0 | 37.7 | Market moving away from model (edge growing) |

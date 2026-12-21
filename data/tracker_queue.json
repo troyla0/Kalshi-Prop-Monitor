@@ -12164,5 +12164,40 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "KXNBA3PT-26DEC21MILSAS-SASSCASTLE5-1|YES",
+  "ticker": "KXNBA3PT-26DEC21MILSAS-SASSCASTLE5-1",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-21 17:00",
+  "added": "2026-12-21T20:44:59.894339+00:00",
+  "result": "Pending",
+  "row": [
+   "12/21/2026",
+   "NBA",
+   "MIL @ SA",
+   "Threes",
+   "Stephon Castle 1+ Threes",
+   "Over",
+   "-900",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "31",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 3h before start (game Dec 21 5:00 PM PT). YES ask 90\u00a2 (implied 90%); model 90.2%; this side hit in 14 of last 15 games. Edge +0.2 pts. Sportsbooks agree: 89.6% no-vig across 5 books (-0.4 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.4 pts vs price): 5 contracts, $4.50 + $0.04 fee, wins $0.46. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnba3pt#KXNBA3PT-26DEC21MILSAS-SASSCASTLE5-1-YES"
+  ],
+  "book_pct": 89.6,
+  "books": 5
  }
 ]
