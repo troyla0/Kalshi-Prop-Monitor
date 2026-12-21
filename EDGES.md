@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-21 09:45 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-21 10:52 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -12,73 +12,73 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-21 17:15 | 6h | NE @ KC | Rhamondre Stevenson | 4+ receptions | NO (under) | 58.0% | -138 | 65.2% | **+7.2** | 61.5% of 13 | 3.0 | KC allows 88% of avg to RB | 55F, wind 19 mph (gusts 42), precip 0.0 in/h | Active |
 | 12-21 16:30 | 6h | POR @ BKN | Donovan Clingan | 2+ assists | YES (over) | 61.0% | -156 | 68.1% | **+7.1** | 86.7% of 15 | 2.16 | BKN allows 49% of avg to C | Indoor | Active |
 | 12-21 16:00 | 6h | CBJ @ PHI | Denver Barkey | 1+ assists | YES (over) | 31.0% | +223 | 38.0% | **+7.0** | 60.0% of 15 |  | 1.022 | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Austin Reaves | 25+ points | YES (over) | 44.0% | +127 | 50.6% | **+6.6** | 66.7% of 15 | 28.03 | IND allows 105% of avg to G | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Tyrese Maxey | 1+ threes | NO (under) | 10.0% | +900 | 16.3% | **+6.3** | 33.3% of 15 | 1.67 | CHA allows 92% of avg to G | Indoor | Active |
+| 12-21 19:00 | 6h | IND @ LAL | Austin Reaves | 25+ points | YES (over) | 45.0% | +122 | 51.2% | **+6.2** | 66.7% of 15 | 28.03 | IND allows 105% of avg to G | Indoor | Active |
 | 12-21 16:00 | 6h | STL @ FLA | Robert Thomas | 1+ points | YES (over) | 58.0% | -138 | 64.1% | **+6.1** | 80.0% of 15 |  | 0.92 | Indoor | Active |
 | 12-21 11:00 | 1h | WSH @ TOR | Cole Hutson | 1+ goals | YES (over) | 27.0% | +270 | 32.9% | **+5.9** | 46.7% of 15 |  | 1.043 | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Andrew Nembhard | 15+ points | NO (under) | 54.0% | -117 | 59.9% | **+5.9** | 73.3% of 15 | 11.39 | LAL allows 99% of avg to G | Indoor | Active |
-| 12-21 19:00 | 12h | CAR @ VGK | Jackson Blake | 1+ goals | YES (over) | 30.0% | +233 | 35.8% | **+5.8** | 53.3% of 15 |  | 0.973 | Indoor | Active |
+| 12-21 19:00 | 6h | IND @ LAL | Andrew Nembhard | 15+ points | NO (under) | 54.0% | -117 | 59.9% | **+5.9** | 73.3% of 15 | 11.39 | LAL allows 99% of avg to G | Indoor | Active |
+| 12-21 19:00 | 6h | CAR @ VGK | Jackson Blake | 1+ goals | YES (over) | 30.0% | +233 | 35.8% | **+5.8** | 53.3% of 15 |  | 0.973 | Indoor | Active |
 | 12-21 16:00 | 6h | NY @ CLE | Karl-Anthony Towns | 4+ assists | YES (over) | 52.0% | -108 | 57.6% | **+5.6** | 73.3% of 15 | 5.02 | CLE allows 114% of avg to C | Indoor | Active, 15.5% of team usage out |
+| 12-21 19:00 | 6h | IND @ LAL | Pascal Siakam | 4+ assists | NO (under) | 54.0% | -117 | 59.6% | **+5.6** | 73.3% of 15 | 2.42 | LAL allows 70% of avg to F | Indoor | Active |
 | 12-21 16:30 | 6h | POR @ BKN | Deni Avdija | 8+ rebounds | YES (over) | 46.0% | +117 | 51.5% | **+5.5** | 66.7% of 15 | 8.16 | BKN allows 86% of avg to F | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Pascal Siakam | 4+ assists | NO (under) | 54.0% | -117 | 59.2% | **+5.2** | 73.3% of 15 | 2.42 | LAL allows 70% of avg to F | Indoor | Active |
 | 12-21 16:30 | 6h | POR @ BKN | Julius Randle | 2+ threes | YES (over) | 52.0% | -108 | 57.1% | **+5.1** | 73.3% of 15 | 2.09 | POR allows 108% of avg to F | Indoor | Active |
 | 12-21 16:00 | 6h | CBJ @ PHI | Denver Barkey | 1+ points | YES (over) | 44.0% | +127 | 49.0% | **+5.0** | 60.0% of 15 |  | 1.022 | Indoor | Active |
+| 12-21 19:30 | 6h | DEN @ LAC | Nikola Jokić | 6+ rebounds | NO (under) | 7.0% | +1329 | 12.0% | **+5.0** | 26.7% of 15 | 8.87 | LAC allows 85% of avg to C | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Tyrese Maxey | 30+ points | NO (under) | 71.0% | -245 | 75.8% | **+4.8** | 86.7% of 15 | 22.27 | CHA allows 95% of avg to G | Indoor | Active |
-| 12-21 19:30 | 12h | DEN @ LAC | Nikola Jokić | 8+ rebounds | NO (under) | 17.0% | +488 | 21.7% | **+4.7** | 33.3% of 15 | 8.87 | LAC allows 85% of avg to C | Indoor | Active |
+| 12-21 19:00 | 6h | CAR @ VGK | William Karlsson | 1+ goals | YES (over) | 21.0% | +376 | 25.8% | **+4.8** | 33.3% of 15 |  | 0.85 | Indoor | Active |
 | 12-21 17:15 | 6h | NE @ KC | Rhamondre Stevenson | 40+ rushing yards | NO (under) | 34.0% | +194 | 38.6% | **+4.6** | 46.2% of 13 | 48.16 | KC allows 96% of avg to RB | 55F, wind 19 mph (gusts 42), precip 0.0 in/h | Active |
 | 12-21 17:00 | 6h | MEM @ NO | Zion Williamson | 20+ points | YES (over) | 61.0% | -156 | 65.6% | **+4.6** | 80.0% of 15 | 22.71 | MEM allows 85% of avg to F | Indoor | Active |
 | 12-21 11:00 | 1h | WSH @ TOR | Ryan Leonard | 1+ assists | YES (over) | 34.0% | +194 | 38.5% | **+4.5** | 53.3% of 15 |  | 1.043 | Indoor | Active |
 | 12-21 16:30 | 6h | CHI @ MIA | Giannis Antetokounmpo | 14+ rebounds | YES (over) | 41.0% | +144 | 45.5% | **+4.5** | 46.7% of 15 | 14.7 | CHI allows 121% of avg to F | Indoor | Active |
 | 12-21 17:00 | 6h | MIL @ SA | Victor Wembanyama | 2+ threes | YES (over) | 62.0% | -163 | 66.5% | **+4.5** | 80.0% of 15 | 2.45 | MIL allows 113% of avg to F | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Pascal Siakam | 4+ rebounds | NO (under) | 25.0% | +300 | 29.5% | **+4.5** | 40.0% of 15 | 3.91 | LAL allows 84% of avg to F | Indoor | Active |
-| 12-21 19:00 | 12h | CAR @ VGK | William Karlsson | 1+ goals | YES (over) | 21.0% | +376 | 25.5% | **+4.5** | 33.3% of 15 |  | 0.85 | Indoor | Active |
+| 12-21 19:00 | 6h | IND @ LAL | Pascal Siakam | 4+ rebounds | NO (under) | 25.0% | +300 | 29.5% | **+4.5** | 40.0% of 15 | 3.91 | LAL allows 84% of avg to F | Indoor | Active |
+| 12-21 19:00 | 6h | IND @ LAL | Walker Kessler | 10+ rebounds | YES (over) | 64.0% | -178 | 68.5% | **+4.5** | 86.7% of 15 | 9.6 | IND allows 67% of avg to C | Indoor | Active |
 | 12-21 16:00 | 6h | STL @ FLA | Jimmy Snuggerud | 1+ goals | YES (over) | 32.0% | +212 | 36.4% | **+4.4** | 46.7% of 15 |  | 0.92 | Indoor | Active |
-| 12-21 19:00 | 12h | CAR @ VGK | Sebastian Aho | 1+ assists | YES (over) | 42.0% | +138 | 46.4% | **+4.4** | 60.0% of 15 |  | 0.973 | Indoor | Active |
 | 12-21 17:00 | 6h | MIL @ SA | Tyler Herro | 3+ threes | YES (over) | 42.0% | +138 | 46.4% | **+4.4** | 60.0% of 15 | 2.61 | SA allows 81% of avg to G | Indoor | Day-To-Day |
 | 12-21 16:00 | 6h | PHI @ CHA | Coby White | 4+ threes | YES (over) | 31.0% | +223 | 35.3% | **+4.3** | 46.7% of 15 | 3.32 | PHI allows 97% of avg to G | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Walker Kessler | 15+ points | NO (under) | 76.0% | -317 | 80.3% | **+4.3** | 93.3% of 15 | 9.57 | IND allows 77% of avg to C | Indoor | Active |
+| 12-21 19:00 | 6h | IND @ LAL | Walker Kessler | 15+ points | NO (under) | 76.0% | -317 | 80.3% | **+4.3** | 93.3% of 15 | 9.57 | IND allows 77% of avg to C | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Moussa Diabaté | 10+ points | YES (over) | 49.0% | +104 | 53.2% | **+4.2** | 66.7% of 15 | 10.34 | PHI allows 107% of avg to F | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Walker Kessler | 10+ rebounds | YES (over) | 65.0% | -186 | 69.2% | **+4.2** | 86.7% of 15 | 9.6 | IND allows 67% of avg to C | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Jaylen Brown | 4+ assists | YES (over) | 31.0% | +223 | 35.1% | **+4.1** | 53.3% of 15 | 2.65 | CHA allows 87% of avg to G | Indoor | Active |
 | 12-21 16:00 | 6h | NY @ CLE | James Harden | 4+ rebounds | YES (over) | 65.0% | -186 | 69.1% | **+4.1** | 86.7% of 15 | 4.42 | NY allows 85% of avg to G | Indoor | Active |
 | 12-21 16:30 | 6h | CHI @ MIA | Norman Powell | 4+ rebounds | NO (under) | 63.0% | -170 | 67.1% | **+4.1** | 80.0% of 15 | 2.44 | MIA allows 96% of avg to G | Indoor | Active |
 | 12-21 16:30 | 6h | CHI @ MIA | Josh Giddey | 8+ rebounds | YES (over) | 39.0% | +156 | 43.1% | **+4.1** | 53.3% of 15 | 7.34 | MIA allows 96% of avg to G | Indoor | Active |
-| 12-21 19:30 | 12h | DEN @ LAC | Jamal Murray | 30+ points | YES (over) | 26.0% | +285 | 30.1% | **+4.1** | 33.3% of 15 | 25.18 | LAC allows 95% of avg to G | Indoor | Active |
+| 12-21 19:30 | 6h | DEN @ LAC | Jamal Murray | 30+ points | YES (over) | 26.0% | +285 | 30.1% | **+4.1** | 33.3% of 15 | 25.18 | LAC allows 95% of avg to G | Indoor | Active |
 | 12-21 16:30 | 6h | POR @ BKN | Deni Avdija | 3+ threes | YES (over) | 36.0% | +178 | 40.0% | **+4.0** | 53.3% of 15 | 2.41 | BKN allows 98% of avg to F | Indoor | Active |
 | 12-21 16:00 | 6h | NY @ CLE | Donovan Mitchell | 6+ rebounds | NO (under) | 74.0% | -285 | 78.0% | **+4.0** | 86.7% of 15 | 3.58 | NY allows 85% of avg to G | Indoor | Active |
 | 12-21 17:15 | 6h | NE @ KC | Kenneth Walker III | 120+ rushing yards | YES (over) | 20.0% | +400 | 24.0% | **+4.0** | 30.0% of 10 | 96.86 | NE allows 104% of avg to RB | 55F, wind 19 mph (gusts 42), precip 0.0 in/h | Active |
 | 12-21 16:00 | 6h | CBJ @ PHI | Luca Del Bel Belluz | 1+ goals | YES (over) | 20.0% | +400 | 24.0% | **+4.0** | 33.3% of 15 |  | 0.991 | Indoor | Active |
 | 12-21 16:00 | 6h | CBJ @ PHI | Charlie Coyle | 1+ goals | YES (over) | 26.0% | +285 | 30.0% | **+4.0** | 40.0% of 15 |  | 0.991 | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Luka Dončić | 6+ rebounds | NO (under) | 34.0% | +194 | 38.0% | **+4.0** | 53.3% of 15 | 6.04 | IND allows 106% of avg to G | Indoor | Active |
-| 12-21 19:30 | 12h | DEN @ LAC | Darius Garland | 4+ rebounds | NO (under) | 76.0% | -317 | 80.0% | **+4.0** | 93.3% of 15 | 2.13 | DEN allows 118% of avg to G | Indoor | Active |
+| 12-21 19:00 | 6h | IND @ LAL | Andrew Nembhard | 2+ rebounds | YES (over) | 74.0% | -285 | 78.0% | **+4.0** | 93.3% of 15 | 2.81 | LAL allows 97% of avg to G | Indoor | Active |
 | 12-21 17:00 | 6h | PHX @ MIN | LaMelo Ball | 4+ assists | NO (under) | 12.0% | +733 | 15.9% | **+3.9** | 26.7% of 15 | 6.61 | PHX allows 101% of avg to G | Indoor | Active |
-| 12-21 19:30 | 12h | DEN @ LAC | Nikola Jokić | 1+ threes | YES (over) | 74.0% | -285 | 77.9% | **+3.9** | 93.3% of 15 | 1.18 | LAC allows 56% of avg to C | Indoor | Active |
+| 12-21 19:30 | 6h | DEN @ LAC | Nikola Jokić | 1+ threes | YES (over) | 74.0% | -285 | 77.9% | **+3.9** | 93.3% of 15 | 1.18 | LAC allows 56% of avg to C | Indoor | Active |
 | 12-21 17:00 | 6h | MEM @ NO | Zion Williamson | 2+ threes | YES (over) | 10.0% | +900 | 13.8% | **+3.8** | 26.7% of 15 | 0.64 | MEM allows 86% of avg to F | Indoor | Active |
+| 12-21 19:00 | 6h | IND @ LAL | Walker Kessler | 4+ assists | YES (over) | 15.0% | +567 | 18.8% | **+3.8** | 26.7% of 15 | 1.89 | IND allows 57% of avg to C | Indoor | Active |
+| 12-21 19:00 | 6h | IND @ LAL | Luka Dončić | 6+ rebounds | NO (under) | 35.0% | +186 | 38.7% | **+3.7** | 53.3% of 15 | 6.04 | IND allows 106% of avg to G | Indoor | Active |
+| 12-21 19:30 | 6h | DEN @ LAC | Darius Garland | 4+ rebounds | NO (under) | 77.0% | -335 | 80.7% | **+3.7** | 93.3% of 15 | 2.13 | DEN allows 118% of avg to G | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Coby White | 4+ rebounds | NO (under) | 56.0% | -127 | 59.6% | **+3.6** | 73.3% of 15 | 3.37 | PHI allows 119% of avg to G | Indoor | Active |
 | 12-21 16:00 | 6h | CBJ @ PHI | Zach Werenski | 1+ goals | YES (over) | 24.0% | +317 | 27.6% | **+3.6** | 40.0% of 15 |  | 0.991 | Indoor | Active |
 | 12-21 16:00 | 6h | CBJ @ PHI | Luca Del Bel Belluz | 1+ points | YES (over) | 37.0% | +170 | 40.6% | **+3.6** | 53.3% of 15 |  | 0.991 | Indoor | Active |
-| 12-21 19:00 | 12h | CAR @ VGK | Nikolaj Ehlers | 1+ assists | YES (over) | 40.0% | +150 | 43.6% | **+3.6** | 53.3% of 15 |  | 0.973 | Indoor | Active |
+| 12-21 19:30 | 6h | DEN @ LAC | Jamal Murray | 4+ assists | NO (under) | 19.0% | +426 | 22.6% | **+3.6** | 33.3% of 15 | 4.77 | LAC allows 84% of avg to G | Indoor | Active |
+| 12-21 19:00 | 6h | CAR @ VGK | Nikolaj Ehlers | 1+ assists | YES (over) | 40.0% | +150 | 43.6% | **+3.6** | 53.3% of 15 |  | 0.973 | Indoor | Active |
 | 12-21 11:00 | 1h | WSH @ TOR | Ryan Leonard | 1+ points | YES (over) | 55.0% | -122 | 58.5% | **+3.5** | 73.3% of 15 |  | 1.043 | Indoor | Active |
 | 12-21 16:00 | 6h | SAC @ ORL | Domantas Sabonis | 15+ points | YES (over) | 34.0% | +194 | 37.5% | **+3.5** | 46.7% of 15 | 12.33 | ORL allows 77% of avg to F | Indoor | Active |
 | 12-21 16:30 | 6h | CHI @ MIA | Bam Adebayo | 2+ threes | YES (over) | 39.0% | +156 | 42.5% | **+3.5** | 53.3% of 15 | 1.16 | CHI allows 56% of avg to C | Indoor | Active |
 | 12-21 17:00 | 6h | MEM @ NO | Cedric Coward | 4+ threes | YES (over) | 29.0% | +245 | 32.5% | **+3.5** | 40.0% of 15 | 2.76 | NO allows 91% of avg to F | Indoor | Active |
-| 12-21 19:00 | 12h | CAR @ VGK | Sebastian Aho | 1+ points | YES (over) | 61.0% | -156 | 64.5% | **+3.5** | 80.0% of 15 |  | 0.973 | Indoor | Active |
-| 12-21 19:00 | 12h | CAR @ VGK | Jackson Blake | 1+ points | YES (over) | 58.0% | -138 | 61.5% | **+3.5** | 80.0% of 15 |  | 0.973 | Indoor | Active |
+| 12-21 19:00 | 6h | CAR @ VGK | Jackson Blake | 1+ points | YES (over) | 58.0% | -138 | 61.5% | **+3.5** | 80.0% of 15 |  | 0.973 | Indoor | Active |
 | 12-21 16:00 | 6h | NY @ CLE | James Harden | 2+ threes | YES (over) | 75.0% | -300 | 78.4% | **+3.4** | 93.3% of 15 | 2.81 | NY allows 86% of avg to G | Indoor | Active |
 | 12-21 16:00 | 6h | NY @ CLE | Donovan Mitchell | 3+ threes | NO (under) | 50.0% | -100 | 53.4% | **+3.4** | 73.3% of 15 | 2.33 | NY allows 86% of avg to G | Indoor | Active |
 | 12-21 17:00 | 6h | MEM @ NO | Zion Williamson | 4+ rebounds | YES (over) | 76.0% | -317 | 79.4% | **+3.4** | 93.3% of 15 | 6.3 | MEM allows 105% of avg to F | Indoor | Active |
 | 12-21 16:00 | 6h | CBJ @ PHI | Charlie Coyle | 1+ assists | NO (under) | 67.0% | -203 | 70.4% | **+3.4** | 80.0% of 15 |  | 0.991 | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Andrew Nembhard | 2+ rebounds | YES (over) | 76.0% | -317 | 79.4% | **+3.4** | 93.3% of 15 | 2.81 | LAL allows 97% of avg to G | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Luka Dončić | 8+ assists | YES (over) | 45.0% | +122 | 48.3% | **+3.3** | 60.0% of 15 | 7.7 | IND allows 99% of avg to G | Indoor | Active |
+| 12-21 19:00 | 6h | IND @ LAL | Luka Dončić | 8+ assists | YES (over) | 46.0% | +117 | 49.4% | **+3.4** | 60.0% of 15 | 7.7 | IND allows 99% of avg to G | Indoor | Active |
+| 12-21 19:00 | 6h | CAR @ VGK | Sebastian Aho | 1+ assists | YES (over) | 44.0% | +127 | 47.4% | **+3.4** | 60.0% of 15 |  | 0.973 | Indoor | Active |
 | 12-21 17:00 | 6h | MIL @ SA | Tyler Herro | 10+ points | NO (under) | 12.0% | +733 | 15.3% | **+3.3** | 20.0% of 15 | 17.92 | SA allows 81% of avg to G | Indoor | Day-To-Day |
 | 12-21 16:00 | 6h | NY @ CLE | Donovan Mitchell | 25+ points | YES (over) | 52.0% | -108 | 55.2% | **+3.2** | 66.7% of 15 | 24.41 | NY allows 75% of avg to G | Indoor | Active |
 | 12-21 16:30 | 6h | CHI @ MIA | Josh Giddey | 10+ assists | YES (over) | 29.0% | +245 | 32.2% | **+3.2** | 33.3% of 15 | 8.95 | MIA allows 109% of avg to G | Indoor | Active |
 | 12-21 16:30 | 6h | CHI @ MIA | Bam Adebayo | 6+ rebounds | NO (under) | 15.0% | +567 | 18.2% | **+3.2** | 26.7% of 15 | 9.06 | CHI allows 98% of avg to C | Indoor | Active |
 | 12-21 16:30 | 6h | CHI @ MIA | Bam Adebayo | 2+ assists | NO (under) | 17.0% | +488 | 20.2% | **+3.2** | 26.7% of 15 | 3.46 | CHI allows 90% of avg to C | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Walker Kessler | 4+ assists | YES (over) | 15.0% | +567 | 18.2% | **+3.2** | 26.7% of 15 | 1.89 | IND allows 57% of avg to C | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Coby White | 20+ points | YES (over) | 56.0% | -127 | 59.1% | **+3.1** | 73.3% of 15 | 23.53 | PHI allows 101% of avg to G | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Tyrese Maxey | 4+ assists | YES (over) | 70.0% | -233 | 73.1% | **+3.1** | 86.7% of 15 | 4.87 | CHA allows 87% of avg to G | Indoor | Active |
 | 12-21 16:00 | 6h | SAC @ ORL | Domantas Sabonis | 10+ rebounds | YES (over) | 71.0% | -245 | 74.1% | **+3.1** | 86.7% of 15 | 11.41 | ORL allows 79% of avg to F | Indoor | Active |
 | 12-21 16:30 | 6h | POR @ BKN | Julius Randle | 20+ points | YES (over) | 65.0% | -186 | 68.1% | **+3.1** | 80.0% of 15 | 24.48 | POR allows 102% of avg to F | Indoor | Active |
-| 12-21 19:00 | 12h | IND @ LAL | Ivica Zubac | 10+ points | NO (under) | 23.0% | +335 | 26.1% | **+3.1** | 33.3% of 15 | 15.14 | LAL allows 127% of avg to C | Indoor | Active |
 | 12-21 16:00 | 6h | PHI @ CHA | Jaylen Brown | 25+ points | YES (over) | 21.0% | +376 | 24.0% | **+3.0** | 40.0% of 15 | 18.12 | CHA allows 95% of avg to G | Indoor | Active |
+| 12-21 19:30 | 6h | DEN @ LAC | Nikola Jokić | 8+ assists | NO (under) | 31.0% | +223 | 34.0% | **+3.0** | 46.7% of 15 | 7.75 | LAC allows 90% of avg to C | Indoor | Active |

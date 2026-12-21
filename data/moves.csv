@@ -916,3 +916,6 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-21 08:51,NBA,MEM @ NO,2026-12-21 17:00,Zion Williamson,2+ assists,12h,6h,84.0,80.0,-4.0,80.5,Market moving toward model (edge shrinking),KXNBAAST-26DEC21MEMNOP-NOPZWILLIAMSON1-2
 2026-12-21 08:51,NBA,MEM @ NO,2026-12-21 17:00,Zion Williamson,1+ threes,12h,6h,32.0,36.0,4.0,39.8,Market moving toward model (edge shrinking),KXNBA3PT-26DEC21MEMNOP-NOPZWILLIAMSON1-1
 2026-12-21 08:51,NBA,MIL @ SA,2026-12-21 17:00,Victor Wembanyama,16+ rebounds,12h,6h,22.0,18.0,-4.0,24.1,Market moving away from model (edge growing),KXNBAREB-26DEC21MILSAS-SASVWEMBANYAMA1-16
+2026-12-21 10:52,NBA,IND @ LAL,2026-12-21 19:00,Ivica Zubac,12+ rebounds,12h,6h,51.0,44.0,-7.0,45.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC21INDLAL-INDIZUBAC40-12
+2026-12-21 10:52,NBA,IND @ LAL,2026-12-21 19:00,Ivica Zubac,8+ rebounds,12h,6h,84.0,80.0,-4.0,78.9,Market moving toward model (edge shrinking),KXNBAREB-26DEC21INDLAL-INDIZUBAC40-8
+2026-12-21 10:52,NHL,CAR @ VGK,2026-12-21 19:00,Jack Eichel,1+ points,12h,6h,70.0,66.0,-4.0,65.7,Market moving toward model (edge shrinking),KXNHLPTS-26DEC21CARVGK-VGKJEICHEL9-1

@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-21 09:45 PT.
+Updated 2026-12-21 10:52 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-21 10:52 | CAR @ VGK | Jack Eichel | 1+ points | 12h → 6h | 70.0 → 66.0 | -4.0 | 65.7 | Market moving toward model (edge shrinking) |
+| 12-21 10:52 | IND @ LAL | Ivica Zubac | 8+ rebounds | 12h → 6h | 84.0 → 80.0 | -4.0 | 78.9 | Market moving toward model (edge shrinking) |
+| 12-21 10:52 | IND @ LAL | Ivica Zubac | 12+ rebounds | 12h → 6h | 51.0 → 44.0 | -7.0 | 45.4 | Market moving toward model (edge shrinking) |
 | 12-21 08:51 | MIL @ SA | Victor Wembanyama | 16+ rebounds | 12h → 6h | 22.0 → 18.0 | -4.0 | 24.1 | Market moving away from model (edge growing) |
 | 12-21 08:51 | MEM @ NO | Zion Williamson | 1+ threes | 12h → 6h | 32.0 → 36.0 | +4.0 | 39.8 | Market moving toward model (edge shrinking) |
 | 12-21 08:51 | MEM @ NO | Zion Williamson | 2+ assists | 12h → 6h | 84.0 → 80.0 | -4.0 | 80.5 | Market moving toward model (edge shrinking) |
@@ -151,38 +154,3 @@ Updated 2026-12-21 09:45 PT.
 | 12-19 12:38 | CHI @ DAL | Josh Giddey | 10+ points | 6h → 3h | 68.0 → 74.0 | +6.0 | 67.4 | Market moving away from model (edge growing) |
 | 12-19 12:38 | CHI @ DAL | Josh Giddey | 15+ points | 6h → 3h | 34.0 → 43.0 | +9.0 | 37.7 | Market moving away from model (edge growing) |
 | 12-19 11:38 | UTA @ EDM | Evan Bouchard | 1+ points | 3h → 1h | 69.0 → 73.0 | +4.0 | 73.9 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Coby White | 2+ threes | 6h → 3h | 75.0 → 71.0 | -4.0 | 70.7 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Coby White | 3+ threes | 6h → 3h | 52.0 → 47.0 | -5.0 | 47.8 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Coby White | 5+ threes | 6h → 3h | 18.0 → 14.0 | -4.0 | 15.7 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Donovan Clingan | 2+ assists | 6h → 3h | 68.0 → 63.0 | -5.0 | 69.2 | Market moving away from model (edge growing) |
-| 12-19 10:42 | POR @ CHA | Donovan Clingan | 4+ assists | 6h → 3h | 25.0 → 21.0 | -4.0 | 20.9 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Coby White | 2+ assists | 6h → 3h | 95.0 → 90.0 | -5.0 | 89.0 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Coby White | 4+ assists | 6h → 3h | 66.0 → 62.0 | -4.0 | 62.0 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Donovan Clingan | 10+ rebounds | 6h → 3h | 65.0 → 61.0 | -4.0 | 63.5 | Market moving away from model (edge growing) |
-| 12-19 10:42 | POR @ CHA | Coby White | 2+ rebounds | 6h → 3h | 87.0 → 83.0 | -4.0 | 83.4 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Moussa Diabaté | 8+ rebounds | 6h → 3h | 73.0 → 68.0 | -5.0 | 71.2 | Market moving away from model (edge growing) |
-| 12-19 10:42 | POR @ CHA | Moussa Diabaté | 12+ rebounds | 6h → 3h | 32.0 → 27.0 | -5.0 | 31.2 | Market moving away from model (edge growing) |
-| 12-19 10:42 | POR @ CHA | Coby White | 15+ points | 6h → 3h | 82.0 → 75.0 | -7.0 | 75.2 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Coby White | 20+ points | 6h → 3h | 64.0 → 49.0 | -15.0 | 51.7 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Coby White | 25+ points | 6h → 3h | 37.0 → 25.0 | -12.0 | 24.8 | Market moving toward model (edge shrinking) |
-| 12-19 10:42 | POR @ CHA | Coby White | 30+ points | 6h → 3h | 19.0 → 13.0 | -6.0 | 12.9 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 1+ assists | 12h → 6h | 99.0 → 42.0 | -57.0 | 45.0 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 2+ assists | 12h → 6h | 99.0 → 11.0 | -88.0 | 11.9 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 1+ assists | 12h → 6h | 99.0 → 60.0 | -39.0 | 63.9 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 2+ assists | 12h → 6h | 99.0 → 25.0 | -74.0 | 27.5 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 3+ assists | 12h → 6h | 99.0 → 8.0 | -91.0 | 9.9 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Will Smith | 1+ assists | 12h → 6h | 99.0 → 39.0 | -60.0 | 36.9 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Will Smith | 2+ assists | 12h → 6h | 99.0 → 10.0 | -89.0 | 7.3 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 1+ goals | 12h → 6h | 99.0 → 33.0 | -66.0 | 36.4 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 1+ goals | 12h → 6h | 99.0 → 50.0 | -49.0 | 46.0 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Will Smith | 1+ goals | 12h → 6h | 99.0 → 35.0 | -64.0 | 36.4 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 1+ points | 12h → 6h | 99.0 → 61.0 | -38.0 | 64.8 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 2+ points | 12h → 6h | 99.0 → 26.0 | -73.0 | 28.4 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Ivar Stenberg | 3+ points | 12h → 6h | 30.0 → 8.0 | -22.0 | 8.0 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 1+ points | 12h → 6h | 99.0 → 77.0 | -22.0 | 78.1 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 2+ points | 12h → 6h | 99.0 → 48.0 | -51.0 | 49.9 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 3+ points | 12h → 6h | 99.0 → 23.0 | -76.0 | 22.3 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Macklin Celebrini | 4+ points | 12h → 6h | 99.0 → 11.0 | -88.0 | 9.2 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Will Smith | 1+ points | 12h → 6h | 99.0 → 60.0 | -39.0 | 59.5 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Will Smith | 2+ points | 12h → 6h | 99.0 → 25.0 | -74.0 | 23.5 | Market moving toward model (edge shrinking) |
-| 12-19 10:02 | SJ @ VAN | Will Smith | 3+ points | 12h → 6h | 29.0 → 8.0 | -21.0 | 6.8 | Market moving toward model (edge shrinking) |
