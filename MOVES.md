@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-21 07:52 PT.
+Updated 2026-12-21 08:51 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-21 08:51 | MIL @ SA | Victor Wembanyama | 16+ rebounds | 12h → 6h | 22.0 → 18.0 | -4.0 | 24.1 | Market moving away from model (edge growing) |
+| 12-21 08:51 | MEM @ NO | Zion Williamson | 1+ threes | 12h → 6h | 32.0 → 36.0 | +4.0 | 39.8 | Market moving toward model (edge shrinking) |
+| 12-21 08:51 | MEM @ NO | Zion Williamson | 2+ assists | 12h → 6h | 84.0 → 80.0 | -4.0 | 80.5 | Market moving toward model (edge shrinking) |
+| 12-21 08:51 | MEM @ NO | Cedric Coward | 20+ points | 12h → 6h | 60.0 → 55.0 | -5.0 | 55.0 | Market moving toward model (edge shrinking) |
+| 12-21 08:51 | MEM @ NO | Cedric Coward | 25+ points | 12h → 6h | 35.0 → 29.0 | -6.0 | 31.2 | Market moving toward model (edge shrinking) |
 | 12-21 07:52 | CHI @ MIA | Norman Powell | 30+ points | 12h → 6h | 17.0 → 21.0 | +4.0 | 18.9 | Market moving away from model (edge growing) |
 | 12-21 07:52 | NY @ CLE | Karl-Anthony Towns | 12+ rebounds | 12h → 6h | 66.0 → 62.0 | -4.0 | 63.3 | Market moving toward model (edge shrinking) |
 | 12-21 07:52 | NY @ CLE | Karl-Anthony Towns | 8+ rebounds | 12h → 6h | 96.0 → 90.0 | -6.0 | 91.3 | Market moving toward model (edge shrinking) |
@@ -184,10 +189,3 @@ Updated 2026-12-21 07:52 PT.
 | 12-19 09:33 | LAL @ DEN | Jamal Murray | 6+ assists | 12h → 6h | 54.0 → 58.0 | +4.0 | 52.9 | Market moving away from model (edge growing) |
 | 12-19 09:33 | LAL @ DEN | Austin Reaves | 2+ rebounds | 12h → 6h | 95.0 → 91.0 | -4.0 | 88.2 | Market moving toward model (edge shrinking) |
 | 12-19 09:33 | LAL @ DEN | Luka Dončić | 35+ points | 12h → 6h | 43.0 → 47.0 | +4.0 | 48.0 | Market moving toward model (edge shrinking) |
-| 12-19 08:40 | UTA @ EDM | Leon Draisaitl | 1+ goals | 6h → 3h | 44.0 → 48.0 | +4.0 | 51.3 | Market moving toward model (edge shrinking) |
-| 12-19 08:40 | UTA @ EDM | Vincent Trocheck | 2+ points | 6h → 3h | 16.0 → 12.0 | -4.0 | 12.9 | Market moving toward model (edge shrinking) |
-| 12-19 08:40 | CHI @ DAL | Cooper Flagg | 1+ threes | 12h → 6h | 82.0 → 78.0 | -4.0 | 79.6 | Market moving toward model (edge shrinking) |
-| 12-19 08:40 | CHI @ DAL | Josh Giddey | 8+ assists | 12h → 6h | 65.0 → 59.0 | -6.0 | 58.5 | Market moving toward model (edge shrinking) |
-| 12-19 08:40 | CHI @ DAL | Norman Powell | 15+ points | 12h → 6h | 83.0 → 79.0 | -4.0 | 78.8 | Market moving toward model (edge shrinking) |
-| 12-19 08:40 | CHI @ DAL | Cooper Flagg | 35+ points | 12h → 6h | 27.0 → 31.0 | +4.0 | 27.5 | Market moving away from model (edge growing) |
-| 12-19 08:40 | CHI @ BUF | Kyle Monangai | 120+ rushing yards | 12h → 6h | 8.0 → 3.0 | -5.0 | 5.9 | Market moving away from model (edge growing) |

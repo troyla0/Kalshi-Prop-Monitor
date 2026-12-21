@@ -911,3 +911,8 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-21 07:52,NBA,NY @ CLE,2026-12-21 16:00,Karl-Anthony Towns,8+ rebounds,12h,6h,96.0,90.0,-6.0,91.3,Market moving toward model (edge shrinking),KXNBAREB-26DEC21NYKCLE-NYKKTOWNS32-8
 2026-12-21 07:52,NBA,NY @ CLE,2026-12-21 16:00,Karl-Anthony Towns,12+ rebounds,12h,6h,66.0,62.0,-4.0,63.3,Market moving toward model (edge shrinking),KXNBAREB-26DEC21NYKCLE-NYKKTOWNS32-12
 2026-12-21 07:52,NBA,CHI @ MIA,2026-12-21 16:30,Norman Powell,30+ points,12h,6h,17.0,21.0,4.0,18.9,Market moving away from model (edge growing),KXNBAPTS-26DEC21CHIMIA-CHINPOWELL24-30
+2026-12-21 08:51,NBA,MEM @ NO,2026-12-21 17:00,Cedric Coward,25+ points,12h,6h,35.0,29.0,-6.0,31.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC21MEMNOP-MEMCCOWARD23-25
+2026-12-21 08:51,NBA,MEM @ NO,2026-12-21 17:00,Cedric Coward,20+ points,12h,6h,60.0,55.0,-5.0,55.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC21MEMNOP-MEMCCOWARD23-20
+2026-12-21 08:51,NBA,MEM @ NO,2026-12-21 17:00,Zion Williamson,2+ assists,12h,6h,84.0,80.0,-4.0,80.5,Market moving toward model (edge shrinking),KXNBAAST-26DEC21MEMNOP-NOPZWILLIAMSON1-2
+2026-12-21 08:51,NBA,MEM @ NO,2026-12-21 17:00,Zion Williamson,1+ threes,12h,6h,32.0,36.0,4.0,39.8,Market moving toward model (edge shrinking),KXNBA3PT-26DEC21MEMNOP-NOPZWILLIAMSON1-1
+2026-12-21 08:51,NBA,MIL @ SA,2026-12-21 17:00,Victor Wembanyama,16+ rebounds,12h,6h,22.0,18.0,-4.0,24.1,Market moving away from model (edge growing),KXNBAREB-26DEC21MILSAS-SASVWEMBANYAMA1-16
