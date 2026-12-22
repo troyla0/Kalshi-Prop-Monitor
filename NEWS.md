@@ -1,20 +1,22 @@
 # Injury news vs line moves
 
-Updated 2026-12-22 05:39 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-22 06:54 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ points | over ↓ | 30% | 30% | +0 | just seen |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ points | over ↓ | 64% | 64% | +0 | just seen |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ goals | over ↓ | 2% | 2% | +0 | just seen |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ goals | over ↓ | 9% | 9% | +0 | just seen |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ goals | over ↓ | 40% | 40% | +0 | just seen |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ assists | over ↓ | 11% | 11% | +0 | just seen |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ assists | over ↓ | 42% | 42% | +0 | just seen |
-| 12-22 05:39 | WPG @ NSH | Elias Salomonsson (WPG, prop): Active → Day-To-Day | Elias Salomonsson 1+ goals | over ↓ | 5% | 5% | +0 | just seen |
+| 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 2+ goals | over ↓ | 2% | 2% | +0 | just seen |
+| 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 1+ goals | over ↓ | 20% | 20% | +0 | just seen |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ points | over ↓ | 30% | 28% | -2 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ points | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ goals | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ goals | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ assists | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ assists | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Elias Salomonsson (WPG, prop): Active → Day-To-Day | Elias Salomonsson 1+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-22 04:19 | TOR @ DET | Ben Chiarot (DET, prop): Active → Day-To-Day | Ben Chiarot 1+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 3+ points | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
 | 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
