@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-22 07:52 PT.
+Updated 2026-12-22 08:53 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -118,8 +118,3 @@ Updated 2026-12-22 07:52 PT.
 | 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 60+ rushing yards | 3h → 1h | 54.0 → 47.0 | -7.0 | 51.2 | Market moving away from model (edge growing) |
 | 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 70+ rushing yards | 3h → 1h | 42.0 → 37.0 | -5.0 | 35.6 | Market moving toward model (edge shrinking) |
 | 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 100+ rushing yards | 3h → 1h | 18.0 → 14.0 | -4.0 | 10.7 | Market moving toward model (edge shrinking) |
-| 12-20 08:25 | SEA @ COL | Jordan Eberle | 2+ points | 12h → 6h | 19.0 → 15.0 | -4.0 | 16.1 | Market moving toward model (edge shrinking) |
-| 12-20 08:25 | DET @ BOS | Jayson Tatum | 6+ assists | 12h → 6h | 55.0 → 59.0 | +4.0 | 61.5 | Market moving toward model (edge shrinking) |
-| 12-20 08:25 | DET @ BOS | Jayson Tatum | 6+ rebounds | 12h → 6h | 80.0 → 76.0 | -4.0 | 79.5 | Market moving away from model (edge growing) |
-| 12-20 08:25 | GS @ MIL | Stephen Curry | 2+ rebounds | 12h → 6h | 88.0 → 84.0 | -4.0 | 81.1 | Market moving toward model (edge shrinking) |
-| 12-20 08:25 | DET @ MIN | Kirk Cousins | 150+ passing yards | 12h → 6h | 93.0 → 97.0 | +4.0 | 93.8 | Market moving away from model (edge growing) |
