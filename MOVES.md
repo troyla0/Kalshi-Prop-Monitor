@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-22 04:19 PT.
+Updated 2026-12-22 05:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -161,6 +161,3 @@ Updated 2026-12-22 04:19 PT.
 | 12-20 06:28 | IND @ TEN | Jonathan Taylor | 20+ receiving yards | 6h → 3h | 58.0 → 54.0 | -4.0 | 57.0 | Market moving away from model (edge growing) |
 | 12-20 06:28 | IND @ TEN | Jonathan Taylor | 25+ receiving yards | 6h → 3h | 48.0 → 41.0 | -7.0 | 45.5 | Market moving away from model (edge growing) |
 | 12-20 06:28 | IND @ TEN | Jonathan Taylor | 30+ receiving yards | 6h → 3h | 40.0 → 34.0 | -6.0 | 36.6 | Market moving toward model (edge shrinking) |
-| 12-20 05:26 | DAL @ WPG | Jason Robertson | 3+ points | 12h → 6h | 17.0 → 13.0 | -4.0 | 14.2 | Market moving toward model (edge shrinking) |
-| 12-20 05:26 | DAL @ WPG | Jason Robertson | 4+ points | 12h → 6h | 11.0 → 5.0 | -6.0 | 5.4 | Market moving toward model (edge shrinking) |
-| 12-20 05:26 | TB @ DET | Nikita Kucherov | 4+ points | 12h → 6h | 10.0 → 6.0 | -4.0 | 5.3 | Market moving toward model (edge shrinking) |

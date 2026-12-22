@@ -1,21 +1,30 @@
 # Injury news vs line moves
 
-Updated 2026-12-22 04:19 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-22 05:39 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-22 04:19 | TOR @ DET | Ben Chiarot (DET, prop): Active → Day-To-Day | Ben Chiarot 1+ goals | over ↓ | 5% | 5% | +0 | just seen |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 3+ points | over ↓ | 7% | 7% | +0 | just seen |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ points | over ↓ | 21% | 21% | +0 | just seen |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ points | over ↓ | 57% | 57% | +0 | just seen |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 3+ goals | over ↓ | 1% | 1% | +0 | just seen |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ goals | over ↓ | 5% | 5% | +0 | just seen |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ goals | over ↓ | 28% | 28% | +0 | just seen |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ assists | over ↓ | 10% | 10% | +0 | just seen |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ assists | over ↓ | 40% | 40% | +0 | just seen |
-| 12-22 04:19 | BUF @ PIT | Beck Malenstyn (BUF, prop): Active → Day-To-Day | Beck Malenstyn 1+ goals | over ↓ | 10% | 10% | +0 | just seen |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ points | over ↓ | 30% | 30% | +0 | just seen |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ points | over ↓ | 64% | 64% | +0 | just seen |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ goals | over ↓ | 2% | 2% | +0 | just seen |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ goals | over ↓ | 9% | 9% | +0 | just seen |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ goals | over ↓ | 40% | 40% | +0 | just seen |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ assists | over ↓ | 11% | 11% | +0 | just seen |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ assists | over ↓ | 42% | 42% | +0 | just seen |
+| 12-22 05:39 | WPG @ NSH | Elias Salomonsson (WPG, prop): Active → Day-To-Day | Elias Salomonsson 1+ goals | over ↓ | 5% | 5% | +0 | just seen |
+| 12-22 04:19 | TOR @ DET | Ben Chiarot (DET, prop): Active → Day-To-Day | Ben Chiarot 1+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 3+ points | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ points | over ↓ | 57% | 56% | -1 | **NOT PRICED YET** |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 3+ goals | over ↓ | 1% | 1% | +0 | **NOT PRICED YET** |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ goals | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ assists | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ assists | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
+| 12-22 04:19 | BUF @ PIT | Beck Malenstyn (BUF, prop): Active → Day-To-Day | Beck Malenstyn 1+ goals | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 5+ points | over ↑ | 91% | 84% | -7 | game started |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 20+ points | over ↑ | 10% | 8% | -2 | game started |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 15+ points | over ↑ | 28% | 24% | -4 | game started |
@@ -1034,88 +1043,3 @@ Updated 2026-12-22 04:19 PT. Status changes in the last 48h for star prop player
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 3+ threes | over ↓ | 26% | 24% | -2 | game started |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ threes | over ↓ | 50% | 48% | -2 | game started |
 | 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 1+ threes | over ↓ | 82% | 78% | -4 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 90+ receiving yards | over ↓ | 12% | 11% | -1 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 80+ receiving yards | over ↓ | 16% | 16% | +0 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 70+ receiving yards | over ↓ | 23% | 23% | +0 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 60+ receiving yards | over ↓ | 31% | 33% | +2 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 50+ receiving yards | over ↓ | 43% | 44% | +1 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 45+ receiving yards | over ↓ | 50% | 51% | +1 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 40+ receiving yards | over ↓ | 56% | 57% | +1 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 30+ receiving yards | over ↓ | 69% | 70% | +1 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 25+ receiving yards | over ↓ | 77% | 76% | -1 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 20+ receiving yards | over ↓ | 84% | 82% | -2 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 15+ receiving yards | over ↓ | 92% | 87% | -5 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 120+ receiving yards | over ↓ | 5% | 4% | -1 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 110+ receiving yards | over ↓ | 6% | 6% | +0 | game started |
-| 12-20 05:26 | DET @ MIN | T.J. Hockenson (MIN, prop): Active → Questionable | T.J. Hockenson 100+ receiving yards | over ↓ | 8% | 8% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Jalen Duren (DET, prop): Active → Day-To-Day | Jalen Duren 20+ points | over ↓ | 5% | 6% | +1 | game started |
-| 12-20 05:26 | DET @ BOS | Jalen Duren (DET, prop): Active → Day-To-Day | Jalen Duren 15+ points | over ↓ | 17% | 17% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Jalen Duren (DET, prop): Active → Day-To-Day | Jalen Duren 10+ points | over ↓ | 46% | 51% | +5 | game started |
-| 12-20 05:26 | DET @ BOS | Jalen Duren (DET, prop): Active → Day-To-Day | Jalen Duren 5+ points | over ↓ | 82% | 84% | +2 | game started |
-| 12-20 05:26 | DET @ BOS | Jalen Duren (DET, prop): Active → Day-To-Day | Jalen Duren 8+ rebounds | over ↓ | 31% | 34% | +3 | game started |
-| 12-20 05:26 | DET @ BOS | Jalen Duren (DET, prop): Active → Day-To-Day | Jalen Duren 6+ rebounds | over ↓ | 55% | 60% | +5 | game started |
-| 12-20 05:26 | DET @ BOS | Jalen Duren (DET, prop): Active → Day-To-Day | Jalen Duren 4+ rebounds | over ↓ | 80% | 83% | +3 | game started |
-| 12-20 05:26 | DET @ BOS | Jalen Duren (DET, prop): Active → Day-To-Day | Jalen Duren 2+ rebounds | over ↓ | 97% | 97% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 20+ points | over ↓ | 5% | 6% | +1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 15+ points | over ↓ | 17% | 17% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 10+ points | over ↓ | 46% | 51% | +5 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 5+ points | over ↓ | 82% | 84% | +2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 20+ points | over ↓ | 17% | 17% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 15+ points | over ↓ | 40% | 41% | +1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 10+ points | over ↓ | 71% | 72% | +1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 20+ points | over ↓ | 15% | 13% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 15+ points | over ↓ | 38% | 35% | -3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 10+ points | over ↓ | 69% | 67% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 25+ points | over ↓ | 11% | 10% | -1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 20+ points | over ↓ | 28% | 25% | -3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 15+ points | over ↓ | 56% | 53% | -3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 10+ points | over ↓ | 84% | 81% | -3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 20+ points | over ↓ | 8% | 7% | -1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 15+ points | over ↓ | 26% | 24% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 10+ points | over ↓ | 62% | 60% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 8+ rebounds | over ↓ | 31% | 34% | +3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 6+ rebounds | over ↓ | 55% | 60% | +5 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 4+ rebounds | over ↓ | 80% | 83% | +3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Jalen Duren 2+ rebounds | over ↓ | 97% | 97% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 8+ rebounds | over ↓ | 25% | 24% | -1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 6+ rebounds | over ↓ | 50% | 49% | -1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 4+ rebounds | over ↓ | 79% | 79% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 2+ rebounds | over ↓ | 97% | 97% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 6+ rebounds | over ↓ | 6% | 5% | -1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ rebounds | over ↓ | 25% | 23% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ rebounds | over ↓ | 68% | 68% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 8+ rebounds | over ↓ | 6% | 4% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 6+ rebounds | over ↓ | 18% | 15% | -3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 4+ rebounds | over ↓ | 47% | 43% | -4 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 2+ rebounds | over ↓ | 84% | 82% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 8+ rebounds | over ↓ | 55% | 55% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 6+ rebounds | over ↓ | 78% | 79% | +1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 4+ rebounds | over ↓ | 95% | 94% | -1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 12+ rebounds | over ↓ | 16% | 17% | +1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 10+ rebounds | over ↓ | 34% | 32% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 6+ assists | over ↓ | 6% | 3% | -3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ assists | over ↓ | 21% | 20% | -1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ assists | over ↓ | 65% | 65% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 8+ assists | over ↓ | 16% | 14% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 6+ assists | over ↓ | 40% | 37% | -3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 4+ assists | over ↓ | 72% | 69% | -3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 2+ assists | over ↓ | 97% | 94% | -3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 8+ assists | over ↓ | 22% | 19% | -3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 6+ assists | over ↓ | 48% | 48% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 4+ assists | over ↓ | 77% | 77% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Ausar Thompson 2+ assists | over ↓ | 97% | 97% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 5+ threes | over ↓ | 18% | 17% | -1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 4+ threes | over ↓ | 32% | 33% | +1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 3+ threes | over ↓ | 53% | 54% | +1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 2+ threes | over ↓ | 75% | 75% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Duncan Robinson 1+ threes | over ↓ | 93% | 93% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 5+ threes | over ↓ | 12% | 11% | -1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 4+ threes | over ↓ | 23% | 24% | +1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 3+ threes | over ↓ | 41% | 44% | +3 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 2+ threes | over ↓ | 67% | 67% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | Daniss Jenkins 1+ threes | over ↓ | 89% | 89% | +0 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 5+ threes | over ↓ | 5% | 3% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 4+ threes | over ↓ | 10% | 8% | -2 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 3+ threes | over ↓ | 22% | 23% | +1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 2+ threes | over ↓ | 46% | 45% | -1 | game started |
-| 12-20 05:26 | DET @ BOS | Isaiah Joe (DET, prop): Out → Active | John Collins 1+ threes | over ↓ | 77% | 77% | +0 | game started |

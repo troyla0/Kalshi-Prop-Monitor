@@ -12573,5 +12573,48 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "sog|WPG @ NSH|2026-12-22 17:00|markscheifele|0.5|over",
+  "ticker": null,
+  "side": "over",
+  "kind": "SAFEST",
+  "source": "book",
+  "start_pt": "2026-12-22 17:00",
+  "added": "2026-12-22T13:39:43.302327+00:00",
+  "result": "Pending",
+  "row": [
+   "12/22/2026",
+   "NHL",
+   "WPG @ NSH",
+   "Shots on Goal",
+   "Mark Scheifele Over 0.5 Shots on Goal",
+   "Over",
+   "-800",
+   "Sportsbook API",
+   "Sportsbook API",
+   "",
+   "6",
+   "Not Placed",
+   "DK",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 12h before start (game Dec 22 5:00 PM PT). DK -800 (implied 88.9%); books no-vig 86.2% across 5 books; model 87.8%; this side hit in 14 of last 15 games. Price is +2.7 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.62. Auto-added; not placed.",
+   "INDOOR",
+   "https://sportsbook.draftkings.com/event/35236806?outcomes=0QA399400234%232413530548_13L42133Q11830375122Q20"
+  ],
+  "book_pct": 86.2,
+  "books": 5,
+  "grade": {
+   "league": "NHL",
+   "player": "Mark Scheifele",
+   "line": 0.5,
+   "side": "over",
+   "stat": "shotsTotal"
+  }
  }
 ]
