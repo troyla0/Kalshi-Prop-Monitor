@@ -959,3 +959,7 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-21 17:01,NFL,NE @ KC,2026-12-21 17:15,Patrick Mahomes,20+ rushing yards,3h,1h,15.0,20.0,5.0,20.3,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC21NEKC-KCPMAHOMES15-20
 2026-12-21 17:01,NFL,NE @ KC,2026-12-21 17:15,Patrick Mahomes,15+ rushing yards,3h,1h,24.0,29.0,5.0,31.5,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC21NEKC-KCPMAHOMES15-15
 2026-12-21 17:01,NFL,NE @ KC,2026-12-21 17:15,Patrick Mahomes,10+ rushing yards,3h,1h,38.0,44.0,6.0,47.4,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC21NEKC-KCPMAHOMES15-10
+2026-12-21 18:05,NBA,IND @ LAL,2026-12-21 19:00,Luka Dončić,40+ points,3h,1h,26.0,30.0,4.0,30.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC21INDLAL-LALLDONCIC77-40
+2026-12-21 18:05,NBA,IND @ LAL,2026-12-21 19:00,Luka Dončić,35+ points,3h,1h,47.0,51.0,4.0,50.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC21INDLAL-LALLDONCIC77-35
+2026-12-21 18:05,NBA,IND @ LAL,2026-12-21 19:00,Andrew Nembhard,10+ assists,3h,1h,35.0,39.0,4.0,33.4,Market moving away from model (edge growing),KXNBAAST-26DEC21INDLAL-INDANEMBHARD2-10
+2026-12-21 18:05,NBA,IND @ LAL,2026-12-21 19:00,Andrew Nembhard,8+ assists,3h,1h,60.0,64.0,4.0,59.0,Market moving away from model (edge growing),KXNBAAST-26DEC21INDLAL-INDANEMBHARD2-8

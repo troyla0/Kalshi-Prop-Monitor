@@ -1,28 +1,28 @@
 # Injury news vs line moves
 
-Updated 2026-12-21 17:01 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-21 18:05 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 5+ points | over ↑ | 91% | 88% | -3 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 5+ points | over ↑ | 91% | 89% | -2 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 20+ points | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 15+ points | over ↑ | 28% | 26% | -2 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 10+ points | over ↑ | 57% | 55% | -2 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 20+ points | over ↑ | 24% | 32% | +8 | priced in |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 15+ points | over ↑ | 58% | 59% | +1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 10+ points | over ↑ | 81% | 84% | +3 | priced in |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 5+ points | over ↑ | 86% | 83% | -3 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 5+ points | over ↑ | 86% | 84% | -2 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 15+ points | over ↑ | 18% | 19% | +1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 10+ points | over ↑ | 48% | 47% | -1 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 10+ points | over ↑ | 48% | 49% | +1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 20+ points | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 15+ points | over ↑ | 31% | 32% | +1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 10+ points | over ↑ | 66% | 62% | -4 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 25+ points | over ↑ | 26% | 26% | +0 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 20+ points | over ↑ | 49% | 50% | +1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 15+ points | over ↑ | 78% | 75% | -3 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 10+ points | over ↑ | 95% | 93% | -2 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 25+ points | over ↑ | 26% | 17% | -9 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 20+ points | over ↑ | 49% | 35% | -14 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 15+ points | over ↑ | 78% | 62% | -16 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 10+ points | over ↑ | 95% | 88% | -7 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 8+ rebounds | over ↑ | 14% | 15% | +1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 6+ rebounds | over ↑ | 35% | 37% | +2 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 4+ rebounds | over ↑ | 68% | 68% | +0 | **NOT PRICED YET** |
@@ -33,57 +33,57 @@ Updated 2026-12-21 17:01 PT. Status changes in the last 48h for star prop player
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 2+ rebounds | over ↑ | 96% | 94% | -2 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 8+ rebounds | over ↑ | 5% | 3% | -2 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 6+ rebounds | over ↑ | 15% | 13% | -2 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 4+ rebounds | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 2+ rebounds | over ↑ | 83% | 81% | -2 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 4+ rebounds | over ↑ | 41% | 40% | -1 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 2+ rebounds | over ↑ | 83% | 82% | -1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 8+ rebounds | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 6+ rebounds | over ↑ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 6+ rebounds | over ↑ | 37% | 32% | -5 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 4+ rebounds | over ↑ | 65% | 69% | +4 | priced in |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 2+ rebounds | over ↑ | 94% | 93% | -1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 8+ rebounds | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 6+ rebounds | over ↑ | 44% | 45% | +1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 4+ rebounds | over ↑ | 75% | 76% | +1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 2+ rebounds | over ↑ | 97% | 96% | -1 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 8+ rebounds | over ↑ | 20% | 13% | -7 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 6+ rebounds | over ↑ | 44% | 34% | -10 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 4+ rebounds | over ↑ | 75% | 67% | -8 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 2+ rebounds | over ↑ | 97% | 93% | -4 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 6+ assists | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 4+ assists | over ↑ | 33% | 35% | +2 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 4+ assists | over ↑ | 33% | 37% | +4 | priced in |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 2+ assists | over ↑ | 84% | 78% | -6 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 6+ assists | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 6+ assists | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 4+ assists | over ↑ | 49% | 57% | +8 | priced in |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 2+ assists | over ↑ | 78% | 90% | +12 | priced in |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 6+ assists | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 4+ assists | over ↑ | 27% | 25% | -2 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 2+ assists | over ↑ | 71% | 68% | -3 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 6+ assists | over ↑ | 3% | 2% | -1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 4+ assists | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 4+ assists | over ↑ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 2+ assists | over ↑ | 51% | 51% | +0 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 8+ assists | over ↑ | 9% | 11% | +2 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 6+ assists | over ↑ | 25% | 30% | +5 | priced in |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 4+ assists | over ↑ | 61% | 63% | +2 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 2+ assists | over ↑ | 95% | 92% | -3 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 8+ assists | over ↑ | 9% | 7% | -2 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 6+ assists | over ↑ | 25% | 21% | -4 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 4+ assists | over ↑ | 61% | 53% | -8 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 2+ assists | over ↑ | 95% | 88% | -7 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 5+ threes | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 4+ threes | over ↑ | 23% | 25% | +2 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 3+ threes | over ↑ | 41% | 45% | +4 | priced in |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 4+ threes | over ↑ | 23% | 26% | +3 | priced in |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 3+ threes | over ↑ | 41% | 46% | +5 | priced in |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 2+ threes | over ↑ | 67% | 69% | +2 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 1+ threes | over ↑ | 92% | 90% | -2 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 5+ threes | over ↑ | 12% | 5% | -7 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 5+ threes | over ↑ | 12% | 6% | -6 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 4+ threes | over ↑ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 3+ threes | over ↑ | 26% | 29% | +3 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 2+ threes | over ↑ | 50% | 53% | +3 | priced in |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 1+ threes | over ↑ | 84% | 81% | -3 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 2+ threes | over ↑ | 50% | 54% | +4 | priced in |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Keaton Wagler 1+ threes | over ↑ | 84% | 82% | -2 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 5+ threes | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 4+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 3+ threes | over ↑ | 27% | 28% | +1 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 2+ threes | over ↑ | 51% | 51% | +0 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 1+ threes | over ↑ | 82% | 80% | -2 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Kobe Sanders 1+ threes | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 5+ threes | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 4+ threes | over ↑ | 10% | 11% | +1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 3+ threes | over ↑ | 24% | 27% | +3 | priced in |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 2+ threes | over ↑ | 52% | 50% | -2 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 3+ threes | over ↑ | 24% | 26% | +2 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 2+ threes | over ↑ | 52% | 49% | -3 | **NOT PRICED YET** |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brook Lopez 1+ threes | over ↑ | 79% | 78% | -1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 5+ threes | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 4+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 3+ threes | over ↑ | 24% | 23% | -1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 2+ threes | over ↑ | 49% | 48% | -1 | **NOT PRICED YET** |
-| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 1+ threes | over ↑ | 83% | 78% | -5 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 5+ threes | over ↑ | 5% | 3% | -2 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 4+ threes | over ↑ | 11% | 9% | -2 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 3+ threes | over ↑ | 24% | 21% | -3 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 2+ threes | over ↑ | 49% | 43% | -6 | **NOT PRICED YET** |
+| 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Brandon Ingram 1+ threes | over ↑ | 83% | 76% | -7 | **NOT PRICED YET** |
 | 12-21 11:48 | MIL @ SA | Kyle Kuzma (MIL, prop): Active → Out | Ryan Rollins 20+ points | over ↑ | 32% | 32% | +0 | game started |
 | 12-21 11:48 | MIL @ SA | Kyle Kuzma (MIL, prop): Active → Out | Ryan Rollins 15+ points | over ↑ | 54% | 57% | +3 | game started |
 | 12-21 11:48 | MIL @ SA | Kyle Kuzma (MIL, prop): Active → Out | Ryan Rollins 10+ points | over ↑ | 80% | 83% | +3 | game started |
@@ -372,25 +372,25 @@ Updated 2026-12-21 17:01 PT. Status changes in the last 48h for star prop player
 | 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 3+ threes | over ↓ | 17% | 18% | +1 | game started |
 | 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 2+ threes | over ↓ | 40% | 40% | +0 | game started |
 | 12-21 08:51 | MIL @ SA | Tyler Herro (MIL, prop): Out → Day-To-Day | Kyle Kuzma 1+ threes | over ↓ | 71% | 75% | +4 | game started |
-| 12-21 06:58 | UTA @ VAN | Elias Pettersson (#25) (VAN, prop): Out → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↑ | 7% | 5% | -2 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ points | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ points | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ points | over ↓ | 65% | 66% | +1 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ goals | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ goals | over ↓ | 11% | 9% | -2 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ goals | over ↓ | 37% | 38% | +1 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ assists | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
-| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ assists | over ↓ | 46% | 45% | -1 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 80+ receiving yards | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 70+ receiving yards | over ↓ | 10% | 7% | -3 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 60+ receiving yards | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 50+ receiving yards | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 40+ receiving yards | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 30+ receiving yards | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 25+ receiving yards | over ↓ | 47% | 43% | -4 | priced in |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 20+ receiving yards | over ↓ | 57% | 53% | -4 | priced in |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 15+ receiving yards | over ↓ | 65% | 62% | -3 | priced in |
-| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 10+ receiving yards | over ↓ | 75% | 72% | -3 | priced in |
+| 12-21 06:58 | UTA @ VAN | Elias Pettersson (#25) (VAN, prop): Out → Day-To-Day | Elias Pettersson (#25) 1+ goals | over ↑ | 7% | 5% | -2 | game started |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ points | over ↓ | 11% | 10% | -1 | game started |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ points | over ↓ | 30% | 29% | -1 | game started |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ points | over ↓ | 65% | 66% | +1 | game started |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 3+ goals | over ↓ | 3% | 3% | +0 | game started |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ goals | over ↓ | 11% | 9% | -2 | game started |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ goals | over ↓ | 37% | 38% | +1 | game started |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 2+ assists | over ↓ | 12% | 13% | +1 | game started |
+| 12-21 06:58 | UTA @ VAN | Logan Cooley (UTA, prop): Active → Day-To-Day | Logan Cooley 1+ assists | over ↓ | 46% | 45% | -1 | game started |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 80+ receiving yards | over ↓ | 5% | 4% | -1 | game started |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 70+ receiving yards | over ↓ | 10% | 7% | -3 | game started |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 60+ receiving yards | over ↓ | 13% | 11% | -2 | game started |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 50+ receiving yards | over ↓ | 19% | 17% | -2 | game started |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 40+ receiving yards | over ↓ | 27% | 26% | -1 | game started |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 30+ receiving yards | over ↓ | 39% | 38% | -1 | game started |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 25+ receiving yards | over ↓ | 47% | 43% | -4 | game started |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 20+ receiving yards | over ↓ | 57% | 53% | -4 | game started |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 15+ receiving yards | over ↓ | 65% | 62% | -3 | game started |
+| 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 10+ receiving yards | over ↓ | 75% | 72% | -3 | game started |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 30+ points | over ↑ | 11% | 10% | -1 | game started |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 25+ points | over ↑ | 27% | 26% | -1 | game started |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 20+ points | over ↑ | 51% | 53% | +2 | game started |
