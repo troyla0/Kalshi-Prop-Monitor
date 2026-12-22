@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-21 23:04 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-22 01:25 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -1305,81 +1305,3 @@ Updated 2026-12-21 23:04 PT. Status changes in the last 48h for star prop player
 | 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 2+ goals | over ↓ | 3% | 4% | +1 | game started |
 | 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 1+ goals | over ↓ | 20% | 17% | -3 | game started |
 | 12-20 03:37 | LA @ BUF | Jason Zucker (BUF, prop): Active → Day-To-Day | Jason Zucker 1+ assists | over ↓ | 26% | 25% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 25+ points | over ↓ | 15% | 13% | -2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 20+ points | over ↓ | 38% | 33% | -5 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 15+ points | over ↓ | 64% | 61% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 10+ points | over ↓ | 88% | 86% | -2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 25+ points | over ↓ | 11% | 10% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 20+ points | over ↓ | 28% | 25% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 15+ points | over ↓ | 57% | 52% | -5 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 10+ points | over ↓ | 83% | 80% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 20+ points | over ↓ | 9% | 7% | -2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 15+ points | over ↓ | 27% | 22% | -5 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 10+ points | over ↓ | 59% | 51% | -8 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 25+ points | over ↓ | 21% | 16% | -5 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 20+ points | over ↓ | 46% | 38% | -8 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 15+ points | over ↓ | 74% | 69% | -5 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 10+ points | over ↓ | 93% | 89% | -4 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 30+ points | over ↑ | 17% | 18% | +1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 25+ points | over ↑ | 39% | 42% | +3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 20+ points | over ↑ | 66% | 68% | +2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 15+ points | over ↑ | 87% | 88% | +1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 6+ rebounds | over ↓ | 6% | 5% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 4+ rebounds | over ↓ | 25% | 22% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 2+ rebounds | over ↓ | 70% | 67% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 8+ rebounds | over ↓ | 16% | 13% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 6+ rebounds | over ↓ | 38% | 34% | -4 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 4+ rebounds | over ↓ | 71% | 66% | -5 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 2+ rebounds | over ↓ | 94% | 92% | -2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 8+ rebounds | over ↓ | 33% | 25% | -8 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 6+ rebounds | over ↓ | 58% | 48% | -10 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 4+ rebounds | over ↓ | 84% | 77% | -7 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 10+ rebounds | over ↓ | 15% | 12% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 8+ rebounds | over ↓ | 42% | 38% | -4 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 6+ rebounds | over ↓ | 68% | 67% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 4+ rebounds | over ↓ | 88% | 88% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 12+ rebounds | over ↓ | 9% | 7% | -2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 10+ rebounds | over ↓ | 22% | 19% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 8+ rebounds | over ↑ | 78% | 79% | +1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 6+ rebounds | over ↑ | 91% | 91% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 14+ rebounds | over ↑ | 21% | 20% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 12+ rebounds | over ↑ | 38% | 37% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 10+ rebounds | over ↑ | 58% | 60% | +2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 8+ assists | over ↓ | 59% | 62% | +3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 6+ assists | over ↓ | 81% | 84% | +3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 4+ assists | over ↓ | 95% | 95% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 12+ assists | over ↓ | 16% | 19% | +3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 10+ assists | over ↓ | 34% | 39% | +5 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 8+ assists | over ↓ | 9% | 7% | -2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 6+ assists | over ↓ | 26% | 25% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 4+ assists | over ↓ | 60% | 57% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 2+ assists | over ↓ | 90% | 90% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 6+ assists | over ↓ | 3% | 3% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 4+ assists | over ↓ | 12% | 9% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 2+ assists | over ↓ | 50% | 47% | -3 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 6+ assists | over ↓ | 11% | 10% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 4+ assists | over ↓ | 37% | 36% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 2+ assists | over ↓ | 79% | 78% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 6+ assists | over ↑ | 6% | 5% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 4+ assists | over ↑ | 26% | 25% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 2+ assists | over ↑ | 70% | 70% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 5+ threes | over ↓ | 11% | 9% | -2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 4+ threes | over ↓ | 21% | 20% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 3+ threes | over ↓ | 40% | 38% | -2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 2+ threes | over ↓ | 64% | 64% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 1+ threes | over ↓ | 87% | 88% | +1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 5+ threes | over ↓ | 10% | 9% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 4+ threes | over ↓ | 20% | 20% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 3+ threes | over ↓ | 38% | 39% | +1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 2+ threes | over ↓ | 63% | 63% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Kyshawn George 1+ threes | over ↓ | 87% | 87% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 5+ threes | over ↓ | 2% | 3% | +1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 4+ threes | over ↓ | 5% | 5% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 3+ threes | over ↓ | 14% | 13% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 2+ threes | over ↓ | 33% | 32% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 1+ threes | over ↓ | 67% | 67% | +0 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 5+ threes | over ↓ | 3% | 2% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 4+ threes | over ↓ | 7% | 6% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 3+ threes | over ↓ | 17% | 16% | -1 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 2+ threes | over ↓ | 40% | 38% | -2 | game started |
-| 12-20 00:46 | WSH @ BKN | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 1+ threes | over ↓ | 72% | 71% | -1 | game started |
