@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-22 13:40 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-22 14:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -12,12 +12,12 @@ Updated 2026-12-22 13:40 PT. Status changes in the last 48h for star prop player
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ points | over ↓ | 74% | 70% | -4 | priced in |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 8+ rebounds | over ↓ | 32% | 29% | -3 | priced in |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ rebounds | over ↓ | 55% | 53% | -2 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ rebounds | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ rebounds | over ↓ | 15% | 11% | -4 | priced in |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ rebounds | over ↓ | 15% | 12% | -3 | priced in |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ assists | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ assists | over ↓ | 43% | 41% | -2 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 5+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ threes | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 3+ threes | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ threes | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
@@ -698,111 +698,3 @@ Updated 2026-12-22 13:40 PT. Status changes in the last 48h for star prop player
 | 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 3+ threes | over ↑ | 26% | 26% | +0 | game started |
 | 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 2+ threes | over ↑ | 50% | 50% | +0 | game started |
 | 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 1+ threes | over ↑ | 81% | 81% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 10+ points | over ↑ | 94% | 94% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 5+ points | over ↑ | 78% | 78% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 15+ points | over ↑ | 14% | 14% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 10+ points | over ↑ | 43% | 43% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 20+ points | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 15+ points | over ↑ | 24% | 24% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 10+ points | over ↑ | 58% | 58% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 25+ points | over ↑ | 8% | 8% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 20+ points | over ↑ | 21% | 21% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 15+ points | over ↑ | 45% | 45% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 10+ points | over ↑ | 75% | 75% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 35+ points | over ↑ | 20% | 20% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 30+ points | over ↑ | 43% | 43% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 25+ points | over ↑ | 67% | 67% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 20+ points | over ↑ | 86% | 86% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 25+ points | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 20+ points | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 15+ points | over ↑ | 44% | 44% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 10+ points | over ↑ | 76% | 76% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 5+ points | over ↑ | 74% | 74% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 15+ points | over ↑ | 12% | 12% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 10+ points | over ↑ | 35% | 35% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 30+ points | over ↑ | 10% | 10% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 25+ points | over ↑ | 24% | 24% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 20+ points | over ↑ | 49% | 49% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 15+ points | over ↑ | 76% | 76% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 8+ rebounds | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 6+ rebounds | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 4+ rebounds | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 2+ rebounds | over ↑ | 62% | 62% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 6+ rebounds | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 4+ rebounds | over ↑ | 24% | 24% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 2+ rebounds | over ↑ | 63% | 63% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 6+ rebounds | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 4+ rebounds | over ↑ | 38% | 38% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 2+ rebounds | over ↑ | 79% | 79% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 8+ rebounds | over ↑ | 90% | 90% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 16+ rebounds | over ↑ | 19% | 19% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 14+ rebounds | over ↑ | 35% | 35% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 12+ rebounds | over ↑ | 55% | 55% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 10+ rebounds | over ↑ | 74% | 74% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 6+ rebounds | over ↑ | 8% | 8% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 4+ rebounds | over ↑ | 30% | 30% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 2+ rebounds | over ↑ | 73% | 73% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 8+ rebounds | over ↑ | 16% | 16% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 6+ rebounds | over ↑ | 35% | 35% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 4+ rebounds | over ↑ | 65% | 65% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 2+ rebounds | over ↑ | 88% | 88% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 8+ rebounds | over ↑ | 61% | 61% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 6+ rebounds | over ↑ | 83% | 83% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 4+ rebounds | over ↑ | 95% | 95% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 12+ rebounds | over ↑ | 20% | 20% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 10+ rebounds | over ↑ | 39% | 39% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 6+ assists | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 4+ assists | over ↑ | 15% | 15% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 2+ assists | over ↑ | 52% | 52% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 6+ assists | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 4+ assists | over ↑ | 34% | 34% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 2+ assists | over ↑ | 76% | 76% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 6+ assists | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 4+ assists | over ↑ | 17% | 17% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 2+ assists | over ↑ | 60% | 60% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 8+ assists | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 6+ assists | over ↑ | 45% | 45% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 4+ assists | over ↑ | 76% | 76% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 2+ assists | over ↑ | 97% | 97% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 8+ assists | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 6+ assists | over ↑ | 81% | 81% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 4+ assists | over ↑ | 95% | 95% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 12+ assists | over ↑ | 17% | 17% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 10+ assists | over ↑ | 34% | 34% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 8+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 6+ assists | over ↑ | 15% | 15% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 4+ assists | over ↑ | 45% | 45% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 2+ assists | over ↑ | 86% | 86% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 5+ threes | over ↑ | 2% | 2% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 5+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 4+ threes | over ↑ | 15% | 15% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 3+ threes | over ↑ | 30% | 30% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 2+ threes | over ↑ | 56% | 56% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Ryan Conwell 1+ threes | over ↑ | 81% | 81% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 4+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 3+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 2+ threes | over ↑ | 31% | 31% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Pelle Larsson 1+ threes | over ↑ | 63% | 63% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 6+ threes | over ↑ | 15% | 15% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 5+ threes | over ↑ | 28% | 28% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 4+ threes | over ↑ | 45% | 45% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 3+ threes | over ↑ | 66% | 66% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Klay Thompson 2+ threes | over ↑ | 84% | 84% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 4+ threes | over ↑ | 2% | 2% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 3+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 2+ threes | over ↑ | 10% | 10% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Giannis Antetokounmpo 1+ threes | over ↑ | 38% | 38% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 5+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 4+ threes | over ↑ | 14% | 14% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 3+ threes | over ↑ | 30% | 30% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 2+ threes | over ↑ | 55% | 55% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Davion Mitchell 1+ threes | over ↑ | 82% | 82% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 5+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 4+ threes | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 3+ threes | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 2+ threes | over ↑ | 39% | 39% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bobby Portis 1+ threes | over ↑ | 72% | 72% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 4+ threes | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 3+ threes | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 2+ threes | over ↑ | 33% | 33% | +0 | game started |
-| 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 1+ threes | over ↑ | 67% | 67% | +0 | game started |
