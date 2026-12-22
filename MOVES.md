@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-22 10:54 PT.
+Updated 2026-12-22 11:53 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-22 11:53 | TOR @ WSH | Trae Young | 20+ points | 6h → 3h | 38.0 → 33.0 | -5.0 | 30.0 | Market moving toward model (edge shrinking) |
 | 12-22 09:47 | SJ @ SEA | Brandon Montour | 1+ assists | 12h → 6h | 43.0 → 39.0 | -4.0 | 40.0 | Market moving toward model (edge shrinking) |
 | 12-22 09:47 | SJ @ SEA | Jordan Eberle | 1+ assists | 12h → 6h | 45.0 → 40.0 | -5.0 | 41.7 | Market moving toward model (edge shrinking) |
 | 12-22 09:47 | SJ @ SEA | Jordan Eberle | 2+ assists | 12h → 6h | 15.0 → 10.0 | -5.0 | 10.0 | Market moving toward model (edge shrinking) |
@@ -92,11 +93,3 @@ Updated 2026-12-22 10:54 PT.
 | 12-20 12:13 | OKC @ ATL | Isaiah Hartenstein | 14+ rebounds | 6h → 3h | 32.0 → 28.0 | -4.0 | 26.5 | Market moving toward model (edge shrinking) |
 | 12-20 12:13 | OKC @ ATL | Isaiah Hartenstein | 16+ rebounds | 6h → 3h | 18.0 → 14.0 | -4.0 | 14.6 | Market moving toward model (edge shrinking) |
 | 12-20 12:13 | NYJ @ ARI | Garrett Wilson | 60+ receiving yards | 3h → 1h | 51.0 → 47.0 | -4.0 | 52.0 | Market moving away from model (edge growing) |
-| 12-20 11:21 | HOU @ TOR | Immanuel Quickley | 8+ assists | 3h → 1h | 45.0 → 41.0 | -4.0 | 43.8 | Market moving away from model (edge growing) |
-| 12-20 11:21 | HOU @ TOR | Immanuel Quickley | 6+ rebounds | 3h → 1h | 22.0 → 27.0 | +5.0 | 25.6 | Market moving toward model (edge shrinking) |
-| 12-20 11:21 | WSH @ BKN | Trae Young | 20+ points | 3h → 1h | 37.0 → 33.0 | -4.0 | 29.2 | Market moving toward model (edge shrinking) |
-| 12-20 11:21 | SAC @ MIA | Darius Acuff Jr. | 10+ assists | 6h → 3h | 24.0 → 20.0 | -4.0 | 18.4 | Market moving toward model (edge shrinking) |
-| 12-20 11:21 | SAC @ MIA | Giannis Antetokounmpo | 12+ rebounds | 6h → 3h | 61.0 → 56.0 | -5.0 | 58.9 | Market moving away from model (edge growing) |
-| 12-20 11:21 | SAC @ MIA | Giannis Antetokounmpo | 14+ rebounds | 6h → 3h | 41.0 → 35.0 | -6.0 | 39.3 | Market moving away from model (edge growing) |
-| 12-20 11:21 | SAC @ MIA | Darius Acuff Jr. | 25+ points | 6h → 3h | 51.0 → 47.0 | -4.0 | 45.6 | Market moving toward model (edge shrinking) |
-| 12-20 11:21 | SAC @ MIA | Darius Acuff Jr. | 35+ points | 6h → 3h | 15.0 → 11.0 | -4.0 | 11.3 | Market moving toward model (edge shrinking) |

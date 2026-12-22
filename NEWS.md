@@ -1,27 +1,27 @@
 # Injury news vs line moves
 
-Updated 2026-12-22 10:54 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-22 11:53 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 25+ points | over ↓ | 7% | 7% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 20+ points | over ↓ | 19% | 19% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 15+ points | over ↓ | 45% | 45% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ points | over ↓ | 74% | 74% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 8+ rebounds | over ↓ | 32% | 32% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ rebounds | over ↓ | 55% | 55% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ assists | over ↓ | 8% | 8% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ assists | over ↓ | 43% | 43% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ threes | over ↓ | 15% | 15% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 3+ threes | over ↓ | 30% | 30% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ threes | over ↓ | 54% | 54% | +0 | just seen |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 1+ threes | over ↓ | 82% | 82% | +0 | just seen |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 25+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 20+ points | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 15+ points | over ↓ | 45% | 40% | -5 | priced in |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ points | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 8+ rebounds | over ↓ | 32% | 31% | -1 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ rebounds | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ rebounds | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ assists | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ assists | over ↓ | 43% | 41% | -2 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 5+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ threes | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 3+ threes | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ threes | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 1+ threes | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 2+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 1+ goals | over ↓ | 20% | 17% | -3 | priced in |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |

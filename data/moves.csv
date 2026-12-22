@@ -974,3 +974,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-22 09:47,NHL,SJ @ SEA,2026-12-22 18:40,Jordan Eberle,2+ assists,12h,6h,15.0,10.0,-5.0,10.0,Market moving toward model (edge shrinking),KXNHLAST-26DEC22SJSEA-SEAJEBERLE7-2
 2026-12-22 09:47,NHL,SJ @ SEA,2026-12-22 18:40,Jordan Eberle,1+ assists,12h,6h,45.0,40.0,-5.0,41.7,Market moving toward model (edge shrinking),KXNHLAST-26DEC22SJSEA-SEAJEBERLE7-1
 2026-12-22 09:47,NHL,SJ @ SEA,2026-12-22 18:40,Brandon Montour,1+ assists,12h,6h,43.0,39.0,-4.0,40.0,Market moving toward model (edge shrinking),KXNHLAST-26DEC22SJSEA-SEABMONTOUR62-1
+2026-12-22 11:53,NBA,TOR @ WSH,2026-12-22 16:00,Trae Young,20+ points,6h,3h,38.0,33.0,-5.0,30.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC22TORWAS-WASTYOUNG3-20
