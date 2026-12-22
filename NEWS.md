@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-22 08:53 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-22 09:47 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -8,11 +8,11 @@ Updated 2026-12-22 08:53 PT. Status changes in the last 48h for star prop player
 |---|---|---|---|---|---|---|---|---|
 | 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 2+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 1+ goals | over ↓ | 20% | 17% | -3 | priced in |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ points | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ points | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ points | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ goals | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ goals | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ goals | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ assists | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ assists | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
@@ -898,131 +898,3 @@ Updated 2026-12-22 08:53 PT. Status changes in the last 48h for star prop player
 | 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 3+ threes | over ↑ | 43% | 43% | +0 | game started |
 | 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 2+ threes | over ↑ | 68% | 68% | +0 | game started |
 | 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 1+ threes | over ↑ | 90% | 90% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 300+ passing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 275+ passing yards | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 250+ passing yards | over ↑ | 17% | 17% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 225+ passing yards | over ↑ | 26% | 26% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 200+ passing yards | over ↑ | 39% | 39% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 175+ passing yards | over ↑ | 54% | 54% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 150+ passing yards | over ↑ | 69% | 69% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 125+ passing yards | over ↑ | 82% | 82% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 100+ passing yards | over ↑ | 92% | 92% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 3+ passing touchdowns | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 2+ passing touchdowns | over ↑ | 22% | 22% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 1+ passing touchdowns | over ↑ | 56% | 56% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 70+ rushing yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 60+ rushing yards | over ↑ | 8% | 8% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 50+ rushing yards | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 40+ rushing yards | over ↑ | 23% | 23% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 30+ rushing yards | over ↑ | 37% | 37% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 25+ rushing yards | over ↑ | 46% | 46% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 20+ rushing yards | over ↑ | 58% | 58% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 15+ rushing yards | over ↑ | 66% | 66% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 10+ rushing yards | over ↑ | 77% | 77% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kaytron Allen 100+ rushing yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kaytron Allen 90+ rushing yards | over ↑ | 10% | 10% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kaytron Allen 80+ rushing yards | over ↑ | 15% | 15% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kaytron Allen 70+ rushing yards | over ↑ | 21% | 21% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kaytron Allen 60+ rushing yards | over ↑ | 30% | 30% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kaytron Allen 50+ rushing yards | over ↑ | 43% | 43% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kaytron Allen 40+ rushing yards | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kaytron Allen 30+ rushing yards | over ↑ | 69% | 69% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kaytron Allen 25+ rushing yards | over ↑ | 79% | 79% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kaytron Allen 20+ rushing yards | over ↑ | 85% | 85% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 80+ rushing yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 70+ rushing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 60+ rushing yards | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 50+ rushing yards | over ↑ | 17% | 17% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 40+ rushing yards | over ↑ | 29% | 29% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 30+ rushing yards | over ↑ | 47% | 47% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 25+ rushing yards | over ↑ | 54% | 54% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 20+ rushing yards | over ↑ | 64% | 64% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 15+ rushing yards | over ↑ | 75% | 75% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Malik Willis 10+ rushing yards | over ↑ | 84% | 84% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 30+ receiving yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 25+ receiving yards | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 20+ receiving yards | over ↑ | 17% | 17% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 15+ receiving yards | over ↑ | 26% | 26% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 10+ receiving yards | over ↑ | 36% | 36% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 5+ receiving yards | over ↑ | 51% | 51% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 50+ receiving yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 40+ receiving yards | over ↑ | 8% | 8% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 30+ receiving yards | over ↑ | 14% | 14% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 25+ receiving yards | over ↑ | 19% | 19% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 20+ receiving yards | over ↑ | 24% | 24% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 15+ receiving yards | over ↑ | 32% | 32% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 10+ receiving yards | over ↑ | 42% | 42% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 60+ receiving yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 50+ receiving yards | over ↑ | 12% | 12% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 40+ receiving yards | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 30+ receiving yards | over ↑ | 29% | 29% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 25+ receiving yards | over ↑ | 36% | 36% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 20+ receiving yards | over ↑ | 44% | 44% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 15+ receiving yards | over ↑ | 53% | 53% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 10+ receiving yards | over ↑ | 64% | 64% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 70+ receiving yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 60+ receiving yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 50+ receiving yards | over ↑ | 15% | 15% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 40+ receiving yards | over ↑ | 23% | 23% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 30+ receiving yards | over ↑ | 35% | 35% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 25+ receiving yards | over ↑ | 43% | 43% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 20+ receiving yards | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 15+ receiving yards | over ↑ | 63% | 63% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 10+ receiving yards | over ↑ | 73% | 73% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 120+ receiving yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 110+ receiving yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 100+ receiving yards | over ↑ | 10% | 10% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 90+ receiving yards | over ↑ | 14% | 14% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 80+ receiving yards | over ↑ | 20% | 20% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 70+ receiving yards | over ↑ | 26% | 26% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 60+ receiving yards | over ↑ | 34% | 34% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 50+ receiving yards | over ↑ | 47% | 47% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 40+ receiving yards | over ↑ | 58% | 58% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 30+ receiving yards | over ↑ | 69% | 69% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 25+ receiving yards | over ↑ | 76% | 76% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 20+ receiving yards | over ↑ | 81% | 81% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 80+ receiving yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 70+ receiving yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 60+ receiving yards | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 50+ receiving yards | over ↑ | 20% | 20% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 40+ receiving yards | over ↑ | 29% | 29% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 30+ receiving yards | over ↑ | 42% | 42% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 25+ receiving yards | over ↑ | 51% | 51% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 20+ receiving yards | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 15+ receiving yards | over ↑ | 66% | 66% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 10+ receiving yards | over ↑ | 75% | 75% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 5+ receptions | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 4+ receptions | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 3+ receptions | over ↑ | 19% | 19% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jaylen Wright 2+ receptions | over ↑ | 39% | 39% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 4+ receptions | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 3+ receptions | over ↑ | 10% | 10% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 2+ receptions | over ↑ | 27% | 27% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Jalen Tolbert 1+ receptions | over ↑ | 63% | 63% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 6+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 5+ receptions | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 4+ receptions | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 3+ receptions | over ↑ | 27% | 27% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Kevin Coleman Jr. 2+ receptions | over ↑ | 52% | 52% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 8+ receptions | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 7+ receptions | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 6+ receptions | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 5+ receptions | over ↑ | 17% | 17% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 4+ receptions | over ↑ | 31% | 31% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 3+ receptions | over ↑ | 52% | 52% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Greg Dulcich 2+ receptions | over ↑ | 73% | 73% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 10+ receptions | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 9+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 8+ receptions | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 7+ receptions | over ↑ | 12% | 12% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 6+ receptions | over ↑ | 21% | 21% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 5+ receptions | over ↑ | 34% | 34% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 4+ receptions | over ↑ | 51% | 51% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 3+ receptions | over ↑ | 71% | 71% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Caleb Douglas 2+ receptions | over ↑ | 88% | 88% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 7+ receptions | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 6+ receptions | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 5+ receptions | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 4+ receptions | over ↑ | 23% | 23% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 3+ receptions | over ↑ | 42% | 42% | +0 | game started |
-| 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 2+ receptions | over ↑ | 64% | 64% | +0 | game started |

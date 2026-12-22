@@ -1,8 +1,18 @@
 # Line moves (last 48h)
-Updated 2026-12-22 08:53 PT.
+Updated 2026-12-22 09:47 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-22 09:47 | SJ @ SEA | Brandon Montour | 1+ assists | 12h → 6h | 43.0 → 39.0 | -4.0 | 40.0 | Market moving toward model (edge shrinking) |
+| 12-22 09:47 | SJ @ SEA | Jordan Eberle | 1+ assists | 12h → 6h | 45.0 → 40.0 | -5.0 | 41.7 | Market moving toward model (edge shrinking) |
+| 12-22 09:47 | SJ @ SEA | Jordan Eberle | 2+ assists | 12h → 6h | 15.0 → 10.0 | -5.0 | 10.0 | Market moving toward model (edge shrinking) |
+| 12-22 09:47 | SJ @ SEA | Matty Beniers | 1+ assists | 12h → 6h | 45.0 → 41.0 | -4.0 | 43.7 | Market moving away from model (edge growing) |
+| 12-22 09:47 | SJ @ SEA | Matty Beniers | 2+ assists | 12h → 6h | 15.0 → 10.0 | -5.0 | 12.5 | Market moving toward model (edge shrinking) |
+| 12-22 09:47 | SJ @ SEA | Ivar Stenberg | 1+ assists | 12h → 6h | 48.0 → 42.0 | -6.0 | 45.2 | Market moving away from model (edge growing) |
+| 12-22 09:47 | SJ @ SEA | Matty Beniers | 2+ points | 12h → 6h | 24.0 → 20.0 | -4.0 | 22.6 | Market moving away from model (edge growing) |
+| 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 1+ points | 12h → 6h | 81.0 → 72.0 | -9.0 | 75.4 | Market moving toward model (edge shrinking) |
+| 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 2+ points | 12h → 6h | 45.0 → 41.0 | -4.0 | 45.7 | Market moving away from model (edge growing) |
+| 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 4+ points | 12h → 6h | 19.0 → 7.0 | -12.0 | 6.9 | Market moving toward model (edge shrinking) |
 | 12-22 07:52 | TOR @ WSH | Trae Young | 2+ rebounds | 12h → 6h | 71.0 → 66.0 | -5.0 | 68.2 | Market moving toward model (edge shrinking) |
 | 12-21 18:05 | IND @ LAL | Andrew Nembhard | 8+ assists | 3h → 1h | 60.0 → 64.0 | +4.0 | 59.0 | Market moving away from model (edge growing) |
 | 12-21 18:05 | IND @ LAL | Andrew Nembhard | 10+ assists | 3h → 1h | 35.0 → 39.0 | +4.0 | 33.4 | Market moving away from model (edge growing) |
@@ -91,30 +101,3 @@ Updated 2026-12-22 08:53 PT.
 | 12-20 11:21 | SAC @ MIA | Darius Acuff Jr. | 25+ points | 6h → 3h | 51.0 → 47.0 | -4.0 | 45.6 | Market moving toward model (edge shrinking) |
 | 12-20 11:21 | SAC @ MIA | Darius Acuff Jr. | 35+ points | 6h → 3h | 15.0 → 11.0 | -4.0 | 11.3 | Market moving toward model (edge shrinking) |
 | 12-20 10:18 | IND @ LAC | Pascal Siakam | 25+ points | 12h → 6h | 39.0 → 35.0 | -4.0 | 32.6 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | CIN @ CAR | Tee Higgins | 60+ receiving yards | 3h → 1h | 64.0 → 60.0 | -4.0 | 62.0 | Market moving away from model (edge growing) |
-| 12-20 09:30 | CIN @ CAR | Joe Burrow | 200+ passing yards | 3h → 1h | 96.0 → 92.0 | -4.0 | 90.1 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | DAL @ LAR | George Pickens | 50+ receiving yards | 6h → 3h | 65.0 → 61.0 | -4.0 | 60.7 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | DAL @ LAR | George Pickens | 60+ receiving yards | 6h → 3h | 56.0 → 51.0 | -5.0 | 50.5 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | DAL @ LAR | George Pickens | 65+ receiving yards | 6h → 3h | 50.0 → 43.0 | -7.0 | 41.8 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | DAL @ LAR | George Pickens | 70+ receiving yards | 6h → 3h | 45.0 → 41.0 | -4.0 | 39.8 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | DAL @ LAR | George Pickens | 80+ receiving yards | 6h → 3h | 36.0 → 32.0 | -4.0 | 30.7 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | BAL @ PIT | Zay Flowers | 7+ receptions | 3h → 1h | 37.0 → 41.0 | +4.0 | 36.2 | Market moving away from model (edge growing) |
-| 12-20 09:30 | BAL @ PIT | Derrick Henry | 10+ receiving yards | 3h → 1h | 41.0 → 47.0 | +6.0 | 42.4 | Market moving away from model (edge growing) |
-| 12-20 09:30 | BAL @ PIT | Derrick Henry | 15+ receiving yards | 3h → 1h | 27.0 → 32.0 | +5.0 | 28.3 | Market moving away from model (edge growing) |
-| 12-20 09:30 | BAL @ PIT | Derrick Henry | 20+ receiving yards | 3h → 1h | 17.0 → 21.0 | +4.0 | 14.6 | Market moving away from model (edge growing) |
-| 12-20 09:30 | IND @ TEN | Tony Pollard | 3+ receptions | 3h → 1h | 61.0 → 57.0 | -4.0 | 54.4 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | IND @ TEN | Tony Pollard | 5+ receptions | 3h → 1h | 25.0 → 21.0 | -4.0 | 22.2 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | ATL @ WSH | Drake London | 70+ receiving yards | 3h → 1h | 60.0 → 56.0 | -4.0 | 56.3 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | ATL @ WSH | Drake London | 80+ receiving yards | 3h → 1h | 52.0 → 48.0 | -4.0 | 49.9 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | NYJ @ ARI | Trey McBride | 10+ receptions | 6h → 3h | 20.0 → 16.0 | -4.0 | 15.1 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | NYJ @ ARI | Trey McBride | 5+ receptions | 6h → 3h | 79.0 → 75.0 | -4.0 | 79.7 | Market moving away from model (edge growing) |
-| 12-20 09:30 | NYJ @ ARI | Trey McBride | 6+ receptions | 6h → 3h | 68.0 → 62.0 | -6.0 | 68.5 | Market moving away from model (edge growing) |
-| 12-20 09:30 | NYJ @ ARI | Trey McBride | 7+ receptions | 6h → 3h | 53.0 → 47.0 | -6.0 | 54.7 | Market moving away from model (edge growing) |
-| 12-20 09:30 | NYJ @ ARI | Trey McBride | 9+ receptions | 6h → 3h | 29.0 → 24.0 | -5.0 | 27.4 | Market moving away from model (edge growing) |
-| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 2+ receptions | 3h → 1h | 55.0 → 51.0 | -4.0 | 55.2 | Market moving away from model (edge growing) |
-| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 3+ receptions | 3h → 1h | 31.0 → 27.0 | -4.0 | 26.7 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 4+ receptions | 3h → 1h | 16.0 → 12.0 | -4.0 | 10.8 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 50+ rushing yards | 3h → 1h | 65.0 → 59.0 | -6.0 | 62.4 | Market moving away from model (edge growing) |
-| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 60+ rushing yards | 3h → 1h | 54.0 → 47.0 | -7.0 | 51.2 | Market moving away from model (edge growing) |
-| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 70+ rushing yards | 3h → 1h | 42.0 → 37.0 | -5.0 | 35.6 | Market moving toward model (edge shrinking) |
-| 12-20 09:30 | JAX @ HOU | Bhayshul Tuten | 100+ rushing yards | 3h → 1h | 18.0 → 14.0 | -4.0 | 10.7 | Market moving toward model (edge shrinking) |
