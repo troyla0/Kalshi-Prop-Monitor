@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-21 15:40 PT.
+Updated 2026-12-21 17:01 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-21 17:01 | NE @ KC | Patrick Mahomes | 10+ rushing yards | 3h → 1h | 38.0 → 44.0 | +6.0 | 47.4 | Market moving toward model (edge shrinking) |
+| 12-21 17:01 | NE @ KC | Patrick Mahomes | 15+ rushing yards | 3h → 1h | 24.0 → 29.0 | +5.0 | 31.5 | Market moving toward model (edge shrinking) |
+| 12-21 17:01 | NE @ KC | Patrick Mahomes | 20+ rushing yards | 3h → 1h | 15.0 → 20.0 | +5.0 | 20.3 | Market moving toward model (edge shrinking) |
 | 12-21 15:40 | POR @ BKN | Julius Randle | 25+ points | 3h → 1h | 51.0 → 47.0 | -4.0 | 47.3 | Market moving toward model (edge shrinking) |
 | 12-21 15:40 | MEM @ NO | Cedric Coward | 4+ assists | 3h → 1h | 55.0 → 51.0 | -4.0 | 50.4 | Market moving toward model (edge shrinking) |
 | 12-21 15:40 | MEM @ NO | Cedric Coward | 6+ assists | 3h → 1h | 22.0 → 18.0 | -4.0 | 17.4 | Market moving toward model (edge shrinking) |
@@ -164,4 +167,3 @@ Updated 2026-12-21 15:40 PT.
 | 12-20 00:46 | CHI @ OTT | Dylan Cozens | 1+ goals | 6h → 3h | 27.0 → 31.0 | +4.0 | 34.1 | Market moving toward model (edge shrinking) |
 | 12-20 00:46 | CHI @ OTT | Tim Stutzle | 1+ goals | 6h → 3h | 46.0 → 51.0 | +5.0 | 47.2 | Market moving away from model (edge growing) |
 | 12-19 20:43 | CHI @ OTT | Tim Stutzle | 1+ goals | 12h → 6h | 42.0 → 46.0 | +4.0 | 43.9 | Market moving away from model (edge growing) |
-| 12-19 15:58 | CHI @ BUF | Josh Allen | 25+ rushing yards | 3h → 1h | 75.0 → 71.0 | -4.0 | 64.6 | Market moving toward model (edge shrinking) |
