@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-21 19:53 PT.
+Updated 2026-12-21 20:54 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -170,4 +170,3 @@ Updated 2026-12-21 19:53 PT.
 | 12-20 01:38 | PHI @ BOS | Morgan Geekie | 2+ points | 12h → 6h | 22.0 → 18.0 | -4.0 | 24.1 | Market moving away from model (edge growing) |
 | 12-20 00:46 | CHI @ OTT | Dylan Cozens | 1+ goals | 6h → 3h | 27.0 → 31.0 | +4.0 | 34.1 | Market moving toward model (edge shrinking) |
 | 12-20 00:46 | CHI @ OTT | Tim Stutzle | 1+ goals | 6h → 3h | 46.0 → 51.0 | +5.0 | 47.2 | Market moving away from model (edge growing) |
-| 12-19 20:43 | CHI @ OTT | Tim Stutzle | 1+ goals | 12h → 6h | 42.0 → 46.0 | +4.0 | 43.9 | Market moving away from model (edge growing) |
