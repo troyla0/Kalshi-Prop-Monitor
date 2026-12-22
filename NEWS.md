@@ -1,15 +1,15 @@
 # Injury news vs line moves
 
-Updated 2026-12-22 06:54 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-22 07:52 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 2+ goals | over ↓ | 2% | 2% | +0 | just seen |
-| 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 1+ goals | over ↓ | 20% | 20% | +0 | just seen |
+| 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 2+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 1+ goals | over ↓ | 20% | 17% | -3 | priced in |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ points | over ↓ | 30% | 28% | -2 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ points | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ points | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ goals | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
@@ -1026,22 +1026,3 @@ Updated 2026-12-22 06:54 PT. Status changes in the last 48h for star prop player
 | 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 4+ receptions | over ↑ | 23% | 23% | +0 | game started |
 | 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 3+ receptions | over ↑ | 42% | 42% | +0 | game started |
 | 12-20 09:30 | MIA @ GB | Ollie Gordon II (MIA, regular 27%): Questionable → Out | Chris Bell 2+ receptions | over ↑ | 64% | 64% | +0 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 30+ points | over ↓ | 11% | 10% | -1 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 25+ points | over ↓ | 29% | 25% | -4 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 20+ points | over ↓ | 52% | 51% | -1 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 15+ points | over ↓ | 77% | 76% | -1 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 10+ points | over ↓ | 95% | 93% | -2 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ rebounds | over ↓ | 98% | 98% | +0 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 8+ rebounds | over ↓ | 23% | 21% | -2 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 6+ rebounds | over ↓ | 48% | 46% | -2 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ rebounds | over ↓ | 78% | 76% | -2 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 10+ rebounds | over ↓ | 9% | 7% | -2 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 8+ assists | over ↓ | 8% | 7% | -1 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 6+ assists | over ↓ | 24% | 23% | -1 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ assists | over ↓ | 57% | 56% | -1 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ assists | over ↓ | 91% | 89% | -2 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 5+ threes | over ↓ | 5% | 5% | +0 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 4+ threes | over ↓ | 11% | 11% | +0 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 3+ threes | over ↓ | 26% | 24% | -2 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 2+ threes | over ↓ | 50% | 48% | -2 | game started |
-| 12-20 07:17 | IND @ LAC | Brandon Ingram (LAC, prop): Active → Day-To-Day | Brandon Ingram 1+ threes | over ↓ | 82% | 78% | -4 | game started |
