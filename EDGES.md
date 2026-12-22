@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-22 09:47 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-22 10:54 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -51,9 +51,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-22 16:00 | 6h | BUF @ PIT | Zach Benson | 1+ assists | YES (over) | 47.0% | +113 | 51.7% | **+4.7** | 66.7% of 15 |  | 1.058 | Indoor | Active |
 | 12-22 18:40 | 6h | SJ @ SEA | Macklin Celebrini | 2+ points | YES (over) | 41.0% | +144 | 45.7% | **+4.7** | 60.0% of 15 |  | 1.115 | Indoor | Active |
 | 12-22 16:00 | 6h | TOR @ WSH | Anthony Davis | 4+ assists | YES (over) | 26.0% | +285 | 30.6% | **+4.6** | 40.0% of 15 | 2.84 | TOR allows 89% of avg to F | Indoor | Active |
-| 12-22 19:30 | 12h | DAL @ GS | Stephen Curry | 6+ threes | YES (over) | 29.0% | +245 | 33.6% | **+4.6** | 46.7% of 15 | 5.45 | DAL allows 108% of avg to G | Indoor | Active |
 | 12-22 18:40 | 6h | SJ @ SEA | Ivar Stenberg | 1+ goals | YES (over) | 33.0% | +203 | 37.6% | **+4.6** | 53.3% of 15 |  | 1.115 | Indoor | Active |
-| 12-22 19:30 | 12h | DAL @ GS | Stephen Curry | 30+ points | YES (over) | 33.0% | +203 | 37.5% | **+4.5** | 46.7% of 15 | 30.7 | DAL allows 100% of avg to G | Indoor | Active |
 | 12-22 16:00 | 6h | STL @ TB | Nikita Kucherov | 1+ assists | NO (under) | 38.0% | +163 | 42.4% | **+4.4** | 53.3% of 15 |  | 1.034 | Indoor | Active |
 | 12-22 17:00 | 6h | LA @ MIN | Alex Laferriere | 2+ points | YES (over) | 18.0% | +456 | 22.4% | **+4.4** | 40.0% of 15 |  | 0.86 | Indoor | Active |
 | 12-22 16:00 | 6h | TOR @ DET | Alex DeBrincat | 1+ assists | NO (under) | 61.0% | -156 | 65.3% | **+4.3** | 80.0% of 15 |  | 1.041 | Indoor | Active |
@@ -67,8 +65,10 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-22 16:00 | 6h | TOR @ WSH | Trae Young | 10+ assists | YES (over) | 35.0% | +186 | 38.7% | **+3.7** | 53.3% of 15 | 8.89 | TOR allows 90% of avg to G | Indoor | Active |
 | 12-22 17:00 | 6h | LA @ MIN | Joel Eriksson Ek | 1+ points | NO (under) | 42.0% | +138 | 45.7% | **+3.7** | 60.0% of 15 |  | 1.043 | Indoor | Active |
 | 12-22 17:00 | 6h | LA @ MIN | Adrian Kempe | 1+ assists | YES (over) | 36.0% | +178 | 39.7% | **+3.7** | 53.3% of 15 |  | 0.86 | Indoor | Active |
+| 12-22 19:30 | 6h | DAL @ GS | Stephen Curry | 30+ points | YES (over) | 34.0% | +194 | 37.7% | **+3.7** | 46.7% of 15 | 30.7 | DAL allows 100% of avg to G | Indoor | Day-To-Day |
 | 12-22 16:00 | 6h | NJ @ NYR | Adam Fox | 1+ assists | YES (over) | 48.0% | +108 | 51.5% | **+3.5** | 66.7% of 15 |  | 0.909 | Indoor | Active |
 | 12-22 17:00 | 6h | WPG @ NSH | Steven Stamkos | 1+ assists | YES (over) | 41.0% | +144 | 44.5% | **+3.5** | 53.3% of 15 |  | 1.003 | Indoor | Active |
+| 12-22 19:30 | 6h | DAL @ GS | Stephen Curry | 6+ threes | YES (over) | 30.0% | +233 | 33.5% | **+3.5** | 46.7% of 15 | 5.45 | DAL allows 108% of avg to G | Indoor | Day-To-Day |
 | 12-22 17:00 | 6h | WPG @ NSH | Filip Forsberg | 1+ points | YES (over) | 65.0% | -186 | 68.4% | **+3.4** | 86.7% of 15 |  | 1.003 | Indoor | Active |
 | 12-22 17:00 | 6h | WPG @ NSH | Roman Josi | 1+ goals | YES (over) | 20.0% | +400 | 23.4% | **+3.4** | 26.7% of 15 |  | 1.003 | Indoor | Active |
 | 12-22 18:40 | 6h | SJ @ SEA | Jordan Eberle | 1+ goals | YES (over) | 32.0% | +212 | 35.4% | **+3.4** | 40.0% of 15 |  | 1.136 | Indoor | Active |
@@ -86,3 +86,4 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-22 18:40 | 6h | SJ @ SEA | Matty Beniers | 1+ points | YES (over) | 57.0% | -133 | 60.1% | **+3.1** | 66.7% of 15 |  | 1.136 | Indoor | Active |
 | 12-22 16:00 | 6h | BOS @ NYI | Morgan Geekie | 1+ goals | YES (over) | 28.0% | +257 | 31.0% | **+3.0** | 40.0% of 15 |  | 0.933 | Indoor | Active |
 | 12-22 17:00 | 6h | WPG @ NSH | Steven Stamkos | 1+ points | YES (over) | 63.0% | -170 | 66.0% | **+3.0** | 80.0% of 15 |  | 1.003 | Indoor | Active |
+| 12-22 19:30 | 6h | DAL @ GS | Cooper Flagg | 20+ points | NO (under) | 13.0% | +669 | 16.0% | **+3.0** | 26.7% of 15 | 27.71 | GS allows 92% of avg to F | Indoor | Active |

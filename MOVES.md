@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-22 09:47 PT.
+Updated 2026-12-22 10:54 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -100,4 +100,3 @@ Updated 2026-12-22 09:47 PT.
 | 12-20 11:21 | SAC @ MIA | Giannis Antetokounmpo | 14+ rebounds | 6h → 3h | 41.0 → 35.0 | -6.0 | 39.3 | Market moving away from model (edge growing) |
 | 12-20 11:21 | SAC @ MIA | Darius Acuff Jr. | 25+ points | 6h → 3h | 51.0 → 47.0 | -4.0 | 45.6 | Market moving toward model (edge shrinking) |
 | 12-20 11:21 | SAC @ MIA | Darius Acuff Jr. | 35+ points | 6h → 3h | 15.0 → 11.0 | -4.0 | 11.3 | Market moving toward model (edge shrinking) |
-| 12-20 10:18 | IND @ LAC | Pascal Siakam | 25+ points | 12h → 6h | 39.0 → 35.0 | -4.0 | 32.6 | Market moving toward model (edge shrinking) |

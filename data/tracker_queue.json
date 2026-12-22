@@ -12694,5 +12694,40 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "KXNBAREB-26DEC22DALGSW-DALCFLAGG32-4|YES",
+  "ticker": "KXNBAREB-26DEC22DALGSW-DALCFLAGG32-4",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-22 19:30",
+  "added": "2026-12-22T18:54:49.349496+00:00",
+  "result": "Pending",
+  "row": [
+   "12/22/2026",
+   "NBA",
+   "DAL @ GS",
+   "Rebounds",
+   "Cooper Flagg 4+ Rebounds",
+   "Over",
+   "-809",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "9",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 6h before start (game Dec 22 7:30 PM PT). YES ask 89\u00a2 (implied 89%); model 88.1%; this side hit in 13 of last 15 games. Edge -0.9 pts. Sportsbooks agree: 90.1% no-vig across 4 books (+1.1 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.1 pts vs price): 16 contracts, $14.24 + $0.11 fee, wins $1.65. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC22DALGSW-DALCFLAGG32-4-YES"
+  ],
+  "book_pct": 90.1,
+  "books": 4
  }
 ]
