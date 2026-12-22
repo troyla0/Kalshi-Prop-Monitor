@@ -1,27 +1,27 @@
 # Injury news vs line moves
 
-Updated 2026-12-22 11:53 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-22 12:47 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 25+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 20+ points | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 15+ points | over ↓ | 45% | 40% | -5 | priced in |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ points | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 8+ rebounds | over ↓ | 32% | 31% | -1 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ rebounds | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 25+ points | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 20+ points | over ↓ | 19% | 14% | -5 | priced in |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 15+ points | over ↓ | 45% | 38% | -7 | priced in |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ points | over ↓ | 74% | 70% | -4 | priced in |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 8+ rebounds | over ↓ | 32% | 29% | -3 | priced in |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ rebounds | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ rebounds | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ assists | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ rebounds | over ↓ | 15% | 11% | -4 | priced in |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ assists | over ↓ | 43% | 41% | -2 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 5+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ threes | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 3+ threes | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ threes | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 1+ threes | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 1+ threes | over ↓ | 82% | 81% | -1 | **NOT PRICED YET** |
 | 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 2+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 1+ goals | over ↓ | 20% | 17% | -3 | priced in |
 | 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
@@ -806,111 +806,3 @@ Updated 2026-12-22 11:53 PT. Status changes in the last 48h for star prop player
 | 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 3+ threes | over ↑ | 13% | 13% | +0 | game started |
 | 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 2+ threes | over ↑ | 33% | 33% | +0 | game started |
 | 12-20 14:19 | SAC @ MIA | Andrew Wiggins (MIA, prop): Active → Out | Bam Adebayo 1+ threes | over ↑ | 67% | 67% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 20+ points | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 20+ points | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 15+ points | over ↑ | 17% | 17% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 10+ points | over ↑ | 47% | 47% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 5+ points | over ↑ | 81% | 81% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Oso Ighodaro 15+ points | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Oso Ighodaro 10+ points | over ↑ | 16% | 16% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Oso Ighodaro 5+ points | over ↑ | 52% | 52% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 5+ points | over ↑ | 60% | 60% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 15+ points | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 10+ points | over ↑ | 20% | 20% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 25+ points | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 20+ points | over ↑ | 31% | 31% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 15+ points | over ↑ | 60% | 60% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 10+ points | over ↑ | 85% | 85% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 5+ points | over ↑ | 84% | 84% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 15+ points | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 10+ points | over ↑ | 48% | 48% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 25+ points | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 20+ points | over ↑ | 22% | 22% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 15+ points | over ↑ | 47% | 47% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 10+ points | over ↑ | 78% | 78% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 35+ points | over ↑ | 23% | 23% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 30+ points | over ↑ | 45% | 45% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 25+ points | over ↑ | 68% | 68% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 20+ points | over ↑ | 86% | 86% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 10+ rebounds | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 8+ rebounds | over ↑ | 19% | 19% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 6+ rebounds | over ↑ | 43% | 43% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 4+ rebounds | over ↑ | 72% | 72% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 2+ rebounds | over ↑ | 94% | 94% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Oso Ighodaro 8+ rebounds | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Oso Ighodaro 6+ rebounds | over ↑ | 31% | 31% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Oso Ighodaro 4+ rebounds | over ↑ | 61% | 61% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Oso Ighodaro 2+ rebounds | over ↑ | 91% | 91% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 8+ rebounds | over ↑ | 16% | 16% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 6+ rebounds | over ↑ | 37% | 37% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 4+ rebounds | over ↑ | 68% | 68% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 2+ rebounds | over ↑ | 92% | 92% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 8+ rebounds | over ↑ | 30% | 30% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 6+ rebounds | over ↑ | 56% | 56% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 4+ rebounds | over ↑ | 82% | 82% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 2+ rebounds | over ↑ | 98% | 98% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 8+ rebounds | over ↑ | 49% | 49% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 6+ rebounds | over ↑ | 72% | 72% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 4+ rebounds | over ↑ | 90% | 90% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 12+ rebounds | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 10+ rebounds | over ↑ | 29% | 29% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 8+ rebounds | over ↑ | 12% | 12% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 6+ rebounds | over ↑ | 31% | 31% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 4+ rebounds | over ↑ | 64% | 64% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 2+ rebounds | over ↑ | 92% | 92% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 8+ rebounds | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 6+ rebounds | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 4+ rebounds | over ↑ | 40% | 40% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 2+ rebounds | over ↑ | 82% | 82% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 8+ assists | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 6+ assists | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 4+ assists | over ↑ | 35% | 35% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 2+ assists | over ↑ | 78% | 78% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Oso Ighodaro 6+ assists | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Oso Ighodaro 4+ assists | over ↑ | 22% | 22% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Oso Ighodaro 2+ assists | over ↑ | 64% | 64% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 6+ assists | over ↑ | 2% | 2% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 4+ assists | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 2+ assists | over ↑ | 45% | 45% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 6+ assists | over ↑ | 8% | 8% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 4+ assists | over ↑ | 31% | 31% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 2+ assists | over ↑ | 75% | 75% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 6+ assists | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 4+ assists | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 2+ assists | over ↑ | 24% | 24% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 8+ assists | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 6+ assists | over ↑ | 31% | 31% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 4+ assists | over ↑ | 65% | 65% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 2+ assists | over ↑ | 93% | 93% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 8+ assists | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 6+ assists | over ↑ | 41% | 41% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 4+ assists | over ↑ | 73% | 73% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 2+ assists | over ↑ | 95% | 95% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 5+ threes | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 4+ threes | over ↑ | 15% | 15% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 3+ threes | over ↑ | 29% | 29% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 2+ threes | over ↑ | 53% | 53% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Jordan Goodwin 1+ threes | over ↑ | 82% | 82% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 4+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 3+ threes | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 2+ threes | over ↑ | 25% | 25% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Ryan Dunn 1+ threes | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 5+ threes | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 4+ threes | over ↑ | 15% | 15% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 3+ threes | over ↑ | 32% | 32% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 2+ threes | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Miles Bridges 1+ threes | over ↑ | 84% | 84% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 4+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 3+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 2+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Khaman Maluach 1+ threes | over ↑ | 14% | 14% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 5+ threes | over ↑ | 2% | 2% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 4+ threes | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 3+ threes | over ↑ | 14% | 14% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 2+ threes | over ↑ | 35% | 35% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Dejounte Murray 1+ threes | over ↑ | 67% | 67% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 5+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 4+ threes | over ↑ | 23% | 23% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 3+ threes | over ↑ | 43% | 43% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 2+ threes | over ↑ | 68% | 68% | +0 | game started |
-| 12-20 12:13 | PHX @ MEM | Dillon Brooks (PHX, regular 12%): Day-To-Day → Out | Devin Booker 1+ threes | over ↑ | 90% | 90% | +0 | game started |

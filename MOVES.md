@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-22 11:53 PT.
+Updated 2026-12-22 12:47 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-22 12:47 | CGY @ DAL | Wyatt Johnston | 4+ points | 6h → 3h | 82.0 → 6.0 | -76.0 | 4.7 | Market moving toward model (edge shrinking) |
+| 12-22 12:47 | LA @ MIN | Quinn Hughes | 1+ points | 6h → 3h | 67.0 → 71.0 | +4.0 | 72.6 | Market moving toward model (edge shrinking) |
 | 12-22 11:53 | TOR @ WSH | Trae Young | 20+ points | 6h → 3h | 38.0 → 33.0 | -5.0 | 30.0 | Market moving toward model (edge shrinking) |
 | 12-22 09:47 | SJ @ SEA | Brandon Montour | 1+ assists | 12h → 6h | 43.0 → 39.0 | -4.0 | 40.0 | Market moving toward model (edge shrinking) |
 | 12-22 09:47 | SJ @ SEA | Jordan Eberle | 1+ assists | 12h → 6h | 45.0 → 40.0 | -5.0 | 41.7 | Market moving toward model (edge shrinking) |
@@ -84,12 +86,3 @@ Updated 2026-12-22 11:53 PT.
 | 12-20 13:24 | DET @ MIN | Justin Jefferson | 85+ receiving yards | 6h → 3h | 56.0 → 52.0 | -4.0 | 46.4 | Market moving toward model (edge shrinking) |
 | 12-20 13:24 | DET @ MIN | Jared Goff | 225+ passing yards | 6h → 3h | 59.0 → 55.0 | -4.0 | 56.8 | Market moving toward model (edge shrinking) |
 | 12-20 13:24 | DET @ MIN | Kirk Cousins | 150+ passing yards | 6h → 3h | 97.0 → 92.0 | -5.0 | 92.1 | Market moving toward model (edge shrinking) |
-| 12-20 12:13 | ANA @ EDM | Connor McDavid | 3+ points | 6h → 3h | 29.0 → 25.0 | -4.0 | 25.1 | Market moving toward model (edge shrinking) |
-| 12-20 12:13 | SA @ NO | Zion Williamson | 4+ rebounds | 6h → 3h | 84.0 → 79.0 | -5.0 | 81.5 | Market moving toward model (edge shrinking) |
-| 12-20 12:13 | SA @ NO | Zion Williamson | 8+ rebounds | 6h → 3h | 27.0 → 23.0 | -4.0 | 21.4 | Market moving toward model (edge shrinking) |
-| 12-20 12:13 | SA @ NO | Victor Wembanyama | 14+ rebounds | 6h → 3h | 44.0 → 39.0 | -5.0 | 44.7 | Market moving away from model (edge growing) |
-| 12-20 12:13 | SA @ NO | Victor Wembanyama | 16+ rebounds | 6h → 3h | 30.0 → 23.0 | -7.0 | 27.5 | Market moving away from model (edge growing) |
-| 12-20 12:13 | OKC @ ATL | Isaiah Hartenstein | 10+ rebounds | 6h → 3h | 69.0 → 65.0 | -4.0 | 65.6 | Market moving toward model (edge shrinking) |
-| 12-20 12:13 | OKC @ ATL | Isaiah Hartenstein | 14+ rebounds | 6h → 3h | 32.0 → 28.0 | -4.0 | 26.5 | Market moving toward model (edge shrinking) |
-| 12-20 12:13 | OKC @ ATL | Isaiah Hartenstein | 16+ rebounds | 6h → 3h | 18.0 → 14.0 | -4.0 | 14.6 | Market moving toward model (edge shrinking) |
-| 12-20 12:13 | NYJ @ ARI | Garrett Wilson | 60+ receiving yards | 3h → 1h | 51.0 → 47.0 | -4.0 | 52.0 | Market moving away from model (edge growing) |
