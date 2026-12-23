@@ -977,3 +977,5 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-22 11:53,NBA,TOR @ WSH,2026-12-22 16:00,Trae Young,20+ points,6h,3h,38.0,33.0,-5.0,30.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC22TORWAS-WASTYOUNG3-20
 2026-12-22 12:47,NHL,LA @ MIN,2026-12-22 17:00,Quinn Hughes,1+ points,6h,3h,67.0,71.0,4.0,72.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC22LAMIN-MINQHUGHES43-1
 2026-12-22 12:47,NHL,CGY @ DAL,2026-12-22 17:00,Wyatt Johnston,4+ points,6h,3h,82.0,6.0,-76.0,4.7,Market moving toward model (edge shrinking),KXNHLPTS-26DEC22CGYDAL-DALWJOHNSTON53-4
+2026-12-23 07:52,NBA,POR @ BOS,2026-12-23 16:30,Deni Avdija,6+ rebounds,12h,6h,73.0,69.0,-4.0,72.2,Market moving away from model (edge growing),KXNBAREB-26DEC23PORBOS-PORDAVDIJA8-6
+2026-12-23 07:52,NBA,POR @ BOS,2026-12-23 16:30,Jayson Tatum,4+ threes,12h,6h,40.0,36.0,-4.0,40.3,Market moving away from model (edge growing),KXNBA3PT-26DEC23PORBOS-BOSJTATUM0-4

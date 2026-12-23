@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-23 06:56 PT.
+Updated 2026-12-23 07:52 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-23 07:52 | POR @ BOS | Jayson Tatum | 4+ threes | 12h → 6h | 40.0 → 36.0 | -4.0 | 40.3 | Market moving away from model (edge growing) |
+| 12-23 07:52 | POR @ BOS | Deni Avdija | 6+ rebounds | 12h → 6h | 73.0 → 69.0 | -4.0 | 72.2 | Market moving away from model (edge growing) |
 | 12-22 12:47 | CGY @ DAL | Wyatt Johnston | 4+ points | 6h → 3h | 82.0 → 6.0 | -76.0 | 4.7 | Market moving toward model (edge shrinking) |
 | 12-22 12:47 | LA @ MIN | Quinn Hughes | 1+ points | 6h → 3h | 67.0 → 71.0 | +4.0 | 72.6 | Market moving toward model (edge shrinking) |
 | 12-22 11:53 | TOR @ WSH | Trae Young | 20+ points | 6h → 3h | 38.0 → 33.0 | -5.0 | 30.0 | Market moving toward model (edge shrinking) |
@@ -69,10 +71,3 @@ Updated 2026-12-23 06:56 PT.
 | 12-21 08:51 | MEM @ NO | Zion Williamson | 2+ assists | 12h → 6h | 84.0 → 80.0 | -4.0 | 80.5 | Market moving toward model (edge shrinking) |
 | 12-21 08:51 | MEM @ NO | Cedric Coward | 20+ points | 12h → 6h | 60.0 → 55.0 | -5.0 | 55.0 | Market moving toward model (edge shrinking) |
 | 12-21 08:51 | MEM @ NO | Cedric Coward | 25+ points | 12h → 6h | 35.0 → 29.0 | -6.0 | 31.2 | Market moving toward model (edge shrinking) |
-| 12-21 07:52 | CHI @ MIA | Norman Powell | 30+ points | 12h → 6h | 17.0 → 21.0 | +4.0 | 18.9 | Market moving away from model (edge growing) |
-| 12-21 07:52 | NY @ CLE | Karl-Anthony Towns | 12+ rebounds | 12h → 6h | 66.0 → 62.0 | -4.0 | 63.3 | Market moving toward model (edge shrinking) |
-| 12-21 07:52 | NY @ CLE | Karl-Anthony Towns | 8+ rebounds | 12h → 6h | 96.0 → 90.0 | -6.0 | 91.3 | Market moving toward model (edge shrinking) |
-| 12-21 07:52 | SAC @ ORL | Domantas Sabonis | 4+ assists | 12h → 6h | 50.0 → 56.0 | +6.0 | 51.8 | Market moving away from model (edge growing) |
-| 12-21 07:52 | SAC @ ORL | Domantas Sabonis | 6+ assists | 12h → 6h | 19.0 → 23.0 | +4.0 | 22.9 | Market moving toward model (edge shrinking) |
-| 12-21 07:52 | SAC @ ORL | Darius Acuff Jr. | 2+ rebounds | 12h → 6h | 85.0 → 81.0 | -4.0 | 80.0 | Market moving toward model (edge shrinking) |
-| 12-21 07:52 | PHI @ CHA | Tyrese Maxey | 2+ rebounds | 12h → 6h | 85.0 → 81.0 | -4.0 | 78.8 | Market moving toward model (edge shrinking) |
