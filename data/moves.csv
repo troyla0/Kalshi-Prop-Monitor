@@ -998,3 +998,11 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-23 12:45,NBA,POR @ BOS,2026-12-23 16:30,Donovan Clingan,10+ rebounds,6h,3h,62.0,58.0,-4.0,57.9,Market moving toward model (edge shrinking),KXNBAREB-26DEC23PORBOS-PORDCLINGAN23-10
 2026-12-23 14:43,NBA,DAL @ SAC,2026-12-23 19:00,Darius Acuff Jr.,8+ assists,6h,3h,51.0,47.0,-4.0,44.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC23DALSAC-SACDACUFF5-8
 2026-12-23 14:43,NBA,DEN @ LAL,2026-12-23 19:00,Jamal Murray,25+ points,6h,3h,47.0,43.0,-4.0,44.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC23DENLAL-DENJMURRAY27-25
+2026-12-23 15:42,NBA,OKC @ NO,2026-12-23 17:00,Isaiah Hartenstein,12+ rebounds,3h,1h,46.0,51.0,5.0,53.5,Market moving toward model (edge shrinking),KXNBAREB-26DEC23OKCNOP-OKCIHARTENSTEIN55-12
+2026-12-23 15:42,NBA,TOR @ MEM,2026-12-23 17:00,Immanuel Quickley,25+ points,3h,1h,23.0,27.0,4.0,23.1,Market moving away from model (edge growing),KXNBAPTS-26DEC23TORMEM-TORIQUICKLEY5-25
+2026-12-23 15:42,NBA,TOR @ MEM,2026-12-23 17:00,Immanuel Quickley,2+ rebounds,3h,1h,87.0,91.0,4.0,84.2,Market moving away from model (edge growing),KXNBAREB-26DEC23TORMEM-TORIQUICKLEY5-2
+2026-12-23 15:42,NBA,UTAH @ NY,2026-12-23 16:30,Karl-Anthony Towns,30+ points,3h,1h,21.0,13.0,-8.0,13.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC23UTANYK-NYKKTOWNS32-30
+2026-12-23 15:42,NBA,UTAH @ NY,2026-12-23 16:30,Karl-Anthony Towns,25+ points,3h,1h,43.0,33.0,-10.0,32.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC23UTANYK-NYKKTOWNS32-25
+2026-12-23 15:42,NBA,UTAH @ NY,2026-12-23 16:30,Karl-Anthony Towns,20+ points,3h,1h,68.0,59.0,-9.0,60.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC23UTANYK-NYKKTOWNS32-20
+2026-12-23 15:42,NBA,UTAH @ NY,2026-12-23 16:30,Karl-Anthony Towns,4+ assists,3h,1h,57.0,53.0,-4.0,58.4,Market moving away from model (edge growing),KXNBAAST-26DEC23UTANYK-NYKKTOWNS32-4
+2026-12-23 15:42,NBA,UTAH @ NY,2026-12-23 16:30,Jalen Brunson,3+ threes,3h,1h,41.0,45.0,4.0,41.7,Market moving away from model (edge growing),KXNBA3PT-26DEC23UTANYK-NYKJBRUNSON11-3

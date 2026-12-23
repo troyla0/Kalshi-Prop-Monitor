@@ -1,8 +1,16 @@
 # Line moves (last 48h)
-Updated 2026-12-23 14:43 PT.
+Updated 2026-12-23 15:42 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-23 15:42 | UTAH @ NY | Jalen Brunson | 3+ threes | 3h → 1h | 41.0 → 45.0 | +4.0 | 41.7 | Market moving away from model (edge growing) |
+| 12-23 15:42 | UTAH @ NY | Karl-Anthony Towns | 4+ assists | 3h → 1h | 57.0 → 53.0 | -4.0 | 58.4 | Market moving away from model (edge growing) |
+| 12-23 15:42 | UTAH @ NY | Karl-Anthony Towns | 20+ points | 3h → 1h | 68.0 → 59.0 | -9.0 | 60.9 | Market moving toward model (edge shrinking) |
+| 12-23 15:42 | UTAH @ NY | Karl-Anthony Towns | 25+ points | 3h → 1h | 43.0 → 33.0 | -10.0 | 32.2 | Market moving toward model (edge shrinking) |
+| 12-23 15:42 | UTAH @ NY | Karl-Anthony Towns | 30+ points | 3h → 1h | 21.0 → 13.0 | -8.0 | 13.3 | Market moving toward model (edge shrinking) |
+| 12-23 15:42 | TOR @ MEM | Immanuel Quickley | 2+ rebounds | 3h → 1h | 87.0 → 91.0 | +4.0 | 84.2 | Market moving away from model (edge growing) |
+| 12-23 15:42 | TOR @ MEM | Immanuel Quickley | 25+ points | 3h → 1h | 23.0 → 27.0 | +4.0 | 23.1 | Market moving away from model (edge growing) |
+| 12-23 15:42 | OKC @ NO | Isaiah Hartenstein | 12+ rebounds | 3h → 1h | 46.0 → 51.0 | +5.0 | 53.5 | Market moving toward model (edge shrinking) |
 | 12-23 14:43 | DEN @ LAL | Jamal Murray | 25+ points | 6h → 3h | 47.0 → 43.0 | -4.0 | 44.7 | Market moving toward model (edge shrinking) |
 | 12-23 14:43 | DAL @ SAC | Darius Acuff Jr. | 8+ assists | 6h → 3h | 51.0 → 47.0 | -4.0 | 44.4 | Market moving toward model (edge shrinking) |
 | 12-23 12:45 | POR @ BOS | Donovan Clingan | 10+ rebounds | 6h → 3h | 62.0 → 58.0 | -4.0 | 57.9 | Market moving toward model (edge shrinking) |
@@ -45,14 +53,3 @@ Updated 2026-12-23 14:43 PT.
 | 12-21 17:01 | NE @ KC | Patrick Mahomes | 10+ rushing yards | 3h → 1h | 38.0 → 44.0 | +6.0 | 47.4 | Market moving toward model (edge shrinking) |
 | 12-21 17:01 | NE @ KC | Patrick Mahomes | 15+ rushing yards | 3h → 1h | 24.0 → 29.0 | +5.0 | 31.5 | Market moving toward model (edge shrinking) |
 | 12-21 17:01 | NE @ KC | Patrick Mahomes | 20+ rushing yards | 3h → 1h | 15.0 → 20.0 | +5.0 | 20.3 | Market moving toward model (edge shrinking) |
-| 12-21 15:40 | POR @ BKN | Julius Randle | 25+ points | 3h → 1h | 51.0 → 47.0 | -4.0 | 47.3 | Market moving toward model (edge shrinking) |
-| 12-21 15:40 | MEM @ NO | Cedric Coward | 4+ assists | 3h → 1h | 55.0 → 51.0 | -4.0 | 50.4 | Market moving toward model (edge shrinking) |
-| 12-21 15:40 | MEM @ NO | Cedric Coward | 6+ assists | 3h → 1h | 22.0 → 18.0 | -4.0 | 17.4 | Market moving toward model (edge shrinking) |
-| 12-21 15:40 | MEM @ NO | Cedric Coward | 10+ rebounds | 3h → 1h | 28.0 → 24.0 | -4.0 | 28.4 | Market moving away from model (edge growing) |
-| 12-21 15:40 | MEM @ NO | Cedric Coward | 6+ rebounds | 3h → 1h | 75.0 → 71.0 | -4.0 | 72.1 | Market moving toward model (edge shrinking) |
-| 12-21 15:40 | MEM @ NO | Cedric Coward | 8+ rebounds | 3h → 1h | 50.0 → 45.0 | -5.0 | 49.3 | Market moving away from model (edge growing) |
-| 12-21 14:44 | IND @ LAL | Andrew Nembhard | 6+ assists | 6h → 3h | 77.0 → 81.0 | +4.0 | 79.0 | Market moving toward model (edge shrinking) |
-| 12-21 14:44 | IND @ LAL | Andrew Nembhard | 8+ assists | 6h → 3h | 54.0 → 60.0 | +6.0 | 56.3 | Market moving away from model (edge growing) |
-| 12-21 14:44 | IND @ LAL | Andrew Nembhard | 10+ assists | 6h → 3h | 31.0 → 35.0 | +4.0 | 31.4 | Market moving away from model (edge growing) |
-| 12-21 14:44 | IND @ LAL | Ivica Zubac | 10+ rebounds | 6h → 3h | 65.0 → 61.0 | -4.0 | 62.7 | Market moving toward model (edge shrinking) |
-| 12-21 14:44 | IND @ LAL | Ivica Zubac | 12+ rebounds | 6h → 3h | 44.0 → 40.0 | -4.0 | 42.7 | Market moving away from model (edge growing) |
