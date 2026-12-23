@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-23 10:54 PT.
+Updated 2026-12-23 11:50 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-23 11:50 | CLE @ WSH | Anthony Davis | 20+ points | 6h → 3h | 66.0 → 62.0 | -4.0 | 62.8 | Market moving toward model (edge shrinking) |
+| 12-23 11:50 | CHA @ ORL | Coby White | 20+ points | 6h → 3h | 54.0 → 50.0 | -4.0 | 52.5 | Market moving away from model (edge growing) |
+| 12-23 11:50 | CHA @ ORL | Coby White | 25+ points | 6h → 3h | 30.0 → 26.0 | -4.0 | 26.0 | Market moving toward model (edge shrinking) |
 | 12-23 10:54 | GS @ LAC | Darius Garland | 20+ points | 12h → 6h | 51.0 → 46.0 | -5.0 | 44.3 | Market moving toward model (edge shrinking) |
 | 12-23 08:52 | OKC @ NO | Zion Williamson | 2+ assists | 12h → 6h | 84.0 → 80.0 | -4.0 | 77.9 | Market moving toward model (edge shrinking) |
 | 12-23 08:52 | OKC @ NO | Zion Williamson | 8+ rebounds | 12h → 6h | 27.0 → 23.0 | -4.0 | 21.4 | Market moving toward model (edge shrinking) |
@@ -64,6 +67,3 @@ Updated 2026-12-23 10:54 PT.
 | 12-21 12:44 | POR @ BKN | Julius Randle | 30+ points | 6h → 3h | 18.0 → 29.0 | +11.0 | 23.8 | Market moving toward model (edge shrinking) |
 | 12-21 12:44 | MEM @ NO | Cedric Coward | 8+ rebounds | 6h → 3h | 54.0 → 50.0 | -4.0 | 50.9 | Market moving toward model (edge shrinking) |
 | 12-21 12:44 | MEM @ NO | Cedric Coward | 20+ points | 6h → 3h | 55.0 → 50.0 | -5.0 | 51.6 | Market moving toward model (edge shrinking) |
-| 12-21 11:48 | STL @ FLA | Matthew Tkachuk | 1+ assists | 6h → 3h | 51.0 → 56.0 | +5.0 | 54.1 | Market moving toward model (edge shrinking) |
-| 12-21 11:48 | NY @ CLE | Karl-Anthony Towns | 2+ threes | 6h → 3h | 57.0 → 53.0 | -4.0 | 53.7 | Market moving toward model (edge shrinking) |
-| 12-21 11:48 | SAC @ ORL | Domantas Sabonis | 16+ rebounds | 6h → 3h | 21.0 → 17.0 | -4.0 | 19.5 | Market moving away from model (edge growing) |
