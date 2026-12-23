@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-23 14:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -9,50 +9,50 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 20+ points | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 15+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 10+ points | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
-| 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 5+ points | over ↓ | 84% | 85% | +1 | **NOT PRICED YET** |
-| 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 8+ rebounds | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 5+ points | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 8+ rebounds | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 6+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 4+ rebounds | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
 | 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 2+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 5+ threes | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
 | 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 4+ threes | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 3+ threes | over ↓ | 32% | 33% | +1 | **NOT PRICED YET** |
 | 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 2+ threes | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-23 11:50 | TOR @ MEM | Jamison Battle (TOR, prop): Active → Day-To-Day | Jamison Battle 1+ threes | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 25+ points | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 15+ points | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 10+ points | over ↑ | 29% | 31% | +2 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 10+ points | over ↑ | 29% | 30% | +1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 5+ points | over ↑ | 71% | 70% | -1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 25+ points | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 5+ points | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 20+ points | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 20+ points | over ↑ | 23% | 25% | +2 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 15+ points | over ↑ | 50% | 52% | +2 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 10+ points | over ↑ | 79% | 79% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 25+ points | over ↑ | 7% | 8% | +1 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 20+ points | over ↑ | 21% | 22% | +1 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 25+ points | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 20+ points | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 15+ points | over ↑ | 47% | 46% | -1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 10+ points | over ↑ | 78% | 78% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 20+ points | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 15+ points | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 10+ points | over ↑ | 54% | 54% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 20+ points | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 20+ points | over ↑ | 17% | 18% | +1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 15+ points | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 10+ points | over ↑ | 73% | 73% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 30+ points | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 25+ points | over ↑ | 43% | 43% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 20+ points | over ↑ | 69% | 69% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 15+ points | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 30+ points | over ↑ | 21% | 20% | -1 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 25+ points | over ↑ | 43% | 40% | -3 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 20+ points | over ↑ | 69% | 66% | -3 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 15+ points | over ↑ | 88% | 86% | -2 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 8+ rebounds | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 6+ rebounds | over ↑ | 91% | 91% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 8+ rebounds | over ↑ | 4% | 5% | +1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 6+ rebounds | over ↑ | 15% | 18% | +3 | priced in |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 4+ rebounds | over ↑ | 42% | 50% | +8 | priced in |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 4+ rebounds | over ↑ | 42% | 49% | +7 | priced in |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 2+ rebounds | over ↑ | 81% | 84% | +3 | priced in |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 6+ rebounds | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 4+ rebounds | over ↑ | 34% | 33% | -1 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 4+ rebounds | over ↑ | 34% | 34% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 2+ rebounds | over ↑ | 77% | 77% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 8+ rebounds | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 6+ rebounds | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 6+ rebounds | over ↑ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 4+ rebounds | over ↑ | 59% | 59% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 2+ rebounds | over ↑ | 91% | 91% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 16+ rebounds | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
@@ -64,13 +64,13 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 6+ rebounds | over ↑ | 34% | 33% | -1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 4+ rebounds | over ↑ | 65% | 66% | +1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 2+ rebounds | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 12+ rebounds | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 10+ rebounds | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 8+ rebounds | over ↑ | 42% | 42% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 6+ rebounds | over ↑ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 12+ rebounds | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 10+ rebounds | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 8+ rebounds | over ↑ | 42% | 41% | -1 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 6+ rebounds | over ↑ | 69% | 68% | -1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 4+ rebounds | over ↑ | 90% | 89% | -1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 6+ assists | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 4+ assists | over ↑ | 31% | 32% | +1 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 4+ assists | over ↑ | 31% | 33% | +2 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 2+ assists | over ↑ | 75% | 75% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 6+ assists | over ↑ | 2% | 3% | +1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 4+ assists | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
@@ -92,23 +92,23 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 4+ threes | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 3+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 2+ threes | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 1+ threes | over ↑ | 57% | 56% | -1 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Donovan Clingan 1+ threes | over ↑ | 57% | 55% | -2 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 5+ threes | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 4+ threes | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 3+ threes | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 2+ threes | over ↑ | 36% | 38% | +2 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 1+ threes | over ↑ | 69% | 71% | +2 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Sidy Cissoko 1+ threes | over ↑ | 69% | 69% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 1+ threes | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 5+ threes | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 4+ threes | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 3+ threes | over ↑ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 3+ threes | over ↑ | 39% | 40% | +1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 2+ threes | over ↑ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Scoot Henderson 1+ threes | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 5+ threes | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 5+ threes | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 4+ threes | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 3+ threes | over ↑ | 39% | 40% | +1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 2+ threes | over ↑ | 64% | 64% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 1+ threes | over ↑ | 88% | 89% | +1 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Jrue Holiday 1+ threes | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 6+ threes | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 5+ threes | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Toumani Camara 4+ threes | over ↑ | 34% | 34% | +0 | **NOT PRICED YET** |
@@ -118,51 +118,51 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 4+ threes | over ↑ | 19% | 18% | -1 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 3+ threes | over ↑ | 36% | 36% | +0 | **NOT PRICED YET** |
 | 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 2+ threes | over ↑ | 61% | 61% | +0 | **NOT PRICED YET** |
-| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 1+ threes | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-23 10:54 | POR @ BOS | Ja Morant (POR, regular 14%): Day-To-Day → Out | Deni Avdija 1+ threes | over ↑ | 86% | 85% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 5+ points | over ↑ | 93% | 68% | -25 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 15+ points | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 10+ points | over ↑ | 18% | 27% | +9 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 20+ points | over ↑ | 36% | 23% | -13 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 15+ points | over ↑ | 50% | 50% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 10+ points | over ↑ | 75% | 77% | +2 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 30+ points | over ↑ | 14% | 16% | +2 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 25+ points | over ↑ | 31% | 35% | +4 | priced in |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 30+ points | over ↑ | 14% | 17% | +3 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 25+ points | over ↑ | 31% | 34% | +3 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 20+ points | over ↑ | 59% | 60% | +1 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 15+ points | over ↑ | 95% | 83% | -12 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 10+ points | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 10+ points | over ↑ | 94% | 95% | +1 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 25+ points | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 20+ points | over ↑ | 38% | 40% | +2 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 15+ points | over ↑ | 81% | 68% | -13 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 10+ points | over ↑ | 95% | 90% | -5 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 25+ points | over ↑ | 10% | 13% | +3 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 20+ points | over ↑ | 28% | 34% | +6 | priced in |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 15+ points | over ↑ | 55% | 63% | +8 | priced in |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 15+ points | over ↑ | 55% | 62% | +7 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 10+ points | over ↑ | 92% | 87% | -5 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 20+ points | over ↑ | 12% | 18% | +6 | priced in |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 15+ points | over ↑ | 34% | 43% | +9 | priced in |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 10+ points | over ↑ | 69% | 74% | +5 | priced in |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 20+ points | over ↑ | 12% | 17% | +5 | priced in |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 15+ points | over ↑ | 34% | 42% | +8 | priced in |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 10+ points | over ↑ | 69% | 73% | +4 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 2+ rebounds | over ↑ | 98% | 98% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 8+ rebounds | over ↑ | 12% | 9% | -3 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 6+ rebounds | over ↑ | 29% | 26% | -3 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 4+ rebounds | over ↑ | 65% | 58% | -7 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 2+ rebounds | over ↑ | 95% | 90% | -5 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 10+ rebounds | over ↑ | 19% | 20% | +1 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 8+ rebounds | over ↑ | 37% | 41% | +4 | priced in |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 10+ rebounds | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 8+ rebounds | over ↑ | 37% | 39% | +2 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 6+ rebounds | over ↑ | 96% | 66% | -30 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 4+ rebounds | over ↑ | 96% | 89% | -7 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 8+ rebounds | over ↑ | 8% | 10% | +2 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 6+ rebounds | over ↑ | 20% | 29% | +9 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 4+ rebounds | over ↑ | 47% | 61% | +14 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 2+ rebounds | over ↑ | 90% | 91% | +1 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 8+ rebounds | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 8+ rebounds | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 6+ rebounds | over ↑ | 27% | 25% | -2 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 4+ rebounds | over ↑ | 60% | 57% | -3 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 2+ rebounds | over ↑ | 97% | 89% | -8 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 2+ rebounds | over ↑ | 97% | 90% | -7 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 10+ rebounds | over ↑ | 21% | 25% | +4 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 8+ rebounds | over ↑ | 40% | 43% | +3 | priced in |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 6+ rebounds | over ↑ | 79% | 67% | -12 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 4+ rebounds | over ↑ | 97% | 88% | -9 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 10+ rebounds | over ↑ | 16% | 29% | +13 | priced in |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 6+ rebounds | over ↑ | 79% | 68% | -11 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 4+ rebounds | over ↑ | 97% | 86% | -11 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 10+ rebounds | over ↑ | 16% | 28% | +12 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 8+ rebounds | over ↑ | 34% | 48% | +14 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 6+ rebounds | over ↑ | 63% | 72% | +9 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 4+ rebounds | over ↑ | 89% | 91% | +2 | **NOT PRICED YET** |
@@ -173,25 +173,25 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 6+ assists | over ↑ | 8% | 4% | -4 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 4+ assists | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 2+ assists | over ↑ | 89% | 66% | -23 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 6+ assists | over ↑ | 34% | 7% | -27 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 6+ assists | over ↑ | 34% | 6% | -28 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 4+ assists | over ↑ | 41% | 27% | -14 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 2+ assists | over ↑ | 86% | 71% | -15 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 2+ assists | over ↑ | 86% | 70% | -16 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 8+ assists | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 6+ assists | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 4+ assists | over ↑ | 57% | 55% | -2 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 4+ assists | over ↑ | 57% | 54% | -3 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 2+ assists | over ↑ | 93% | 89% | -4 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 6+ assists | over ↑ | 8% | 3% | -5 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 4+ assists | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 2+ assists | over ↑ | 73% | 42% | -31 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Yves Missi 2+ assists | over ↑ | 73% | 41% | -32 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 6+ assists | over ↑ | 7% | 10% | +3 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 4+ assists | over ↑ | 24% | 33% | +9 | priced in |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 4+ assists | over ↑ | 24% | 32% | +8 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Derik Queen 2+ assists | over ↑ | 79% | 72% | -7 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 5+ threes | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 4+ threes | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 4+ threes | over ↑ | 17% | 18% | +1 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 3+ threes | over ↑ | 32% | 35% | +3 | priced in |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 2+ threes | over ↑ | 62% | 61% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Saddiq Bey 1+ threes | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 5+ threes | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 5+ threes | over ↑ | 25% | 23% | -2 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 4+ threes | over ↑ | 42% | 41% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 3+ threes | over ↑ | 62% | 61% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Michael Porter Jr. 2+ threes | over ↑ | 80% | 82% | +2 | **NOT PRICED YET** |
@@ -201,40 +201,40 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 3+ threes | over ↑ | 35% | 33% | -2 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 2+ threes | over ↑ | 61% | 59% | -2 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jalen Green 1+ threes | over ↑ | 86% | 84% | -2 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 5+ threes | over ↑ | 6% | 2% | -4 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 5+ threes | over ↑ | 6% | 3% | -3 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 4+ threes | over ↑ | 8% | 6% | -2 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 3+ threes | over ↑ | 17% | 16% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 2+ threes | over ↑ | 39% | 39% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 1+ threes | over ↑ | 71% | 72% | +1 | **NOT PRICED YET** |
+| 12-23 09:48 | OKC @ NO | Zion Williamson (NO, prop): Active → Out | Jeremiah Fears 1+ threes | over ↑ | 71% | 71% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 30+ points | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 25+ points | over ↓ | 40% | 36% | -4 | priced in |
-| 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 20+ points | over ↓ | 66% | 61% | -5 | priced in |
+| 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 20+ points | over ↓ | 66% | 62% | -4 | priced in |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 15+ points | over ↓ | 87% | 84% | -3 | priced in |
-| 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 16+ rebounds | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
+| 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 16+ rebounds | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 8+ rebounds | over ↓ | 83% | 80% | -3 | priced in |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 6+ rebounds | over ↓ | 95% | 92% | -3 | priced in |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 14+ rebounds | over ↓ | 25% | 23% | -2 | **NOT PRICED YET** |
-| 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 12+ rebounds | over ↓ | 43% | 41% | -2 | **NOT PRICED YET** |
-| 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 10+ rebounds | over ↓ | 63% | 62% | -1 | **NOT PRICED YET** |
+| 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 12+ rebounds | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
+| 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 10+ rebounds | over ↓ | 63% | 61% | -2 | **NOT PRICED YET** |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 6+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 4+ assists | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 2+ assists | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 25+ points | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 20+ points | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 15+ points | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 15+ points | over ↓ | 63% | 62% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 10+ points | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 8+ rebounds | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 6+ rebounds | over ↓ | 63% | 61% | -2 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 4+ rebounds | over ↓ | 87% | 86% | -1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 10+ rebounds | over ↓ | 17% | 15% | -2 | **NOT PRICED YET** |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 8+ rebounds | over ↓ | 35% | 33% | -2 | **NOT PRICED YET** |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 6+ rebounds | over ↓ | 63% | 60% | -3 | priced in |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 4+ rebounds | over ↓ | 87% | 85% | -2 | **NOT PRICED YET** |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 10+ rebounds | over ↓ | 17% | 14% | -3 | **NOT PRICED YET** |
 | 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 6+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 4+ assists | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 2+ assists | over ↓ | 73% | 74% | +1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 5+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 2+ assists | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 4+ threes | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 3+ threes | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 3+ threes | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
 | 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 2+ threes | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 1+ threes | over ↓ | 85% | 84% | -1 | **NOT PRICED YET** |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 1+ threes | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 15+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 10+ points | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 5+ points | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
@@ -249,10 +249,10 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 4+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 3+ threes | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 2+ threes | over ↓ | 36% | 33% | -3 | priced in |
-| 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 1+ threes | over ↓ | 68% | 67% | -1 | **NOT PRICED YET** |
+| 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 1+ threes | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 20+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 15+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 10+ points | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 15+ points | over ↓ | 21% | 20% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 10+ points | over ↓ | 49% | 48% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 5+ points | over ↓ | 86% | 84% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 5+ points | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 15+ points | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
@@ -268,36 +268,36 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 20+ points | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 15+ points | over ↓ | 40% | 41% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 10+ points | over ↓ | 73% | 71% | -2 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 8+ rebounds | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 6+ rebounds | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 8+ rebounds | over ↓ | 12% | 10% | -2 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 6+ rebounds | over ↓ | 31% | 29% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 4+ rebounds | over ↓ | 63% | 61% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 2+ rebounds | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 6+ rebounds | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ rebounds | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ rebounds | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ rebounds | over ↓ | 76% | 74% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 8+ rebounds | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 33% | 31% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ rebounds | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ rebounds | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ rebounds | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ rebounds | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ rebounds | over ↓ | 44% | 43% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ rebounds | over ↓ | 77% | 75% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ rebounds | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 8+ rebounds | over ↓ | 22% | 20% | -2 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 8+ rebounds | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 6+ rebounds | over ↓ | 48% | 45% | -3 | priced in |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ rebounds | over ↓ | 78% | 75% | -3 | priced in |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ rebounds | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ rebounds | over ↓ | 78% | 76% | -2 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ rebounds | over ↓ | 96% | 95% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 6+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 4+ assists | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 2+ assists | over ↓ | 74% | 72% | -2 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 2+ assists | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 6+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ assists | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ assists | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ assists | over ↓ | 2% | 3% | +1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ assists | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ assists | over ↓ | 7% | 10% | +3 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ assists | over ↓ | 41% | 43% | +2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ assists | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ assists | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ assists | over ↓ | 22% | 20% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ assists | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ assists | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 6+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
@@ -306,14 +306,14 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 5+ threes | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 5+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 4+ threes | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 3+ threes | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 3+ threes | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 2+ threes | over ↓ | 65% | 63% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 1+ threes | over ↓ | 87% | 88% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 5+ threes | over ↓ | 3% | 5% | +2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 3+ threes | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ threes | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 1+ threes | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 1+ threes | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 10% | 11% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
@@ -323,7 +323,7 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ threes | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 3+ threes | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ threes | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 1+ threes | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 1+ threes | over ↓ | 80% | 81% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ threes | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 3+ threes | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ threes | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
@@ -332,128 +332,128 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 20+ points | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 15+ points | over ↓ | 46% | 47% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 10+ points | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 8+ rebounds | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 16+ rebounds | over ↓ | 16% | 18% | +2 | **NOT PRICED YET** |
-| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 14+ rebounds | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 8+ rebounds | over ↓ | 85% | 84% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 16+ rebounds | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 14+ rebounds | over ↓ | 30% | 31% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 12+ rebounds | over ↓ | 48% | 49% | +1 | **NOT PRICED YET** |
-| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 10+ rebounds | over ↓ | 70% | 67% | -3 | priced in |
-| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 8+ assists | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
-| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 6+ assists | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 10+ rebounds | over ↓ | 70% | 68% | -2 | **NOT PRICED YET** |
+| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 8+ assists | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 6+ assists | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 4+ assists | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 2+ assists | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 20+ points | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 15+ points | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 10+ points | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 10+ points | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 15+ points | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 10+ points | over ↓ | 27% | 23% | -4 | priced in |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 10+ points | over ↓ | 27% | 22% | -5 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 5+ points | over ↓ | 63% | 61% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 25+ points | over ↓ | 16% | 13% | -3 | priced in |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 20+ points | over ↓ | 37% | 35% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 15+ points | over ↓ | 66% | 65% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 10+ points | over ↓ | 87% | 89% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 20+ points | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 15+ points | over ↓ | 66% | 64% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 10+ points | over ↓ | 87% | 88% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 40+ points | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 35+ points | over ↓ | 30% | 26% | -4 | priced in |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 30+ points | over ↓ | 52% | 49% | -3 | priced in |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 30+ points | over ↓ | 52% | 48% | -4 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 25+ points | over ↓ | 75% | 72% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 5+ points | over ↓ | 87% | 88% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 20+ points | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 15+ points | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 10+ points | over ↓ | 55% | 56% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 15+ points | over ↓ | 25% | 23% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 10+ points | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 25+ points | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 20+ points | over ↓ | 45% | 44% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 15+ points | over ↓ | 72% | 71% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 10+ points | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 8+ rebounds | over ↓ | 22% | 15% | -7 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 6+ rebounds | over ↓ | 42% | 36% | -6 | priced in |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 4+ rebounds | over ↓ | 72% | 66% | -6 | priced in |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 4+ rebounds | over ↓ | 72% | 67% | -5 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 2+ rebounds | over ↓ | 97% | 92% | -5 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 8+ rebounds | over ↓ | 11% | 8% | -3 | priced in |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 6+ rebounds | over ↓ | 27% | 24% | -3 | priced in |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 4+ rebounds | over ↓ | 55% | 53% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 2+ rebounds | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 6+ rebounds | over ↓ | 27% | 23% | -4 | priced in |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 4+ rebounds | over ↓ | 55% | 52% | -3 | priced in |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 2+ rebounds | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 8+ rebounds | over ↓ | 88% | 87% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 16+ rebounds | over ↓ | 20% | 16% | -4 | priced in |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 14+ rebounds | over ↓ | 36% | 31% | -5 | priced in |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 14+ rebounds | over ↓ | 36% | 30% | -6 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 12+ rebounds | over ↓ | 56% | 51% | -5 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 10+ rebounds | over ↓ | 75% | 72% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 8+ rebounds | over ↓ | 18% | 16% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 6+ rebounds | over ↓ | 42% | 40% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 6+ rebounds | over ↓ | 42% | 39% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 4+ rebounds | over ↓ | 74% | 72% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 8+ rebounds | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 6+ rebounds | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 4+ rebounds | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 8+ rebounds | over ↓ | 14% | 12% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 8+ rebounds | over ↓ | 14% | 11% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 6+ rebounds | over ↓ | 36% | 33% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 4+ rebounds | over ↓ | 68% | 66% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 2+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 6+ assists | over ↓ | 11% | 9% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 4+ assists | over ↓ | 37% | 35% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 2+ assists | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 8+ assists | over ↓ | 55% | 52% | -3 | priced in |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 6+ assists | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 8+ assists | over ↓ | 55% | 51% | -4 | priced in |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 6+ assists | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 4+ assists | over ↓ | 92% | 94% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 12+ assists | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 10+ assists | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 4+ assists | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 2+ assists | over ↓ | 56% | 55% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 8+ assists | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 8+ assists | over ↓ | 16% | 17% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 6+ assists | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 4+ assists | over ↓ | 75% | 74% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 2+ assists | over ↓ | 97% | 96% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 5+ threes | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 4+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 3+ threes | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 4+ threes | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 3+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 2+ threes | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 1+ threes | over ↓ | 71% | 70% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 5+ threes | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 4+ threes | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 1+ threes | over ↓ | 71% | 69% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 5+ threes | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 4+ threes | over ↓ | 19% | 16% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 3+ threes | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 2+ threes | over ↓ | 62% | 59% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 1+ threes | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 5+ threes | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 4+ threes | over ↓ | 30% | 28% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 3+ threes | over ↓ | 51% | 50% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 2+ threes | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 1+ threes | over ↓ | 92% | 93% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 3+ threes | over ↓ | 51% | 49% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 2+ threes | over ↓ | 74% | 72% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 1+ threes | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 5+ threes | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 4+ threes | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 3+ threes | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 2+ threes | over ↓ | 56% | 57% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 1+ threes | over ↓ | 82% | 83% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 20+ points | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 15+ points | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 10+ points | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 10+ points | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 15+ points | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 10+ points | over ↓ | 27% | 23% | -4 | priced in |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 10+ points | over ↓ | 27% | 22% | -5 | priced in |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 5+ points | over ↓ | 63% | 61% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 20+ points | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 20+ points | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 15+ points | over ↓ | 28% | 30% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 10+ points | over ↓ | 61% | 64% | +3 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 25+ points | over ↓ | 16% | 13% | -3 | priced in |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 20+ points | over ↓ | 37% | 35% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 15+ points | over ↓ | 66% | 65% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 10+ points | over ↓ | 87% | 89% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 20+ points | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 15+ points | over ↓ | 66% | 64% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 10+ points | over ↓ | 87% | 88% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 5+ points | over ↓ | 87% | 88% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 20+ points | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 15+ points | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 10+ points | over ↓ | 55% | 56% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 15+ points | over ↓ | 25% | 23% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 10+ points | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 25+ points | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 20+ points | over ↓ | 45% | 44% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 15+ points | over ↓ | 72% | 71% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 10+ points | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 8+ rebounds | over ↓ | 22% | 15% | -7 | priced in |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 6+ rebounds | over ↓ | 42% | 36% | -6 | priced in |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 4+ rebounds | over ↓ | 72% | 66% | -6 | priced in |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 4+ rebounds | over ↓ | 72% | 67% | -5 | priced in |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 2+ rebounds | over ↓ | 97% | 92% | -5 | priced in |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 8+ rebounds | over ↓ | 11% | 8% | -3 | priced in |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 6+ rebounds | over ↓ | 27% | 24% | -3 | priced in |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 4+ rebounds | over ↓ | 55% | 53% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 2+ rebounds | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 6+ rebounds | over ↓ | 27% | 23% | -4 | priced in |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 4+ rebounds | over ↓ | 55% | 52% | -3 | priced in |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 2+ rebounds | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 8+ rebounds | over ↓ | 18% | 16% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 6+ rebounds | over ↓ | 42% | 40% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 6+ rebounds | over ↓ | 42% | 39% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 4+ rebounds | over ↓ | 74% | 72% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 8+ rebounds | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
@@ -464,12 +464,12 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 6+ rebounds | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 4+ rebounds | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 2+ rebounds | over ↓ | 87% | 88% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 8+ rebounds | over ↓ | 14% | 12% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 8+ rebounds | over ↓ | 14% | 11% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 6+ rebounds | over ↓ | 36% | 33% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 4+ rebounds | over ↓ | 68% | 66% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 2+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 8+ assists | over ↓ | 55% | 52% | -3 | priced in |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 6+ assists | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 8+ assists | over ↓ | 55% | 51% | -4 | priced in |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 6+ assists | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 4+ assists | over ↓ | 92% | 94% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 12+ assists | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 10+ assists | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
@@ -478,76 +478,76 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 2+ assists | over ↓ | 56% | 55% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 8+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 6+ assists | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 4+ assists | over ↓ | 36% | 34% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 4+ assists | over ↓ | 36% | 33% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 2+ assists | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 8+ assists | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 8+ assists | over ↓ | 16% | 17% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 6+ assists | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 4+ assists | over ↓ | 75% | 74% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 2+ assists | over ↓ | 97% | 96% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 5+ threes | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 4+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 3+ threes | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 4+ threes | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 3+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 2+ threes | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 1+ threes | over ↓ | 71% | 70% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 5+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 1+ threes | over ↓ | 71% | 69% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 5+ threes | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 4+ threes | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 3+ threes | over ↓ | 31% | 33% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 2+ threes | over ↓ | 60% | 59% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 3+ threes | over ↓ | 31% | 32% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 2+ threes | over ↓ | 60% | 58% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 1+ threes | over ↓ | 86% | 84% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 5+ threes | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 4+ threes | over ↓ | 30% | 28% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 3+ threes | over ↓ | 51% | 50% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 2+ threes | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 1+ threes | over ↓ | 92% | 93% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 3+ threes | over ↓ | 51% | 49% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 2+ threes | over ↓ | 74% | 72% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 1+ threes | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 5+ threes | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 4+ threes | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 3+ threes | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 2+ threes | over ↓ | 56% | 57% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 1+ threes | over ↓ | 82% | 83% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 30+ points | over ↓ | 11% | 9% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 30+ points | over ↓ | 11% | 8% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 25+ points | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 20+ points | over ↓ | 29% | 27% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 15+ points | over ↓ | 53% | 55% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 15+ points | over ↓ | 53% | 54% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 10+ points | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 25+ points | over ↓ | 26% | 23% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 20+ points | over ↓ | 51% | 48% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 15+ points | over ↓ | 74% | 75% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 10+ points | over ↓ | 92% | 93% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 5+ points | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 5+ points | over ↓ | 75% | 73% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 15+ points | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 10+ points | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 8+ rebounds | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 6+ rebounds | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 4+ rebounds | over ↓ | 64% | 62% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 4+ rebounds | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 2+ rebounds | over ↓ | 91% | 92% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 8+ rebounds | over ↓ | 37% | 31% | -6 | priced in |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 6+ rebounds | over ↓ | 64% | 57% | -7 | priced in |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 4+ rebounds | over ↓ | 86% | 84% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 10+ rebounds | over ↓ | 17% | 13% | -4 | priced in |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 8+ rebounds | over ↓ | 37% | 32% | -5 | priced in |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 6+ rebounds | over ↓ | 64% | 58% | -6 | priced in |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 4+ rebounds | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 10+ rebounds | over ↓ | 17% | 14% | -3 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 8+ rebounds | over ↓ | 23% | 20% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 6+ rebounds | over ↓ | 47% | 45% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 4+ rebounds | over ↓ | 76% | 74% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 4+ rebounds | over ↓ | 76% | 72% | -4 | priced in |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 2+ rebounds | over ↓ | 97% | 95% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 6+ assists | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 4+ assists | over ↓ | 27% | 25% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 2+ assists | over ↓ | 69% | 70% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 8+ assists | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 6+ assists | over ↓ | 23% | 19% | -4 | priced in |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 8+ assists | over ↓ | 8% | 5% | -3 | priced in |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 6+ assists | over ↓ | 23% | 20% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 4+ assists | over ↓ | 54% | 52% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 2+ assists | over ↓ | 88% | 87% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 2+ assists | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 6+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 4+ assists | over ↓ | 18% | 16% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 2+ assists | over ↓ | 60% | 57% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 5+ threes | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 4+ threes | over ↓ | 27% | 24% | -3 | priced in |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 3+ threes | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 2+ threes | over ↓ | 70% | 71% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 2+ threes | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 1+ threes | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 4+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 3+ threes | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 2+ threes | over ↓ | 48% | 47% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 1+ threes | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 3+ threes | over ↓ | 24% | 22% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 2+ threes | over ↓ | 48% | 45% | -3 | priced in |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 1+ threes | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 4+ threes | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 3+ threes | over ↓ | 21% | 20% | -1 | **NOT PRICED YET** |
@@ -555,42 +555,42 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 1+ threes | over ↓ | 75% | 73% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 5+ points | over ↓ | 76% | 75% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 15+ points | over ↓ | 15% | 13% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 10+ points | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 10+ points | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 20+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 15+ points | over ↓ | 28% | 26% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 10+ points | over ↓ | 59% | 60% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 20+ points | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 20+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 15+ points | over ↓ | 43% | 44% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 10+ points | over ↓ | 74% | 72% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 35+ points | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 30+ points | over ↓ | 43% | 45% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 35+ points | over ↓ | 23% | 24% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 30+ points | over ↓ | 43% | 46% | +3 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 25+ points | over ↓ | 67% | 69% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 20+ points | over ↓ | 86% | 89% | +3 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 20+ points | over ↓ | 86% | 88% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 20+ points | over ↓ | 19% | 16% | -3 | priced in |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 15+ points | over ↓ | 43% | 41% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 10+ points | over ↓ | 73% | 74% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 10+ points | over ↓ | 73% | 75% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 30+ points | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 25+ points | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 25+ points | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 20+ points | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 15+ points | over ↓ | 79% | 81% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 15+ points | over ↓ | 79% | 80% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 8+ rebounds | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 6+ rebounds | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 4+ rebounds | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 2+ rebounds | over ↓ | 83% | 85% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 2+ rebounds | over ↓ | 83% | 84% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 6+ rebounds | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 4+ rebounds | over ↓ | 23% | 21% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 2+ rebounds | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 2+ rebounds | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 8+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 16+ rebounds | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 14+ rebounds | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 12+ rebounds | over ↓ | 60% | 57% | -3 | priced in |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 10+ rebounds | over ↓ | 79% | 77% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 10+ rebounds | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 6+ rebounds | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 4+ rebounds | over ↓ | 33% | 31% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 2+ rebounds | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 8+ rebounds | over ↓ | 70% | 68% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 8+ rebounds | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 6+ rebounds | over ↓ | 86% | 88% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 14+ rebounds | over ↓ | 15% | 13% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 14+ rebounds | over ↓ | 15% | 12% | -3 | priced in |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 12+ rebounds | over ↓ | 28% | 26% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 10+ rebounds | over ↓ | 47% | 46% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 6+ assists | over ↓ | 11% | 9% | -2 | **NOT PRICED YET** |
@@ -599,10 +599,10 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 6+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 4+ assists | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 2+ assists | over ↓ | 62% | 60% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 8+ assists | over ↓ | 25% | 22% | -3 | priced in |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 8+ assists | over ↓ | 25% | 21% | -4 | priced in |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 6+ assists | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 4+ assists | over ↓ | 79% | 80% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 2+ assists | over ↓ | 98% | 98% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 4+ assists | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 2+ assists | over ↓ | 98% | 97% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 8+ assists | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 6+ assists | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 4+ assists | over ↓ | 98% | 95% | -3 | priced in |
@@ -616,7 +616,7 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 4+ threes | over ↓ | 15% | 13% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 3+ threes | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 2+ threes | over ↓ | 54% | 52% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 1+ threes | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 6+ threes | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 5+ threes | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 4+ threes | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
@@ -624,69 +624,69 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 2+ threes | over ↓ | 83% | 84% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 4+ threes | over ↓ | 2% | 3% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 3+ threes | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 2+ threes | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 1+ threes | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 2+ threes | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 1+ threes | over ↓ | 43% | 41% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 5+ threes | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 4+ threes | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 3+ threes | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 2+ threes | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 2+ threes | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 1+ threes | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 5+ threes | over ↓ | 4% | 2% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 4+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 4+ threes | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 3+ threes | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 2+ threes | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 1+ threes | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 1+ threes | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 25+ points | over ↑ | 14% | 18% | +4 | priced in |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 20+ points | over ↑ | 33% | 35% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 15+ points | over ↑ | 59% | 64% | +5 | priced in |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 20+ points | over ↑ | 33% | 39% | +6 | priced in |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 15+ points | over ↑ | 59% | 65% | +6 | priced in |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 10+ points | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 25+ points | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 25+ points | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 20+ points | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 15+ points | over ↑ | 50% | 49% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 10+ points | over ↑ | 78% | 79% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 20+ points | over ↑ | 17% | 18% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 15+ points | over ↑ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 20+ points | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 15+ points | over ↑ | 42% | 41% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 10+ points | over ↑ | 72% | 72% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 8+ rebounds | over ↑ | 11% | 13% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 6+ rebounds | over ↑ | 29% | 34% | +5 | priced in |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 4+ rebounds | over ↑ | 61% | 62% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 4+ rebounds | over ↑ | 61% | 64% | +3 | priced in |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 2+ rebounds | over ↑ | 90% | 93% | +3 | priced in |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 8+ rebounds | over ↑ | 12% | 13% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 6+ rebounds | over ↑ | 32% | 33% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 4+ rebounds | over ↑ | 64% | 65% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 2+ rebounds | over ↑ | 90% | 93% | +3 | priced in |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 2+ rebounds | over ↑ | 90% | 92% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 14+ rebounds | over ↑ | 16% | 14% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 12+ rebounds | over ↑ | 30% | 28% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 10+ rebounds | over ↑ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 10+ rebounds | over ↑ | 47% | 48% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 8+ rebounds | over ↑ | 71% | 68% | -3 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 6+ rebounds | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 8+ assists | over ↑ | 23% | 25% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 6+ assists | over ↑ | 48% | 50% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 4+ assists | over ↑ | 77% | 80% | +3 | priced in |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 2+ assists | over ↑ | 98% | 98% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 6+ assists | over ↑ | 7% | 12% | +5 | priced in |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 4+ assists | over ↑ | 26% | 40% | +14 | priced in |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 2+ assists | over ↑ | 68% | 79% | +11 | priced in |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 5+ threes | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 4+ threes | over ↑ | 17% | 19% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 4+ assists | over ↑ | 77% | 79% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 2+ assists | over ↑ | 98% | 97% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 6+ assists | over ↑ | 7% | 11% | +4 | priced in |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 4+ assists | over ↑ | 26% | 37% | +11 | priced in |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 2+ assists | over ↑ | 68% | 78% | +10 | priced in |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 5+ threes | over ↑ | 9% | 10% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 4+ threes | over ↑ | 17% | 20% | +3 | priced in |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 3+ threes | over ↑ | 34% | 38% | +4 | priced in |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 2+ threes | over ↑ | 58% | 62% | +4 | priced in |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 2+ threes | over ↑ | 58% | 63% | +5 | priced in |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 1+ threes | over ↑ | 84% | 87% | +3 | priced in |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 5+ threes | over ↑ | 3% | 2% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 5+ threes | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 4+ threes | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 3+ threes | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 3+ threes | over ↑ | 18% | 16% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 2+ threes | over ↑ | 40% | 38% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 1+ threes | over ↑ | 72% | 71% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 5+ threes | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 4+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 3+ threes | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 1+ threes | over ↑ | 72% | 70% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 5+ threes | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 4+ threes | over ↑ | 11% | 9% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 3+ threes | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 2+ threes | over ↑ | 46% | 47% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 1+ threes | over ↑ | 77% | 78% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 25+ points | over ↓ | 14% | 18% | +4 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 20+ points | over ↓ | 33% | 35% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 15+ points | over ↓ | 59% | 64% | +5 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 20+ points | over ↓ | 33% | 39% | +6 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 15+ points | over ↓ | 59% | 65% | +6 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 10+ points | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 25+ points | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 25+ points | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 20+ points | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 15+ points | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 10+ points | over ↓ | 78% | 79% | +1 | **NOT PRICED YET** |
@@ -697,7 +697,7 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 10+ points | over ↓ | 94% | 92% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 8+ rebounds | over ↓ | 11% | 13% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 6+ rebounds | over ↓ | 29% | 34% | +5 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 4+ rebounds | over ↓ | 61% | 62% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 4+ rebounds | over ↓ | 61% | 64% | +3 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 2+ rebounds | over ↓ | 90% | 93% | +3 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 8+ rebounds | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 6+ rebounds | over ↓ | 22% | 19% | -3 | priced in |
@@ -705,7 +705,7 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 2+ rebounds | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 14+ rebounds | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 12+ rebounds | over ↓ | 30% | 28% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 10+ rebounds | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 10+ rebounds | over ↓ | 47% | 48% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 8+ rebounds | over ↓ | 71% | 68% | -3 | priced in |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 6+ rebounds | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 8+ assists | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
@@ -714,18 +714,18 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 2+ assists | over ↓ | 91% | 90% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 8+ assists | over ↓ | 23% | 25% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 6+ assists | over ↓ | 48% | 50% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 4+ assists | over ↓ | 77% | 80% | +3 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 2+ assists | over ↓ | 98% | 98% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 5+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 4+ threes | over ↓ | 17% | 19% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 4+ assists | over ↓ | 77% | 79% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 2+ assists | over ↓ | 98% | 97% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 5+ threes | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 4+ threes | over ↓ | 17% | 20% | +3 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 3+ threes | over ↓ | 34% | 38% | +4 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 2+ threes | over ↓ | 58% | 62% | +4 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 2+ threes | over ↓ | 58% | 63% | +5 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 1+ threes | over ↓ | 84% | 87% | +3 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 5+ threes | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 5+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 4+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 3+ threes | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 3+ threes | over ↓ | 18% | 16% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 2+ threes | over ↓ | 40% | 38% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 1+ threes | over ↓ | 72% | 71% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 1+ threes | over ↓ | 72% | 70% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 5+ threes | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 4+ threes | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 3+ threes | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
@@ -733,24 +733,24 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 1+ threes | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 15+ points | over ↓ | 5% | 3% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 10+ points | over ↓ | 20% | 18% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 5+ points | over ↓ | 60% | 59% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 5+ points | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 20+ points | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 15+ points | over ↓ | 24% | 21% | -3 | priced in |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 10+ points | over ↓ | 54% | 52% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 5+ points | over ↓ | 87% | 85% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 20+ points | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 20+ points | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 15+ points | over ↓ | 20% | 21% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 10+ points | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 25+ points | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 20+ points | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 25+ points | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 20+ points | over ↓ | 30% | 31% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 15+ points | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 10+ points | over ↓ | 85% | 86% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 12+ rebounds | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 10+ rebounds | over ↓ | 28% | 29% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 8+ rebounds | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 6+ rebounds | over ↓ | 74% | 72% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 6+ rebounds | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 4+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 8+ rebounds | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 8+ rebounds | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 6+ rebounds | over ↓ | 27% | 25% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 4+ rebounds | over ↓ | 58% | 56% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 2+ rebounds | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
@@ -759,204 +759,204 @@ Updated 2026-12-23 13:42 PT. Status changes in the last 48h for star prop player
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 4+ rebounds | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 2+ rebounds | over ↓ | 91% | 90% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 8+ rebounds | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 6+ rebounds | over ↓ | 20% | 18% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 6+ rebounds | over ↓ | 20% | 17% | -3 | priced in |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 4+ rebounds | over ↓ | 52% | 49% | -3 | priced in |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 2+ rebounds | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 10+ assists | over ↓ | 18% | 15% | -3 | priced in |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 10+ assists | over ↓ | 18% | 16% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 8+ assists | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 6+ assists | over ↓ | 65% | 63% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 4+ assists | over ↓ | 88% | 87% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 4+ assists | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 5+ threes | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 4+ threes | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 4+ threes | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 3+ threes | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 2+ threes | over ↓ | 68% | 67% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 1+ threes | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 35+ points | over ↓ | 11% | 8% | -3 | priced in |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 25+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 20+ points | over ↓ | 44% | 43% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 15+ points | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 10+ points | over ↓ | 89% | 91% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 25+ points | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 20+ points | over ↓ | 28% | 25% | -3 | priced in |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 15+ points | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 10+ points | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 30+ points | over ↓ | 24% | 21% | -3 | priced in |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 25+ points | over ↓ | 45% | 42% | -3 | priced in |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 20+ points | over ↓ | 70% | 67% | -3 | priced in |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 15+ points | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 35+ points | over ↓ | 11% | 6% | -5 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 25+ points | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 20+ points | over ↓ | 44% | 36% | -8 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 15+ points | over ↓ | 71% | 68% | -3 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 10+ points | over ↓ | 89% | 88% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 25+ points | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 20+ points | over ↓ | 28% | 23% | -5 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 15+ points | over ↓ | 52% | 48% | -4 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 10+ points | over ↓ | 81% | 78% | -3 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 30+ points | over ↓ | 24% | 17% | -7 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 25+ points | over ↓ | 45% | 32% | -13 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 20+ points | over ↓ | 70% | 60% | -10 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 15+ points | over ↓ | 87% | 84% | -3 | priced in |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 5+ points | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 20+ points | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 15+ points | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 10+ points | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 35+ points | over ↑ | 20% | 18% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 30+ points | over ↑ | 39% | 37% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 25+ points | over ↑ | 63% | 61% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 15+ points | over ↓ | 23% | 21% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 10+ points | over ↓ | 54% | 48% | -6 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 35+ points | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 30+ points | over ↑ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 25+ points | over ↑ | 63% | 62% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 20+ points | over ↑ | 83% | 82% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 8+ rebounds | over ↓ | 22% | 20% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 6+ rebounds | over ↓ | 47% | 46% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 4+ rebounds | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 2+ rebounds | over ↓ | 97% | 96% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 8+ rebounds | over ↓ | 22% | 19% | -3 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 6+ rebounds | over ↓ | 47% | 44% | -3 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 4+ rebounds | over ↓ | 77% | 75% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 2+ rebounds | over ↓ | 97% | 97% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 8+ rebounds | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 6+ rebounds | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ rebounds | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ rebounds | over ↓ | 51% | 50% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ rebounds | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 18+ rebounds | over ↓ | 16% | 13% | -3 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 18+ rebounds | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 16+ rebounds | over ↓ | 28% | 25% | -3 | priced in |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 14+ rebounds | over ↓ | 43% | 45% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 12+ rebounds | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 10+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 14+ rebounds | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 12+ rebounds | over ↓ | 64% | 66% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 10+ rebounds | over ↓ | 81% | 83% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 8+ rebounds | over ↓ | 47% | 45% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 6+ rebounds | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 6+ rebounds | over ↓ | 70% | 71% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 4+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 12+ rebounds | over ↓ | 12% | 10% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 10+ rebounds | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 6+ rebounds | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ rebounds | over ↑ | 36% | 34% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ rebounds | over ↑ | 78% | 78% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 6+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 4+ assists | over ↓ | 22% | 20% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 2+ assists | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ rebounds | over ↑ | 78% | 77% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 6+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 4+ assists | over ↓ | 22% | 19% | -3 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 2+ assists | over ↓ | 64% | 62% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 8+ assists | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 6+ assists | over ↓ | 18% | 14% | -4 | priced in |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ assists | over ↓ | 45% | 44% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ assists | over ↓ | 85% | 84% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 8+ assists | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ assists | over ↓ | 85% | 83% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 8+ assists | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 6+ assists | over ↓ | 27% | 23% | -4 | priced in |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 4+ assists | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 2+ assists | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 8+ assists | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 6+ assists | over ↓ | 42% | 44% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 4+ assists | over ↓ | 73% | 75% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 2+ assists | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 8+ assists | over ↑ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 4+ assists | over ↓ | 58% | 55% | -3 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 2+ assists | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 8+ assists | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 6+ assists | over ↓ | 42% | 38% | -4 | priced in |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 4+ assists | over ↓ | 73% | 71% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 2+ assists | over ↓ | 95% | 94% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 8+ assists | over ↑ | 26% | 27% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 6+ assists | over ↑ | 53% | 55% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ assists | over ↑ | 81% | 83% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ assists | over ↑ | 81% | 86% | +5 | priced in |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ assists | over ↑ | 99% | 98% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 5+ threes | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 4+ threes | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 3+ threes | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 2+ threes | over ↓ | 68% | 70% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 5+ threes | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 4+ threes | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 3+ threes | over ↓ | 45% | 44% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 2+ threes | over ↓ | 68% | 69% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 1+ threes | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 5+ threes | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ threes | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 3+ threes | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 5+ threes | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ threes | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 3+ threes | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ threes | over ↓ | 63% | 61% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 1+ threes | over ↓ | 87% | 86% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 5+ threes | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 4+ threes | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 3+ threes | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 2+ threes | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 3+ threes | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 2+ threes | over ↓ | 56% | 54% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 1+ threes | over ↓ | 82% | 83% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 4+ threes | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 3+ threes | over ↓ | 27% | 28% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 5+ threes | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 4+ threes | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 3+ threes | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 2+ threes | over ↓ | 51% | 52% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 5+ threes | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 1+ threes | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 5+ threes | over ↑ | 12% | 10% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ threes | over ↑ | 24% | 22% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 3+ threes | over ↑ | 43% | 41% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ threes | over ↑ | 67% | 68% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 1+ threes | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 25+ points | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 3+ threes | over ↑ | 43% | 42% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ threes | over ↑ | 67% | 69% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 1+ threes | over ↑ | 89% | 90% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 25+ points | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 20+ points | over ↑ | 28% | 26% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 15+ points | over ↑ | 55% | 54% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 10+ points | over ↑ | 81% | 83% | +2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 35+ points | over ↑ | 17% | 14% | -3 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 35+ points | over ↑ | 17% | 15% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 30+ points | over ↑ | 34% | 32% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 25+ points | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 25+ points | over ↑ | 57% | 56% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 20+ points | over ↑ | 79% | 79% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 5+ points | over ↑ | 73% | 69% | -4 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 5+ points | over ↑ | 73% | 68% | -5 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 15+ points | over ↑ | 9% | 7% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 10+ points | over ↑ | 31% | 28% | -3 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 30+ points | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 25+ points | over ↑ | 42% | 43% | +1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 20+ points | over ↑ | 68% | 70% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 10+ points | over ↑ | 31% | 27% | -4 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 30+ points | over ↑ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 25+ points | over ↑ | 42% | 44% | +2 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 20+ points | over ↑ | 68% | 69% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 15+ points | over ↑ | 87% | 88% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 5+ points | over ↑ | 59% | 57% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 15+ points | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 10+ points | over ↑ | 20% | 18% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 20+ points | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 15+ points | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 15+ points | over ↑ | 5% | 3% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 10+ points | over ↑ | 20% | 17% | -3 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 20+ points | over ↑ | 10% | 7% | -3 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 15+ points | over ↑ | 25% | 23% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 10+ points | over ↑ | 54% | 50% | -4 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 5+ points | over ↑ | 62% | 61% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 15+ points | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 10+ points | over ↑ | 21% | 20% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 10+ points | over ↑ | 21% | 19% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 6+ rebounds | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 4+ rebounds | over ↑ | 17% | 12% | -5 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 2+ rebounds | over ↑ | 53% | 51% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 6+ rebounds | over ↑ | 9% | 6% | -3 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 4+ rebounds | over ↑ | 31% | 25% | -6 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 2+ rebounds | over ↑ | 53% | 49% | -4 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 6+ rebounds | over ↑ | 9% | 5% | -4 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 4+ rebounds | over ↑ | 31% | 24% | -7 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 2+ rebounds | over ↑ | 72% | 67% | -5 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 8+ rebounds | over ↑ | 24% | 21% | -3 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 8+ rebounds | over ↑ | 24% | 22% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 6+ rebounds | over ↑ | 49% | 47% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 4+ rebounds | over ↑ | 80% | 78% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 4+ rebounds | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 2+ rebounds | over ↑ | 98% | 97% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 8+ rebounds | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 6+ rebounds | over ↑ | 15% | 13% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 4+ rebounds | over ↑ | 43% | 42% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 2+ rebounds | over ↑ | 84% | 84% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 8+ rebounds | over ↑ | 25% | 22% | -3 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 2+ rebounds | over ↑ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 8+ rebounds | over ↑ | 25% | 21% | -4 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 6+ rebounds | over ↑ | 52% | 48% | -4 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 4+ rebounds | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 2+ rebounds | over ↑ | 98% | 97% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 8+ rebounds | over ↑ | 14% | 11% | -3 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 8+ rebounds | over ↑ | 14% | 12% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 6+ rebounds | over ↑ | 35% | 31% | -4 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 4+ rebounds | over ↑ | 65% | 63% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 2+ rebounds | over ↑ | 91% | 92% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 8+ rebounds | over ↑ | 34% | 33% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 6+ rebounds | over ↑ | 59% | 58% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 6+ rebounds | over ↑ | 59% | 57% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 4+ rebounds | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 10+ rebounds | over ↑ | 18% | 16% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 10+ rebounds | over ↑ | 18% | 15% | -3 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 8+ assists | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 6+ assists | over ↑ | 35% | 36% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 4+ assists | over ↑ | 68% | 69% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 2+ assists | over ↑ | 96% | 94% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 8+ assists | over ↑ | 26% | 25% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 6+ assists | over ↑ | 53% | 52% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 8+ assists | over ↑ | 26% | 24% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 6+ assists | over ↑ | 53% | 51% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 4+ assists | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 2+ assists | over ↑ | 99% | 98% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 6+ assists | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 4+ assists | over ↑ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 4+ assists | over ↑ | 15% | 13% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 2+ assists | over ↑ | 54% | 52% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 8+ assists | over ↑ | 7% | 5% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 6+ assists | over ↑ | 23% | 20% | -3 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 4+ assists | over ↑ | 53% | 53% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 2+ assists | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 8+ assists | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 6+ assists | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 4+ assists | over ↑ | 53% | 56% | +3 | priced in |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 2+ assists | over ↑ | 88% | 90% | +2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 6+ assists | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 4+ assists | over ↑ | 16% | 14% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 2+ assists | over ↑ | 56% | 53% | -3 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 6+ assists | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 4+ assists | over ↑ | 12% | 8% | -4 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 2+ assists | over ↑ | 48% | 38% | -10 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 4+ assists | over ↑ | 12% | 7% | -5 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 2+ assists | over ↑ | 48% | 37% | -11 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 4+ threes | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 3+ threes | over ↑ | 30% | 29% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 2+ threes | over ↑ | 56% | 53% | -3 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 1+ threes | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 5+ threes | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 4+ threes | over ↑ | 14% | 12% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 3+ threes | over ↑ | 30% | 28% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 2+ threes | over ↑ | 56% | 52% | -4 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 1+ threes | over ↑ | 82% | 81% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 5+ threes | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 4+ threes | over ↑ | 28% | 27% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 3+ threes | over ↑ | 46% | 46% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 2+ threes | over ↑ | 73% | 71% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 1+ threes | over ↑ | 90% | 91% | +1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 5+ threes | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 4+ threes | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 4+ threes | over ↑ | 9% | 7% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 3+ threes | over ↑ | 20% | 18% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 2+ threes | over ↑ | 41% | 39% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 1+ threes | over ↑ | 74% | 71% | -3 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 5+ threes | over ↑ | 6% | 3% | -3 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 5+ threes | over ↑ | 6% | 4% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 4+ threes | over ↑ | 12% | 9% | -3 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 3+ threes | over ↑ | 28% | 22% | -6 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 2+ threes | over ↑ | 54% | 43% | -11 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 1+ threes | over ↑ | 81% | 77% | -4 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 5+ threes | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 4+ threes | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 3+ threes | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 3+ threes | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 2+ threes | over ↑ | 37% | 35% | -2 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 1+ threes | over ↑ | 70% | 69% | -1 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 5+ threes | over ↑ | 13% | 11% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 4+ threes | over ↑ | 24% | 22% | -2 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 3+ threes | over ↑ | 45% | 42% | -3 | **NOT PRICED YET** |
-| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 2+ threes | over ↑ | 67% | 65% | -2 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 5+ threes | over ↑ | 13% | 10% | -3 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 4+ threes | over ↑ | 24% | 21% | -3 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 3+ threes | over ↑ | 45% | 41% | -4 | **NOT PRICED YET** |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 2+ threes | over ↑ | 67% | 62% | -5 | **NOT PRICED YET** |
 | 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 1+ threes | over ↑ | 89% | 85% | -4 | **NOT PRICED YET** |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 25+ points | over ↓ | 7% | 4% | -3 | game started |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 20+ points | over ↓ | 19% | 15% | -4 | game started |

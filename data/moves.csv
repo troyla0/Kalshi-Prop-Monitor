@@ -996,3 +996,5 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-23 12:45,NBA,HOU @ PHI,2026-12-23 16:30,Jaylen Brown,1+ threes,6h,3h,81.0,77.0,-4.0,75.5,Market moving toward model (edge shrinking),KXNBA3PT-26DEC23HOUPHI-PHIJBROWN7-1
 2026-12-23 12:45,NBA,POR @ BOS,2026-12-23 16:30,Donovan Clingan,12+ rebounds,6h,3h,43.0,37.0,-6.0,37.1,Market moving toward model (edge shrinking),KXNBAREB-26DEC23PORBOS-PORDCLINGAN23-12
 2026-12-23 12:45,NBA,POR @ BOS,2026-12-23 16:30,Donovan Clingan,10+ rebounds,6h,3h,62.0,58.0,-4.0,57.9,Market moving toward model (edge shrinking),KXNBAREB-26DEC23PORBOS-PORDCLINGAN23-10
+2026-12-23 14:43,NBA,DAL @ SAC,2026-12-23 19:00,Darius Acuff Jr.,8+ assists,6h,3h,51.0,47.0,-4.0,44.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC23DALSAC-SACDACUFF5-8
+2026-12-23 14:43,NBA,DEN @ LAL,2026-12-23 19:00,Jamal Murray,25+ points,6h,3h,47.0,43.0,-4.0,44.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC23DENLAL-DENJMURRAY27-25

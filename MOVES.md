@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-23 13:42 PT.
+Updated 2026-12-23 14:43 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-23 14:43 | DEN @ LAL | Jamal Murray | 25+ points | 6h → 3h | 47.0 → 43.0 | -4.0 | 44.7 | Market moving toward model (edge shrinking) |
+| 12-23 14:43 | DAL @ SAC | Darius Acuff Jr. | 8+ assists | 6h → 3h | 51.0 → 47.0 | -4.0 | 44.4 | Market moving toward model (edge shrinking) |
 | 12-23 12:45 | POR @ BOS | Donovan Clingan | 10+ rebounds | 6h → 3h | 62.0 → 58.0 | -4.0 | 57.9 | Market moving toward model (edge shrinking) |
 | 12-23 12:45 | POR @ BOS | Donovan Clingan | 12+ rebounds | 6h → 3h | 43.0 → 37.0 | -6.0 | 37.1 | Market moving toward model (edge shrinking) |
 | 12-23 12:45 | HOU @ PHI | Jaylen Brown | 1+ threes | 6h → 3h | 81.0 → 77.0 | -4.0 | 75.5 | Market moving toward model (edge shrinking) |
@@ -54,10 +56,3 @@ Updated 2026-12-23 13:42 PT.
 | 12-21 14:44 | IND @ LAL | Andrew Nembhard | 10+ assists | 6h → 3h | 31.0 → 35.0 | +4.0 | 31.4 | Market moving away from model (edge growing) |
 | 12-21 14:44 | IND @ LAL | Ivica Zubac | 10+ rebounds | 6h → 3h | 65.0 → 61.0 | -4.0 | 62.7 | Market moving toward model (edge shrinking) |
 | 12-21 14:44 | IND @ LAL | Ivica Zubac | 12+ rebounds | 6h → 3h | 44.0 → 40.0 | -4.0 | 42.7 | Market moving away from model (edge growing) |
-| 12-21 13:44 | NE @ KC | Rhamondre Stevenson | 3+ receptions | 6h → 3h | 63.0 → 67.0 | +4.0 | 65.2 | Market moving toward model (edge shrinking) |
-| 12-21 13:44 | NE @ KC | Rhamondre Stevenson | 4+ receptions | 6h → 3h | 43.0 → 48.0 | +5.0 | 39.0 | Market moving away from model (edge growing) |
-| 12-21 13:44 | NE @ KC | Rhamondre Stevenson | 5+ receptions | 6h → 3h | 26.0 → 30.0 | +4.0 | 21.3 | Market moving away from model (edge growing) |
-| 12-21 13:44 | NE @ KC | Patrick Mahomes | 10+ rushing yards | 6h → 3h | 46.0 → 38.0 | -8.0 | 43.4 | Market moving away from model (edge growing) |
-| 12-21 13:44 | NE @ KC | Patrick Mahomes | 15+ rushing yards | 6h → 3h | 32.0 → 24.0 | -8.0 | 28.2 | Market moving away from model (edge growing) |
-| 12-21 13:44 | NE @ KC | Patrick Mahomes | 20+ rushing yards | 6h → 3h | 22.0 → 15.0 | -7.0 | 17.0 | Market moving toward model (edge shrinking) |
-| 12-21 13:44 | NE @ KC | Patrick Mahomes | 25+ rushing yards | 6h → 3h | 15.0 → 10.0 | -5.0 | 9.7 | Market moving toward model (edge shrinking) |
