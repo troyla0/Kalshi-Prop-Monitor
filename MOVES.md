@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-22 15:40 PT.
+Updated 2026-12-22 17:04 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -76,6 +76,3 @@ Updated 2026-12-22 15:40 PT.
 | 12-21 07:52 | SAC @ ORL | Domantas Sabonis | 6+ assists | 12h → 6h | 19.0 → 23.0 | +4.0 | 22.9 | Market moving toward model (edge shrinking) |
 | 12-21 07:52 | SAC @ ORL | Darius Acuff Jr. | 2+ rebounds | 12h → 6h | 85.0 → 81.0 | -4.0 | 80.0 | Market moving toward model (edge shrinking) |
 | 12-21 07:52 | PHI @ CHA | Tyrese Maxey | 2+ rebounds | 12h → 6h | 85.0 → 81.0 | -4.0 | 78.8 | Market moving toward model (edge shrinking) |
-| 12-20 16:14 | GS @ MIL | Tyler Herro | 2+ rebounds | 3h → 1h | 88.0 → 96.0 | +8.0 | 60.0 | Market moving away from model (edge growing) |
-| 12-20 16:14 | GS @ MIL | Tyler Herro | 4+ rebounds | 3h → 1h | 55.0 → 49.0 | -6.0 | 32.5 | Market moving toward model (edge shrinking) |
-| 12-20 16:14 | GS @ MIL | Tyler Herro | 6+ rebounds | 3h → 1h | 22.0 → 17.0 | -5.0 | 11.1 | Market moving toward model (edge shrinking) |

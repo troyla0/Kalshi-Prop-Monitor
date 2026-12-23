@@ -1,48 +1,48 @@
 # Injury news vs line moves
 
-Updated 2026-12-22 15:40 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-22 17:04 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 25+ points | over ↓ | 7% | 4% | -3 | priced in |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 20+ points | over ↓ | 19% | 15% | -4 | priced in |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 15+ points | over ↓ | 45% | 37% | -8 | priced in |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ points | over ↓ | 74% | 70% | -4 | priced in |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 8+ rebounds | over ↓ | 32% | 28% | -4 | priced in |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ rebounds | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ rebounds | over ↓ | 15% | 12% | -3 | priced in |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ assists | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ assists | over ↓ | 43% | 41% | -2 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 5+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ threes | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 3+ threes | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ threes | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
-| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 1+ threes | over ↓ | 82% | 80% | -2 | **NOT PRICED YET** |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 25+ points | over ↓ | 7% | 4% | -3 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 20+ points | over ↓ | 19% | 15% | -4 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 15+ points | over ↓ | 45% | 37% | -8 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ points | over ↓ | 74% | 70% | -4 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 8+ rebounds | over ↓ | 32% | 28% | -4 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ rebounds | over ↓ | 55% | 54% | -1 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ rebounds | over ↓ | 81% | 81% | +0 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 10+ rebounds | over ↓ | 15% | 12% | -3 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 6+ assists | over ↓ | 3% | 2% | -1 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ assists | over ↓ | 8% | 7% | -1 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ assists | over ↓ | 43% | 41% | -2 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 5+ threes | over ↓ | 7% | 6% | -1 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 4+ threes | over ↓ | 15% | 14% | -1 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 3+ threes | over ↓ | 30% | 30% | +0 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 2+ threes | over ↓ | 54% | 54% | +0 | game started |
+| 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 1+ threes | over ↓ | 82% | 80% | -2 | game started |
 | 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 2+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-22 06:54 | VGK @ ANA | Ryan Poehling (ANA, prop): Active → Day-To-Day | Ryan Poehling 1+ goals | over ↓ | 20% | 17% | -3 | priced in |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ points | over ↓ | 30% | 28% | -2 | **NOT PRICED YET** |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ points | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ goals | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ goals | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ assists | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ assists | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
-| 12-22 05:39 | WPG @ NSH | Elias Salomonsson (WPG, prop): Active → Day-To-Day | Elias Salomonsson 1+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-22 04:19 | TOR @ DET | Ben Chiarot (DET, prop): Active → Day-To-Day | Ben Chiarot 1+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 3+ points | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ points | over ↓ | 57% | 56% | -1 | **NOT PRICED YET** |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 3+ goals | over ↓ | 1% | 1% | +0 | **NOT PRICED YET** |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ goals | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ assists | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ assists | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
-| 12-22 04:19 | BUF @ PIT | Beck Malenstyn (BUF, prop): Active → Day-To-Day | Beck Malenstyn 1+ goals | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ points | over ↓ | 9% | 9% | +0 | game started |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ points | over ↓ | 30% | 28% | -2 | game started |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ points | over ↓ | 64% | 65% | +1 | game started |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 3+ goals | over ↓ | 2% | 2% | +0 | game started |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ goals | over ↓ | 9% | 9% | +0 | game started |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ goals | over ↓ | 40% | 40% | +0 | game started |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 2+ assists | over ↓ | 11% | 11% | +0 | game started |
+| 12-22 05:39 | WPG @ NSH | Kyle Connor (WPG, prop): Active → Day-To-Day | Kyle Connor 1+ assists | over ↓ | 42% | 42% | +0 | game started |
+| 12-22 05:39 | WPG @ NSH | Elias Salomonsson (WPG, prop): Active → Day-To-Day | Elias Salomonsson 1+ goals | over ↓ | 5% | 5% | +0 | game started |
+| 12-22 04:19 | TOR @ DET | Ben Chiarot (DET, prop): Active → Day-To-Day | Ben Chiarot 1+ goals | over ↓ | 5% | 5% | +0 | game started |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 3+ points | over ↓ | 7% | 5% | -2 | game started |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ points | over ↓ | 21% | 21% | +0 | game started |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ points | over ↓ | 57% | 56% | -1 | game started |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 3+ goals | over ↓ | 1% | 1% | +0 | game started |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ goals | over ↓ | 5% | 5% | +0 | game started |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ goals | over ↓ | 28% | 27% | -1 | game started |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 2+ assists | over ↓ | 10% | 9% | -1 | game started |
+| 12-22 04:19 | BUF @ PIT | Evgeni Malkin (PIT, prop): Active → Day-To-Day | Evgeni Malkin 1+ assists | over ↓ | 40% | 39% | -1 | game started |
+| 12-22 04:19 | BUF @ PIT | Beck Malenstyn (BUF, prop): Active → Day-To-Day | Beck Malenstyn 1+ goals | over ↓ | 10% | 9% | -1 | game started |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 5+ points | over ↑ | 91% | 84% | -7 | game started |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 20+ points | over ↑ | 10% | 8% | -2 | game started |
 | 12-21 12:44 | DEN @ LAC | Darius Garland (LAC, prop): Active → Out | Max Strus 15+ points | over ↑ | 28% | 24% | -4 | game started |
@@ -498,203 +498,3 @@ Updated 2026-12-22 15:40 PT. Status changes in the last 48h for star prop player
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 3+ threes | over ↑ | 24% | 27% | +3 | game started |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 2+ threes | over ↑ | 48% | 52% | +4 | game started |
 | 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 1+ threes | over ↑ | 77% | 81% | +4 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 375+ passing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 350+ passing yards | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 325+ passing yards | over ↑ | 17% | 17% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 300+ passing yards | over ↑ | 26% | 26% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 275+ passing yards | over ↑ | 38% | 38% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 250+ passing yards | over ↑ | 53% | 53% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 225+ passing yards | over ↑ | 66% | 66% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 200+ passing yards | over ↑ | 78% | 78% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 175+ passing yards | over ↑ | 86% | 86% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 150+ passing yards | over ↑ | 92% | 92% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 5+ passing touchdowns | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 4+ passing touchdowns | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 3+ passing touchdowns | over ↑ | 30% | 30% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 2+ passing touchdowns | over ↑ | 59% | 59% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 1+ passing touchdowns | over ↑ | 87% | 87% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 25+ rushing yards | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 20+ rushing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 15+ rushing yards | over ↑ | 10% | 10% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Kirk Cousins 10+ rushing yards | over ↑ | 19% | 19% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 90+ rushing yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 80+ rushing yards | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 70+ rushing yards | over ↑ | 20% | 20% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 60+ rushing yards | over ↑ | 30% | 30% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 50+ rushing yards | over ↑ | 43% | 43% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 40+ rushing yards | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 30+ rushing yards | over ↑ | 70% | 70% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 25+ rushing yards | over ↑ | 78% | 78% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 20+ rushing yards | over ↑ | 85% | 85% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 100+ rushing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 90+ rushing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 80+ rushing yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 70+ rushing yards | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 60+ rushing yards | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 50+ rushing yards | over ↑ | 28% | 28% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 40+ rushing yards | over ↑ | 41% | 41% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 30+ rushing yards | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 25+ rushing yards | over ↑ | 66% | 66% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 20+ rushing yards | over ↑ | 75% | 75% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 15+ rushing yards | over ↑ | 83% | 83% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 30+ receiving yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 25+ receiving yards | over ↑ | 10% | 10% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 20+ receiving yards | over ↑ | 12% | 12% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 15+ receiving yards | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 10+ receiving yards | over ↑ | 26% | 26% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 90+ receiving yards | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 80+ receiving yards | over ↑ | 16% | 16% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 70+ receiving yards | over ↑ | 23% | 23% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 60+ receiving yards | over ↑ | 33% | 33% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 50+ receiving yards | over ↑ | 44% | 44% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 45+ receiving yards | over ↑ | 51% | 51% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 40+ receiving yards | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 30+ receiving yards | over ↑ | 70% | 70% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 25+ receiving yards | over ↑ | 76% | 76% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 20+ receiving yards | over ↑ | 82% | 82% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 15+ receiving yards | over ↑ | 87% | 87% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 120+ receiving yards | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 110+ receiving yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | T.J. Hockenson 100+ receiving yards | over ↑ | 8% | 8% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 90+ receiving yards | over ↑ | 14% | 14% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 80+ receiving yards | over ↑ | 19% | 19% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 70+ receiving yards | over ↑ | 27% | 27% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 60+ receiving yards | over ↑ | 35% | 35% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 50+ receiving yards | over ↑ | 46% | 46% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 40+ receiving yards | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 30+ receiving yards | over ↑ | 69% | 69% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 25+ receiving yards | over ↑ | 74% | 74% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 20+ receiving yards | over ↑ | 81% | 81% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 15+ receiving yards | over ↑ | 87% | 87% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 110+ receiving yards | over ↑ | 8% | 8% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 100+ receiving yards | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 60+ receiving yards | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 50+ receiving yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 40+ receiving yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 30+ receiving yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 25+ receiving yards | over ↑ | 12% | 12% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 20+ receiving yards | over ↑ | 16% | 16% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 15+ receiving yards | over ↑ | 22% | 22% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 10+ receiving yards | over ↑ | 32% | 32% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 50+ receiving yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 40+ receiving yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 30+ receiving yards | over ↑ | 14% | 14% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 25+ receiving yards | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 20+ receiving yards | over ↑ | 25% | 25% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 15+ receiving yards | over ↑ | 33% | 33% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 10+ receiving yards | over ↑ | 42% | 42% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 60+ receiving yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 50+ receiving yards | over ↑ | 8% | 8% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 40+ receiving yards | over ↑ | 12% | 12% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 30+ receiving yards | over ↑ | 21% | 21% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 25+ receiving yards | over ↑ | 29% | 29% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 20+ receiving yards | over ↑ | 38% | 38% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 15+ receiving yards | over ↑ | 50% | 50% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 10+ receiving yards | over ↑ | 63% | 63% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 4+ receptions | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 3+ receptions | over ↑ | 10% | 10% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 2+ receptions | over ↑ | 25% | 25% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Mason 1+ receptions | over ↑ | 57% | 57% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 9+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 8+ receptions | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 7+ receptions | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 6+ receptions | over ↑ | 18% | 18% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 5+ receptions | over ↑ | 30% | 30% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 4+ receptions | over ↑ | 48% | 48% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 3+ receptions | over ↑ | 68% | 68% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Jordan Addison 2+ receptions | over ↑ | 86% | 86% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 4+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 3+ receptions | over ↑ | 5% | 5% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 2+ receptions | over ↑ | 15% | 15% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Cody White 1+ receptions | over ↑ | 39% | 39% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 5+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 4+ receptions | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 3+ receptions | over ↑ | 14% | 14% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Ben Yurosek 2+ receptions | over ↑ | 32% | 32% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 6+ receptions | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 5+ receptions | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 4+ receptions | over ↑ | 24% | 24% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 3+ receptions | over ↑ | 42% | 42% | +0 | game started |
-| 12-20 16:14 | DET @ MIN | Justin Jefferson (MIN, prop): Active → Out | Aaron Jones Sr. 2+ receptions | over ↑ | 67% | 67% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 25+ points | over ↑ | 14% | 14% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 15+ points | over ↑ | 16% | 16% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 10+ points | over ↑ | 46% | 46% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 5+ points | over ↑ | 81% | 81% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 20+ points | over ↑ | 32% | 32% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 15+ points | over ↑ | 61% | 61% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 10+ points | over ↑ | 85% | 85% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 25+ points | over ↑ | 13% | 13% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 20+ points | over ↑ | 35% | 35% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 15+ points | over ↑ | 64% | 64% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 10+ points | over ↑ | 86% | 86% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 25+ points | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 20+ points | over ↑ | 31% | 31% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 15+ points | over ↑ | 59% | 59% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 10+ points | over ↑ | 86% | 86% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 20+ points | over ↑ | 23% | 23% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 15+ points | over ↑ | 49% | 49% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 10+ points | over ↑ | 78% | 78% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 8+ rebounds | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 6+ rebounds | over ↑ | 22% | 22% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 4+ rebounds | over ↑ | 53% | 53% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 2+ rebounds | over ↑ | 86% | 86% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 8+ rebounds | over ↑ | 29% | 29% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 6+ rebounds | over ↑ | 55% | 55% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 4+ rebounds | over ↑ | 82% | 82% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 2+ rebounds | over ↑ | 95% | 95% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 8+ rebounds | over ↑ | 8% | 8% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 6+ rebounds | over ↑ | 27% | 27% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 4+ rebounds | over ↑ | 60% | 60% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 2+ rebounds | over ↑ | 91% | 91% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 8+ rebounds | over ↑ | 15% | 15% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 6+ rebounds | over ↑ | 37% | 37% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 4+ rebounds | over ↑ | 67% | 67% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 2+ rebounds | over ↑ | 93% | 93% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 8+ rebounds | over ↑ | 74% | 74% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 6+ rebounds | over ↑ | 89% | 89% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 14+ rebounds | over ↑ | 17% | 17% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 12+ rebounds | over ↑ | 33% | 33% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 10+ rebounds | over ↑ | 54% | 54% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 8+ assists | over ↑ | 7% | 7% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 6+ assists | over ↑ | 21% | 21% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 4+ assists | over ↑ | 50% | 50% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 2+ assists | over ↑ | 86% | 86% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 8+ assists | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 6+ assists | over ↑ | 25% | 25% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 4+ assists | over ↑ | 59% | 59% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 2+ assists | over ↑ | 91% | 91% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 8+ assists | over ↑ | 21% | 21% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 6+ assists | over ↑ | 46% | 46% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 4+ assists | over ↑ | 79% | 79% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 2+ assists | over ↑ | 95% | 95% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 6+ assists | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 4+ assists | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 2+ assists | over ↑ | 48% | 48% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 6+ assists | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 4+ assists | over ↑ | 33% | 33% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 2+ assists | over ↑ | 77% | 77% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 5+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 4+ threes | over ↑ | 8% | 8% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 3+ threes | over ↑ | 20% | 20% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 2+ threes | over ↑ | 43% | 43% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ousmane Dieng 1+ threes | over ↑ | 74% | 74% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 5+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 4+ threes | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 3+ threes | over ↑ | 20% | 20% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 2+ threes | over ↑ | 45% | 45% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Brayden Burries 1+ threes | over ↑ | 77% | 77% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 5+ threes | over ↑ | 9% | 9% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 4+ threes | over ↑ | 22% | 22% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 3+ threes | over ↑ | 41% | 41% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 2+ threes | over ↑ | 66% | 66% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Ryan Rollins 1+ threes | over ↑ | 88% | 88% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 5+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 4+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 3+ threes | over ↑ | 16% | 16% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 2+ threes | over ↑ | 38% | 38% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kel'el Ware 1+ threes | over ↑ | 71% | 71% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 5+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 4+ threes | over ↑ | 11% | 11% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 3+ threes | over ↑ | 26% | 26% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 2+ threes | over ↑ | 50% | 50% | +0 | game started |
-| 12-20 16:14 | GS @ MIL | Tyler Herro (MIL, prop): Active → Out | Kyle Kuzma 1+ threes | over ↑ | 81% | 81% | +0 | game started |
