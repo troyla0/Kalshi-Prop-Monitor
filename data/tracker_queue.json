@@ -12455,7 +12455,7 @@
   "source": "book",
   "start_pt": "2026-12-22 16:00",
   "added": "2026-12-22T12:19:01.602861+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/22/2026",
    "NHL",
@@ -12473,8 +12473,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "3",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 12h before start (game Dec 22 4:00 PM PT). DK -800 (implied 88.9%); books no-vig 87.3% across 5 books; model 94.0%; this side hit in 15 of last 15 games. Price is +1.6 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.62. Auto-added; not placed.",
    "INDOOR",
@@ -12488,7 +12488,8 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-23T04:56:05.136971+00:00"
  },
  {
   "key": "sog|STL @ TB|2026-12-22 16:00|dylanholloway|0.5|over",
@@ -12498,7 +12499,7 @@
   "source": "book",
   "start_pt": "2026-12-22 16:00",
   "added": "2026-12-22T12:19:01.602861+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/22/2026",
    "NHL",
@@ -12516,8 +12517,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "7",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 12h before start (game Dec 22 4:00 PM PT). DK -700 (implied 87.5%); books no-vig 85.7% across 5 books; model 89.6%; this side hit in 14 of last 15 games. Price is +1.8 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.71. Auto-added; not placed.",
    "INDOOR",
@@ -12531,7 +12532,8 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-23T04:56:05.136971+00:00"
  },
  {
   "key": "sog|NJ @ NYR|2026-12-22 16:00|jtmiller|0.5|over",
@@ -12541,7 +12543,7 @@
   "source": "book",
   "start_pt": "2026-12-22 16:00",
   "added": "2026-12-22T12:19:01.602861+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/22/2026",
    "NHL",
@@ -12559,8 +12561,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "3",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 12h before start (game Dec 22 4:00 PM PT). DK -750 (implied 88.2%); books no-vig 85.7% across 5 books; model 88.6%; this side hit in 14 of last 15 games. Price is +2.5 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.67. Auto-added; not placed.",
    "INDOOR",
@@ -12574,7 +12576,8 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-23T04:56:05.136971+00:00"
  },
  {
   "key": "sog|WPG @ NSH|2026-12-22 17:00|markscheifele|0.5|over",
