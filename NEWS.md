@@ -1,11 +1,628 @@
 # Injury news vs line moves
 
-Updated 2026-12-23 04:17 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-23 05:39 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 20+ points | over ↓ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 15+ points | over ↓ | 26% | 26% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 10+ points | over ↓ | 58% | 58% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 15+ points | over ↓ | 8% | 8% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 10+ points | over ↓ | 27% | 27% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 5+ points | over ↓ | 63% | 63% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 25+ points | over ↓ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 20+ points | over ↓ | 37% | 37% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 15+ points | over ↓ | 66% | 66% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 10+ points | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 40+ points | over ↓ | 13% | 13% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 35+ points | over ↓ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 30+ points | over ↓ | 52% | 52% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 25+ points | over ↓ | 75% | 75% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 5+ points | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 20+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 15+ points | over ↓ | 25% | 25% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 10+ points | over ↓ | 55% | 55% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 25+ points | over ↓ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 20+ points | over ↓ | 45% | 45% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 15+ points | over ↓ | 72% | 72% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 10+ points | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 8+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 6+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 4+ rebounds | over ↓ | 72% | 72% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Tobias Harris 2+ rebounds | over ↓ | 97% | 97% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 8+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 6+ rebounds | over ↓ | 27% | 27% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 4+ rebounds | over ↓ | 55% | 55% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Carter Bryant 2+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 8+ rebounds | over ↓ | 88% | 88% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 16+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 14+ rebounds | over ↓ | 36% | 36% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 12+ rebounds | over ↓ | 56% | 56% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 10+ rebounds | over ↓ | 75% | 75% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 8+ rebounds | over ↓ | 18% | 18% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 6+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 4+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 8+ rebounds | over ↓ | 19% | 19% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 6+ rebounds | over ↓ | 43% | 43% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 4+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 8+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 6+ rebounds | over ↓ | 36% | 36% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 4+ rebounds | over ↓ | 68% | 68% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 2+ rebounds | over ↓ | 93% | 93% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 6+ assists | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 4+ assists | over ↓ | 37% | 37% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 2+ assists | over ↓ | 79% | 79% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 8+ assists | over ↓ | 55% | 55% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 6+ assists | over ↓ | 78% | 78% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 4+ assists | over ↓ | 92% | 92% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 12+ assists | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 10+ assists | over ↓ | 25% | 25% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 4+ assists | over ↓ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 2+ assists | over ↓ | 56% | 56% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 8+ assists | over ↓ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 6+ assists | over ↓ | 41% | 41% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 4+ assists | over ↓ | 75% | 75% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 2+ assists | over ↓ | 97% | 97% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 4+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 3+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 2+ threes | over ↓ | 38% | 38% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Dylan Harper 1+ threes | over ↓ | 71% | 71% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 5+ threes | over ↓ | 8% | 8% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 4+ threes | over ↓ | 19% | 19% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 3+ threes | over ↓ | 37% | 37% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 2+ threes | over ↓ | 62% | 62% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Victor Wembanyama 1+ threes | over ↓ | 86% | 86% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 5+ threes | over ↓ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 4+ threes | over ↓ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 3+ threes | over ↓ | 51% | 51% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 2+ threes | over ↓ | 74% | 74% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Julian Champagnie 1+ threes | over ↓ | 92% | 92% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 4+ threes | over ↓ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 3+ threes | over ↓ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 2+ threes | over ↓ | 56% | 56% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Devin Vassell (SA, prop): Out → Active | Stephon Castle 1+ threes | over ↓ | 82% | 82% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 20+ points | over ↓ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 15+ points | over ↓ | 26% | 26% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 10+ points | over ↓ | 58% | 58% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 15+ points | over ↓ | 8% | 8% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 10+ points | over ↓ | 27% | 27% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 5+ points | over ↓ | 63% | 63% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 20+ points | over ↓ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 15+ points | over ↓ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 10+ points | over ↓ | 61% | 61% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 25+ points | over ↓ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 20+ points | over ↓ | 37% | 37% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 15+ points | over ↓ | 66% | 66% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 10+ points | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 5+ points | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 20+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 15+ points | over ↓ | 25% | 25% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 10+ points | over ↓ | 55% | 55% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 25+ points | over ↓ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 20+ points | over ↓ | 45% | 45% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 15+ points | over ↓ | 72% | 72% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 10+ points | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 8+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 6+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 4+ rebounds | over ↓ | 72% | 72% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Tobias Harris 2+ rebounds | over ↓ | 97% | 97% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 8+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 6+ rebounds | over ↓ | 27% | 27% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 4+ rebounds | over ↓ | 55% | 55% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Carter Bryant 2+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 8+ rebounds | over ↓ | 18% | 18% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 6+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 4+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 8+ rebounds | over ↓ | 19% | 19% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 6+ rebounds | over ↓ | 43% | 43% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 4+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 8+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 6+ rebounds | over ↓ | 19% | 19% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 4+ rebounds | over ↓ | 51% | 51% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 2+ rebounds | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 8+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 6+ rebounds | over ↓ | 36% | 36% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 4+ rebounds | over ↓ | 68% | 68% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 2+ rebounds | over ↓ | 93% | 93% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 8+ assists | over ↓ | 55% | 55% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 6+ assists | over ↓ | 78% | 78% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 4+ assists | over ↓ | 92% | 92% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 12+ assists | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 10+ assists | over ↓ | 25% | 25% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 4+ assists | over ↓ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 2+ assists | over ↓ | 56% | 56% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 8+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 6+ assists | over ↓ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 4+ assists | over ↓ | 36% | 36% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 2+ assists | over ↓ | 77% | 77% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 8+ assists | over ↓ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 6+ assists | over ↓ | 41% | 41% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 4+ assists | over ↓ | 75% | 75% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 2+ assists | over ↓ | 97% | 97% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 4+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 3+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 2+ threes | over ↓ | 38% | 38% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Dylan Harper 1+ threes | over ↓ | 71% | 71% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 4+ threes | over ↓ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 3+ threes | over ↓ | 31% | 31% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 2+ threes | over ↓ | 60% | 60% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Devin Vassell 1+ threes | over ↓ | 86% | 86% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 5+ threes | over ↓ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 4+ threes | over ↓ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 3+ threes | over ↓ | 51% | 51% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 2+ threes | over ↓ | 74% | 74% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Julian Champagnie 1+ threes | over ↓ | 92% | 92% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 4+ threes | over ↓ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 3+ threes | over ↓ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 2+ threes | over ↓ | 56% | 56% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Victor Wembanyama (SA, prop): Out → Active | Stephon Castle 1+ threes | over ↓ | 82% | 82% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 30+ points | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 25+ points | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 20+ points | over ↓ | 29% | 29% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 15+ points | over ↓ | 53% | 53% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 10+ points | over ↓ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 25+ points | over ↓ | 26% | 26% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 20+ points | over ↓ | 51% | 51% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 15+ points | over ↓ | 74% | 74% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 10+ points | over ↓ | 92% | 92% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 5+ points | over ↓ | 75% | 75% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 15+ points | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 10+ points | over ↓ | 35% | 35% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 8+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 6+ rebounds | over ↓ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 4+ rebounds | over ↓ | 64% | 64% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 2+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 8+ rebounds | over ↓ | 37% | 37% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 6+ rebounds | over ↓ | 64% | 64% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 4+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 10+ rebounds | over ↓ | 17% | 17% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 8+ rebounds | over ↓ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 6+ rebounds | over ↓ | 47% | 47% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 4+ rebounds | over ↓ | 76% | 76% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 2+ rebounds | over ↓ | 97% | 97% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 6+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 4+ assists | over ↓ | 27% | 27% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 2+ assists | over ↓ | 69% | 69% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 8+ assists | over ↓ | 8% | 8% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 6+ assists | over ↓ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 4+ assists | over ↓ | 54% | 54% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 2+ assists | over ↓ | 88% | 88% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 4+ assists | over ↓ | 18% | 18% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 2+ assists | over ↓ | 60% | 60% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 5+ threes | over ↓ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 4+ threes | over ↓ | 27% | 27% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 3+ threes | over ↓ | 46% | 46% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 2+ threes | over ↓ | 70% | 70% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Trey Murphy III 1+ threes | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 4+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 3+ threes | over ↓ | 24% | 24% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 2+ threes | over ↓ | 48% | 48% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Julius Randle 1+ threes | over ↓ | 78% | 78% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 4+ threes | over ↓ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 3+ threes | over ↓ | 21% | 21% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 2+ threes | over ↓ | 42% | 42% | +0 | just seen |
+| 12-23 05:39 | SA @ BKN | Mikel Brown Jr. (BKN, prop): Out → Active | Danny Wolf 1+ threes | over ↓ | 75% | 75% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 5+ points | over ↓ | 76% | 76% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 15+ points | over ↓ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 10+ points | over ↓ | 38% | 38% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 20+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 15+ points | over ↓ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 10+ points | over ↓ | 59% | 59% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 20+ points | over ↓ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 15+ points | over ↓ | 43% | 43% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 10+ points | over ↓ | 74% | 74% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 35+ points | over ↓ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 30+ points | over ↓ | 43% | 43% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 25+ points | over ↓ | 67% | 67% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 20+ points | over ↓ | 86% | 86% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 20+ points | over ↓ | 19% | 19% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 15+ points | over ↓ | 43% | 43% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 10+ points | over ↓ | 73% | 73% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 30+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 25+ points | over ↓ | 29% | 29% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 20+ points | over ↓ | 55% | 55% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 15+ points | over ↓ | 79% | 79% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 8+ rebounds | over ↓ | 4% | 4% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 6+ rebounds | over ↓ | 17% | 17% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 4+ rebounds | over ↓ | 46% | 46% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 2+ rebounds | over ↓ | 83% | 83% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 6+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 4+ rebounds | over ↓ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 2+ rebounds | over ↓ | 64% | 64% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 8+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 16+ rebounds | over ↓ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 14+ rebounds | over ↓ | 40% | 40% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 12+ rebounds | over ↓ | 60% | 60% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 10+ rebounds | over ↓ | 79% | 79% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 6+ rebounds | over ↓ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 4+ rebounds | over ↓ | 33% | 33% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 2+ rebounds | over ↓ | 75% | 75% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 8+ rebounds | over ↓ | 70% | 70% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 6+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 14+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 12+ rebounds | over ↓ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 10+ rebounds | over ↓ | 47% | 47% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 6+ assists | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 4+ assists | over ↓ | 36% | 36% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Pelle Larsson 2+ assists | over ↓ | 78% | 78% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 4+ assists | over ↓ | 19% | 19% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 2+ assists | over ↓ | 62% | 62% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 8+ assists | over ↓ | 25% | 25% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 6+ assists | over ↓ | 50% | 50% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 4+ assists | over ↓ | 79% | 79% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 2+ assists | over ↓ | 98% | 98% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 8+ assists | over ↓ | 62% | 62% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 6+ assists | over ↓ | 83% | 83% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 4+ assists | over ↓ | 98% | 98% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 12+ assists | over ↓ | 18% | 18% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 10+ assists | over ↓ | 37% | 37% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 8+ assists | over ↓ | 4% | 4% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 6+ assists | over ↓ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 4+ assists | over ↓ | 40% | 40% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 2+ assists | over ↓ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 4+ threes | over ↓ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 3+ threes | over ↓ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 2+ threes | over ↓ | 54% | 54% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Ryan Conwell 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 6+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 5+ threes | over ↓ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 4+ threes | over ↓ | 45% | 45% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 3+ threes | over ↓ | 65% | 65% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Klay Thompson 2+ threes | over ↓ | 83% | 83% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 4+ threes | over ↓ | 2% | 2% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 3+ threes | over ↓ | 5% | 5% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 2+ threes | over ↓ | 13% | 13% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Giannis Antetokounmpo 1+ threes | over ↓ | 43% | 43% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 5+ threes | over ↓ | 5% | 5% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 4+ threes | over ↓ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 3+ threes | over ↓ | 27% | 27% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 2+ threes | over ↓ | 50% | 50% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Davion Mitchell 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 4+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 3+ threes | over ↓ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 2+ threes | over ↓ | 36% | 36% | +0 | just seen |
+| 12-23 05:39 | CHI @ MIA | Andrew Wiggins (MIA, prop): Out → Active | Bam Adebayo 1+ threes | over ↓ | 70% | 70% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 25+ points | over ↑ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 20+ points | over ↑ | 33% | 33% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 15+ points | over ↑ | 59% | 59% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 10+ points | over ↑ | 83% | 83% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 25+ points | over ↑ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 20+ points | over ↑ | 25% | 25% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 15+ points | over ↑ | 50% | 50% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 10+ points | over ↑ | 78% | 78% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 20+ points | over ↑ | 17% | 17% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 15+ points | over ↑ | 42% | 42% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 10+ points | over ↑ | 72% | 72% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 8+ rebounds | over ↑ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 6+ rebounds | over ↑ | 29% | 29% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 4+ rebounds | over ↑ | 61% | 61% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 2+ rebounds | over ↑ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 8+ rebounds | over ↑ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 6+ rebounds | over ↑ | 32% | 32% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 4+ rebounds | over ↑ | 64% | 64% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 2+ rebounds | over ↑ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 14+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 12+ rebounds | over ↑ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 10+ rebounds | over ↑ | 47% | 47% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 8+ rebounds | over ↑ | 71% | 71% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 6+ rebounds | over ↑ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 8+ assists | over ↑ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 6+ assists | over ↑ | 48% | 48% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 4+ assists | over ↑ | 77% | 77% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 2+ assists | over ↑ | 98% | 98% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 6+ assists | over ↑ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 4+ assists | over ↑ | 26% | 26% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 2+ assists | over ↑ | 68% | 68% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 5+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 4+ threes | over ↑ | 17% | 17% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 3+ threes | over ↑ | 34% | 34% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 2+ threes | over ↑ | 58% | 58% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Ryan Rollins 1+ threes | over ↑ | 84% | 84% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 4+ threes | over ↑ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 3+ threes | over ↑ | 18% | 18% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 2+ threes | over ↑ | 40% | 40% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kel'el Ware 1+ threes | over ↑ | 72% | 72% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 4+ threes | over ↑ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 3+ threes | over ↑ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 2+ threes | over ↑ | 46% | 46% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Tyler Herro (MIL, prop): Day-To-Day → Out | Kyle Kuzma 1+ threes | over ↑ | 77% | 77% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 25+ points | over ↓ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 20+ points | over ↓ | 33% | 33% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 15+ points | over ↓ | 59% | 59% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 10+ points | over ↓ | 83% | 83% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 25+ points | over ↓ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 20+ points | over ↓ | 25% | 25% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 15+ points | over ↓ | 50% | 50% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 10+ points | over ↓ | 78% | 78% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 30+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 25+ points | over ↓ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 20+ points | over ↓ | 51% | 51% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 15+ points | over ↓ | 75% | 75% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 10+ points | over ↓ | 94% | 94% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 8+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 6+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 4+ rebounds | over ↓ | 61% | 61% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 8+ rebounds | over ↓ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 6+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 4+ rebounds | over ↓ | 50% | 50% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 2+ rebounds | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 14+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 12+ rebounds | over ↓ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 10+ rebounds | over ↓ | 47% | 47% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 8+ rebounds | over ↓ | 71% | 71% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 6+ rebounds | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 8+ assists | over ↓ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 6+ assists | over ↓ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 4+ assists | over ↓ | 60% | 60% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 2+ assists | over ↓ | 91% | 91% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 8+ assists | over ↓ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 6+ assists | over ↓ | 48% | 48% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 4+ assists | over ↓ | 77% | 77% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 2+ assists | over ↓ | 98% | 98% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 5+ threes | over ↓ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 4+ threes | over ↓ | 17% | 17% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 3+ threes | over ↓ | 34% | 34% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 2+ threes | over ↓ | 58% | 58% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Ryan Rollins 1+ threes | over ↓ | 84% | 84% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 4+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 3+ threes | over ↓ | 18% | 18% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 2+ threes | over ↓ | 40% | 40% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Kel'el Ware 1+ threes | over ↓ | 72% | 72% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 5+ threes | over ↓ | 13% | 13% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 4+ threes | over ↓ | 26% | 26% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 3+ threes | over ↓ | 45% | 45% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 2+ threes | over ↓ | 69% | 69% | +0 | just seen |
+| 12-23 05:39 | MIN @ MIL | Kyle Kuzma (MIL, prop): Out → Active | Tyler Herro 1+ threes | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 15+ points | over ↓ | 5% | 5% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 10+ points | over ↓ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 5+ points | over ↓ | 60% | 60% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 20+ points | over ↓ | 8% | 8% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 15+ points | over ↓ | 24% | 24% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 10+ points | over ↓ | 54% | 54% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 5+ points | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 20+ points | over ↓ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 15+ points | over ↓ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 10+ points | over ↓ | 54% | 54% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 25+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 20+ points | over ↓ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 15+ points | over ↓ | 59% | 59% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 10+ points | over ↓ | 85% | 85% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 12+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 10+ rebounds | over ↓ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 8+ rebounds | over ↓ | 50% | 50% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 6+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Zach Edey 4+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 8+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 6+ rebounds | over ↓ | 27% | 27% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 4+ rebounds | over ↓ | 58% | 58% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Kris Murray 2+ rebounds | over ↓ | 89% | 89% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 8+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 6+ rebounds | over ↓ | 36% | 36% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 4+ rebounds | over ↓ | 64% | 64% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Isaiah Stewart 2+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 8+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 6+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 4+ rebounds | over ↓ | 52% | 52% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 2+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 10+ assists | over ↓ | 18% | 18% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 8+ assists | over ↓ | 37% | 37% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 6+ assists | over ↓ | 65% | 65% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 4+ assists | over ↓ | 88% | 88% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 5+ threes | over ↓ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 4+ threes | over ↓ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 3+ threes | over ↓ | 43% | 43% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 2+ threes | over ↓ | 68% | 68% | +0 | just seen |
+| 12-23 05:39 | TOR @ MEM | Cameron Boozer (MEM, prop): Out → Active | Cam Spencer 1+ threes | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 35+ points | over ↓ | 11% | 11% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 25+ points | over ↓ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 20+ points | over ↓ | 44% | 44% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 15+ points | over ↓ | 71% | 71% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 10+ points | over ↓ | 89% | 89% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 25+ points | over ↓ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 20+ points | over ↓ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 15+ points | over ↓ | 52% | 52% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 10+ points | over ↓ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 30+ points | over ↓ | 24% | 24% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 25+ points | over ↓ | 45% | 45% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 20+ points | over ↓ | 70% | 70% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 15+ points | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 5+ points | over ↓ | 86% | 86% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 20+ points | over ↓ | 8% | 8% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 15+ points | over ↓ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 10+ points | over ↓ | 54% | 54% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 35+ points | over ↑ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 30+ points | over ↑ | 39% | 39% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 25+ points | over ↑ | 63% | 63% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 20+ points | over ↑ | 83% | 83% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 8+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 6+ rebounds | over ↓ | 47% | 47% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 4+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 2+ rebounds | over ↓ | 97% | 97% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 8+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 6+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ rebounds | over ↓ | 51% | 51% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ rebounds | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 18+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 16+ rebounds | over ↓ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 14+ rebounds | over ↓ | 43% | 43% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 12+ rebounds | over ↓ | 64% | 64% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 10+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 8+ rebounds | over ↓ | 47% | 47% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 6+ rebounds | over ↓ | 70% | 70% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 4+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 12+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 10+ rebounds | over ↓ | 25% | 25% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 6+ rebounds | over ↑ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ rebounds | over ↑ | 36% | 36% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ rebounds | over ↑ | 78% | 78% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 4+ assists | over ↓ | 22% | 22% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 2+ assists | over ↓ | 64% | 64% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 8+ assists | over ↓ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 6+ assists | over ↓ | 18% | 18% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ assists | over ↓ | 45% | 45% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ assists | over ↓ | 85% | 85% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 8+ assists | over ↓ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 6+ assists | over ↓ | 27% | 27% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 4+ assists | over ↓ | 58% | 58% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 2+ assists | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 8+ assists | over ↓ | 19% | 19% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 6+ assists | over ↓ | 42% | 42% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 4+ assists | over ↓ | 73% | 73% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 2+ assists | over ↓ | 95% | 95% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 8+ assists | over ↑ | 26% | 26% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 6+ assists | over ↑ | 53% | 53% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ assists | over ↑ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ assists | over ↑ | 99% | 99% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 5+ threes | over ↓ | 13% | 13% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 4+ threes | over ↓ | 24% | 24% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 3+ threes | over ↓ | 45% | 45% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 2+ threes | over ↓ | 68% | 68% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | OG Anunoby 1+ threes | over ↓ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 5+ threes | over ↓ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ threes | over ↓ | 19% | 19% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 3+ threes | over ↓ | 37% | 37% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ threes | over ↓ | 63% | 63% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Mikal Bridges 1+ threes | over ↓ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 4+ threes | over ↓ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 3+ threes | over ↓ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 2+ threes | over ↓ | 56% | 56% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 1+ threes | over ↓ | 82% | 82% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 4+ threes | over ↓ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 3+ threes | over ↓ | 27% | 27% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 2+ threes | over ↓ | 51% | 51% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Josh Hart 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 5+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ threes | over ↑ | 24% | 24% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 3+ threes | over ↑ | 43% | 43% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ threes | over ↑ | 67% | 67% | +0 | just seen |
+| 12-23 05:39 | UTAH @ NY | Jalen Brunson (NY, prop): Out → Day-To-Day | Jalen Brunson 1+ threes | over ↑ | 89% | 89% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 25+ points | over ↑ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 20+ points | over ↑ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 15+ points | over ↑ | 55% | 55% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 10+ points | over ↑ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 35+ points | over ↑ | 17% | 17% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 30+ points | over ↑ | 34% | 34% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 25+ points | over ↑ | 57% | 57% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 20+ points | over ↑ | 79% | 79% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 5+ points | over ↑ | 73% | 73% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 15+ points | over ↑ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 10+ points | over ↑ | 31% | 31% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 30+ points | over ↑ | 22% | 22% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 25+ points | over ↑ | 42% | 42% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 20+ points | over ↑ | 68% | 68% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 15+ points | over ↑ | 87% | 87% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 5+ points | over ↑ | 59% | 59% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 15+ points | over ↑ | 5% | 5% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 10+ points | over ↑ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 20+ points | over ↑ | 10% | 10% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 15+ points | over ↑ | 25% | 25% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 10+ points | over ↑ | 54% | 54% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 5+ points | over ↑ | 62% | 62% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 15+ points | over ↑ | 5% | 5% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 10+ points | over ↑ | 21% | 21% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 6+ rebounds | over ↑ | 4% | 4% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 4+ rebounds | over ↑ | 17% | 17% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 2+ rebounds | over ↑ | 53% | 53% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 6+ rebounds | over ↑ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 4+ rebounds | over ↑ | 31% | 31% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 2+ rebounds | over ↑ | 72% | 72% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 8+ rebounds | over ↑ | 24% | 24% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 6+ rebounds | over ↑ | 49% | 49% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 4+ rebounds | over ↑ | 80% | 80% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 2+ rebounds | over ↑ | 98% | 98% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 8+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 6+ rebounds | over ↑ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 4+ rebounds | over ↑ | 43% | 43% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 2+ rebounds | over ↑ | 84% | 84% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 8+ rebounds | over ↑ | 25% | 25% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 6+ rebounds | over ↑ | 52% | 52% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 4+ rebounds | over ↑ | 80% | 80% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 2+ rebounds | over ↑ | 98% | 98% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 8+ rebounds | over ↑ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 6+ rebounds | over ↑ | 35% | 35% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 4+ rebounds | over ↑ | 65% | 65% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 2+ rebounds | over ↑ | 91% | 91% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 8+ rebounds | over ↑ | 34% | 34% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 6+ rebounds | over ↑ | 59% | 59% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 4+ rebounds | over ↑ | 82% | 82% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Adem Bona 10+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 8+ assists | over ↑ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 6+ assists | over ↑ | 35% | 35% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 4+ assists | over ↑ | 68% | 68% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 2+ assists | over ↑ | 96% | 96% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 8+ assists | over ↑ | 26% | 26% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 6+ assists | over ↑ | 53% | 53% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 4+ assists | over ↑ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 2+ assists | over ↑ | 99% | 99% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 4+ assists | over ↑ | 15% | 15% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 2+ assists | over ↑ | 54% | 54% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 8+ assists | over ↑ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 6+ assists | over ↑ | 23% | 23% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 4+ assists | over ↑ | 53% | 53% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 2+ assists | over ↑ | 88% | 88% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 4+ assists | over ↑ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 2+ assists | over ↑ | 56% | 56% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 4+ assists | over ↑ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 2+ assists | over ↑ | 48% | 48% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 4+ threes | over ↑ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 3+ threes | over ↑ | 30% | 30% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 2+ threes | over ↑ | 56% | 56% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | VJ Edgecombe 1+ threes | over ↑ | 82% | 82% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 5+ threes | over ↑ | 14% | 14% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 4+ threes | over ↑ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 3+ threes | over ↑ | 46% | 46% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 2+ threes | over ↑ | 73% | 73% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Tyrese Maxey 1+ threes | over ↑ | 90% | 90% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 4+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 3+ threes | over ↑ | 20% | 20% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 2+ threes | over ↑ | 41% | 41% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Kentavious Caldwell-Pope 1+ threes | over ↑ | 74% | 74% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 4+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 3+ threes | over ↑ | 28% | 28% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 2+ threes | over ↑ | 54% | 54% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Jaylen Brown 1+ threes | over ↑ | 81% | 81% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 4+ threes | over ↑ | 7% | 7% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 3+ threes | over ↑ | 16% | 16% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 2+ threes | over ↑ | 37% | 37% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Dean Wade 1+ threes | over ↑ | 70% | 70% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 5+ threes | over ↑ | 13% | 13% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 4+ threes | over ↑ | 24% | 24% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 3+ threes | over ↑ | 45% | 45% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 2+ threes | over ↑ | 67% | 67% | +0 | just seen |
+| 12-23 05:39 | HOU @ PHI | LeBron James (PHI, regular 14%): Active → Out | Anfernee Simons 1+ threes | over ↑ | 89% | 89% | +0 | just seen |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 25+ points | over ↓ | 7% | 4% | -3 | game started |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 20+ points | over ↓ | 19% | 15% | -4 | game started |
 | 12-22 10:54 | DET @ OKC | John Collins (DET, prop): Active → Day-To-Day | John Collins 15+ points | over ↓ | 45% | 37% | -8 | game started |
@@ -428,73 +1045,3 @@ Updated 2026-12-23 04:17 PT. Status changes in the last 48h for star prop player
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 20+ receiving yards | over ↓ | 57% | 53% | -4 | game started |
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 15+ receiving yards | over ↓ | 65% | 62% | -3 | game started |
 | 12-21 06:05 | NE @ KC | DeMario Douglas (NE, prop): Active → Questionable | DeMario Douglas 10+ receiving yards | over ↓ | 75% | 72% | -3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 30+ points | over ↑ | 11% | 10% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 25+ points | over ↑ | 27% | 26% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 20+ points | over ↑ | 51% | 53% | +2 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 15+ points | over ↑ | 76% | 79% | +3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 10+ points | over ↑ | 93% | 94% | +1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 25+ points | over ↑ | 10% | 10% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 20+ points | over ↑ | 29% | 25% | -4 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 15+ points | over ↑ | 56% | 53% | -3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 10+ points | over ↑ | 82% | 82% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 30+ points | over ↑ | 20% | 21% | +1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 25+ points | over ↑ | 44% | 42% | -2 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 20+ points | over ↑ | 70% | 68% | -2 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 15+ points | over ↑ | 88% | 89% | +1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 20+ points | over ↑ | 8% | 8% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 15+ points | over ↑ | 26% | 26% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ points | over ↑ | 59% | 62% | +3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 8+ rebounds | over ↑ | 89% | 90% | +1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 8+ rebounds | over ↑ | 23% | 18% | -5 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 6+ rebounds | over ↑ | 47% | 41% | -6 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ rebounds | over ↑ | 77% | 74% | -3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 2+ rebounds | over ↑ | 97% | 95% | -2 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 8+ rebounds | over ↑ | 6% | 5% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 6+ rebounds | over ↑ | 18% | 17% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 4+ rebounds | over ↑ | 47% | 47% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ rebounds | over ↑ | 86% | 86% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 18+ rebounds | over ↑ | 13% | 8% | -5 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 16+ rebounds | over ↑ | 25% | 21% | -4 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 14+ rebounds | over ↑ | 43% | 36% | -7 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 12+ rebounds | over ↑ | 63% | 57% | -6 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 10+ rebounds | over ↑ | 81% | 77% | -4 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 8+ rebounds | over ↑ | 44% | 42% | -2 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 6+ rebounds | over ↑ | 70% | 67% | -3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ rebounds | over ↑ | 89% | 90% | +1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 12+ rebounds | over ↑ | 10% | 9% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ rebounds | over ↑ | 23% | 22% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 10+ assists | over ↑ | 13% | 9% | -4 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 8+ assists | over ↑ | 29% | 22% | -7 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 6+ assists | over ↑ | 57% | 50% | -7 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ assists | over ↑ | 82% | 79% | -3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 6+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ assists | over ↑ | 21% | 22% | +1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 2+ assists | over ↑ | 64% | 67% | +3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 8+ assists | over ↑ | 5% | 4% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 6+ assists | over ↑ | 16% | 15% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 4+ assists | over ↑ | 45% | 45% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ assists | over ↑ | 83% | 84% | +1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 8+ assists | over ↑ | 8% | 7% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 6+ assists | over ↑ | 22% | 22% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 4+ assists | over ↑ | 53% | 54% | +1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 2+ assists | over ↑ | 88% | 88% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 5+ threes | over ↑ | 12% | 11% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 4+ threes | over ↑ | 24% | 25% | +1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 3+ threes | over ↑ | 44% | 46% | +2 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 2+ threes | over ↑ | 68% | 70% | +2 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | OG Anunoby 1+ threes | over ↑ | 90% | 90% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 5+ threes | over ↑ | 9% | 9% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 4+ threes | over ↑ | 18% | 17% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 3+ threes | over ↑ | 35% | 36% | +1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 2+ threes | over ↑ | 61% | 61% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Mikal Bridges 1+ threes | over ↑ | 85% | 85% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 5+ threes | over ↑ | 8% | 5% | -3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 4+ threes | over ↑ | 16% | 13% | -3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 3+ threes | over ↑ | 32% | 28% | -4 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 2+ threes | over ↑ | 58% | 53% | -5 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Karl-Anthony Towns 1+ threes | over ↑ | 83% | 83% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 5+ threes | over ↑ | 6% | 5% | -1 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 4+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 3+ threes | over ↑ | 24% | 27% | +3 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 2+ threes | over ↑ | 48% | 52% | +4 | game started |
-| 12-21 05:00 | NY @ CLE | Jalen Brunson (NY, regular 16%): Active → Out | Josh Hart 1+ threes | over ↑ | 77% | 81% | +4 | game started |

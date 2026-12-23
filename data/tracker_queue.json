@@ -13088,5 +13088,40 @@
   ],
   "book_pct": 85.7,
   "books": 5
+ },
+ {
+  "key": "KXNBAAST-26DEC23INDPHX-PHXDBOOKER15-8|NO",
+  "ticker": "KXNBAAST-26DEC23INDPHX-PHXDBOOKER15-8",
+  "side": "NO",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-23 18:00",
+  "added": "2026-12-23T13:39:24.217825+00:00",
+  "result": "Pending",
+  "row": [
+   "12/23/2026",
+   "NBA",
+   "IND @ PHX",
+   "Assists",
+   "Devin Booker Under 7.5 Assists (No on 8+)",
+   "Under",
+   "-567",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "11",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 12h before start (game Dec 23 6:00 PM PT). NO ask 85\u00a2 (implied 85%); model 86.1%; this side hit in 14 of last 15 games. Edge +1.1 pts. Sportsbooks agree: 85.1% no-vig across 4 books (+0.1 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.1 pts vs price): 11 contracts, $9.35 + $0.10 fee, wins $1.55. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC23INDPHX-PHXDBOOKER15-8-NO"
+  ],
+  "book_pct": 85.1,
+  "books": 4
  }
 ]

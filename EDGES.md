@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-23 04:17 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-23 05:39 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -8,6 +8,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 12-23 16:30 | 12h | SA @ BKN | Stephon Castle | 3+ threes | YES (over) | 30.0% | +233 | 39.2% | **+9.2** | 60.0% of 15 | 2.66 | BKN allows 90% of avg to G | Indoor | Active |
 | 12-23 16:30 | 12h | SA @ BKN | Victor Wembanyama | 40+ points | YES (over) | 12.0% | +733 | 19.7% | **+7.7** | 33.3% of 15 | 36.88 | BKN allows 116% of avg to F | Indoor | Active |
+| 12-23 18:00 | 12h | IND @ PHX | Andrew Nembhard | 15+ points | NO (under) | 53.0% | -113 | 60.3% | **+7.3** | 80.0% of 15 | 12.15 | PHX allows 112% of avg to G | Indoor | Active |
 | 12-23 16:30 | 12h | SA @ BKN | Stephon Castle | 15+ points | YES (over) | 66.0% | -194 | 72.9% | **+6.9** | 93.3% of 15 | 17.88 | BKN allows 81% of avg to G | Indoor | Active |
 | 12-23 16:30 | 12h | SA @ BKN | Julius Randle | 20+ points | YES (over) | 49.0% | +104 | 55.9% | **+6.9** | 80.0% of 15 | 21.17 | SA allows 84% of avg to F | Indoor | Active |
 | 12-23 16:00 | 12h | DET @ ATL | Nickeil Alexander-Walker | 25+ points | NO (under) | 59.0% | -144 | 65.7% | **+6.7** | 86.7% of 15 | 21.41 | DET allows 105% of avg to G | Indoor | Active |
@@ -32,6 +33,8 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-23 17:00 | 12h | TOR @ MEM | Immanuel Quickley | 10+ assists | YES (over) | 21.0% | +376 | 25.3% | **+4.3** | 40.0% of 15 | 7.77 | MEM allows 91% of avg to G | Indoor | Active |
 | 12-23 16:30 | 12h | UTAH @ NY | Jalen Brunson | 30+ points | NO (under) | 63.0% | -170 | 67.3% | **+4.3** | 80.0% of 15 | 27.56 | UTAH allows 124% of avg to G | Indoor | Day-To-Day |
 | 12-23 16:00 | 12h | CHA @ ORL | Coby White | 4+ rebounds | NO (under) | 58.0% | -138 | 62.0% | **+4.0** | 73.3% of 15 | 2.69 | ORL allows 95% of avg to G | Indoor | Active |
+| 12-23 18:00 | 12h | IND @ PHX | Pascal Siakam | 4+ assists | NO (under) | 57.0% | -133 | 61.0% | **+4.0** | 73.3% of 15 | 2.38 | PHX allows 63% of avg to F | Indoor | Active |
+| 12-23 18:00 | 12h | IND @ PHX | Pascal Siakam | 2+ threes | YES (over) | 56.0% | -127 | 59.9% | **+3.9** | 73.3% of 15 | 1.95 | PHX allows 84% of avg to F | Indoor | Active |
 | 12-23 16:00 | 12h | CLE @ WSH | Trae Young | 10+ assists | YES (over) | 37.0% | +170 | 40.7% | **+3.7** | 53.3% of 15 | 9.76 | CLE allows 111% of avg to G | Indoor | Active |
 | 12-23 16:00 | 12h | CHA @ ORL | Coby White | 4+ threes | YES (over) | 31.0% | +223 | 34.7% | **+3.7** | 46.7% of 15 | 3.38 | ORL allows 109% of avg to G | Indoor | Active |
 | 12-23 16:30 | 12h | CHI @ MIA | Bam Adebayo | 6+ assists | YES (over) | 13.0% | +669 | 16.7% | **+3.7** | 20.0% of 15 | 3.2 | CHI allows 84% of avg to C | Indoor | Active |
@@ -43,3 +46,4 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-23 16:00 | 12h | CLE @ WSH | Anthony Davis | 4+ assists | YES (over) | 26.0% | +285 | 29.1% | **+3.1** | 33.3% of 15 | 2.75 | CLE allows 94% of avg to F | Indoor | Active |
 | 12-23 16:30 | 12h | CHI @ MIA | Josh Giddey | 10+ rebounds | YES (over) | 24.0% | +317 | 27.1% | **+3.1** | 40.0% of 15 | 8.12 | MIA allows 107% of avg to G | Indoor | Active |
 | 12-23 16:30 | 12h | POR @ BOS | Donovan Clingan | 14+ rebounds | NO (under) | 76.0% | -317 | 79.1% | **+3.1** | 86.7% of 15 | 8.72 | BOS allows 46% of avg to C | Indoor | Active |
+| 12-23 18:00 | 12h | IND @ PHX | Pascal Siakam | 6+ rebounds | NO (under) | 55.0% | -122 | 58.1% | **+3.1** | 66.7% of 15 | 4.0 | PHX allows 75% of avg to F | Indoor | Active |
