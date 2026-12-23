@@ -1,8 +1,18 @@
 # Line moves (last 48h)
-Updated 2026-12-23 11:50 PT.
+Updated 2026-12-23 12:45 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-23 12:45 | POR @ BOS | Donovan Clingan | 10+ rebounds | 6h → 3h | 62.0 → 58.0 | -4.0 | 57.9 | Market moving toward model (edge shrinking) |
+| 12-23 12:45 | POR @ BOS | Donovan Clingan | 12+ rebounds | 6h → 3h | 43.0 → 37.0 | -6.0 | 37.1 | Market moving toward model (edge shrinking) |
+| 12-23 12:45 | HOU @ PHI | Jaylen Brown | 1+ threes | 6h → 3h | 81.0 → 77.0 | -4.0 | 75.5 | Market moving toward model (edge shrinking) |
+| 12-23 12:45 | HOU @ PHI | Jaylen Brown | 2+ threes | 6h → 3h | 54.0 → 43.0 | -11.0 | 44.5 | Market moving toward model (edge shrinking) |
+| 12-23 12:45 | HOU @ PHI | Jaylen Brown | 3+ threes | 6h → 3h | 28.0 → 23.0 | -5.0 | 23.5 | Market moving toward model (edge shrinking) |
+| 12-23 12:45 | SA @ BKN | Julius Randle | 6+ rebounds | 6h → 3h | 61.0 → 57.0 | -4.0 | 59.2 | Market moving away from model (edge growing) |
+| 12-23 12:45 | SA @ BKN | Julius Randle | 8+ rebounds | 6h → 3h | 36.0 → 31.0 | -5.0 | 33.2 | Market moving toward model (edge shrinking) |
+| 12-23 12:45 | SA @ BKN | Victor Wembanyama | 12+ rebounds | 6h → 3h | 55.0 → 51.0 | -4.0 | 57.7 | Market moving away from model (edge growing) |
+| 12-23 12:45 | SA @ BKN | Victor Wembanyama | 16+ rebounds | 6h → 3h | 20.0 → 16.0 | -4.0 | 22.2 | Market moving away from model (edge growing) |
+| 12-23 12:45 | OKC @ NO | Isaiah Hartenstein | 10+ points | 6h → 3h | 47.0 → 51.0 | +4.0 | 48.5 | Market moving away from model (edge growing) |
 | 12-23 11:50 | CLE @ WSH | Anthony Davis | 20+ points | 6h → 3h | 66.0 → 62.0 | -4.0 | 62.8 | Market moving toward model (edge shrinking) |
 | 12-23 11:50 | CHA @ ORL | Coby White | 20+ points | 6h → 3h | 54.0 → 50.0 | -4.0 | 52.5 | Market moving away from model (edge growing) |
 | 12-23 11:50 | CHA @ ORL | Coby White | 25+ points | 6h → 3h | 30.0 → 26.0 | -4.0 | 26.0 | Market moving toward model (edge shrinking) |
@@ -51,19 +61,3 @@ Updated 2026-12-23 11:50 PT.
 | 12-21 13:44 | NE @ KC | Patrick Mahomes | 15+ rushing yards | 6h → 3h | 32.0 → 24.0 | -8.0 | 28.2 | Market moving away from model (edge growing) |
 | 12-21 13:44 | NE @ KC | Patrick Mahomes | 20+ rushing yards | 6h → 3h | 22.0 → 15.0 | -7.0 | 17.0 | Market moving toward model (edge shrinking) |
 | 12-21 13:44 | NE @ KC | Patrick Mahomes | 25+ rushing yards | 6h → 3h | 15.0 → 10.0 | -5.0 | 9.7 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | CHI @ MIA | Giannis Antetokounmpo | 12+ rebounds | 6h → 3h | 62.0 → 58.0 | -4.0 | 60.2 | Market moving away from model (edge growing) |
-| 12-21 12:44 | CHI @ MIA | Davion Mitchell | 15+ points | 6h → 3h | 48.0 → 43.0 | -5.0 | 48.0 | Market moving away from model (edge growing) |
-| 12-21 12:44 | CHI @ MIA | Giannis Antetokounmpo | 30+ points | 6h → 3h | 48.0 → 44.0 | -4.0 | 44.3 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 4+ assists | 6h → 3h | 59.0 → 66.0 | +7.0 | 65.2 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 6+ assists | 6h → 3h | 25.0 → 33.0 | +8.0 | 29.2 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 8+ assists | 6h → 3h | 7.0 → 12.0 | +5.0 | 10.1 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 4+ rebounds | 6h → 3h | 85.0 → 89.0 | +4.0 | 87.8 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 6+ rebounds | 6h → 3h | 63.0 → 68.0 | +5.0 | 65.1 | Market moving away from model (edge growing) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 8+ rebounds | 6h → 3h | 36.0 → 42.0 | +6.0 | 41.3 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 10+ rebounds | 6h → 3h | 16.0 → 20.0 | +4.0 | 17.1 | Market moving away from model (edge growing) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 15+ points | 6h → 3h | 86.0 → 91.0 | +5.0 | 91.3 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 20+ points | 6h → 3h | 65.0 → 75.0 | +10.0 | 75.1 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 25+ points | 6h → 3h | 40.0 → 51.0 | +11.0 | 49.7 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | POR @ BKN | Julius Randle | 30+ points | 6h → 3h | 18.0 → 29.0 | +11.0 | 23.8 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | MEM @ NO | Cedric Coward | 8+ rebounds | 6h → 3h | 54.0 → 50.0 | -4.0 | 50.9 | Market moving toward model (edge shrinking) |
-| 12-21 12:44 | MEM @ NO | Cedric Coward | 20+ points | 6h → 3h | 55.0 → 50.0 | -5.0 | 51.6 | Market moving toward model (edge shrinking) |

@@ -986,3 +986,13 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-23 11:50,NBA,CHA @ ORL,2026-12-23 16:00,Coby White,25+ points,6h,3h,30.0,26.0,-4.0,26.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC23CHAORL-CHACWHITE3-25
 2026-12-23 11:50,NBA,CHA @ ORL,2026-12-23 16:00,Coby White,20+ points,6h,3h,54.0,50.0,-4.0,52.5,Market moving away from model (edge growing),KXNBAPTS-26DEC23CHAORL-CHACWHITE3-20
 2026-12-23 11:50,NBA,CLE @ WSH,2026-12-23 16:00,Anthony Davis,20+ points,6h,3h,66.0,62.0,-4.0,62.8,Market moving toward model (edge shrinking),KXNBAPTS-26DEC23CLEWAS-WASADAVIS23-20
+2026-12-23 12:45,NBA,OKC @ NO,2026-12-23 17:00,Isaiah Hartenstein,10+ points,6h,3h,47.0,51.0,4.0,48.5,Market moving away from model (edge growing),KXNBAPTS-26DEC23OKCNOP-OKCIHARTENSTEIN55-10
+2026-12-23 12:45,NBA,SA @ BKN,2026-12-23 16:30,Victor Wembanyama,16+ rebounds,6h,3h,20.0,16.0,-4.0,22.2,Market moving away from model (edge growing),KXNBAREB-26DEC23SASBKN-SASVWEMBANYAMA1-16
+2026-12-23 12:45,NBA,SA @ BKN,2026-12-23 16:30,Victor Wembanyama,12+ rebounds,6h,3h,55.0,51.0,-4.0,57.7,Market moving away from model (edge growing),KXNBAREB-26DEC23SASBKN-SASVWEMBANYAMA1-12
+2026-12-23 12:45,NBA,SA @ BKN,2026-12-23 16:30,Julius Randle,8+ rebounds,6h,3h,36.0,31.0,-5.0,33.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC23SASBKN-BKNJRANDLE30-8
+2026-12-23 12:45,NBA,SA @ BKN,2026-12-23 16:30,Julius Randle,6+ rebounds,6h,3h,61.0,57.0,-4.0,59.2,Market moving away from model (edge growing),KXNBAREB-26DEC23SASBKN-BKNJRANDLE30-6
+2026-12-23 12:45,NBA,HOU @ PHI,2026-12-23 16:30,Jaylen Brown,3+ threes,6h,3h,28.0,23.0,-5.0,23.5,Market moving toward model (edge shrinking),KXNBA3PT-26DEC23HOUPHI-PHIJBROWN7-3
+2026-12-23 12:45,NBA,HOU @ PHI,2026-12-23 16:30,Jaylen Brown,2+ threes,6h,3h,54.0,43.0,-11.0,44.5,Market moving toward model (edge shrinking),KXNBA3PT-26DEC23HOUPHI-PHIJBROWN7-2
+2026-12-23 12:45,NBA,HOU @ PHI,2026-12-23 16:30,Jaylen Brown,1+ threes,6h,3h,81.0,77.0,-4.0,75.5,Market moving toward model (edge shrinking),KXNBA3PT-26DEC23HOUPHI-PHIJBROWN7-1
+2026-12-23 12:45,NBA,POR @ BOS,2026-12-23 16:30,Donovan Clingan,12+ rebounds,6h,3h,43.0,37.0,-6.0,37.1,Market moving toward model (edge shrinking),KXNBAREB-26DEC23PORBOS-PORDCLINGAN23-12
+2026-12-23 12:45,NBA,POR @ BOS,2026-12-23 16:30,Donovan Clingan,10+ rebounds,6h,3h,62.0,58.0,-4.0,57.9,Market moving toward model (edge shrinking),KXNBAREB-26DEC23PORBOS-PORDCLINGAN23-10
