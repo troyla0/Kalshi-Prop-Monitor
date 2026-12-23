@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-23 07:52 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-23 08:52 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -17,6 +17,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-23 16:30 | 6h | SA @ BKN | Victor Wembanyama | 14+ rebounds | YES (over) | 34.0% | +194 | 39.9% | **+5.9** | 53.3% of 15 | 12.94 | BKN allows 95% of avg to F | Indoor | Active |
 | 12-23 16:00 | 6h | DET @ ATL | Nickeil Alexander-Walker | 4+ threes | NO (under) | 60.0% | -150 | 65.5% | **+5.5** | 86.7% of 15 | 2.69 | DET allows 93% of avg to G | Indoor | Active |
 | 12-23 16:30 | 6h | HOU @ PHI | Tyrese Maxey | 20+ points | NO (under) | 23.0% | +335 | 28.4% | **+5.4** | 46.7% of 15 | 23.16 | HOU allows 98% of avg to G | Indoor | Active, 14.0% of team usage out |
+| 12-23 17:00 | 6h | TOR @ MEM | Immanuel Quickley | 10+ assists | YES (over) | 19.0% | +426 | 24.3% | **+5.3** | 40.0% of 15 | 7.77 | MEM allows 91% of avg to G | Indoor | Active |
 | 12-23 16:30 | 6h | POR @ BOS | Deni Avdija | 8+ rebounds | YES (over) | 43.0% | +133 | 48.0% | **+5.0** | 66.7% of 15 | 9.67 | BOS allows 121% of avg to F | Indoor | Active |
 | 12-23 16:30 | 6h | SA @ BKN | Victor Wembanyama | 2+ threes | YES (over) | 60.0% | -150 | 65.0% | **+5.0** | 80.0% of 15 | 2.37 | BKN allows 107% of avg to F | Indoor | Active |
 | 12-23 19:00 | 12h | DEN @ LAL | Jamal Murray | 6+ assists | NO (under) | 42.0% | +138 | 47.0% | **+5.0** | 60.0% of 15 | 5.55 | LAL allows 131% of avg to G | Indoor | Active |
@@ -28,7 +29,6 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-23 16:30 | 6h | CHI @ MIA | Bam Adebayo | 2+ threes | YES (over) | 36.0% | +178 | 40.5% | **+4.5** | 53.3% of 15 | 1.15 | CHI allows 34% of avg to C | Indoor | Active |
 | 12-23 16:30 | 6h | HOU @ PHI | Jaylen Brown | 6+ assists | NO (under) | 80.0% | -400 | 84.5% | **+4.5** | 100.0% of 15 | 2.84 | HOU allows 99% of avg to G | Indoor | Active, 14.0% of team usage out |
 | 12-23 16:30 | 6h | POR @ BOS | Jayson Tatum | 4+ threes | YES (over) | 36.0% | +178 | 40.3% | **+4.3** | 53.3% of 15 | 3.63 | POR allows 112% of avg to F | Indoor | Active |
-| 12-23 17:00 | 12h | TOR @ MEM | Immanuel Quickley | 10+ assists | YES (over) | 21.0% | +376 | 25.3% | **+4.3** | 40.0% of 15 | 7.77 | MEM allows 91% of avg to G | Indoor | Active |
 | 12-23 16:30 | 6h | HOU @ PHI | Alperen Sengun | 12+ rebounds | NO (under) | 76.0% | -317 | 80.2% | **+4.2** | 93.3% of 15 | 8.94 | PHI allows 115% of avg to C | Indoor | Active |
 | 12-23 16:30 | 6h | CHI @ MIA | Bam Adebayo | 6+ assists | YES (over) | 13.0% | +669 | 17.1% | **+4.1** | 20.0% of 15 | 3.2 | CHI allows 84% of avg to C | Indoor | Active |
 | 12-23 16:30 | 6h | UTAH @ NY | Karl-Anthony Towns | 4+ assists | YES (over) | 57.0% | -133 | 61.1% | **+4.1** | 73.3% of 15 | 5.26 | UTAH allows 147% of avg to C | Indoor | Active |
@@ -45,6 +45,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-23 16:30 | 6h | HOU @ PHI | Tyrese Maxey | 6+ assists | NO (under) | 49.0% | +104 | 52.9% | **+3.9** | 60.0% of 15 | 5.12 | HOU allows 99% of avg to G | Indoor | Active, 14.0% of team usage out |
 | 12-23 18:00 | 12h | IND @ PHX | Pascal Siakam | 2+ threes | YES (over) | 56.0% | -127 | 59.9% | **+3.9** | 73.3% of 15 | 1.95 | PHX allows 84% of avg to F | Indoor | Active |
 | 12-23 16:30 | 6h | POR @ BOS | Donovan Clingan | 2+ assists | YES (over) | 63.0% | -170 | 66.8% | **+3.8** | 80.0% of 15 | 1.88 | BOS allows 48% of avg to C | Indoor | Active |
+| 12-23 17:00 | 6h | OKC @ NO | Isaiah Hartenstein | 12+ rebounds | YES (over) | 46.0% | +117 | 49.8% | **+3.8** | 60.0% of 15 | 11.94 | NO allows 93% of avg to C | Indoor | Active |
 | 12-23 19:00 | 12h | DEN @ LAL | Nikola Jokić | 1+ threes | YES (over) | 73.0% | -270 | 76.8% | **+3.8** | 93.3% of 15 | 1.13 | LAL allows 17% of avg to C | Indoor | Active |
 | 12-23 19:00 | 12h | DAL @ SAC | Domantas Sabonis | 2+ assists | NO (under) | 11.0% | +809 | 14.7% | **+3.7** | 20.0% of 15 | 3.61 | DAL allows 109% of avg to F | Indoor | Day-To-Day |
 | 12-23 19:00 | 12h | DEN @ LAL | Walker Kessler | 4+ assists | YES (over) | 16.0% | +525 | 19.6% | **+3.6** | 26.7% of 15 | 2.43 | DEN allows 107% of avg to C | Indoor | Active |

@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-23 07:52 PT.
+Updated 2026-12-23 08:52 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-23 08:52 | OKC @ NO | Zion Williamson | 2+ assists | 12h → 6h | 84.0 → 80.0 | -4.0 | 77.9 | Market moving toward model (edge shrinking) |
+| 12-23 08:52 | OKC @ NO | Zion Williamson | 8+ rebounds | 12h → 6h | 27.0 → 23.0 | -4.0 | 21.4 | Market moving toward model (edge shrinking) |
+| 12-23 08:52 | OKC @ NO | Shai Gilgeous-Alexander | 35+ points | 12h → 6h | 37.0 → 42.0 | +5.0 | 39.6 | Market moving toward model (edge shrinking) |
 | 12-23 07:52 | POR @ BOS | Jayson Tatum | 4+ threes | 12h → 6h | 40.0 → 36.0 | -4.0 | 40.3 | Market moving away from model (edge growing) |
 | 12-23 07:52 | POR @ BOS | Deni Avdija | 6+ rebounds | 12h → 6h | 73.0 → 69.0 | -4.0 | 72.2 | Market moving away from model (edge growing) |
 | 12-22 12:47 | CGY @ DAL | Wyatt Johnston | 4+ points | 6h → 3h | 82.0 → 6.0 | -76.0 | 4.7 | Market moving toward model (edge shrinking) |
@@ -66,8 +69,3 @@ Updated 2026-12-23 07:52 PT.
 | 12-21 10:52 | CAR @ VGK | Jack Eichel | 1+ points | 12h → 6h | 70.0 → 66.0 | -4.0 | 65.7 | Market moving toward model (edge shrinking) |
 | 12-21 10:52 | IND @ LAL | Ivica Zubac | 8+ rebounds | 12h → 6h | 84.0 → 80.0 | -4.0 | 78.9 | Market moving toward model (edge shrinking) |
 | 12-21 10:52 | IND @ LAL | Ivica Zubac | 12+ rebounds | 12h → 6h | 51.0 → 44.0 | -7.0 | 45.4 | Market moving toward model (edge shrinking) |
-| 12-21 08:51 | MIL @ SA | Victor Wembanyama | 16+ rebounds | 12h → 6h | 22.0 → 18.0 | -4.0 | 24.1 | Market moving away from model (edge growing) |
-| 12-21 08:51 | MEM @ NO | Zion Williamson | 1+ threes | 12h → 6h | 32.0 → 36.0 | +4.0 | 39.8 | Market moving toward model (edge shrinking) |
-| 12-21 08:51 | MEM @ NO | Zion Williamson | 2+ assists | 12h → 6h | 84.0 → 80.0 | -4.0 | 80.5 | Market moving toward model (edge shrinking) |
-| 12-21 08:51 | MEM @ NO | Cedric Coward | 20+ points | 12h → 6h | 60.0 → 55.0 | -5.0 | 55.0 | Market moving toward model (edge shrinking) |
-| 12-21 08:51 | MEM @ NO | Cedric Coward | 25+ points | 12h → 6h | 35.0 → 29.0 | -6.0 | 31.2 | Market moving toward model (edge shrinking) |
