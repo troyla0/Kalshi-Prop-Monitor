@@ -982,3 +982,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-23 08:52,NBA,OKC @ NO,2026-12-23 17:00,Shai Gilgeous-Alexander,35+ points,12h,6h,37.0,42.0,5.0,39.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC23OKCNOP-OKCSGILGEOUSALEXANDER2-35
 2026-12-23 08:52,NBA,OKC @ NO,2026-12-23 17:00,Zion Williamson,8+ rebounds,12h,6h,27.0,23.0,-4.0,21.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC23OKCNOP-NOPZWILLIAMSON1-8
 2026-12-23 08:52,NBA,OKC @ NO,2026-12-23 17:00,Zion Williamson,2+ assists,12h,6h,84.0,80.0,-4.0,77.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC23OKCNOP-NOPZWILLIAMSON1-2
+2026-12-23 10:54,NBA,GS @ LAC,2026-12-23 19:30,Darius Garland,20+ points,12h,6h,51.0,46.0,-5.0,44.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC23GSWLAC-LACDGARLAND10-20

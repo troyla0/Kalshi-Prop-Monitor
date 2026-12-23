@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-23 09:48 PT.
+Updated 2026-12-23 10:54 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-23 10:54 | GS @ LAC | Darius Garland | 20+ points | 12h → 6h | 51.0 → 46.0 | -5.0 | 44.3 | Market moving toward model (edge shrinking) |
 | 12-23 08:52 | OKC @ NO | Zion Williamson | 2+ assists | 12h → 6h | 84.0 → 80.0 | -4.0 | 77.9 | Market moving toward model (edge shrinking) |
 | 12-23 08:52 | OKC @ NO | Zion Williamson | 8+ rebounds | 12h → 6h | 27.0 → 23.0 | -4.0 | 21.4 | Market moving toward model (edge shrinking) |
 | 12-23 08:52 | OKC @ NO | Shai Gilgeous-Alexander | 35+ points | 12h → 6h | 37.0 → 42.0 | +5.0 | 39.6 | Market moving toward model (edge shrinking) |
@@ -66,6 +67,3 @@ Updated 2026-12-23 09:48 PT.
 | 12-21 11:48 | STL @ FLA | Matthew Tkachuk | 1+ assists | 6h → 3h | 51.0 → 56.0 | +5.0 | 54.1 | Market moving toward model (edge shrinking) |
 | 12-21 11:48 | NY @ CLE | Karl-Anthony Towns | 2+ threes | 6h → 3h | 57.0 → 53.0 | -4.0 | 53.7 | Market moving toward model (edge shrinking) |
 | 12-21 11:48 | SAC @ ORL | Domantas Sabonis | 16+ rebounds | 6h → 3h | 21.0 → 17.0 | -4.0 | 19.5 | Market moving away from model (edge growing) |
-| 12-21 10:52 | CAR @ VGK | Jack Eichel | 1+ points | 12h → 6h | 70.0 → 66.0 | -4.0 | 65.7 | Market moving toward model (edge shrinking) |
-| 12-21 10:52 | IND @ LAL | Ivica Zubac | 8+ rebounds | 12h → 6h | 84.0 → 80.0 | -4.0 | 78.9 | Market moving toward model (edge shrinking) |
-| 12-21 10:52 | IND @ LAL | Ivica Zubac | 12+ rebounds | 12h → 6h | 51.0 → 44.0 | -7.0 | 45.4 | Market moving toward model (edge shrinking) |
