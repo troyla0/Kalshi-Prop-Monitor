@@ -12382,7 +12382,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-22 16:00",
   "added": "2026-12-22T11:19:06.266540+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/22/2026",
    "NBA",
@@ -12400,7 +12400,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 22 4:00 PM PT). YES ask 88\u00a2 (implied 88%); model 87.0%; this side hit in 13 of last 15 games. Edge -1.0 pts. Sportsbooks agree: 89.0% no-vig across 6 books (+1.0 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +1.0 pts vs price): 11 contracts, $9.68 + $0.09 fee, wins $1.23. Auto-added; not placed.",
@@ -12408,7 +12408,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC22TORWAS-WASADAVIS23-15-YES"
   ],
   "book_pct": 89.0,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-23T03:54:09.578030+00:00"
  },
  {
   "key": "KXNBA3PT-26DEC22TORWAS-WASTYOUNG3-1|YES",
@@ -12417,7 +12418,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-22 16:00",
   "added": "2026-12-22T11:19:06.266540+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/22/2026",
    "NBA",
@@ -12435,7 +12436,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 22 4:00 PM PT). YES ask 88\u00a2 (implied 88%); model 88.4%; this side hit in 14 of last 15 games. Edge +0.4 pts. Sportsbooks agree: 87.3% no-vig across 5 books (-0.7 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.7 pts vs price): 5 contracts, $4.40 + $0.04 fee, wins $0.56. Auto-added; not placed.",
@@ -12443,7 +12444,8 @@
    "https://kalshi.com/markets/kxnba3pt#KXNBA3PT-26DEC22TORWAS-WASTYOUNG3-1-YES"
   ],
   "book_pct": 87.3,
-  "books": 5
+  "books": 5,
+  "settled": "2026-12-23T03:54:09.578030+00:00"
  },
  {
   "key": "sog|STL @ TB|2026-12-22 16:00|jimmysnuggerud|0.5|over",
