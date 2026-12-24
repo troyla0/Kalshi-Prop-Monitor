@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-24 13:41 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-24 14:46 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -8,114 +8,114 @@ Updated 2026-12-24 13:41 PT. Status changes in the last 48h for star prop player
 |---|---|---|---|---|---|---|---|---|
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 325+ passing yards | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 300+ passing yards | over ↑ | 4% | 5% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 275+ passing yards | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 275+ passing yards | over ↑ | 9% | 7% | -2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 250+ passing yards | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 225+ passing yards | over ↑ | 24% | 21% | -3 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 200+ passing yards | over ↑ | 36% | 34% | -2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 175+ passing yards | over ↑ | 49% | 47% | -2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 150+ passing yards | over ↑ | 65% | 66% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 125+ passing yards | over ↑ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 200+ passing yards | over ↑ | 36% | 32% | -4 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 175+ passing yards | over ↑ | 49% | 48% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 150+ passing yards | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 125+ passing yards | over ↑ | 78% | 77% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 3+ passing touchdowns | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 2+ passing touchdowns | over ↑ | 21% | 20% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 1+ passing touchdowns | over ↑ | 56% | 56% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 50+ rushing yards | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 40+ rushing yards | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 40+ rushing yards | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 30+ rushing yards | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 25+ rushing yards | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 20+ rushing yards | over ↑ | 42% | 40% | -2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 15+ rushing yards | over ↑ | 52% | 52% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 10+ rushing yards | over ↑ | 64% | 65% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 15+ rushing yards | over ↑ | 52% | 51% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 10+ rushing yards | over ↑ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 120+ rushing yards | over ↑ | 6% | 7% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 110+ rushing yards | over ↑ | 9% | 10% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 100+ rushing yards | over ↑ | 11% | 13% | +2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 90+ rushing yards | over ↑ | 18% | 20% | +2 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 110+ rushing yards | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 100+ rushing yards | over ↑ | 11% | 14% | +3 | priced in |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 90+ rushing yards | over ↑ | 18% | 19% | +1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 80+ rushing yards | over ↑ | 24% | 27% | +3 | priced in |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 70+ rushing yards | over ↑ | 34% | 37% | +3 | priced in |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 60+ rushing yards | over ↑ | 45% | 47% | +2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 50+ rushing yards | over ↑ | 57% | 60% | +3 | priced in |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 40+ rushing yards | over ↑ | 71% | 72% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 30+ rushing yards | over ↑ | 83% | 84% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 30+ rushing yards | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 30+ rushing yards | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 25+ rushing yards | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 25+ rushing yards | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 20+ rushing yards | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 15+ rushing yards | over ↑ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 10+ rushing yards | over ↑ | 45% | 43% | -2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 50+ receiving yards | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 40+ receiving yards | over ↑ | 10% | 11% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 30+ receiving yards | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 25+ receiving yards | over ↑ | 24% | 23% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 50+ receiving yards | over ↑ | 7% | 5% | -2 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 40+ receiving yards | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 30+ receiving yards | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 25+ receiving yards | over ↑ | 24% | 22% | -2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 20+ receiving yards | over ↑ | 31% | 31% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 15+ receiving yards | over ↑ | 40% | 41% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 10+ receiving yards | over ↑ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 15+ receiving yards | over ↑ | 40% | 39% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 10+ receiving yards | over ↑ | 53% | 52% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 40+ receiving yards | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 30+ receiving yards | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 30+ receiving yards | over ↑ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 25+ receiving yards | over ↑ | 19% | 18% | -1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 20+ receiving yards | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 15+ receiving yards | over ↑ | 32% | 33% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 20+ receiving yards | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 15+ receiving yards | over ↑ | 32% | 34% | +2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 10+ receiving yards | over ↑ | 45% | 45% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 40+ receiving yards | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 40+ receiving yards | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 30+ receiving yards | over ↑ | 11% | 13% | +2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 25+ receiving yards | over ↑ | 16% | 17% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 25+ receiving yards | over ↑ | 16% | 18% | +2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 20+ receiving yards | over ↑ | 22% | 24% | +2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 15+ receiving yards | over ↑ | 33% | 35% | +2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 10+ receiving yards | over ↑ | 49% | 50% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 15+ receiving yards | over ↑ | 33% | 34% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 10+ receiving yards | over ↑ | 49% | 49% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 90+ receiving yards | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 80+ receiving yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 70+ receiving yards | over ↑ | 9% | 10% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 60+ receiving yards | over ↑ | 14% | 15% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 50+ receiving yards | over ↑ | 22% | 23% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 40+ receiving yards | over ↑ | 32% | 34% | +2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 30+ receiving yards | over ↑ | 45% | 49% | +4 | priced in |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 25+ receiving yards | over ↑ | 58% | 57% | -1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 20+ receiving yards | over ↑ | 66% | 65% | -1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 15+ receiving yards | over ↑ | 74% | 74% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 10+ receiving yards | over ↑ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 80+ receiving yards | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 70+ receiving yards | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 60+ receiving yards | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 50+ receiving yards | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 40+ receiving yards | over ↑ | 32% | 33% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 30+ receiving yards | over ↑ | 45% | 48% | +3 | priced in |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 25+ receiving yards | over ↑ | 58% | 56% | -2 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 20+ receiving yards | over ↑ | 66% | 64% | -2 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 15+ receiving yards | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 10+ receiving yards | over ↑ | 84% | 82% | -2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 80+ receiving yards | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 70+ receiving yards | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 60+ receiving yards | over ↑ | 12% | 14% | +2 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 70+ receiving yards | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 60+ receiving yards | over ↑ | 12% | 13% | +1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 50+ receiving yards | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 40+ receiving yards | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 40+ receiving yards | over ↑ | 29% | 31% | +2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 30+ receiving yards | over ↑ | 44% | 46% | +2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 25+ receiving yards | over ↑ | 55% | 56% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 20+ receiving yards | over ↑ | 62% | 62% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 15+ receiving yards | over ↑ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 20+ receiving yards | over ↑ | 62% | 63% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 15+ receiving yards | over ↑ | 72% | 71% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 10+ receiving yards | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 140+ receiving yards | over ↑ | 8% | 4% | -4 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 130+ receiving yards | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 120+ receiving yards | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 110+ receiving yards | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 100+ receiving yards | over ↑ | 14% | 16% | +2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 90+ receiving yards | over ↑ | 21% | 22% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 80+ receiving yards | over ↑ | 27% | 28% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 70+ receiving yards | over ↑ | 35% | 36% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 60+ receiving yards | over ↑ | 46% | 47% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 130+ receiving yards | over ↑ | 9% | 7% | -2 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 120+ receiving yards | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 110+ receiving yards | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 100+ receiving yards | over ↑ | 14% | 15% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 90+ receiving yards | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 80+ receiving yards | over ↑ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 70+ receiving yards | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 60+ receiving yards | over ↑ | 46% | 46% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 50+ receiving yards | over ↑ | 57% | 58% | +1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 40+ receiving yards | over ↑ | 68% | 68% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 30+ receiving yards | over ↑ | 78% | 77% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 25+ receiving yards | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 6+ receptions | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 6+ receptions | over ↑ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 5+ receptions | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 4+ receptions | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 3+ receptions | over ↑ | 23% | 24% | +1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 2+ receptions | over ↑ | 46% | 46% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 5+ receptions | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 5+ receptions | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 4+ receptions | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 3+ receptions | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 2+ receptions | over ↑ | 35% | 36% | +1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 7+ receptions | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 2+ receptions | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 7+ receptions | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 6+ receptions | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 5+ receptions | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 4+ receptions | over ↑ | 19% | 21% | +2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 3+ receptions | over ↑ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 3+ receptions | over ↑ | 36% | 37% | +1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 2+ receptions | over ↑ | 62% | 61% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 10+ receptions | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 9+ receptions | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 8+ receptions | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 8+ receptions | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 7+ receptions | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 6+ receptions | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 5+ receptions | over ↑ | 26% | 28% | +2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 4+ receptions | over ↑ | 43% | 43% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 3+ receptions | over ↑ | 65% | 66% | +1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 3+ receptions | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 2+ receptions | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 8+ receptions | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 7+ receptions | over ↑ | 7% | 8% | +1 | **NOT PRICED YET** |
@@ -126,21 +126,21 @@ Updated 2026-12-24 13:41 PT. Status changes in the last 48h for star prop player
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 2+ receptions | over ↑ | 80% | 80% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 12+ receptions | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 11+ receptions | over ↑ | 7% | 5% | -2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 10+ receptions | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 9+ receptions | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 10+ receptions | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 9+ receptions | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 8+ receptions | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 7+ receptions | over ↑ | 27% | 27% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 6+ receptions | over ↑ | 40% | 40% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 5+ receptions | over ↑ | 57% | 56% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 4+ receptions | over ↑ | 71% | 71% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 3+ receptions | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 90+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 90+ receiving yards | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 80+ receiving yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 70+ receiving yards | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 60+ receiving yards | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 50+ receiving yards | over ↓ | 29% | 27% | -2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 40+ receiving yards | over ↓ | 39% | 37% | -2 | **NOT PRICED YET** |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 30+ receiving yards | over ↓ | 53% | 50% | -3 | priced in |
+| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 30+ receiving yards | over ↓ | 53% | 51% | -2 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 25+ receiving yards | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 20+ receiving yards | over ↓ | 67% | 66% | -1 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 15+ receiving yards | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
