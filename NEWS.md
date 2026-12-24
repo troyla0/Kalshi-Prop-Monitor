@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-23 17:01 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-23 18:04 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -219,22 +219,22 @@ Updated 2026-12-23 17:01 PT. Status changes in the last 48h for star prop player
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 6+ assists | over ↓ | 5% | 5% | +0 | game started |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 4+ assists | over ↓ | 25% | 25% | +0 | game started |
 | 12-23 09:48 | CLE @ WSH | Anthony Davis (WSH, prop): Active → Day-To-Day | Anthony Davis 2+ assists | over ↓ | 70% | 69% | -1 | game started |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 25+ points | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 20+ points | over ↓ | 32% | 33% | +1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 15+ points | over ↓ | 63% | 62% | -1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 10+ points | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 8+ rebounds | over ↓ | 35% | 31% | -4 | priced in |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 6+ rebounds | over ↓ | 63% | 59% | -4 | priced in |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 4+ rebounds | over ↓ | 87% | 85% | -2 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 10+ rebounds | over ↓ | 17% | 13% | -4 | priced in |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 6+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 4+ assists | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 2+ assists | over ↓ | 73% | 74% | +1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 4+ threes | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 3+ threes | over ↓ | 33% | 34% | +1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 2+ threes | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
-| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 1+ threes | over ↓ | 85% | 86% | +1 | **NOT PRICED YET** |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 25+ points | over ↓ | 13% | 14% | +1 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 20+ points | over ↓ | 32% | 33% | +1 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 15+ points | over ↓ | 63% | 62% | -1 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 10+ points | over ↓ | 87% | 87% | +0 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 8+ rebounds | over ↓ | 35% | 31% | -4 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 6+ rebounds | over ↓ | 63% | 59% | -4 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 4+ rebounds | over ↓ | 87% | 85% | -2 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 10+ rebounds | over ↓ | 17% | 13% | -4 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 6+ assists | over ↓ | 8% | 7% | -1 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 4+ assists | over ↓ | 29% | 29% | +0 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 2+ assists | over ↓ | 73% | 74% | +1 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 5+ threes | over ↓ | 7% | 7% | +0 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 4+ threes | over ↓ | 15% | 16% | +1 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 3+ threes | over ↓ | 33% | 34% | +1 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 2+ threes | over ↓ | 59% | 58% | -1 | game started |
+| 12-23 09:48 | IND @ PHX | Miles Bridges (PHX, prop): Active → Day-To-Day | Miles Bridges 1+ threes | over ↓ | 85% | 86% | +1 | game started |
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 15+ points | over ↓ | 7% | 7% | +0 | game started |
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 10+ points | over ↓ | 27% | 27% | +0 | game started |
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 5+ points | over ↓ | 68% | 68% | +0 | game started |
@@ -250,7 +250,7 @@ Updated 2026-12-23 17:01 PT. Status changes in the last 48h for star prop player
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 3+ threes | over ↓ | 15% | 15% | +0 | game started |
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 2+ threes | over ↓ | 36% | 33% | -3 | game started |
 | 12-23 08:52 | CHI @ MIA | Patrick Williams (CHI, prop): Active → Day-To-Day | Patrick Williams 1+ threes | over ↓ | 68% | 68% | +0 | game started |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 20+ points | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 20+ points | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 15+ points | over ↓ | 21% | 19% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 10+ points | over ↓ | 49% | 48% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 5+ points | over ↓ | 86% | 84% | -2 | **NOT PRICED YET** |
@@ -260,55 +260,55 @@ Updated 2026-12-23 17:01 PT. Status changes in the last 48h for star prop player
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 20+ points | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 15+ points | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 10+ points | over ↓ | 57% | 56% | -1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 30+ points | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 30+ points | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 25+ points | over ↓ | 25% | 23% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 20+ points | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 15+ points | over ↓ | 75% | 74% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 10+ points | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 20+ points | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 15+ points | over ↓ | 40% | 41% | +1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 10+ points | over ↓ | 73% | 71% | -2 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 10+ points | over ↓ | 73% | 69% | -4 | priced in |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 8+ rebounds | over ↓ | 12% | 10% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 6+ rebounds | over ↓ | 31% | 28% | -3 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 4+ rebounds | over ↓ | 63% | 60% | -3 | priced in |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 2+ rebounds | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 2+ rebounds | over ↓ | 91% | 92% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 6+ rebounds | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ rebounds | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ rebounds | over ↓ | 76% | 75% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ rebounds | over ↓ | 76% | 74% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 8+ rebounds | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 33% | 31% | -2 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ rebounds | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ rebounds | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ rebounds | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ rebounds | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ rebounds | over ↓ | 44% | 43% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ rebounds | over ↓ | 77% | 75% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ rebounds | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 8+ rebounds | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 6+ rebounds | over ↓ | 48% | 47% | -1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ rebounds | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ rebounds | over ↓ | 96% | 97% | +1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 8+ rebounds | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 6+ rebounds | over ↓ | 48% | 46% | -2 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ rebounds | over ↓ | 78% | 76% | -2 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ rebounds | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 6+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 4+ assists | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 2+ assists | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 6+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ assists | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ assists | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ assists | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ assists | over ↓ | 60% | 61% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ assists | over ↓ | 2% | 3% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ assists | over ↓ | 7% | 9% | +2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ assists | over ↓ | 41% | 43% | +2 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ assists | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ assists | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ assists | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ assists | over ↓ | 22% | 20% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ assists | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ assists | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 6+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 29% | 27% | -2 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 29% | 25% | -4 | priced in |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ assists | over ↓ | 72% | 70% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 5+ threes | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 5+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 4+ threes | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 3+ threes | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 2+ threes | over ↓ | 65% | 63% | -2 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 1+ threes | over ↓ | 87% | 88% | +1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Max Strus 1+ threes | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 5+ threes | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 3+ threes | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
@@ -316,20 +316,20 @@ Updated 2026-12-23 17:01 PT. Status changes in the last 48h for star prop player
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 1+ threes | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 5+ threes | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 10% | 11% | +1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ threes | over ↓ | 48% | 49% | +1 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brook Lopez 1+ threes | over ↓ | 76% | 78% | +2 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 5+ threes | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ threes | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 3+ threes | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
-| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ threes | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
+| 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ threes | over ↓ | 49% | 51% | +2 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 1+ threes | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 3+ threes | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ threes | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
 | 12-23 07:52 | GS @ LAC | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 1+ threes | over ↓ | 68% | 67% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 25+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 20+ points | over ↓ | 22% | 19% | -3 | priced in |
+| 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 20+ points | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 15+ points | over ↓ | 46% | 45% | -1 | **NOT PRICED YET** |
 | 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 10+ points | over ↓ | 79% | 77% | -2 | **NOT PRICED YET** |
 | 12-23 07:52 | DAL @ SAC | Domantas Sabonis (SAC, prop): Active → Day-To-Day | Domantas Sabonis 8+ rebounds | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
