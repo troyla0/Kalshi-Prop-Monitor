@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-23 15:42 PT.
+Updated 2026-12-23 17:01 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-23 17:01 | IND @ PHX | Pascal Siakam | 3+ threes | 3h → 1h | 29.0 → 34.0 | +5.0 | 32.6 | Market moving toward model (edge shrinking) |
+| 12-23 17:01 | IND @ PHX | Devin Booker | 8+ assists | 3h → 1h | 15.0 → 19.0 | +4.0 | 14.9 | Market moving away from model (edge growing) |
 | 12-23 15:42 | UTAH @ NY | Jalen Brunson | 3+ threes | 3h → 1h | 41.0 → 45.0 | +4.0 | 41.7 | Market moving away from model (edge growing) |
 | 12-23 15:42 | UTAH @ NY | Karl-Anthony Towns | 4+ assists | 3h → 1h | 57.0 → 53.0 | -4.0 | 58.4 | Market moving away from model (edge growing) |
 | 12-23 15:42 | UTAH @ NY | Karl-Anthony Towns | 20+ points | 3h → 1h | 68.0 → 59.0 | -9.0 | 60.9 | Market moving toward model (edge shrinking) |
@@ -50,6 +52,3 @@ Updated 2026-12-23 15:42 PT.
 | 12-21 18:05 | IND @ LAL | Andrew Nembhard | 10+ assists | 3h → 1h | 35.0 → 39.0 | +4.0 | 33.4 | Market moving away from model (edge growing) |
 | 12-21 18:05 | IND @ LAL | Luka Dončić | 35+ points | 3h → 1h | 47.0 → 51.0 | +4.0 | 50.3 | Market moving toward model (edge shrinking) |
 | 12-21 18:05 | IND @ LAL | Luka Dončić | 40+ points | 3h → 1h | 26.0 → 30.0 | +4.0 | 30.3 | Market moving toward model (edge shrinking) |
-| 12-21 17:01 | NE @ KC | Patrick Mahomes | 10+ rushing yards | 3h → 1h | 38.0 → 44.0 | +6.0 | 47.4 | Market moving toward model (edge shrinking) |
-| 12-21 17:01 | NE @ KC | Patrick Mahomes | 15+ rushing yards | 3h → 1h | 24.0 → 29.0 | +5.0 | 31.5 | Market moving toward model (edge shrinking) |
-| 12-21 17:01 | NE @ KC | Patrick Mahomes | 20+ rushing yards | 3h → 1h | 15.0 → 20.0 | +5.0 | 20.3 | Market moving toward model (edge shrinking) |

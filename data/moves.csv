@@ -1006,3 +1006,5 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-23 15:42,NBA,UTAH @ NY,2026-12-23 16:30,Karl-Anthony Towns,20+ points,3h,1h,68.0,59.0,-9.0,60.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC23UTANYK-NYKKTOWNS32-20
 2026-12-23 15:42,NBA,UTAH @ NY,2026-12-23 16:30,Karl-Anthony Towns,4+ assists,3h,1h,57.0,53.0,-4.0,58.4,Market moving away from model (edge growing),KXNBAAST-26DEC23UTANYK-NYKKTOWNS32-4
 2026-12-23 15:42,NBA,UTAH @ NY,2026-12-23 16:30,Jalen Brunson,3+ threes,3h,1h,41.0,45.0,4.0,41.7,Market moving away from model (edge growing),KXNBA3PT-26DEC23UTANYK-NYKJBRUNSON11-3
+2026-12-23 17:01,NBA,IND @ PHX,2026-12-23 18:00,Devin Booker,8+ assists,3h,1h,15.0,19.0,4.0,14.9,Market moving away from model (edge growing),KXNBAAST-26DEC23INDPHX-PHXDBOOKER15-8
+2026-12-23 17:01,NBA,IND @ PHX,2026-12-23 18:00,Pascal Siakam,3+ threes,3h,1h,29.0,34.0,5.0,32.6,Market moving toward model (edge shrinking),KXNBA3PT-26DEC23INDPHX-INDPSIAKAM43-3

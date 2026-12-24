@@ -14208,5 +14208,40 @@
   ],
   "book_pct": 85.4,
   "books": 4
+ },
+ {
+  "key": "KXNBA3PT-26DEC23INDPHX-PHXDBOOKER15-1|YES",
+  "ticker": "KXNBA3PT-26DEC23INDPHX-PHXDBOOKER15-1",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-23 18:00",
+  "added": "2026-12-24T01:01:48.757808+00:00",
+  "result": "Pending",
+  "row": [
+   "12/23/2026",
+   "NBA",
+   "IND @ PHX",
+   "Threes",
+   "Devin Booker 1+ Threes",
+   "Over",
+   "-733",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "43",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 1h before start (game Dec 23 6:00 PM PT). YES ask 88\u00a2 (implied 88%); model 88.8%; this side hit in 15 of last 15 games. Edge +0.8 pts. Sportsbooks agree: 87.9% no-vig across 5 books (-0.1 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.1 pts vs price): 5 contracts, $4.40 + $0.04 fee, wins $0.56. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnba3pt#KXNBA3PT-26DEC23INDPHX-PHXDBOOKER15-1-YES"
+  ],
+  "book_pct": 87.9,
+  "books": 5
  }
 ]
