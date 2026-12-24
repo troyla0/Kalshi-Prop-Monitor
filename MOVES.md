@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-24 12:44 PT.
+Updated 2026-12-24 13:41 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -34,5 +34,3 @@ Updated 2026-12-24 12:44 PT.
 | 12-23 08:52 | OKC @ NO | Shai Gilgeous-Alexander | 35+ points | 12h → 6h | 37.0 → 42.0 | +5.0 | 39.6 | Market moving toward model (edge shrinking) |
 | 12-23 07:52 | POR @ BOS | Jayson Tatum | 4+ threes | 12h → 6h | 40.0 → 36.0 | -4.0 | 40.3 | Market moving away from model (edge growing) |
 | 12-23 07:52 | POR @ BOS | Deni Avdija | 6+ rebounds | 12h → 6h | 73.0 → 69.0 | -4.0 | 72.2 | Market moving away from model (edge growing) |
-| 12-22 12:47 | CGY @ DAL | Wyatt Johnston | 4+ points | 6h → 3h | 82.0 → 6.0 | -76.0 | 4.7 | Market moving toward model (edge shrinking) |
-| 12-22 12:47 | LA @ MIN | Quinn Hughes | 1+ points | 6h → 3h | 67.0 → 71.0 | +4.0 | 72.6 | Market moving toward model (edge shrinking) |
