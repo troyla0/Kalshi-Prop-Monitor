@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-24 09:44 PT.
+Updated 2026-12-24 10:50 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -37,13 +37,3 @@ Updated 2026-12-24 09:44 PT.
 | 12-22 12:47 | CGY @ DAL | Wyatt Johnston | 4+ points | 6h → 3h | 82.0 → 6.0 | -76.0 | 4.7 | Market moving toward model (edge shrinking) |
 | 12-22 12:47 | LA @ MIN | Quinn Hughes | 1+ points | 6h → 3h | 67.0 → 71.0 | +4.0 | 72.6 | Market moving toward model (edge shrinking) |
 | 12-22 11:53 | TOR @ WSH | Trae Young | 20+ points | 6h → 3h | 38.0 → 33.0 | -5.0 | 30.0 | Market moving toward model (edge shrinking) |
-| 12-22 09:47 | SJ @ SEA | Brandon Montour | 1+ assists | 12h → 6h | 43.0 → 39.0 | -4.0 | 40.0 | Market moving toward model (edge shrinking) |
-| 12-22 09:47 | SJ @ SEA | Jordan Eberle | 1+ assists | 12h → 6h | 45.0 → 40.0 | -5.0 | 41.7 | Market moving toward model (edge shrinking) |
-| 12-22 09:47 | SJ @ SEA | Jordan Eberle | 2+ assists | 12h → 6h | 15.0 → 10.0 | -5.0 | 10.0 | Market moving toward model (edge shrinking) |
-| 12-22 09:47 | SJ @ SEA | Matty Beniers | 1+ assists | 12h → 6h | 45.0 → 41.0 | -4.0 | 43.7 | Market moving away from model (edge growing) |
-| 12-22 09:47 | SJ @ SEA | Matty Beniers | 2+ assists | 12h → 6h | 15.0 → 10.0 | -5.0 | 12.5 | Market moving toward model (edge shrinking) |
-| 12-22 09:47 | SJ @ SEA | Ivar Stenberg | 1+ assists | 12h → 6h | 48.0 → 42.0 | -6.0 | 45.2 | Market moving away from model (edge growing) |
-| 12-22 09:47 | SJ @ SEA | Matty Beniers | 2+ points | 12h → 6h | 24.0 → 20.0 | -4.0 | 22.6 | Market moving away from model (edge growing) |
-| 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 1+ points | 12h → 6h | 81.0 → 72.0 | -9.0 | 75.4 | Market moving toward model (edge shrinking) |
-| 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 2+ points | 12h → 6h | 45.0 → 41.0 | -4.0 | 45.7 | Market moving away from model (edge growing) |
-| 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 4+ points | 12h → 6h | 19.0 → 7.0 | -12.0 | 6.9 | Market moving toward model (edge shrinking) |
