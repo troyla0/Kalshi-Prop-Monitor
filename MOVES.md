@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-23 18:04 PT.
+Updated 2026-12-23 18:55 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -48,7 +48,3 @@ Updated 2026-12-23 18:04 PT.
 | 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 2+ points | 12h → 6h | 45.0 → 41.0 | -4.0 | 45.7 | Market moving away from model (edge growing) |
 | 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 4+ points | 12h → 6h | 19.0 → 7.0 | -12.0 | 6.9 | Market moving toward model (edge shrinking) |
 | 12-22 07:52 | TOR @ WSH | Trae Young | 2+ rebounds | 12h → 6h | 71.0 → 66.0 | -5.0 | 68.2 | Market moving toward model (edge shrinking) |
-| 12-21 18:05 | IND @ LAL | Andrew Nembhard | 8+ assists | 3h → 1h | 60.0 → 64.0 | +4.0 | 59.0 | Market moving away from model (edge growing) |
-| 12-21 18:05 | IND @ LAL | Andrew Nembhard | 10+ assists | 3h → 1h | 35.0 → 39.0 | +4.0 | 33.4 | Market moving away from model (edge growing) |
-| 12-21 18:05 | IND @ LAL | Luka Dončić | 35+ points | 3h → 1h | 47.0 → 51.0 | +4.0 | 50.3 | Market moving toward model (edge shrinking) |
-| 12-21 18:05 | IND @ LAL | Luka Dončić | 40+ points | 3h → 1h | 26.0 → 30.0 | +4.0 | 30.3 | Market moving toward model (edge shrinking) |
