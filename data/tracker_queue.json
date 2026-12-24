@@ -13142,7 +13142,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-23 19:00",
   "added": "2026-12-23T14:56:44.163613+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/23/2026",
    "NBA",
@@ -13160,7 +13160,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 23 7:00 PM PT). YES ask 89\u00a2 (implied 89%); model 88.2%; this side hit in 13 of last 15 games. Edge -0.8 pts. Sportsbooks agree: 90.1% no-vig across 4 books (+1.1 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.1 pts vs price): 16 contracts, $14.24 + $0.11 fee, wins $1.65. Auto-added; not placed.",
@@ -13168,7 +13168,8 @@
    "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC23DALSAC-DALCFLAGG32-4-YES"
   ],
   "book_pct": 90.1,
-  "books": 4
+  "books": 4,
+  "settled": "2026-12-24T07:05:15.454248+00:00"
  },
  {
   "key": "KXNBAPTS-26DEC23DENLAL-LALAREAVES15-15|YES",
@@ -13177,7 +13178,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-23 19:00",
   "added": "2026-12-23T14:56:44.163613+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/23/2026",
    "NBA",
@@ -13195,7 +13196,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 23 7:00 PM PT). YES ask 90\u00a2 (implied 90%); model 91.0%; this side hit in 15 of last 15 games. Edge +1.0 pts. Sportsbooks agree: 89.8% no-vig across 6 books (-0.2 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.2 pts vs price): 5 contracts, $4.50 + $0.04 fee, wins $0.46. Auto-added; not placed.",
@@ -13203,7 +13204,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC23DENLAL-LALAREAVES15-15-YES"
   ],
   "book_pct": 89.8,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-24T07:05:15.454248+00:00"
  },
  {
   "key": "KXNBAPTS-26DEC23DENLAL-DENNJOKIC15-15|YES",
@@ -13212,7 +13214,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-23 19:00",
   "added": "2026-12-23T14:56:44.163613+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/23/2026",
    "NBA",
@@ -13230,7 +13232,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 23 7:00 PM PT). YES ask 90\u00a2 (implied 90%); model 89.1%; this side hit in 14 of last 15 games. Edge -0.9 pts. Sportsbooks agree: 89.8% no-vig across 6 books (-0.2 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.2 pts vs price): 5 contracts, $4.50 + $0.04 fee, wins $0.46. Auto-added; not placed.",
@@ -13238,7 +13240,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC23DENLAL-DENNJOKIC15-15-YES"
   ],
   "book_pct": 89.8,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-24T07:05:15.454248+00:00"
  },
  {
   "key": "KXNBAPTS-26DEC23DENLAL-DENJMURRAY27-15|YES",
@@ -13247,7 +13250,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-23 19:00",
   "added": "2026-12-23T14:56:44.163613+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/23/2026",
    "NBA",
@@ -13265,7 +13268,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 23 7:00 PM PT). YES ask 88\u00a2 (implied 88%); model 87.5%; this side hit in 14 of last 15 games. Edge -0.5 pts. Sportsbooks agree: 88.5% no-vig across 6 books (+0.5 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.5 pts vs price): 11 contracts, $9.68 + $0.09 fee, wins $1.23. Auto-added; not placed.",
@@ -13273,7 +13276,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC23DENLAL-DENJMURRAY27-15-YES"
   ],
   "book_pct": 88.5,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-24T07:05:15.454248+00:00"
  },
  {
   "key": "KXNBAREB-26DEC23DENLAL-LALWKESSLER14-8|YES",
@@ -13282,7 +13286,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-23 19:00",
   "added": "2026-12-23T14:56:44.163613+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/23/2026",
    "NBA",
@@ -13300,7 +13304,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 23 7:00 PM PT). YES ask 85\u00a2 (implied 85%); model 86.5%; this side hit in 14 of last 15 games. Edge +1.5 pts. Sportsbooks agree: 85.2% no-vig across 4 books (+0.2 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.2 pts vs price): 11 contracts, $9.35 + $0.10 fee, wins $1.55. Auto-added; not placed.",
@@ -13308,7 +13312,8 @@
    "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC23DENLAL-LALWKESSLER14-8-YES"
   ],
   "book_pct": 85.2,
-  "books": 4
+  "books": 4,
+  "settled": "2026-12-24T07:05:15.454248+00:00"
  },
  {
   "key": "KXNBA3PT-26DEC23GSWLAC-LACDGARLAND10-1|YES",
@@ -13317,7 +13322,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-23 19:30",
   "added": "2026-12-23T14:56:44.163613+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/23/2026",
    "NBA",
@@ -13335,7 +13340,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 23 7:30 PM PT). YES ask 90\u00a2 (implied 90%); model 90.7%; this side hit in 15 of last 15 games. Edge +0.7 pts. Sportsbooks agree: 89.6% no-vig across 5 books (-0.4 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.4 pts vs price): 5 contracts, $4.50 + $0.04 fee, wins $0.46. Auto-added; not placed.",
@@ -13343,7 +13348,8 @@
    "https://kalshi.com/markets/kxnba3pt#KXNBA3PT-26DEC23GSWLAC-LACDGARLAND10-1-YES"
   ],
   "book_pct": 89.6,
-  "books": 5
+  "books": 5,
+  "settled": "2026-12-24T07:05:15.454248+00:00"
  },
  {
   "key": "KXNBAAST-26DEC23GSWLAC-LACDGARLAND10-4|YES",
@@ -13352,7 +13358,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-23 19:30",
   "added": "2026-12-23T14:56:44.163613+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/23/2026",
    "NBA",
@@ -13370,7 +13376,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 23 7:30 PM PT). YES ask 90\u00a2 (implied 90%); model 89.2%; this side hit in 14 of last 15 games. Edge -0.8 pts. Sportsbooks agree: 89.4% no-vig across 4 books (-0.6 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.6 pts vs price): 5 contracts, $4.50 + $0.04 fee, wins $0.46. Auto-added; not placed.",
@@ -13378,7 +13384,8 @@
    "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC23GSWLAC-LACDGARLAND10-4-YES"
   ],
   "book_pct": 89.4,
-  "books": 4
+  "books": 4,
+  "settled": "2026-12-24T07:05:15.454248+00:00"
  },
  {
   "key": "KXNBAAST-26DEC23CLEWAS-CLEJHARDEN1-4|YES",
@@ -13927,7 +13934,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-23 19:00",
   "added": "2026-12-23T18:54:08.521042+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/23/2026",
    "NBA",
@@ -13945,7 +13952,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 23 7:00 PM PT). YES ask 87\u00a2 (implied 87%); model 86.1%; this side hit in 12 of last 15 games. Edge -0.9 pts. Sportsbooks agree: 88.5% no-vig across 6 books (+1.5 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.5 pts vs price): 17 contracts, $14.79 + $0.14 fee, wins $2.07. Auto-added; not placed.",
@@ -13953,7 +13960,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC23DALSAC-DALCFLAGG32-20-YES"
   ],
   "book_pct": 88.5,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-24T07:05:15.454248+00:00"
  },
  {
   "key": "KXNBAPTS-26DEC23DENLAL-LALLDONCIC77-25|YES",
@@ -13962,7 +13970,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-23 19:00",
   "added": "2026-12-23T18:54:08.521042+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/23/2026",
    "NBA",
@@ -13980,7 +13988,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 23 7:00 PM PT). YES ask 86\u00a2 (implied 86%); model 87.4%; this side hit in 15 of last 15 games. Edge +1.4 pts. Sportsbooks agree: 85.6% no-vig across 6 books (-0.4 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.4 pts vs price): 5 contracts, $4.30 + $0.05 fee, wins $0.65. Auto-added; not placed.",
@@ -13988,7 +13996,8 @@
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC23DENLAL-LALLDONCIC77-25-YES"
   ],
   "book_pct": 85.6,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-24T07:05:15.454248+00:00"
  },
  {
   "key": "KXNBAPTS-26DEC23SASBKN-SASVWEMBANYAMA1-20|YES",
@@ -14105,7 +14114,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-23 19:00",
   "added": "2026-12-23T22:43:47.897464+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/23/2026",
    "NBA",
@@ -14123,7 +14132,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 3h before start (game Dec 23 7:00 PM PT). YES ask 91\u00a2 (implied 91%); model 90.9%; this side hit in 15 of last 15 games. Edge -0.1 pts. Sportsbooks agree: 91.1% no-vig across 2 books (+0.1 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.1 pts vs price): 10 contracts, $9.10 + $0.06 fee, wins $0.84. Auto-added; not placed.",
@@ -14131,7 +14140,8 @@
    "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC23DENLAL-DENJMURRAY27-2-YES"
   ],
   "book_pct": 91.1,
-  "books": 2
+  "books": 2,
+  "settled": "2026-12-24T07:05:15.454248+00:00"
  },
  {
   "key": "KXNBA3PT-26DEC23HOUPHI-PHITMAXEY0-5|NO",
