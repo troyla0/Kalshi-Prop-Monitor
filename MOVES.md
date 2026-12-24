@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-24 06:54 PT.
+Updated 2026-12-24 07:52 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -47,4 +47,3 @@ Updated 2026-12-24 06:54 PT.
 | 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 1+ points | 12h → 6h | 81.0 → 72.0 | -9.0 | 75.4 | Market moving toward model (edge shrinking) |
 | 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 2+ points | 12h → 6h | 45.0 → 41.0 | -4.0 | 45.7 | Market moving away from model (edge growing) |
 | 12-22 09:47 | SJ @ SEA | Macklin Celebrini | 4+ points | 12h → 6h | 19.0 → 7.0 | -12.0 | 6.9 | Market moving toward model (edge shrinking) |
-| 12-22 07:52 | TOR @ WSH | Trae Young | 2+ rebounds | 12h → 6h | 71.0 → 66.0 | -5.0 | 68.2 | Market moving toward model (edge shrinking) |
