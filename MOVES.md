@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-24 11:47 PT.
+Updated 2026-12-24 12:44 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -36,4 +36,3 @@ Updated 2026-12-24 11:47 PT.
 | 12-23 07:52 | POR @ BOS | Deni Avdija | 6+ rebounds | 12h → 6h | 73.0 → 69.0 | -4.0 | 72.2 | Market moving away from model (edge growing) |
 | 12-22 12:47 | CGY @ DAL | Wyatt Johnston | 4+ points | 6h → 3h | 82.0 → 6.0 | -76.0 | 4.7 | Market moving toward model (edge shrinking) |
 | 12-22 12:47 | LA @ MIN | Quinn Hughes | 1+ points | 6h → 3h | 67.0 → 71.0 | +4.0 | 72.6 | Market moving toward model (edge shrinking) |
-| 12-22 11:53 | TOR @ WSH | Trae Young | 20+ points | 6h → 3h | 38.0 → 33.0 | -5.0 | 30.0 | Market moving toward model (edge shrinking) |
