@@ -22,7 +22,7 @@ from datetime import datetime, timedelta
 import monitor as M
 import paper as P
 
-MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 80, 91, 85, 1   # Dec 12: cap 95 -> 91 (losses were at 92-95c)
+MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 87, 91, 85, 1   # Dec 12: cap 95 -> 91 (losses were at 92-95c); Dec 24: floor 80 -> 87 (84-86c went 57-21)
 UNIT = 10.0   # $ per unit of stake (Dec 12: user set 1u = $10)
 
 

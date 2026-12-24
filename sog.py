@@ -3,7 +3,7 @@ NHL shots on goal: sportsbook-only safest picks (Kalshi has no NHL shots-on-goal
 
 For each NHL game at a pick snapshot, every star player the monitor tracks is checked at every shots line the books
 post (main + alternates, from SportsGameOdds). A side qualifies when:
-  - the price we'd bet (DraftKings if it posts that line, else the best price) implies 80-95%,
+  - the price we'd bet (DraftKings if it posts that line, else the best price) implies 87-91%,
   - the books' no-vig consensus (median across books) is >= 85%,
   - our model (last 15 games of shots from ESPN, Poisson + hit rate) is >= 85%,
   - and the price is no more than VIG_ALLOW points above the no-vig consensus. A sportsbook price always carries
@@ -18,7 +18,7 @@ import odds as O
 import paper as P
 
 STAT = "shots_onGoal"
-LO, HI, MIN_P, VIG_ALLOW = 80, 91, 85, 3.0   # Dec 12: price cap 95 -> 91
+LO, HI, MIN_P, VIG_ALLOW = 87, 91, 85, 3.0   # Dec 12: price cap 95 -> 91; Dec 24: floor 80 -> 87
 BOOK_NAME = {"draftkings": "DK", "fanduel": "FanDuel", "betmgm": "BetMGM", "caesars": "Caesars",
              "espnbet": "ESPN BET", "bovada": "Bovada", "williamhill": "Caesars", "pointsbet": "PointsBet",
              "unibet": "Unibet"}
