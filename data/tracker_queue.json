@@ -14986,5 +14986,40 @@
   ],
   "book_pct": 88.5,
   "books": 6
+ },
+ {
+  "key": "KXNBAREB-26DEC25DENGSW-DENJMURRAY27-2|YES",
+  "ticker": "KXNBAREB-26DEC25DENGSW-DENJMURRAY27-2",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-25 19:30",
+  "added": "2026-12-25T19:23:25.249646+00:00",
+  "result": "Pending",
+  "row": [
+   "12/25/2026",
+   "NBA",
+   "DEN @ GS",
+   "Rebounds",
+   "Jamal Murray 2+ Rebounds",
+   "Over",
+   "-900",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "21",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 6h before start (game Dec 25 7:30 PM PT). YES ask 90\u00a2 (implied 90%); model 90.5%; this side hit in 15 of last 15 games. Edge +0.5 pts. Sportsbooks agree: 91.1% no-vig across 2 books (+1.1 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.1 pts vs price): 16 contracts, $14.40 + $0.11 fee, wins $1.49. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC25DENGSW-DENJMURRAY27-2-YES"
+  ],
+  "book_pct": 91.1,
+  "books": 2
  }
 ]

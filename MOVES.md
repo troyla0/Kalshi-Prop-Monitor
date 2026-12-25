@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-25 10:11 PT.
+Updated 2026-12-25 11:23 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -37,4 +37,3 @@ Updated 2026-12-25 10:11 PT.
 | 12-23 11:50 | CLE @ WSH | Anthony Davis | 20+ points | 6h → 3h | 66.0 → 62.0 | -4.0 | 62.8 | Market moving toward model (edge shrinking) |
 | 12-23 11:50 | CHA @ ORL | Coby White | 20+ points | 6h → 3h | 54.0 → 50.0 | -4.0 | 52.5 | Market moving away from model (edge growing) |
 | 12-23 11:50 | CHA @ ORL | Coby White | 25+ points | 6h → 3h | 30.0 → 26.0 | -4.0 | 26.0 | Market moving toward model (edge shrinking) |
-| 12-23 10:54 | GS @ LAC | Darius Garland | 20+ points | 12h → 6h | 51.0 → 46.0 | -5.0 | 44.3 | Market moving toward model (edge shrinking) |
