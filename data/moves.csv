@@ -1012,3 +1012,5 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-25 05:31,NFL,BUF @ DEN,2026-12-25 13:30,Pat Bryant,2+ receptions,12h,6h,98.0,94.0,-4.0,89.7,Market moving toward model (edge shrinking),KXNFLREC-26DEC25BUFDEN-DENPBRYANT13-2
 2026-12-25 05:31,NBA,SA @ NY,2026-12-25 09:00,Jalen Brunson,25+ points,6h,3h,54.0,58.0,4.0,51.5,Market moving away from model (edge growing),KXNBAPTS-26DEC25SASNYK-NYKJBRUNSON11-25
 2026-12-25 07:22,NBA,MIA @ BOS,2026-12-25 11:30,Bam Adebayo,20+ points,6h,3h,42.0,37.0,-5.0,40.1,Market moving away from model (edge growing),KXNBAPTS-26DEC25MIABOS-MIABADEBAYO13-20
+2026-12-25 08:18,NBA,SA @ NY,2026-12-25 09:00,Jalen Brunson,25+ points,3h,1h,58.0,54.0,-4.0,49.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC25SASNYK-NYKJBRUNSON11-25
+2026-12-25 08:18,NBA,SA @ NY,2026-12-25 09:00,Karl-Anthony Towns,14+ rebounds,3h,1h,44.0,40.0,-4.0,38.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC25SASNYK-NYKKTOWNS32-14

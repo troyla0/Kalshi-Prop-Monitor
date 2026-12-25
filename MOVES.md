@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-25 07:22 PT.
+Updated 2026-12-25 08:18 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-25 08:18 | SA @ NY | Karl-Anthony Towns | 14+ rebounds | 3h → 1h | 44.0 → 40.0 | -4.0 | 38.4 | Market moving toward model (edge shrinking) |
+| 12-25 08:18 | SA @ NY | Jalen Brunson | 25+ points | 3h → 1h | 58.0 → 54.0 | -4.0 | 49.1 | Market moving toward model (edge shrinking) |
 | 12-25 07:22 | MIA @ BOS | Bam Adebayo | 20+ points | 6h → 3h | 42.0 → 37.0 | -5.0 | 40.1 | Market moving away from model (edge growing) |
 | 12-25 05:31 | SA @ NY | Jalen Brunson | 25+ points | 6h → 3h | 54.0 → 58.0 | +4.0 | 51.5 | Market moving away from model (edge growing) |
 | 12-25 05:31 | BUF @ DEN | Pat Bryant | 2+ receptions | 12h → 6h | 98.0 → 94.0 | -4.0 | 89.7 | Market moving toward model (edge shrinking) |
@@ -36,5 +38,3 @@ Updated 2026-12-25 07:22 PT.
 | 12-23 08:52 | OKC @ NO | Zion Williamson | 2+ assists | 12h → 6h | 84.0 → 80.0 | -4.0 | 77.9 | Market moving toward model (edge shrinking) |
 | 12-23 08:52 | OKC @ NO | Zion Williamson | 8+ rebounds | 12h → 6h | 27.0 → 23.0 | -4.0 | 21.4 | Market moving toward model (edge shrinking) |
 | 12-23 08:52 | OKC @ NO | Shai Gilgeous-Alexander | 35+ points | 12h → 6h | 37.0 → 42.0 | +5.0 | 39.6 | Market moving toward model (edge shrinking) |
-| 12-23 07:52 | POR @ BOS | Jayson Tatum | 4+ threes | 12h → 6h | 40.0 → 36.0 | -4.0 | 40.3 | Market moving away from model (edge growing) |
-| 12-23 07:52 | POR @ BOS | Deni Avdija | 6+ rebounds | 12h → 6h | 73.0 → 69.0 | -4.0 | 72.2 | Market moving away from model (edge growing) |
