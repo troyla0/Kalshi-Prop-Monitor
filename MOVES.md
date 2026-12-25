@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-25 06:24 PT.
+Updated 2026-12-25 07:22 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-25 07:22 | MIA @ BOS | Bam Adebayo | 20+ points | 6h → 3h | 42.0 → 37.0 | -5.0 | 40.1 | Market moving away from model (edge growing) |
 | 12-25 05:31 | SA @ NY | Jalen Brunson | 25+ points | 6h → 3h | 54.0 → 58.0 | +4.0 | 51.5 | Market moving away from model (edge growing) |
 | 12-25 05:31 | BUF @ DEN | Pat Bryant | 2+ receptions | 12h → 6h | 98.0 → 94.0 | -4.0 | 89.7 | Market moving toward model (edge shrinking) |
 | 12-25 00:29 | SA @ NY | Karl-Anthony Towns | 2+ threes | 12h → 6h | 44.0 → 48.0 | +4.0 | 47.2 | Market moving toward model (edge shrinking) |

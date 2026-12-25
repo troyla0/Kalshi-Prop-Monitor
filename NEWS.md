@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-25 07:22 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -18,18 +18,18 @@ Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop player
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 4+ passing touchdowns | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 3+ passing touchdowns | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 2+ passing touchdowns | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 1+ passing touchdowns | over ↑ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 1+ passing touchdowns | over ↑ | 80% | 81% | +1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 140+ rushing yards | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 130+ rushing yards | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 120+ rushing yards | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 110+ rushing yards | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 100+ rushing yards | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 90+ rushing yards | over ↑ | 24% | 23% | -1 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 80+ rushing yards | over ↑ | 32% | 31% | -1 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 70+ rushing yards | over ↑ | 43% | 43% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 60+ rushing yards | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 50+ rushing yards | over ↑ | 68% | 66% | -2 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 40+ rushing yards | over ↑ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 120+ rushing yards | over ↑ | 10% | 7% | -3 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 110+ rushing yards | over ↑ | 12% | 6% | -6 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 100+ rushing yards | over ↑ | 18% | 8% | -10 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 90+ rushing yards | over ↑ | 24% | 12% | -12 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 80+ rushing yards | over ↑ | 32% | 17% | -15 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 70+ rushing yards | over ↑ | 43% | 24% | -19 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 60+ rushing yards | over ↑ | 57% | 35% | -22 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 50+ rushing yards | over ↑ | 68% | 47% | -21 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 40+ rushing yards | over ↑ | 78% | 60% | -18 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 40+ rushing yards | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 30+ rushing yards | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 25+ rushing yards | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
@@ -40,9 +40,9 @@ Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop player
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 40+ receiving yards | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 30+ receiving yards | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 25+ receiving yards | over ↑ | 26% | 26% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 20+ receiving yards | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 20+ receiving yards | over ↑ | 35% | 34% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 15+ receiving yards | over ↑ | 47% | 46% | -1 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 10+ receiving yards | over ↑ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 10+ receiving yards | over ↑ | 60% | 59% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Tory Horton 50+ receiving yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Tory Horton 40+ receiving yards | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Tory Horton 30+ receiving yards | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
@@ -60,8 +60,8 @@ Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop player
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Rashid Shaheed 20+ receiving yards | over ↑ | 46% | 46% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Rashid Shaheed 15+ receiving yards | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Rashid Shaheed 10+ receiving yards | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 90+ receiving yards | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 80+ receiving yards | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 90+ receiving yards | over ↑ | 57% | 58% | +1 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 80+ receiving yards | over ↑ | 65% | 66% | +1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 70+ receiving yards | over ↑ | 71% | 73% | +2 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 60+ receiving yards | over ↑ | 79% | 80% | +1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 50+ receiving yards | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
@@ -76,7 +76,7 @@ Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop player
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 110+ receiving yards | over ↑ | 38% | 41% | +3 | priced in |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 100+ receiving yards | over ↑ | 48% | 49% | +1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Cooper Kupp 70+ receiving yards | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Cooper Kupp 60+ receiving yards | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Cooper Kupp 60+ receiving yards | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Cooper Kupp 50+ receiving yards | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Cooper Kupp 40+ receiving yards | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Cooper Kupp 30+ receiving yards | over ↑ | 36% | 36% | +0 | **NOT PRICED YET** |
@@ -84,20 +84,20 @@ Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop player
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Cooper Kupp 20+ receiving yards | over ↑ | 53% | 53% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Cooper Kupp 15+ receiving yards | over ↑ | 62% | 62% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Cooper Kupp 10+ receiving yards | over ↑ | 73% | 73% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 70+ receiving yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 70+ receiving yards | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 60+ receiving yards | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 50+ receiving yards | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 40+ receiving yards | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 30+ receiving yards | over ↑ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 30+ receiving yards | over ↑ | 33% | 32% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 25+ receiving yards | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 20+ receiving yards | over ↑ | 51% | 51% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 15+ receiving yards | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 10+ receiving yards | over ↑ | 74% | 74% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 6+ receptions | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 5+ receptions | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 4+ receptions | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 5+ receptions | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 4+ receptions | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 3+ receptions | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 2+ receptions | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Emanuel Wilson 2+ receptions | over ↑ | 63% | 64% | +1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Tory Horton 4+ receptions | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Tory Horton 3+ receptions | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Tory Horton 2+ receptions | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
@@ -105,12 +105,12 @@ Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop player
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Rashid Shaheed 6+ receptions | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Rashid Shaheed 5+ receptions | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Rashid Shaheed 4+ receptions | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Rashid Shaheed 3+ receptions | over ↑ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Rashid Shaheed 3+ receptions | over ↑ | 30% | 29% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Rashid Shaheed 2+ receptions | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 9+ receptions | over ↑ | 26% | 28% | +2 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 8+ receptions | over ↑ | 38% | 41% | +3 | priced in |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 7+ receptions | over ↑ | 53% | 54% | +1 | **NOT PRICED YET** |
-| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 6+ receptions | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 7+ receptions | over ↑ | 53% | 55% | +2 | **NOT PRICED YET** |
+| 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 6+ receptions | over ↑ | 66% | 67% | +1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 5+ receptions | over ↑ | 78% | 79% | +1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 4+ receptions | over ↑ | 89% | 87% | -2 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Jaxon Smith-Njigba 14+ receptions | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
@@ -130,69 +130,69 @@ Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop player
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 4+ receptions | over ↑ | 28% | 28% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 3+ receptions | over ↑ | 48% | 48% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | AJ Barner 2+ receptions | over ↑ | 72% | 72% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 25+ points | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 20+ points | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 25+ points | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 20+ points | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 15+ points | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 10+ points | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 8+ rebounds | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
+| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 8+ rebounds | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 6+ rebounds | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 4+ rebounds | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 10+ rebounds | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 6+ assists | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 4+ assists | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 4+ assists | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 2+ assists | over ↓ | 66% | 65% | -1 | **NOT PRICED YET** |
-| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 5+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 5+ threes | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 4+ threes | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 3+ threes | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
-| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 2+ threes | over ↓ | 52% | 53% | +1 | **NOT PRICED YET** |
+| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 3+ threes | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
+| 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 2+ threes | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 1+ threes | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 15+ points | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 10+ points | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 5+ points | over ↓ | 61% | 60% | -1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 10+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 5+ points | over ↓ | 61% | 58% | -3 | priced in |
 | 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 8+ rebounds | over ↓ | 27% | 25% | -2 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 6+ rebounds | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 4+ rebounds | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 6+ rebounds | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 4+ rebounds | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 2+ rebounds | over ↓ | 96% | 95% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 15+ points | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 10+ points | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 5+ points | over ↓ | 61% | 60% | -1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 15+ points | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 10+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 5+ points | over ↓ | 61% | 58% | -3 | priced in |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 15+ points | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 10+ points | over ↓ | 27% | 28% | +1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 5+ points | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 30+ points | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 30+ points | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 10+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 5+ points | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 20+ points | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 20+ points | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 15+ points | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 10+ points | over ↓ | 72% | 73% | +1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 25+ points | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 25+ points | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 20+ points | over ↑ | 49% | 49% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 15+ points | over ↑ | 76% | 75% | -1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 10+ points | over ↑ | 92% | 93% | +1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 15+ points | over ↑ | 76% | 74% | -2 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 10+ points | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 35+ points | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 30+ points | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 25+ points | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 20+ points | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 30+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 30+ points | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 25+ points | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 20+ points | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 20+ points | over ↓ | 66% | 65% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 15+ points | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 8+ rebounds | over ↓ | 27% | 25% | -2 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 6+ rebounds | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 4+ rebounds | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 6+ rebounds | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 4+ rebounds | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 2+ rebounds | over ↓ | 96% | 95% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 8+ rebounds | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 6+ rebounds | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 4+ rebounds | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 2+ rebounds | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 8+ rebounds | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 6+ rebounds | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 4+ rebounds | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 8+ rebounds | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 6+ rebounds | over ↓ | 48% | 46% | -2 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 4+ rebounds | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 2+ rebounds | over ↓ | 97% | 96% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 10+ rebounds | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 8+ rebounds | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 6+ rebounds | over ↑ | 64% | 63% | -1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 4+ rebounds | over ↑ | 86% | 85% | -1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 4+ rebounds | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 8+ rebounds | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 6+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 4+ rebounds | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
@@ -202,14 +202,14 @@ Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop player
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 4+ rebounds | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 2+ rebounds | over ↓ | 97% | 97% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 8+ assists | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 6+ assists | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 6+ assists | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 4+ assists | over ↓ | 59% | 60% | +1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 2+ assists | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 10+ assists | over ↑ | 18% | 19% | +1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 8+ assists | over ↑ | 41% | 43% | +2 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 8+ assists | over ↑ | 41% | 42% | +1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 6+ assists | over ↑ | 67% | 69% | +2 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 4+ assists | over ↑ | 89% | 90% | +1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 8+ assists | over ↓ | 14% | 15% | +1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 4+ assists | over ↑ | 89% | 92% | +3 | priced in |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 8+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 6+ assists | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 4+ assists | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 2+ assists | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
@@ -219,23 +219,23 @@ Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop player
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 2+ assists | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 5+ threes | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 4+ threes | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 4+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 3+ threes | over ↓ | 21% | 22% | +1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 2+ threes | over ↓ | 43% | 44% | +1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 1+ threes | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 4+ threes | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 3+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 2+ threes | over ↓ | 27% | 28% | +1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 3+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 2+ threes | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 1+ threes | over ↓ | 60% | 59% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 3+ threes | over ↓ | 23% | 24% | +1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 2+ threes | over ↓ | 47% | 48% | +1 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 2+ threes | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 1+ threes | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 5+ threes | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 4+ threes | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 4+ threes | over ↑ | 17% | 15% | -2 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 3+ threes | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 2+ threes | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 2+ threes | over ↑ | 57% | 58% | +1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 1+ threes | over ↑ | 84% | 83% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 5+ threes | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 4+ threes | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
@@ -245,7 +245,7 @@ Updated 2026-12-25 06:24 PT. Status changes in the last 48h for star prop player
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 4+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 3+ threes | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 2+ threes | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 2+ threes | over ↓ | 47% | 48% | +1 | **NOT PRICED YET** |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 1+ threes | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 325+ passing yards | over ↑ | 4% | 3% | -1 | game started |
 | 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 300+ passing yards | over ↑ | 4% | 5% | +1 | game started |
