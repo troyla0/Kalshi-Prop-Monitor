@@ -14951,5 +14951,40 @@
   ],
   "book_pct": 89.6,
   "books": 5
+ },
+ {
+  "key": "KXNBAPTS-26DEC25MIABOS-MIABADEBAYO13-10|YES",
+  "ticker": "KXNBAPTS-26DEC25MIABOS-MIABADEBAYO13-10",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-25 11:30",
+  "added": "2026-12-25T18:11:23.629128+00:00",
+  "result": "Pending",
+  "row": [
+   "12/25/2026",
+   "NBA",
+   "MIA @ BOS",
+   "Points",
+   "Bam Adebayo 10+ Points",
+   "Over",
+   "-733",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "20",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 1h before start (game Dec 25 11:30 AM PT). YES ask 88\u00a2 (implied 88%); model 87.1%; this side hit in 13 of last 15 games. Edge -0.9 pts. Sportsbooks agree: 88.5% no-vig across 6 books (+0.5 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.5 pts vs price): 11 contracts, $9.68 + $0.09 fee, wins $1.23. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC25MIABOS-MIABADEBAYO13-10-YES"
+  ],
+  "book_pct": 88.5,
+  "books": 6
  }
 ]
