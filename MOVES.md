@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-25 08:18 PT.
+Updated 2026-12-25 09:17 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-25 09:17 | GB @ CHI | Josh Jacobs | 3+ receptions | 3h → 1h | 58.0 → 54.0 | -4.0 | 49.4 | Market moving toward model (edge shrinking) |
+| 12-25 09:17 | GB @ CHI | Jordan Love | 10+ rushing yards | 3h → 1h | 35.0 → 39.0 | +4.0 | 36.3 | Market moving away from model (edge growing) |
+| 12-25 09:17 | GB @ CHI | Jordan Love | 275+ passing yards | 3h → 1h | 43.0 → 47.0 | +4.0 | 42.4 | Market moving away from model (edge growing) |
 | 12-25 08:18 | SA @ NY | Karl-Anthony Towns | 14+ rebounds | 3h → 1h | 44.0 → 40.0 | -4.0 | 38.4 | Market moving toward model (edge shrinking) |
 | 12-25 08:18 | SA @ NY | Jalen Brunson | 25+ points | 3h → 1h | 58.0 → 54.0 | -4.0 | 49.1 | Market moving toward model (edge shrinking) |
 | 12-25 07:22 | MIA @ BOS | Bam Adebayo | 20+ points | 6h → 3h | 42.0 → 37.0 | -5.0 | 40.1 | Market moving away from model (edge growing) |
@@ -35,6 +38,3 @@ Updated 2026-12-25 08:18 PT.
 | 12-23 11:50 | CHA @ ORL | Coby White | 20+ points | 6h → 3h | 54.0 → 50.0 | -4.0 | 52.5 | Market moving away from model (edge growing) |
 | 12-23 11:50 | CHA @ ORL | Coby White | 25+ points | 6h → 3h | 30.0 → 26.0 | -4.0 | 26.0 | Market moving toward model (edge shrinking) |
 | 12-23 10:54 | GS @ LAC | Darius Garland | 20+ points | 12h → 6h | 51.0 → 46.0 | -5.0 | 44.3 | Market moving toward model (edge shrinking) |
-| 12-23 08:52 | OKC @ NO | Zion Williamson | 2+ assists | 12h → 6h | 84.0 → 80.0 | -4.0 | 77.9 | Market moving toward model (edge shrinking) |
-| 12-23 08:52 | OKC @ NO | Zion Williamson | 8+ rebounds | 12h → 6h | 27.0 → 23.0 | -4.0 | 21.4 | Market moving toward model (edge shrinking) |
-| 12-23 08:52 | OKC @ NO | Shai Gilgeous-Alexander | 35+ points | 12h → 6h | 37.0 → 42.0 | +5.0 | 39.6 | Market moving toward model (edge shrinking) |
