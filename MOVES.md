@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-25 11:23 PT.
+Updated 2026-12-25 12:14 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -34,6 +34,3 @@ Updated 2026-12-25 11:23 PT.
 | 12-23 12:45 | SA @ BKN | Victor Wembanyama | 12+ rebounds | 6h → 3h | 55.0 → 51.0 | -4.0 | 57.7 | Market moving away from model (edge growing) |
 | 12-23 12:45 | SA @ BKN | Victor Wembanyama | 16+ rebounds | 6h → 3h | 20.0 → 16.0 | -4.0 | 22.2 | Market moving away from model (edge growing) |
 | 12-23 12:45 | OKC @ NO | Isaiah Hartenstein | 10+ points | 6h → 3h | 47.0 → 51.0 | +4.0 | 48.5 | Market moving away from model (edge growing) |
-| 12-23 11:50 | CLE @ WSH | Anthony Davis | 20+ points | 6h → 3h | 66.0 → 62.0 | -4.0 | 62.8 | Market moving toward model (edge shrinking) |
-| 12-23 11:50 | CHA @ ORL | Coby White | 20+ points | 6h → 3h | 54.0 → 50.0 | -4.0 | 52.5 | Market moving away from model (edge growing) |
-| 12-23 11:50 | CHA @ ORL | Coby White | 25+ points | 6h → 3h | 30.0 → 26.0 | -4.0 | 26.0 | Market moving toward model (edge shrinking) |
