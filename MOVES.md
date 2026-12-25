@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-25 14:14 PT.
+Updated 2026-12-25 15:11 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -23,5 +23,3 @@ Updated 2026-12-25 14:14 PT.
 | 12-23 15:42 | TOR @ MEM | Immanuel Quickley | 2+ rebounds | 3h → 1h | 87.0 → 91.0 | +4.0 | 84.2 | Market moving away from model (edge growing) |
 | 12-23 15:42 | TOR @ MEM | Immanuel Quickley | 25+ points | 3h → 1h | 23.0 → 27.0 | +4.0 | 23.1 | Market moving away from model (edge growing) |
 | 12-23 15:42 | OKC @ NO | Isaiah Hartenstein | 12+ rebounds | 3h → 1h | 46.0 → 51.0 | +5.0 | 53.5 | Market moving toward model (edge shrinking) |
-| 12-23 14:43 | DEN @ LAL | Jamal Murray | 25+ points | 6h → 3h | 47.0 → 43.0 | -4.0 | 44.7 | Market moving toward model (edge shrinking) |
-| 12-23 14:43 | DAL @ SAC | Darius Acuff Jr. | 8+ assists | 6h → 3h | 51.0 → 47.0 | -4.0 | 44.4 | Market moving toward model (edge shrinking) |
