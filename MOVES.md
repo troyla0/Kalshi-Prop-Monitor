@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-25 12:14 PT.
+Updated 2026-12-25 13:14 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-25 13:14 | PHI @ LAL | Jaylen Brown | 3+ threes | 3h → 1h | 21.0 → 26.0 | +5.0 | 25.0 | Market moving toward model (edge shrinking) |
 | 12-25 09:17 | GB @ CHI | Josh Jacobs | 3+ receptions | 3h → 1h | 58.0 → 54.0 | -4.0 | 49.4 | Market moving toward model (edge shrinking) |
 | 12-25 09:17 | GB @ CHI | Jordan Love | 10+ rushing yards | 3h → 1h | 35.0 → 39.0 | +4.0 | 36.3 | Market moving away from model (edge growing) |
 | 12-25 09:17 | GB @ CHI | Jordan Love | 275+ passing yards | 3h → 1h | 43.0 → 47.0 | +4.0 | 42.4 | Market moving away from model (edge growing) |
@@ -24,13 +25,3 @@ Updated 2026-12-25 12:14 PT.
 | 12-23 15:42 | OKC @ NO | Isaiah Hartenstein | 12+ rebounds | 3h → 1h | 46.0 → 51.0 | +5.0 | 53.5 | Market moving toward model (edge shrinking) |
 | 12-23 14:43 | DEN @ LAL | Jamal Murray | 25+ points | 6h → 3h | 47.0 → 43.0 | -4.0 | 44.7 | Market moving toward model (edge shrinking) |
 | 12-23 14:43 | DAL @ SAC | Darius Acuff Jr. | 8+ assists | 6h → 3h | 51.0 → 47.0 | -4.0 | 44.4 | Market moving toward model (edge shrinking) |
-| 12-23 12:45 | POR @ BOS | Donovan Clingan | 10+ rebounds | 6h → 3h | 62.0 → 58.0 | -4.0 | 57.9 | Market moving toward model (edge shrinking) |
-| 12-23 12:45 | POR @ BOS | Donovan Clingan | 12+ rebounds | 6h → 3h | 43.0 → 37.0 | -6.0 | 37.1 | Market moving toward model (edge shrinking) |
-| 12-23 12:45 | HOU @ PHI | Jaylen Brown | 1+ threes | 6h → 3h | 81.0 → 77.0 | -4.0 | 75.5 | Market moving toward model (edge shrinking) |
-| 12-23 12:45 | HOU @ PHI | Jaylen Brown | 2+ threes | 6h → 3h | 54.0 → 43.0 | -11.0 | 44.5 | Market moving toward model (edge shrinking) |
-| 12-23 12:45 | HOU @ PHI | Jaylen Brown | 3+ threes | 6h → 3h | 28.0 → 23.0 | -5.0 | 23.5 | Market moving toward model (edge shrinking) |
-| 12-23 12:45 | SA @ BKN | Julius Randle | 6+ rebounds | 6h → 3h | 61.0 → 57.0 | -4.0 | 59.2 | Market moving away from model (edge growing) |
-| 12-23 12:45 | SA @ BKN | Julius Randle | 8+ rebounds | 6h → 3h | 36.0 → 31.0 | -5.0 | 33.2 | Market moving toward model (edge shrinking) |
-| 12-23 12:45 | SA @ BKN | Victor Wembanyama | 12+ rebounds | 6h → 3h | 55.0 → 51.0 | -4.0 | 57.7 | Market moving away from model (edge growing) |
-| 12-23 12:45 | SA @ BKN | Victor Wembanyama | 16+ rebounds | 6h → 3h | 20.0 → 16.0 | -4.0 | 22.2 | Market moving away from model (edge growing) |
-| 12-23 12:45 | OKC @ NO | Isaiah Hartenstein | 10+ points | 6h → 3h | 47.0 → 51.0 | +4.0 | 48.5 | Market moving away from model (edge growing) |
