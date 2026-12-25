@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-24 23:07 PT.
+Updated 2026-12-25 00:29 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-25 00:29 | SA @ NY | Karl-Anthony Towns | 2+ threes | 12h → 6h | 44.0 → 48.0 | +4.0 | 47.2 | Market moving toward model (edge shrinking) |
 | 12-23 17:01 | IND @ PHX | Pascal Siakam | 3+ threes | 3h → 1h | 29.0 → 34.0 | +5.0 | 32.6 | Market moving toward model (edge shrinking) |
 | 12-23 17:01 | IND @ PHX | Devin Booker | 8+ assists | 3h → 1h | 15.0 → 19.0 | +4.0 | 14.9 | Market moving away from model (edge growing) |
 | 12-23 15:42 | UTAH @ NY | Jalen Brunson | 3+ threes | 3h → 1h | 41.0 → 45.0 | +4.0 | 41.7 | Market moving away from model (edge growing) |
