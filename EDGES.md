@@ -1,12 +1,11 @@
 # Current edges
-Updated 2026-12-26 13:36 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-26 14:12 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
 
 | Start (PT) | Snap | Game | Player | Prop | Side | Kalshi | Odds | Model | Edge | Hit rate | Proj avg | Defense vs position | Weather | Injury |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 12-26 14:00 | 1h | IND @ UTAH | Andrew Nembhard | 15+ points | NO (under) | 51.0% | -104 | 59.2% | **+8.2** | 80.0% of 15 | 11.94 | UTAH allows 127% of avg to G | Indoor | Active |
 | 12-26 16:00 | 3h | NJ @ BUF | Zach Benson | 1+ goals | YES (over) | 28.0% | +257 | 36.0% | **+8.0** | 60.0% of 15 |  | 0.909 | Indoor | Active (out: Jiri Kulich) |
 | 12-26 19:00 | 6h | UTA @ LA | Artemi Panarin | 1+ assists | YES (over) | 51.0% | -104 | 58.2% | **+7.2** | 80.0% of 15 |  | 1.038 | Indoor | Active |
 | 12-26 16:00 | 3h | WPG @ MIN | Morgan Barron | 1+ goals | YES (over) | 17.0% | +488 | 24.1% | **+7.1** | 46.7% of 15 |  | 0.899 | Indoor | Active |
@@ -42,13 +41,11 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-26 16:00 | 3h | NJ @ BUF | Luke Evangelista | 1+ assists | YES (over) | 32.0% | +212 | 36.6% | **+4.6** | 40.0% of 15 |  | 1.023 | Indoor | Active |
 | 12-26 16:00 | 3h | DET @ NSH | Jonathan Marchessault | 1+ goals | YES (over) | 24.0% | +317 | 28.6% | **+4.6** | 40.0% of 15 |  | 0.985 | Indoor | Active |
 | 12-26 16:00 | 3h | PIT @ CAR | Erik Karlsson | 1+ assists | YES (over) | 40.0% | +150 | 44.5% | **+4.5** | 66.7% of 15 |  | 0.85 | Indoor | Active |
-| 12-26 14:00 | 1h | IND @ UTAH | Ivica Zubac | 12+ rebounds | YES (over) | 39.0% | +156 | 43.4% | **+4.4** | 53.3% of 15 | 12.16 | UTAH allows 114% of avg to C | Indoor | Active |
 | 12-26 17:00 | 3h | PHX @ DAL | Cooper Flagg | 8+ assists | YES (over) | 61.0% | -156 | 65.3% | **+4.3** | 80.0% of 15 | 7.64 | PHX allows 56% of avg to F | Indoor | Active |
 | 12-26 16:00 | 3h | NJ @ BUF | Connor Brown | 1+ points | YES (over) | 49.0% | +104 | 53.3% | **+4.3** | 66.7% of 15 |  | 1.023 | Indoor | Active |
 | 12-26 19:00 | 6h | UTA @ LA | Artemi Panarin | 1+ points | YES (over) | 67.0% | -203 | 71.2% | **+4.2** | 86.7% of 15 |  | 1.038 | Indoor | Active |
 | 12-26 16:00 | 3h | WPG @ MIN | Morgan Barron | 1+ points | YES (over) | 34.0% | +194 | 38.1% | **+4.1** | 53.3% of 15 |  | 0.899 | Indoor | Active |
 | 12-26 16:00 | 3h | NJ @ BUF | Zach Benson | 1+ assists | YES (over) | 46.0% | +117 | 50.1% | **+4.1** | 66.7% of 15 |  | 0.909 | Indoor | Active (out: Jiri Kulich) |
-| 12-26 14:00 | 1h | IND @ UTAH | Pascal Siakam | 4+ assists | NO (under) | 58.0% | -138 | 62.0% | **+4.0** | 73.3% of 15 | 2.72 | UTAH allows 96% of avg to F | Indoor | Active |
 | 12-26 15:00 | 1h | TB @ FLA | Sam Bennett | 1+ goals | YES (over) | 23.0% | +335 | 26.9% | **+3.9** | 33.3% of 15 |  | 0.959 | Indoor | Active |
 | 12-26 17:00 | 3h | DET @ CHI | Josh Giddey | 12+ assists | YES (over) | 13.0% | +669 | 16.9% | **+3.9** | 20.0% of 15 | 9.38 | DET allows 107% of avg to G | Indoor | Active |
 | 12-26 16:00 | 3h | WPG @ MIN | Bobby Brink | 1+ points | YES (over) | 38.0% | +163 | 41.9% | **+3.9** | 53.3% of 15 |  | 0.996 | Indoor | Active |
@@ -57,7 +54,6 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-26 16:00 | 3h | PIT @ CAR | Nikolaj Ehlers | 1+ assists | YES (over) | 40.0% | +150 | 43.8% | **+3.8** | 53.3% of 15 |  | 1.061 | Indoor | Active |
 | 12-26 16:00 | 3h | NYI @ BOS | Morgan Geekie | 2+ points | YES (over) | 18.0% | +456 | 21.8% | **+3.8** | 33.3% of 15 |  | 0.927 | Indoor | Active |
 | 12-26 19:00 | 6h | VGK @ SJ | Will Smith | 1+ goals | YES (over) | 30.0% | +233 | 33.8% | **+3.8** | 46.7% of 15 |  | 0.959 | Indoor | Active |
-| 12-26 14:00 | 1h | IND @ UTAH | Pascal Siakam | 2+ threes | YES (over) | 55.0% | -122 | 58.7% | **+3.7** | 66.7% of 15 | 2.09 | UTAH allows 107% of avg to F | Indoor | Active |
 | 12-26 17:00 | 3h | WSH @ MIN | Jacory Croskey-Merritt | 40+ rushing yards | NO (under) | 38.0% | +163 | 41.7% | **+3.7** | 40.0% of 10 | 55.15 | MIN allows 113% of avg to RB | Indoor / dome | Active |
 | 12-26 17:00 | 3h | WSH @ MIN | Justin Jefferson | 90+ receiving yards | NO (under) | 58.0% | -138 | 61.7% | **+3.7** | 84.6% of 13 | 89.96 | WSH allows 101% of avg to WR | Indoor / dome | Active |
 | 12-26 16:00 | 3h | NJ @ BUF | Nico Hischier | 1+ goals | YES (over) | 35.0% | +186 | 38.7% | **+3.7** | 46.7% of 15 |  | 1.023 | Indoor | Active |
@@ -78,7 +74,6 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-26 17:00 | 3h | DET @ CHI | Josh Giddey | 10+ rebounds | YES (over) | 24.0% | +317 | 27.2% | **+3.2** | 40.0% of 15 | 8.88 | DET allows 127% of avg to G | Indoor | Active |
 | 12-26 19:30 | 6h | MEM @ LAC | Cedric Coward | 4+ threes | YES (over) | 29.0% | +245 | 32.2% | **+3.2** | 40.0% of 15 | 3.07 | LAC allows 121% of avg to F | Indoor | Active |
 | 12-26 16:00 | 3h | NJ @ BUF | Rasmus Dahlin | 2+ points | YES (over) | 25.0% | +300 | 28.1% | **+3.1** | 40.0% of 15 |  | 0.909 | Indoor | Active (out: Jiri Kulich) |
-| 12-26 14:00 | 1h | IND @ UTAH | Andrew Nembhard | 2+ rebounds | YES (over) | 77.0% | -335 | 80.1% | **+3.1** | 93.3% of 15 | 3.01 | UTAH allows 107% of avg to G | Indoor | Active |
 | 12-26 19:00 | 6h | UTA @ LA | Logan Cooley | 1+ assists | YES (over) | 43.0% | +133 | 46.1% | **+3.1** | 60.0% of 15 |  | 1.04 | Indoor | Active |
 | 12-26 15:00 | 1h | NO @ BKN | Zion Williamson | 2+ threes | YES (over) | 10.0% | +900 | 13.0% | **+3.0** | 20.0% of 15 | 0.55 | BKN allows 104% of avg to F | Indoor | Active |
 | 12-26 16:00 | 3h | TOR @ ORL | Immanuel Quickley | 20+ points | NO (under) | 54.0% | -117 | 57.0% | **+3.0** | 73.3% of 15 | 16.93 | ORL allows 93% of avg to G | Indoor | Active |
