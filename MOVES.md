@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-26 11:39 PT.
+Updated 2026-12-26 12:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-26 12:39 | CBJ @ WSH | Cole Hutson | 1+ assists | 6h → 3h | 50.0 → 46.0 | -4.0 | 44.8 | Market moving toward model (edge shrinking) |
+| 12-26 12:39 | DET @ CHI | Norman Powell | 2+ rebounds | 6h → 3h | 70.0 → 74.0 | +4.0 | 72.8 | Market moving toward model (edge shrinking) |
+| 12-26 12:39 | DET @ CHI | Norman Powell | 20+ points | 6h → 3h | 62.0 → 57.0 | -5.0 | 53.7 | Market moving toward model (edge shrinking) |
+| 12-26 12:39 | DET @ CHI | Norman Powell | 25+ points | 6h → 3h | 36.0 → 32.0 | -4.0 | 31.3 | Market moving toward model (edge shrinking) |
+| 12-26 12:39 | DET @ CHI | Norman Powell | 30+ points | 6h → 3h | 18.0 → 14.0 | -4.0 | 15.4 | Market moving toward model (edge shrinking) |
 | 12-26 11:39 | PIT @ CAR | Evgeni Malkin | 2+ goals | 6h → 3h | 4.0 → 9.0 | +5.0 | 5.5 | Market moving away from model (edge growing) |
 | 12-26 11:39 | NYI @ BOS | David Pastrnak | 1+ points | 6h → 3h | 73.0 → 69.0 | -4.0 | 66.3 | Market moving toward model (edge shrinking) |
 | 12-26 10:47 | TB @ FLA | Brady Tkachuk | 2+ points | 6h → 3h | 25.0 → 21.0 | -4.0 | 21.6 | Market moving toward model (edge shrinking) |
