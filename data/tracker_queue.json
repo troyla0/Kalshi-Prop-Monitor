@@ -15568,5 +15568,40 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "KXNBAREB-26DEC26NOPBKN-BKNJRANDLE30-4|YES",
+  "ticker": "KXNBAREB-26DEC26NOPBKN-BKNJRANDLE30-4",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-26 15:00",
+  "added": "2026-12-26T14:12:00.736202+00:00",
+  "result": "Pending",
+  "row": [
+   "12/26/2026",
+   "NBA",
+   "NO @ BKN",
+   "Rebounds",
+   "Julius Randle 4+ Rebounds",
+   "Over",
+   "-900",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "11",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 6h before start (game Dec 26 3:00 PM PT). YES ask 90\u00a2 (implied 90%); model 90.6%; this side hit in 15 of last 15 games. Edge +0.6 pts. Sportsbooks agree: 90.3% no-vig across 4 books (+0.3 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.3 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC26NOPBKN-BKNJRANDLE30-4-YES"
+  ],
+  "book_pct": 90.3,
+  "books": 4
  }
 ]

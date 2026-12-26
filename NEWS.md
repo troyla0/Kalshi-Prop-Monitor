@@ -1,140 +1,140 @@
 # Injury news vs line moves
 
-Updated 2026-12-26 05:25 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-26 06:12 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 375+ passing yards | over ↓ | 4% | 4% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 350+ passing yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 325+ passing yards | over ↓ | 14% | 14% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 300+ passing yards | over ↓ | 24% | 24% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 275+ passing yards | over ↓ | 34% | 34% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 250+ passing yards | over ↓ | 50% | 50% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 225+ passing yards | over ↓ | 65% | 65% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 200+ passing yards | over ↓ | 76% | 76% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 175+ passing yards | over ↓ | 86% | 86% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 5+ passing touchdowns | over ↓ | 5% | 5% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 4+ passing touchdowns | over ↓ | 11% | 11% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 3+ passing touchdowns | over ↓ | 28% | 28% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 2+ passing touchdowns | over ↓ | 58% | 58% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 1+ passing touchdowns | over ↓ | 88% | 88% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 20+ rushing yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 15+ rushing yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 10+ rushing yards | over ↓ | 18% | 18% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 90+ rushing yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 80+ rushing yards | over ↓ | 17% | 17% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 70+ rushing yards | over ↓ | 24% | 24% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 60+ rushing yards | over ↓ | 34% | 34% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 50+ rushing yards | over ↓ | 46% | 46% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 45+ rushing yards | over ↓ | 52% | 52% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 40+ rushing yards | over ↓ | 60% | 60% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 30+ rushing yards | over ↓ | 73% | 73% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 25+ rushing yards | over ↓ | 81% | 81% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 20+ rushing yards | over ↓ | 86% | 86% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 110+ rushing yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 100+ rushing yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 90+ rushing yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 80+ rushing yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 70+ rushing yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 60+ rushing yards | over ↓ | 19% | 19% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 50+ rushing yards | over ↓ | 29% | 29% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 40+ rushing yards | over ↓ | 43% | 43% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 30+ rushing yards | over ↓ | 59% | 59% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 25+ rushing yards | over ↓ | 67% | 67% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 20+ rushing yards | over ↓ | 77% | 77% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 30+ receiving yards | over ↓ | 20% | 20% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 25+ receiving yards | over ↓ | 21% | 21% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 20+ receiving yards | over ↓ | 21% | 21% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 15+ receiving yards | over ↓ | 34% | 34% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 10+ receiving yards | over ↓ | 30% | 30% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 25+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 20+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 15+ receiving yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 10+ receiving yards | over ↓ | 22% | 22% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 60+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 50+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 40+ receiving yards | over ↓ | 15% | 15% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 30+ receiving yards | over ↓ | 26% | 26% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 25+ receiving yards | over ↓ | 33% | 33% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 20+ receiving yards | over ↓ | 43% | 43% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 15+ receiving yards | over ↓ | 55% | 55% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 10+ receiving yards | over ↓ | 67% | 67% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 90+ receiving yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 80+ receiving yards | over ↓ | 20% | 20% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 70+ receiving yards | over ↓ | 28% | 28% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 60+ receiving yards | over ↓ | 37% | 37% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 50+ receiving yards | over ↓ | 50% | 50% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 40+ receiving yards | over ↓ | 63% | 63% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 30+ receiving yards | over ↓ | 74% | 74% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 25+ receiving yards | over ↓ | 81% | 81% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 20+ receiving yards | over ↓ | 85% | 85% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 110+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 100+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 50+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 40+ receiving yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 30+ receiving yards | over ↓ | 23% | 23% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 25+ receiving yards | over ↓ | 30% | 30% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 20+ receiving yards | over ↓ | 36% | 36% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 15+ receiving yards | over ↓ | 48% | 48% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 10+ receiving yards | over ↓ | 60% | 60% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 90+ receiving yards | over ↓ | 17% | 17% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 80+ receiving yards | over ↓ | 23% | 23% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 70+ receiving yards | over ↓ | 31% | 31% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 60+ receiving yards | over ↓ | 40% | 40% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 50+ receiving yards | over ↓ | 51% | 51% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 40+ receiving yards | over ↓ | 63% | 63% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 30+ receiving yards | over ↓ | 74% | 74% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 25+ receiving yards | over ↓ | 78% | 78% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 20+ receiving yards | over ↓ | 83% | 83% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 15+ receiving yards | over ↓ | 89% | 89% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 110+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 100+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 5+ receptions | over ↓ | 7% | 7% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 4+ receptions | over ↓ | 10% | 10% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 3+ receptions | over ↓ | 10% | 10% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 2+ receptions | over ↓ | 20% | 20% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 7+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 6+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 5+ receptions | over ↓ | 16% | 16% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 4+ receptions | over ↓ | 29% | 29% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 3+ receptions | over ↓ | 50% | 50% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 2+ receptions | over ↓ | 72% | 72% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 9+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 8+ receptions | over ↓ | 13% | 13% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 7+ receptions | over ↓ | 23% | 23% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 6+ receptions | over ↓ | 35% | 35% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 5+ receptions | over ↓ | 52% | 52% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 4+ receptions | over ↓ | 69% | 69% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 3+ receptions | over ↓ | 84% | 84% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 2+ receptions | over ↓ | 95% | 95% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 11+ receptions | over ↓ | 6% | 6% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 10+ receptions | over ↓ | 7% | 7% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 6+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 5+ receptions | over ↓ | 8% | 8% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 4+ receptions | over ↓ | 13% | 13% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 3+ receptions | over ↓ | 28% | 28% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 2+ receptions | over ↓ | 53% | 53% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 4+ receptions | over ↓ | 4% | 4% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 3+ receptions | over ↓ | 8% | 8% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 2+ receptions | over ↓ | 21% | 21% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 1+ receptions | over ↓ | 54% | 54% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 9+ receptions | over ↓ | 6% | 6% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 8+ receptions | over ↓ | 10% | 10% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 7+ receptions | over ↓ | 14% | 14% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 6+ receptions | over ↓ | 25% | 25% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 5+ receptions | over ↓ | 41% | 41% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 4+ receptions | over ↓ | 59% | 59% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 3+ receptions | over ↓ | 78% | 78% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 2+ receptions | over ↓ | 89% | 89% | +0 | just seen |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 10+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ points | over ↓ | 17% | 17% | +0 | just seen |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ points | over ↓ | 49% | 49% | +0 | just seen |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ goals | over ↓ | 4% | 4% | +0 | just seen |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ goals | over ↓ | 27% | 27% | +0 | just seen |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ assists | over ↓ | 10% | 10% | +0 | just seen |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ assists | over ↓ | 34% | 34% | +0 | just seen |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 375+ passing yards | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 350+ passing yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 325+ passing yards | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 300+ passing yards | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 275+ passing yards | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 250+ passing yards | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 225+ passing yards | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 200+ passing yards | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 175+ passing yards | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 5+ passing touchdowns | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 4+ passing touchdowns | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 3+ passing touchdowns | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 2+ passing touchdowns | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 1+ passing touchdowns | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 20+ rushing yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 15+ rushing yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 10+ rushing yards | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 90+ rushing yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 80+ rushing yards | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 70+ rushing yards | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 60+ rushing yards | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 50+ rushing yards | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 45+ rushing yards | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 40+ rushing yards | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 30+ rushing yards | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 25+ rushing yards | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 20+ rushing yards | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 110+ rushing yards | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 100+ rushing yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 90+ rushing yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 80+ rushing yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 70+ rushing yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 60+ rushing yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 50+ rushing yards | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 40+ rushing yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 30+ rushing yards | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 25+ rushing yards | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 20+ rushing yards | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 30+ receiving yards | over ↓ | 20% | 24% | +4 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 25+ receiving yards | over ↓ | 21% | 29% | +8 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 20+ receiving yards | over ↓ | 21% | 26% | +5 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 15+ receiving yards | over ↓ | 34% | 27% | -7 | priced in |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 10+ receiving yards | over ↓ | 30% | 31% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 25+ receiving yards | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 20+ receiving yards | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 15+ receiving yards | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 10+ receiving yards | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 60+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 50+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 40+ receiving yards | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 30+ receiving yards | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 25+ receiving yards | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 20+ receiving yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 15+ receiving yards | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 10+ receiving yards | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 90+ receiving yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 80+ receiving yards | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 70+ receiving yards | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 60+ receiving yards | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 50+ receiving yards | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 40+ receiving yards | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 30+ receiving yards | over ↓ | 74% | 75% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 25+ receiving yards | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 20+ receiving yards | over ↓ | 85% | 87% | +2 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 110+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 100+ receiving yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 50+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 40+ receiving yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 30+ receiving yards | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 25+ receiving yards | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 20+ receiving yards | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 15+ receiving yards | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 10+ receiving yards | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 90+ receiving yards | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 80+ receiving yards | over ↓ | 23% | 24% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 70+ receiving yards | over ↓ | 31% | 32% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 60+ receiving yards | over ↓ | 40% | 41% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 50+ receiving yards | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 40+ receiving yards | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 30+ receiving yards | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 25+ receiving yards | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 20+ receiving yards | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 15+ receiving yards | over ↓ | 89% | 87% | -2 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 110+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 100+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 5+ receptions | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 4+ receptions | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 3+ receptions | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 2+ receptions | over ↓ | 20% | 16% | -4 | priced in |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 7+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 6+ receptions | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 5+ receptions | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 4+ receptions | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 3+ receptions | over ↓ | 50% | 48% | -2 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 2+ receptions | over ↓ | 72% | 71% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 9+ receptions | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 8+ receptions | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 7+ receptions | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 6+ receptions | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 5+ receptions | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 4+ receptions | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 3+ receptions | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 2+ receptions | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 11+ receptions | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 10+ receptions | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 6+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 5+ receptions | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 4+ receptions | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 3+ receptions | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 2+ receptions | over ↓ | 53% | 51% | -2 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 4+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 3+ receptions | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 2+ receptions | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 1+ receptions | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 9+ receptions | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 8+ receptions | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 7+ receptions | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 6+ receptions | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 5+ receptions | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 4+ receptions | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 3+ receptions | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 2+ receptions | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 10+ receptions | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ points | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ points | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ goals | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ goals | over ↓ | 27% | 24% | -3 | priced in |
+| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ assists | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ assists | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
 | 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 2+ points | over ↓ | 15% | 12% | -3 | priced in |
 | 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 1+ points | over ↓ | 46% | 40% | -6 | priced in |
 | 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 2+ goals | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
@@ -147,35 +147,35 @@ Updated 2026-12-26 05:25 PT. Status changes in the last 48h for star prop player
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 15+ points | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 10+ points | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 25+ points | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 20+ points | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 15+ points | over ↓ | 71% | 72% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 20+ points | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 15+ points | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 10+ points | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 25+ points | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 20+ points | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 15+ points | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 25+ points | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 20+ points | over ↓ | 32% | 33% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 15+ points | over ↓ | 60% | 62% | +2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 10+ points | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 25+ points | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 25+ points | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 20+ points | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 15+ points | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 15+ points | over ↓ | 52% | 51% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 10+ points | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 5+ points | over ↓ | 87% | 86% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 5+ points | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 20+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 15+ points | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 10+ points | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 12+ rebounds | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 8+ rebounds | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 8+ rebounds | over ↓ | 35% | 33% | -2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 6+ rebounds | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 4+ rebounds | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 4+ rebounds | over ↓ | 84% | 82% | -2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 10+ rebounds | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 8+ rebounds | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 6+ rebounds | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 6+ rebounds | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ rebounds | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ rebounds | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 8+ rebounds | over ↓ | 38% | 36% | -2 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 6+ rebounds | over ↓ | 65% | 63% | -2 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 8+ rebounds | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 6+ rebounds | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ rebounds | over ↓ | 88% | 87% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 10+ rebounds | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 8+ rebounds | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 8+ rebounds | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 6+ rebounds | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 4+ rebounds | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 2+ rebounds | over ↓ | 88% | 89% | +1 | **NOT PRICED YET** |
@@ -183,30 +183,30 @@ Updated 2026-12-26 05:25 PT. Status changes in the last 48h for star prop player
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 6+ rebounds | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 4+ rebounds | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 2+ rebounds | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 8+ rebounds | over ↓ | 39% | 33% | -6 | priced in |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 6+ rebounds | over ↓ | 62% | 58% | -4 | priced in |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 8+ rebounds | over ↓ | 39% | 32% | -7 | priced in |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 6+ rebounds | over ↓ | 62% | 56% | -6 | priced in |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 4+ rebounds | over ↓ | 85% | 81% | -4 | priced in |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 12+ rebounds | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 10+ rebounds | over ↓ | 20% | 17% | -3 | priced in |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 10+ rebounds | over ↓ | 20% | 16% | -4 | priced in |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 8+ assists | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 6+ assists | over ↓ | 51% | 49% | -2 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 4+ assists | over ↓ | 81% | 78% | -3 | priced in |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 2+ assists | over ↓ | 98% | 98% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 4+ assists | over ↓ | 81% | 79% | -2 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 2+ assists | over ↓ | 98% | 97% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 6+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ assists | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ assists | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 2+ assists | over ↓ | 61% | 62% | +1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 6+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 6+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ assists | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ assists | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 8+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 6+ assists | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 6+ assists | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 4+ assists | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 2+ assists | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 4+ assists | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 2+ assists | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 6+ assists | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 4+ assists | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 4+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 2+ assists | over ↓ | 33% | 34% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 6+ assists | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 4+ assists | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 2+ assists | over ↓ | 69% | 68% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 5+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ threes | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
@@ -214,30 +214,30 @@ Updated 2026-12-26 05:25 PT. Status changes in the last 48h for star prop player
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ threes | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 1+ threes | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 5+ threes | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ threes | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ threes | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 3+ threes | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 2+ threes | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 2+ threes | over ↓ | 78% | 79% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 1+ threes | over ↓ | 94% | 93% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 5+ threes | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 4+ threes | over ↓ | 14% | 15% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 3+ threes | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 2+ threes | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 1+ threes | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 1+ threes | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 5+ threes | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 4+ threes | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 3+ threes | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 2+ threes | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 1+ threes | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 30+ points | over ↓ | 11% | 12% | +1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 30+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 25+ points | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 20+ points | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 20+ points | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 15+ points | over ↓ | 74% | 75% | +1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 10+ points | over ↓ | 91% | 92% | +1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 8+ rebounds | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ rebounds | over ↓ | 61% | 62% | +1 | **NOT PRICED YET** |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ rebounds | over ↓ | 85% | 87% | +2 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ rebounds | over ↓ | 85% | 86% | +1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 10+ rebounds | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ assists | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ assists | over ↓ | 14% | 15% | +1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 2+ assists | over ↓ | 54% | 55% | +1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ threes | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
@@ -245,18 +245,18 @@ Updated 2026-12-26 05:25 PT. Status changes in the last 48h for star prop player
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ threes | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 3+ threes | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 2+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 20+ points | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 20+ points | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 15+ points | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 10+ points | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 15+ points | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 15+ points | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 10+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 5+ points | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 20+ points | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 15+ points | over ↓ | 41% | 40% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 10+ points | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 20+ points | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 15+ points | over ↓ | 21% | 22% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 10+ points | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 20+ points | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 15+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 10+ points | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 20+ points | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 15+ points | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 10+ points | over ↓ | 72% | 73% | +1 | **NOT PRICED YET** |
@@ -277,7 +277,7 @@ Updated 2026-12-26 05:25 PT. Status changes in the last 48h for star prop player
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 2+ rebounds | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 16+ rebounds | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 14+ rebounds | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 12+ rebounds | over ↓ | 44% | 43% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 12+ rebounds | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 10+ rebounds | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 8+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 8+ rebounds | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
@@ -285,29 +285,29 @@ Updated 2026-12-26 05:25 PT. Status changes in the last 48h for star prop player
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ rebounds | over ↓ | 67% | 68% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 2+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 12+ rebounds | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 10+ rebounds | over ↓ | 29% | 30% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 10+ rebounds | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 8+ rebounds | over ↓ | 53% | 51% | -2 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 6+ rebounds | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 6+ rebounds | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 6+ assists | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 6+ assists | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ assists | over ↓ | 28% | 29% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 2+ assists | over ↓ | 69% | 71% | +2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 2+ assists | over ↓ | 69% | 72% | +3 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 8+ assists | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 6+ assists | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 4+ assists | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 4+ assists | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 2+ assists | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 6+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 6+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 4+ assists | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 2+ assists | over ↓ | 61% | 60% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ assists | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 2+ assists | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 2+ assists | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 10+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 8+ assists | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 6+ assists | over ↓ | 62% | 63% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ assists | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 6+ assists | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ assists | over ↓ | 86% | 88% | +2 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ threes | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ threes | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 3+ threes | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 2+ threes | over ↓ | 53% | 54% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
@@ -809,142 +809,3 @@ Updated 2026-12-26 05:25 PT. Status changes in the last 48h for star prop player
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 3+ threes | over ↓ | 21% | 26% | +5 | game started |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 2+ threes | over ↓ | 47% | 50% | +3 | game started |
 | 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 1+ threes | over ↓ | 78% | 79% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 325+ passing yards | over ↑ | 4% | 3% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 300+ passing yards | over ↑ | 4% | 5% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 275+ passing yards | over ↑ | 9% | 8% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 250+ passing yards | over ↑ | 14% | 13% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 225+ passing yards | over ↑ | 24% | 21% | -3 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 200+ passing yards | over ↑ | 36% | 33% | -3 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 175+ passing yards | over ↑ | 49% | 47% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 150+ passing yards | over ↑ | 65% | 64% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 125+ passing yards | over ↑ | 78% | 77% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 3+ passing touchdowns | over ↑ | 6% | 6% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 2+ passing touchdowns | over ↑ | 21% | 20% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 1+ passing touchdowns | over ↑ | 56% | 56% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 50+ rushing yards | over ↑ | 9% | 10% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 40+ rushing yards | over ↑ | 15% | 16% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 30+ rushing yards | over ↑ | 25% | 25% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 25+ rushing yards | over ↑ | 32% | 33% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 20+ rushing yards | over ↑ | 42% | 41% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 15+ rushing yards | over ↑ | 52% | 53% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | AJ Dillon 10+ rushing yards | over ↑ | 64% | 64% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 120+ rushing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 110+ rushing yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 100+ rushing yards | over ↑ | 11% | 14% | +3 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 90+ rushing yards | over ↑ | 18% | 19% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 80+ rushing yards | over ↑ | 24% | 28% | +4 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 70+ rushing yards | over ↑ | 34% | 37% | +3 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 60+ rushing yards | over ↑ | 45% | 48% | +3 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 50+ rushing yards | over ↑ | 57% | 61% | +4 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 40+ rushing yards | over ↑ | 71% | 73% | +2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 30+ rushing yards | over ↑ | 83% | 84% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 30+ rushing yards | over ↑ | 9% | 8% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 25+ rushing yards | over ↑ | 13% | 12% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 20+ rushing yards | over ↑ | 20% | 19% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 15+ rushing yards | over ↑ | 29% | 28% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tanner McKee 10+ rushing yards | over ↑ | 45% | 42% | -3 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 50+ receiving yards | over ↑ | 7% | 6% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 40+ receiving yards | over ↑ | 10% | 10% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 30+ receiving yards | over ↑ | 18% | 16% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 25+ receiving yards | over ↑ | 24% | 22% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 20+ receiving yards | over ↑ | 31% | 29% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 15+ receiving yards | over ↑ | 40% | 39% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 10+ receiving yards | over ↑ | 53% | 53% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 40+ receiving yards | over ↑ | 9% | 8% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 30+ receiving yards | over ↑ | 13% | 15% | +2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 25+ receiving yards | over ↑ | 19% | 21% | +2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 20+ receiving yards | over ↑ | 25% | 26% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 15+ receiving yards | over ↑ | 32% | 34% | +2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 10+ receiving yards | over ↑ | 45% | 46% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 40+ receiving yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 30+ receiving yards | over ↑ | 11% | 12% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 25+ receiving yards | over ↑ | 16% | 17% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 20+ receiving yards | over ↑ | 22% | 24% | +2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 15+ receiving yards | over ↑ | 33% | 34% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 10+ receiving yards | over ↑ | 49% | 49% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 90+ receiving yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 80+ receiving yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 70+ receiving yards | over ↑ | 9% | 10% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 60+ receiving yards | over ↑ | 14% | 15% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 50+ receiving yards | over ↑ | 22% | 23% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 40+ receiving yards | over ↑ | 32% | 36% | +4 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 30+ receiving yards | over ↑ | 45% | 49% | +4 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 25+ receiving yards | over ↑ | 58% | 57% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 20+ receiving yards | over ↑ | 66% | 66% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 15+ receiving yards | over ↑ | 74% | 73% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 10+ receiving yards | over ↑ | 84% | 82% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 80+ receiving yards | over ↑ | 5% | 4% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 70+ receiving yards | over ↑ | 9% | 7% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 60+ receiving yards | over ↑ | 12% | 13% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 50+ receiving yards | over ↑ | 19% | 20% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 40+ receiving yards | over ↑ | 29% | 31% | +2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 30+ receiving yards | over ↑ | 44% | 46% | +2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 25+ receiving yards | over ↑ | 55% | 56% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 20+ receiving yards | over ↑ | 62% | 63% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 15+ receiving yards | over ↑ | 72% | 71% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 10+ receiving yards | over ↑ | 81% | 80% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 140+ receiving yards | over ↑ | 8% | 4% | -4 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 130+ receiving yards | over ↑ | 9% | 6% | -3 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 120+ receiving yards | over ↑ | 10% | 7% | -3 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 110+ receiving yards | over ↑ | 12% | 10% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 100+ receiving yards | over ↑ | 14% | 16% | +2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 90+ receiving yards | over ↑ | 21% | 20% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 80+ receiving yards | over ↑ | 27% | 28% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 70+ receiving yards | over ↑ | 35% | 36% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 60+ receiving yards | over ↑ | 46% | 46% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 50+ receiving yards | over ↑ | 57% | 58% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 40+ receiving yards | over ↑ | 68% | 68% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 30+ receiving yards | over ↑ | 78% | 77% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 25+ receiving yards | over ↑ | 83% | 84% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 6+ receptions | over ↑ | 5% | 3% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 5+ receptions | over ↑ | 6% | 4% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 4+ receptions | over ↑ | 11% | 12% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 3+ receptions | over ↑ | 23% | 23% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Eli Stowers 2+ receptions | over ↑ | 46% | 45% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 5+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 4+ receptions | over ↑ | 7% | 6% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 3+ receptions | over ↑ | 15% | 15% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Elijah Moore 2+ receptions | over ↑ | 35% | 34% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 7+ receptions | over ↑ | 5% | 4% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 6+ receptions | over ↑ | 6% | 5% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 5+ receptions | over ↑ | 10% | 9% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 4+ receptions | over ↑ | 19% | 19% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 3+ receptions | over ↑ | 36% | 35% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Tank Bigsby 2+ receptions | over ↑ | 62% | 56% | -6 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 10+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 9+ receptions | over ↑ | 4% | 3% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 8+ receptions | over ↑ | 6% | 4% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 7+ receptions | over ↑ | 9% | 9% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 6+ receptions | over ↑ | 15% | 16% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 5+ receptions | over ↑ | 26% | 28% | +2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 4+ receptions | over ↑ | 43% | 43% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 3+ receptions | over ↑ | 65% | 66% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Makai Lemon 2+ receptions | over ↑ | 83% | 82% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 8+ receptions | over ↑ | 5% | 5% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 7+ receptions | over ↑ | 7% | 7% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 6+ receptions | over ↑ | 14% | 14% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 5+ receptions | over ↑ | 25% | 23% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 4+ receptions | over ↑ | 42% | 40% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 3+ receptions | over ↑ | 62% | 61% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | Dallas Goedert 2+ receptions | over ↑ | 80% | 80% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 12+ receptions | over ↑ | 5% | 4% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 11+ receptions | over ↑ | 7% | 4% | -3 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 10+ receptions | over ↑ | 6% | 5% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 9+ receptions | over ↑ | 11% | 9% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 8+ receptions | over ↑ | 17% | 16% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 7+ receptions | over ↑ | 27% | 26% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 6+ receptions | over ↑ | 40% | 40% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 5+ receptions | over ↑ | 57% | 56% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 4+ receptions | over ↑ | 71% | 72% | +1 | game started |
-| 12-24 05:39 | HOU @ PHI | Saquon Barkley (PHI, regular 25%): Active → Injured Reserve | DeVonta Smith 3+ receptions | over ↑ | 85% | 84% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 90+ receiving yards | over ↓ | 7% | 5% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 80+ receiving yards | over ↓ | 10% | 6% | -4 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 70+ receiving yards | over ↓ | 15% | 14% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 60+ receiving yards | over ↓ | 20% | 19% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 50+ receiving yards | over ↓ | 29% | 27% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 40+ receiving yards | over ↓ | 39% | 38% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 30+ receiving yards | over ↓ | 53% | 51% | -2 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 25+ receiving yards | over ↓ | 60% | 60% | +0 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 20+ receiving yards | over ↓ | 67% | 66% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 15+ receiving yards | over ↓ | 74% | 73% | -1 | game started |
-| 12-24 05:39 | HOU @ PHI | Tank Dell (HOU, prop): Active → Questionable | Tank Dell 10+ receiving yards | over ↓ | 82% | 80% | -2 | game started |

@@ -1022,3 +1022,16 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-25 18:20,NBA,DEN @ GS,2026-12-25 19:30,Jamal Murray,25+ points,3h,1h,49.0,53.0,4.0,51.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC25DENGSW-DENJMURRAY27-25
 2026-12-25 18:20,NBA,DEN @ GS,2026-12-25 19:30,Jamal Murray,20+ points,3h,1h,72.0,76.0,4.0,73.2,Market moving away from model (edge growing),KXNBAPTS-26DEC25DENGSW-DENJMURRAY27-20
 2026-12-25 18:20,NBA,DEN @ GS,2026-12-25 19:30,Jamal Murray,6+ assists,3h,1h,64.0,60.0,-4.0,55.3,Market moving toward model (edge shrinking),KXNBAAST-26DEC25DENGSW-DENJMURRAY27-6
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Nikita Kucherov,4+ points,12h,6h,23.0,5.0,-18.0,4.5,Market moving toward model (edge shrinking),KXNHLPTS-26DEC26TBFLA-TBNKUCHEROV86-4
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Nikita Kucherov,2+ points,12h,6h,39.0,34.0,-5.0,33.2,Market moving toward model (edge shrinking),KXNHLPTS-26DEC26TBFLA-TBNKUCHEROV86-2
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Nikita Kucherov,1+ points,12h,6h,76.0,70.0,-6.0,69.4,Market moving toward model (edge shrinking),KXNHLPTS-26DEC26TBFLA-TBNKUCHEROV86-1
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Jake Guentzel,3+ points,12h,6h,30.0,9.0,-21.0,5.7,Market moving toward model (edge shrinking),KXNHLPTS-26DEC26TBFLA-TBJGUENTZEL59-3
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Jake Guentzel,2+ points,12h,6h,81.0,27.0,-54.0,22.2,Market moving toward model (edge shrinking),KXNHLPTS-26DEC26TBFLA-TBJGUENTZEL59-2
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Jake Guentzel,1+ points,12h,6h,73.0,62.0,-11.0,59.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC26TBFLA-TBJGUENTZEL59-1
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Matthew Tkachuk,1+ points,12h,6h,65.0,61.0,-4.0,60.8,Market moving toward model (edge shrinking),KXNHLPTS-26DEC26TBFLA-FLAMTKACHUK19-1
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Brady Tkachuk,1+ points,12h,6h,64.0,58.0,-6.0,55.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC26TBFLA-FLABTKACHUK8-1
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Sam Bennett,1+ goals,12h,6h,27.0,23.0,-4.0,26.5,Market moving away from model (edge growing),KXNHLGOAL-26DEC26TBFLA-FLASBENNETT9-1
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Brady Tkachuk,1+ goals,12h,6h,36.0,31.0,-5.0,29.2,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC26TBFLA-FLABTKACHUK8-1
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Nikita Kucherov,1+ assists,12h,6h,61.0,57.0,-4.0,53.6,Market moving toward model (edge shrinking),KXNHLAST-26DEC26TBFLA-TBNKUCHEROV86-1
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Jake Guentzel,2+ assists,12h,6h,33.0,11.0,-22.0,7.6,Market moving toward model (edge shrinking),KXNHLAST-26DEC26TBFLA-TBJGUENTZEL59-2
+2026-12-26 06:12,NHL,TB @ FLA,2026-12-26 15:00,Jake Guentzel,1+ assists,12h,6h,60.0,42.0,-18.0,39.1,Market moving toward model (edge shrinking),KXNHLAST-26DEC26TBFLA-TBJGUENTZEL59-1

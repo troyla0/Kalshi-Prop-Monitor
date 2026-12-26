@@ -1,8 +1,21 @@
 # Line moves (last 48h)
-Updated 2026-12-26 05:25 PT.
+Updated 2026-12-26 06:12 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-26 06:12 | TB @ FLA | Jake Guentzel | 1+ assists | 12h → 6h | 60.0 → 42.0 | -18.0 | 39.1 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Jake Guentzel | 2+ assists | 12h → 6h | 33.0 → 11.0 | -22.0 | 7.6 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Nikita Kucherov | 1+ assists | 12h → 6h | 61.0 → 57.0 | -4.0 | 53.6 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Brady Tkachuk | 1+ goals | 12h → 6h | 36.0 → 31.0 | -5.0 | 29.2 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Sam Bennett | 1+ goals | 12h → 6h | 27.0 → 23.0 | -4.0 | 26.5 | Market moving away from model (edge growing) |
+| 12-26 06:12 | TB @ FLA | Brady Tkachuk | 1+ points | 12h → 6h | 64.0 → 58.0 | -6.0 | 55.6 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Matthew Tkachuk | 1+ points | 12h → 6h | 65.0 → 61.0 | -4.0 | 60.8 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Jake Guentzel | 1+ points | 12h → 6h | 73.0 → 62.0 | -11.0 | 59.6 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Jake Guentzel | 2+ points | 12h → 6h | 81.0 → 27.0 | -54.0 | 22.2 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Jake Guentzel | 3+ points | 12h → 6h | 30.0 → 9.0 | -21.0 | 5.7 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Nikita Kucherov | 1+ points | 12h → 6h | 76.0 → 70.0 | -6.0 | 69.4 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Nikita Kucherov | 2+ points | 12h → 6h | 39.0 → 34.0 | -5.0 | 33.2 | Market moving toward model (edge shrinking) |
+| 12-26 06:12 | TB @ FLA | Nikita Kucherov | 4+ points | 12h → 6h | 23.0 → 5.0 | -18.0 | 4.5 | Market moving toward model (edge shrinking) |
 | 12-25 18:20 | DEN @ GS | Jamal Murray | 6+ assists | 3h → 1h | 64.0 → 60.0 | -4.0 | 55.3 | Market moving toward model (edge shrinking) |
 | 12-25 18:20 | DEN @ GS | Jamal Murray | 20+ points | 3h → 1h | 72.0 → 76.0 | +4.0 | 73.2 | Market moving away from model (edge growing) |
 | 12-25 18:20 | DEN @ GS | Jamal Murray | 25+ points | 3h → 1h | 49.0 → 53.0 | +4.0 | 51.7 | Market moving toward model (edge shrinking) |
