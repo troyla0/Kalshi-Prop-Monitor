@@ -1,11 +1,105 @@
 # Injury news vs line moves
 
-Updated 2026-12-25 18:20 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-25 19:19 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 5+ points | over ↓ | 83% | 83% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 20+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 15+ points | over ↓ | 25% | 25% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 10+ points | over ↓ | 50% | 50% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 15+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 10+ points | over ↓ | 37% | 37% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 5+ points | over ↓ | 74% | 74% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 20+ points | over ↓ | 5% | 5% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 15+ points | over ↓ | 18% | 18% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 10+ points | over ↓ | 46% | 46% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 5+ points | over ↓ | 83% | 83% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 25+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 20+ points | over ↓ | 28% | 28% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 15+ points | over ↓ | 56% | 56% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 10+ points | over ↓ | 82% | 82% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 35+ points | over ↓ | 23% | 23% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 30+ points | over ↓ | 39% | 39% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 25+ points | over ↓ | 62% | 62% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 20+ points | over ↓ | 81% | 81% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 30+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 25+ points | over ↓ | 24% | 24% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 20+ points | over ↓ | 46% | 46% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 15+ points | over ↓ | 73% | 73% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 10+ points | over ↓ | 92% | 92% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 6+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 4+ rebounds | over ↓ | 17% | 17% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 2+ rebounds | over ↓ | 56% | 56% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 10+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 8+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 6+ rebounds | over ↓ | 51% | 51% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 4+ rebounds | over ↓ | 76% | 76% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 2+ rebounds | over ↓ | 93% | 93% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 8+ rebounds | over ↓ | 7% | 7% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 6+ rebounds | over ↓ | 24% | 24% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 4+ rebounds | over ↓ | 55% | 55% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 8+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 6+ rebounds | over ↓ | 68% | 68% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 4+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 12+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 10+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 8+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 6+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 4+ rebounds | over ↓ | 51% | 51% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 2+ rebounds | over ↓ | 88% | 88% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 8+ rebounds | over ↓ | 19% | 19% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 6+ rebounds | over ↓ | 44% | 44% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 4+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 4+ assists | over ↓ | 22% | 22% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 2+ assists | over ↓ | 66% | 66% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 4+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Charles Bassey 2+ assists | over ↓ | 37% | 37% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 8+ assists | over ↓ | 10% | 10% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 6+ assists | over ↓ | 28% | 28% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 4+ assists | over ↓ | 61% | 61% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 2+ assists | over ↓ | 91% | 91% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 8+ assists | over ↓ | 11% | 11% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 6+ assists | over ↓ | 29% | 29% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 4+ assists | over ↓ | 63% | 63% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 2+ assists | over ↓ | 91% | 91% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 4+ assists | over ↓ | 26% | 26% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 2+ assists | over ↓ | 68% | 68% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 8+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 6+ assists | over ↓ | 24% | 24% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 4+ assists | over ↓ | 59% | 59% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 2+ assists | over ↓ | 91% | 91% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 4+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 3+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 2+ threes | over ↓ | 20% | 20% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 1+ threes | over ↓ | 50% | 50% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 5+ threes | over ↓ | 5% | 5% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 4+ threes | over ↓ | 11% | 11% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 3+ threes | over ↓ | 24% | 24% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 2+ threes | over ↓ | 50% | 50% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Yaxel Lendeborg 1+ threes | over ↓ | 80% | 80% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 7+ threes | over ↓ | 20% | 20% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 6+ threes | over ↓ | 32% | 32% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 5+ threes | over ↓ | 47% | 47% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 4+ threes | over ↓ | 66% | 66% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Stephen Curry 3+ threes | over ↓ | 82% | 82% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 4+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 3+ threes | over ↓ | 12% | 12% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 2+ threes | over ↓ | 31% | 31% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Gui Santos 1+ threes | over ↓ | 65% | 65% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 5+ threes | over ↓ | 15% | 15% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 4+ threes | over ↓ | 29% | 29% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 3+ threes | over ↓ | 50% | 50% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 2+ threes | over ↓ | 73% | 73% | +0 | just seen |
+| 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandin Podziemski 1+ threes | over ↓ | 91% | 91% | +0 | just seen |
 | 12-25 11:23 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Day-To-Day → Out | LaMelo Ball 35+ points | over ↑ | 8% | 10% | +2 | game started |
 | 12-25 11:23 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Day-To-Day → Out | Ayo Dosunmu 30+ points | over ↑ | 9% | 9% | +0 | game started |
 | 12-25 11:23 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Day-To-Day → Out | Trey Lyles 20+ points | over ↑ | 7% | 7% | +0 | game started |
@@ -87,73 +181,73 @@ Updated 2026-12-25 18:20 PT. Status changes in the last 48h for star prop player
 | 12-25 11:23 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Day-To-Day → Out | Ayo Dosunmu 2+ threes | over ↑ | 61% | 61% | +0 | game started |
 | 12-25 11:23 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Day-To-Day → Out | Ayo Dosunmu 1+ threes | over ↑ | 86% | 85% | -1 | game started |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 20+ points | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 15+ points | over ↑ | 18% | 19% | +1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 10+ points | over ↑ | 42% | 47% | +5 | priced in |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 5+ points | over ↑ | 82% | 84% | +2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 15+ points | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 10+ points | over ↑ | 42% | 46% | +4 | priced in |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 5+ points | over ↑ | 82% | 83% | +1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 25+ points | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 20+ points | over ↑ | 30% | 29% | -1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 15+ points | over ↑ | 58% | 55% | -3 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 10+ points | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 20+ points | over ↑ | 30% | 28% | -2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 15+ points | over ↑ | 58% | 56% | -2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 10+ points | over ↑ | 83% | 82% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 35+ points | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 30+ points | over ↑ | 40% | 41% | +1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 30+ points | over ↑ | 40% | 39% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 25+ points | over ↑ | 60% | 62% | +2 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 20+ points | over ↑ | 80% | 81% | +1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 30+ points | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 30+ points | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 25+ points | over ↑ | 26% | 24% | -2 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 20+ points | over ↑ | 47% | 45% | -2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 20+ points | over ↑ | 47% | 46% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 15+ points | over ↑ | 76% | 73% | -3 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 10+ points | over ↑ | 92% | 91% | -1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 10+ points | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 8+ rebounds | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 6+ rebounds | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 4+ rebounds | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 2+ rebounds | over ↑ | 88% | 87% | -1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 8+ rebounds | over ↑ | 45% | 44% | -1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 6+ rebounds | over ↑ | 71% | 69% | -2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 2+ rebounds | over ↑ | 88% | 90% | +2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 8+ rebounds | over ↑ | 45% | 42% | -3 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 6+ rebounds | over ↑ | 71% | 68% | -3 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 4+ rebounds | over ↑ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 12+ rebounds | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 10+ rebounds | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 12+ rebounds | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 10+ rebounds | over ↑ | 23% | 20% | -3 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 8+ rebounds | over ↑ | 7% | 5% | -2 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 6+ rebounds | over ↑ | 22% | 19% | -3 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 6+ rebounds | over ↑ | 22% | 20% | -2 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 4+ rebounds | over ↑ | 54% | 51% | -3 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 2+ rebounds | over ↑ | 88% | 86% | -2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 2+ rebounds | over ↑ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 8+ rebounds | over ↑ | 21% | 19% | -2 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 6+ rebounds | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 4+ rebounds | over ↑ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 4+ rebounds | over ↑ | 76% | 77% | +1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 2+ rebounds | over ↑ | 96% | 95% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 8+ assists | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 6+ assists | over ↑ | 30% | 29% | -1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 4+ assists | over ↑ | 61% | 62% | +1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 6+ assists | over ↑ | 30% | 28% | -2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 4+ assists | over ↑ | 61% | 61% | +0 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 2+ assists | over ↑ | 90% | 91% | +1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 8+ assists | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 8+ assists | over ↑ | 10% | 11% | +1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 6+ assists | over ↑ | 30% | 29% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 4+ assists | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 2+ assists | over ↑ | 91% | 90% | -1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 2+ assists | over ↑ | 91% | 91% | +0 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 6+ assists | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 4+ assists | over ↑ | 26% | 26% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 2+ assists | over ↑ | 69% | 69% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 8+ assists | over ↑ | 7% | 8% | +1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 2+ assists | over ↑ | 69% | 68% | -1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 8+ assists | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 6+ assists | over ↑ | 26% | 24% | -2 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 4+ assists | over ↑ | 57% | 58% | +1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 2+ assists | over ↑ | 89% | 90% | +1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 4+ assists | over ↑ | 57% | 59% | +2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 2+ assists | over ↑ | 89% | 91% | +2 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 4+ threes | over ↑ | 13% | 11% | -2 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 3+ threes | over ↑ | 26% | 24% | -2 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 2+ threes | over ↑ | 51% | 50% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Yaxel Lendeborg 1+ threes | over ↑ | 80% | 80% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 7+ threes | over ↑ | 18% | 19% | +1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 7+ threes | over ↑ | 18% | 20% | +2 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 6+ threes | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 5+ threes | over ↑ | 46% | 46% | +0 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 4+ threes | over ↑ | 64% | 67% | +3 | priced in |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 3+ threes | over ↑ | 79% | 83% | +4 | priced in |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 4+ threes | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 5+ threes | over ↑ | 46% | 47% | +1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 4+ threes | over ↑ | 64% | 66% | +2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Stephen Curry 3+ threes | over ↑ | 79% | 82% | +3 | priced in |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 4+ threes | over ↑ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 3+ threes | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 2+ threes | over ↑ | 32% | 31% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Gui Santos 1+ threes | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 5+ threes | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 4+ threes | over ↑ | 30% | 29% | -1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 3+ threes | over ↑ | 50% | 51% | +1 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 3+ threes | over ↑ | 50% | 50% | +0 | **NOT PRICED YET** |
 | 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 2+ threes | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
-| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 1+ threes | over ↑ | 92% | 90% | -2 | **NOT PRICED YET** |
+| 12-25 08:18 | DEN @ GS | Draymond Green (GS, prop): Active → Out | Brandin Podziemski 1+ threes | over ↑ | 92% | 91% | -1 | **NOT PRICED YET** |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 350+ passing yards | over ↑ | 5% | 5% | +0 | game started |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 325+ passing yards | over ↑ | 8% | 8% | +0 | game started |
 | 12-25 05:31 | LAR @ SEA | Zach Charbonnet (SEA, regular 37%): Active → Out | Sam Darnold 300+ passing yards | over ↑ | 14% | 15% | +1 | game started |
