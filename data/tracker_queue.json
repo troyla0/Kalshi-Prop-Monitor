@@ -15638,5 +15638,48 @@
   ],
   "book_pct": 88.9,
   "books": 3
+ },
+ {
+  "key": "sog|UTA @ LA|2026-12-26 19:00|logancooley|0.5|over",
+  "ticker": null,
+  "side": "over",
+  "kind": "SAFEST",
+  "source": "book",
+  "start_pt": "2026-12-26 19:00",
+  "added": "2026-12-26T18:04:55.298178+00:00",
+  "result": "Pending",
+  "row": [
+   "12/26/2026",
+   "NHL",
+   "UTA @ LA",
+   "Shots on Goal",
+   "Logan Cooley Over 0.5 Shots on Goal",
+   "Over",
+   "-750",
+   "Sportsbook API",
+   "Sportsbook API",
+   "",
+   "13",
+   "Not Placed",
+   "DK",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 6h before start (game Dec 26 7:00 PM PT). DK -750 (implied 88.2%); books no-vig 85.7% across 5 books; model 89.3%; this side hit in 14 of last 15 games. Price is +2.5 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.67. Auto-added; not placed.",
+   "INDOOR",
+   "https://sportsbook.draftkings.com/event/35244447?outcomes=0QA399825832%232415932177_13L42133Q11830375122Q20"
+  ],
+  "book_pct": 85.7,
+  "books": 5,
+  "grade": {
+   "league": "NHL",
+   "player": "Logan Cooley",
+   "line": 0.5,
+   "side": "over",
+   "stat": "shotsTotal"
+  }
  }
 ]
