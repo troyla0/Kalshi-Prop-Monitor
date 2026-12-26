@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-26 00:23 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-26 01:14 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -10,20 +10,20 @@ Updated 2026-12-26 00:23 PT. Status changes in the last 48h for star prop player
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 15+ points | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 10+ points | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 15+ points | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 10+ points | over ↓ | 21% | 22% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 5+ points | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 10+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 5+ points | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 20+ points | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 15+ points | over ↓ | 41% | 42% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 15+ points | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 10+ points | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 20+ points | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 15+ points | over ↓ | 21% | 22% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 10+ points | over ↓ | 55% | 56% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 20+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 15+ points | over ↓ | 42% | 43% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 15+ points | over ↓ | 42% | 44% | +2 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 10+ points | over ↓ | 72% | 73% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 30+ points | over ↓ | 23% | 24% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 25+ points | over ↓ | 49% | 48% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 20+ points | over ↓ | 72% | 73% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 20+ points | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 15+ points | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 6+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ rebounds | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
@@ -43,14 +43,14 @@ Updated 2026-12-26 00:23 PT. Status changes in the last 48h for star prop player
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 8+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 8+ rebounds | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 6+ rebounds | over ↓ | 34% | 35% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ rebounds | over ↓ | 67% | 68% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ rebounds | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 2+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 12+ rebounds | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 10+ rebounds | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 8+ rebounds | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 6+ rebounds | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 6+ assists | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 6+ assists | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ assists | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 2+ assists | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 8+ assists | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
@@ -60,26 +60,26 @@ Updated 2026-12-26 00:23 PT. Status changes in the last 48h for star prop player
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 6+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 4+ assists | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 2+ assists | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 6+ assists | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 2+ assists | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 10+ assists | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 8+ assists | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 6+ assists | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 6+ assists | over ↓ | 62% | 63% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ assists | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ threes | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ threes | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 3+ threes | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 2+ threes | over ↓ | 53% | 54% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 5+ threes | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 4+ threes | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 3+ threes | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 3+ threes | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 2+ threes | over ↓ | 60% | 61% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 1+ threes | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 5+ threes | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ threes | over ↓ | 34% | 35% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 3+ threes | over ↓ | 57% | 58% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 3+ threes | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 2+ threes | over ↓ | 78% | 79% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 1+ threes | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
