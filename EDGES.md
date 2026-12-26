@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-26 01:14 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-26 02:11 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -11,6 +11,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-26 10:00 | 6h | POR @ WSH | Trae Young | 10+ assists | YES (over) | 27.0% | +270 | 33.1% | **+6.1** | 53.3% of 15 | 8.01 | POR allows 74% of avg to G | Indoor | Active |
 | 12-26 10:00 | 6h | POR @ WSH | Trae Young | 2+ threes | YES (over) | 61.0% | -156 | 66.0% | **+5.0** | 80.0% of 15 | 2.33 | POR allows 66% of avg to G | Indoor | Active |
 | 12-26 12:30 | 12h | CHA @ ATL | Nickeil Alexander-Walker | 25+ points | NO (under) | 64.0% | -178 | 69.0% | **+5.0** | 86.7% of 15 | 21.55 | CHA allows 109% of avg to G | Indoor | Active |
+| 12-26 15:00 | 12h | NO @ BKN | Julius Randle | 25+ points | YES (over) | 37.0% | +170 | 41.9% | **+4.9** | 46.7% of 15 | 23.55 | NO allows 106% of avg to F | Indoor | Active |
 | 12-26 13:30 | 12h | CIN @ IND | Joe Burrow | 425+ passing yards | YES (over) | 5.0% | +1900 | 8.7% | **+3.7** | 14.3% of 14 | 268.58 | IND allows 94% of avg to QB | Indoor / dome | Active |
 | 12-26 10:00 | 6h | POR @ WSH | Deni Avdija | 8+ rebounds | YES (over) | 53.0% | -113 | 56.6% | **+3.6** | 66.7% of 15 | 7.57 | WSH allows 65% of avg to F | Indoor | Active |
 | 12-26 10:00 | 6h | POR @ WSH | Donovan Clingan | 2+ assists | YES (over) | 61.0% | -156 | 64.5% | **+3.5** | 73.3% of 15 | 2.69 | WSH allows 137% of avg to C | Indoor | Active |
@@ -20,3 +21,4 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-26 14:00 | 12h | IND @ UTAH | Pascal Siakam | 2+ threes | YES (over) | 56.0% | -127 | 59.3% | **+3.3** | 66.7% of 15 | 2.09 | UTAH allows 106% of avg to F | Indoor | Active |
 | 12-26 10:00 | 6h | POR @ WSH | Anthony Davis | 14+ rebounds | YES (over) | 25.0% | +300 | 28.2% | **+3.2** | 40.0% of 15 | 13.22 | POR allows 124% of avg to F | Indoor | Day-To-Day |
 | 12-26 13:30 | 12h | CIN @ IND | Tee Higgins | 100+ receiving yards | YES (over) | 30.0% | +233 | 33.1% | **+3.1** | 25.0% of 12 | 72.81 | IND allows 100% of avg to WR | Indoor / dome | Active |
+| 12-26 15:00 | 12h | NO @ BKN | Julius Randle | 2+ threes | YES (over) | 53.0% | -113 | 56.0% | **+3.0** | 66.7% of 15 | 1.74 | NO allows 96% of avg to F | Indoor | Active |
