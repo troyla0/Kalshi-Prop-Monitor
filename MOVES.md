@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2026-12-26 07:08 PT.
+Updated 2026-12-26 08:08 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-26 08:08 | DET @ CHI | Josh Giddey | 10+ assists | 12h → 6h | 36.0 → 31.0 | -5.0 | 34.3 | Market moving away from model (edge growing) |
+| 12-26 08:08 | DET @ CHI | Josh Giddey | 12+ assists | 12h → 6h | 19.0 → 15.0 | -4.0 | 18.2 | Market moving away from model (edge growing) |
+| 12-26 08:08 | DET @ CHI | Josh Giddey | 6+ assists | 12h → 6h | 83.0 → 79.0 | -4.0 | 79.1 | Market moving toward model (edge shrinking) |
+| 12-26 08:08 | DET @ CHI | Josh Giddey | 15+ points | 12h → 6h | 33.0 → 29.0 | -4.0 | 27.1 | Market moving toward model (edge shrinking) |
+| 12-26 08:08 | CHA @ ATL | Nickeil Alexander-Walker | 25+ points | 6h → 3h | 42.0 → 38.0 | -4.0 | 31.0 | Market moving toward model (edge shrinking) |
 | 12-26 07:08 | DET @ NSH | Alex DeBrincat | 1+ assists | 12h → 6h | 43.0 → 37.0 | -6.0 | 32.8 | Market moving toward model (edge shrinking) |
 | 12-26 07:08 | DET @ NSH | Lucas Raymond | 1+ assists | 12h → 6h | 50.0 → 42.0 | -8.0 | 44.3 | Market moving toward model (edge shrinking) |
 | 12-26 07:08 | DET @ NSH | Filip Forsberg | 1+ assists | 12h → 6h | 53.0 → 48.0 | -5.0 | 49.9 | Market moving toward model (edge shrinking) |
