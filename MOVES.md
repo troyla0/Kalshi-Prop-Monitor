@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-26 14:12 PT.
+Updated 2026-12-26 15:06 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-26 15:06 | PIT @ CAR | Evgeni Malkin | 2+ goals | 3h → 1h | 9.0 → 5.0 | -4.0 | 4.2 | Market moving toward model (edge shrinking) |
 | 12-26 12:39 | CBJ @ WSH | Cole Hutson | 1+ assists | 6h → 3h | 50.0 → 46.0 | -4.0 | 44.8 | Market moving toward model (edge shrinking) |
 | 12-26 12:39 | DET @ CHI | Norman Powell | 2+ rebounds | 6h → 3h | 70.0 → 74.0 | +4.0 | 72.8 | Market moving toward model (edge shrinking) |
 | 12-26 12:39 | DET @ CHI | Norman Powell | 20+ points | 6h → 3h | 62.0 → 57.0 | -5.0 | 53.7 | Market moving toward model (edge shrinking) |
