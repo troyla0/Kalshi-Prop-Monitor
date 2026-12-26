@@ -1,8 +1,136 @@
 # Line moves (last 48h)
-Updated 2026-12-26 06:12 PT.
+Updated 2026-12-26 07:08 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-26 07:08 | DET @ NSH | Alex DeBrincat | 1+ assists | 12h → 6h | 43.0 → 37.0 | -6.0 | 32.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Lucas Raymond | 1+ assists | 12h → 6h | 50.0 → 42.0 | -8.0 | 44.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Filip Forsberg | 1+ assists | 12h → 6h | 53.0 → 48.0 | -5.0 | 49.9 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Jonathan Marchessault | 1+ assists | 12h → 6h | 35.0 → 31.0 | -4.0 | 22.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Steven Stamkos | 1+ assists | 12h → 6h | 45.0 → 39.0 | -6.0 | 40.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Steven Stamkos | 1+ goals | 12h → 6h | 41.0 → 37.0 | -4.0 | 36.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Alex DeBrincat | 1+ points | 12h → 6h | 63.0 → 56.0 | -7.0 | 55.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Lucas Raymond | 1+ points | 12h → 6h | 65.0 → 58.0 | -7.0 | 58.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Filip Forsberg | 1+ points | 12h → 6h | 70.0 → 65.0 | -5.0 | 66.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Jonathan Marchessault | 1+ points | 12h → 6h | 52.0 → 46.0 | -6.0 | 44.0 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Ryan O'Reilly | 1+ points | 12h → 6h | 67.0 → 62.0 | -5.0 | 62.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Steven Stamkos | 1+ points | 12h → 6h | 67.0 → 60.0 | -7.0 | 62.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | DET @ NSH | Steven Stamkos | 2+ points | 12h → 6h | 28.0 → 24.0 | -4.0 | 25.0 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NYI @ BOS | Charlie McAvoy | 1+ assists | 12h → 6h | 53.0 → 47.0 | -6.0 | 48.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NYI @ BOS | David Pastrnak | 1+ assists | 12h → 6h | 58.0 → 53.0 | -5.0 | 54.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NYI @ BOS | JJ Peterka | 1+ assists | 12h → 6h | 40.0 → 35.0 | -5.0 | 35.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NYI @ BOS | JJ Peterka | 1+ goals | 12h → 6h | 31.0 → 27.0 | -4.0 | 29.3 | Market moving away from model (edge growing) |
+| 12-26 07:08 | NYI @ BOS | Charlie McAvoy | 1+ points | 12h → 6h | 59.0 → 55.0 | -4.0 | 55.4 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NYI @ BOS | David Pastrnak | 1+ points | 12h → 6h | 78.0 → 73.0 | -5.0 | 67.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NYI @ BOS | David Pastrnak | 4+ points | 12h → 6h | 13.0 → 6.0 | -7.0 | 3.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NYI @ BOS | JJ Peterka | 1+ points | 12h → 6h | 59.0 → 54.0 | -5.0 | 54.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NYI @ BOS | Morgan Geekie | 1+ points | 12h → 6h | 62.0 → 56.0 | -6.0 | 55.9 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NYI @ BOS | Morgan Geekie | 2+ points | 12h → 6h | 24.0 → 18.0 | -6.0 | 21.8 | Market moving away from model (edge growing) |
+| 12-26 07:08 | NJ @ BUF | Jack Quinn | 1+ assists | 12h → 6h | 47.0 → 41.0 | -6.0 | 35.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Jack Quinn | 2+ assists | 12h → 6h | 17.0 → 12.0 | -5.0 | 8.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Rasmus Dahlin | 1+ assists | 12h → 6h | 60.0 → 52.0 | -8.0 | 54.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Rasmus Dahlin | 2+ assists | 12h → 6h | 23.0 → 19.0 | -4.0 | 17.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Tage Thompson | 1+ assists | 12h → 6h | 47.0 → 43.0 | -4.0 | 42.5 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Zach Benson | 1+ assists | 12h → 6h | 52.0 → 46.0 | -6.0 | 49.8 | Market moving away from model (edge growing) |
+| 12-26 07:08 | NJ @ BUF | Arseny Gritsyuk | 1+ assists | 12h → 6h | 38.0 → 33.0 | -5.0 | 38.5 | Market moving away from model (edge growing) |
+| 12-26 07:08 | NJ @ BUF | Connor Brown | 1+ assists | 12h → 6h | 39.0 → 33.0 | -6.0 | 32.5 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Luke Evangelista | 1+ assists | 12h → 6h | 37.0 → 33.0 | -4.0 | 36.9 | Market moving away from model (edge growing) |
+| 12-26 07:08 | NJ @ BUF | Luke Hughes | 1+ assists | 12h → 6h | 49.0 → 41.0 | -8.0 | 40.2 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Nico Hischier | 1+ assists | 12h → 6h | 43.0 → 39.0 | -4.0 | 39.5 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Timo Meier | 1+ assists | 12h → 6h | 40.0 → 34.0 | -6.0 | 34.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Jack Quinn | 1+ goals | 12h → 6h | 35.0 → 31.0 | -4.0 | 32.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Jack Quinn | 1+ points | 12h → 6h | 65.0 → 59.0 | -6.0 | 57.4 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Jack Quinn | 3+ points | 12h → 6h | 13.0 → 9.0 | -4.0 | 5.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Rasmus Dahlin | 1+ points | 12h → 6h | 67.0 → 63.0 | -4.0 | 65.1 | Market moving away from model (edge growing) |
+| 12-26 07:08 | NJ @ BUF | Rasmus Dahlin | 2+ points | 12h → 6h | 31.0 → 27.0 | -4.0 | 28.2 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Tage Thompson | 1+ points | 12h → 6h | 72.0 → 65.0 | -7.0 | 63.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Tage Thompson | 2+ points | 12h → 6h | 34.0 → 30.0 | -4.0 | 28.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Zach Benson | 1+ points | 12h → 6h | 67.0 → 62.0 | -5.0 | 66.4 | Market moving away from model (edge growing) |
+| 12-26 07:08 | NJ @ BUF | Arseny Gritsyuk | 1+ points | 12h → 6h | 54.0 → 48.0 | -6.0 | 55.1 | Market moving away from model (edge growing) |
+| 12-26 07:08 | NJ @ BUF | Connor Brown | 1+ points | 12h → 6h | 56.0 → 52.0 | -4.0 | 54.3 | Market moving away from model (edge growing) |
+| 12-26 07:08 | NJ @ BUF | Luke Hughes | 1+ points | 12h → 6h | 60.0 → 53.0 | -7.0 | 52.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | NJ @ BUF | Nico Hischier | 1+ points | 12h → 6h | 64.0 → 59.0 | -5.0 | 61.8 | Market moving away from model (edge growing) |
+| 12-26 07:08 | NJ @ BUF | Timo Meier | 1+ points | 12h → 6h | 59.0 → 55.0 | -4.0 | 58.8 | Market moving away from model (edge growing) |
+| 12-26 07:08 | PIT @ CAR | Andrei Svechnikov | 1+ assists | 12h → 6h | 57.0 → 41.0 | -16.0 | 35.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Andrei Svechnikov | 2+ assists | 12h → 6h | 32.0 → 12.0 | -20.0 | 7.2 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Jackson Blake | 1+ assists | 12h → 6h | 59.0 → 42.0 | -17.0 | 42.4 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Jackson Blake | 2+ assists | 12h → 6h | 34.0 → 13.0 | -21.0 | 10.5 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Nikolaj Ehlers | 1+ assists | 12h → 6h | 61.0 → 40.0 | -21.0 | 43.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Nikolaj Ehlers | 2+ assists | 12h → 6h | 30.0 → 11.0 | -19.0 | 11.0 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Erik Karlsson | 1+ assists | 12h → 6h | 61.0 → 41.0 | -20.0 | 44.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Erik Karlsson | 2+ assists | 12h → 6h | 32.0 → 10.0 | -22.0 | 9.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Evgeni Malkin | 1+ assists | 12h → 6h | 60.0 → 39.0 | -21.0 | 40.2 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Evgeni Malkin | 2+ assists | 12h → 6h | 30.0 → 12.0 | -18.0 | 10.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Andrei Svechnikov | 1+ goals | 12h → 6h | 40.0 → 34.0 | -6.0 | 32.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Evgeni Malkin | 1+ goals | 12h → 6h | 27.0 → 23.0 | -4.0 | 24.0 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Andrei Svechnikov | 1+ points | 12h → 6h | 74.0 → 63.0 | -11.0 | 57.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Andrei Svechnikov | 2+ points | 12h → 6h | 99.0 → 26.0 | -73.0 | 21.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Andrei Svechnikov | 3+ points | 12h → 6h | 26.0 → 7.0 | -19.0 | 4.9 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Jackson Blake | 1+ points | 12h → 6h | 76.0 → 61.0 | -15.0 | 64.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Jackson Blake | 2+ points | 12h → 6h | 99.0 → 25.0 | -74.0 | 24.5 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Jackson Blake | 3+ points | 12h → 6h | 30.0 → 8.0 | -22.0 | 7.4 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Nikolaj Ehlers | 1+ points | 12h → 6h | 72.0 → 57.0 | -15.0 | 58.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Nikolaj Ehlers | 2+ points | 12h → 6h | 42.0 → 23.0 | -19.0 | 21.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Nikolaj Ehlers | 3+ points | 12h → 6h | 24.0 → 6.0 | -18.0 | 5.9 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Erik Karlsson | 1+ points | 12h → 6h | 66.0 → 49.0 | -17.0 | 51.5 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Erik Karlsson | 2+ points | 12h → 6h | 30.0 → 14.0 | -16.0 | 15.4 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Evgeni Malkin | 1+ points | 12h → 6h | 72.0 → 57.0 | -15.0 | 56.0 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Evgeni Malkin | 2+ points | 12h → 6h | 36.0 → 23.0 | -13.0 | 22.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | PIT @ CAR | Evgeni Malkin | 3+ points | 12h → 6h | 19.0 → 7.0 | -12.0 | 4.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ MTL | Dylan Larkin | 1+ assists | 12h → 6h | 46.0 → 38.0 | -8.0 | 35.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ MTL | Dylan Larkin | 2+ assists | 12h → 6h | 15.0 → 10.0 | -5.0 | 7.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ MTL | Nick Suzuki | 1+ assists | 12h → 6h | 76.0 → 54.0 | -22.0 | 51.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ MTL | Nick Suzuki | 2+ assists | 12h → 6h | 41.0 → 20.0 | -21.0 | 17.5 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ MTL | Nick Suzuki | 3+ assists | 12h → 6h | 99.0 → 6.0 | -93.0 | 3.9 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ MTL | Dylan Larkin | 1+ goals | 12h → 6h | 36.0 → 32.0 | -4.0 | 35.0 | Market moving away from model (edge growing) |
+| 12-26 07:08 | TOR @ MTL | Dylan Larkin | 1+ points | 12h → 6h | 65.0 → 59.0 | -6.0 | 59.4 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ MTL | Dylan Larkin | 2+ points | 12h → 6h | 30.0 → 23.0 | -7.0 | 20.5 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ MTL | Nick Suzuki | 1+ points | 12h → 6h | 81.0 → 69.0 | -12.0 | 65.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ MTL | Nick Suzuki | 2+ points | 12h → 6h | 99.0 → 34.0 | -65.0 | 33.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ MTL | Nick Suzuki | 3+ points | 12h → 6h | 32.0 → 12.0 | -20.0 | 9.2 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Bobby Brink | 1+ assists | 12h → 6h | 35.0 → 27.0 | -8.0 | 25.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Blake Coleman | 1+ assists | 12h → 6h | 35.0 → 28.0 | -7.0 | 28.2 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Joel Eriksson Ek | 1+ assists | 12h → 6h | 52.0 → 45.0 | -7.0 | 36.0 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Joel Eriksson Ek | 2+ assists | 12h → 6h | 20.0 → 13.0 | -7.0 | 8.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kirill Kaprizov | 1+ assists | 12h → 6h | 77.0 → 56.0 | -21.0 | 54.9 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kirill Kaprizov | 2+ assists | 12h → 6h | 41.0 → 23.0 | -18.0 | 22.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kirill Kaprizov | 3+ assists | 12h → 6h | 29.0 → 7.0 | -22.0 | 7.0 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Matt Boldy | 1+ assists | 12h → 6h | 75.0 → 51.0 | -24.0 | 51.9 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Matt Boldy | 2+ assists | 12h → 6h | 39.0 → 18.0 | -21.0 | 16.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Matt Boldy | 3+ assists | 12h → 6h | 99.0 → 6.0 | -93.0 | 5.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Quinn Hughes | 1+ assists | 12h → 6h | 81.0 → 64.0 | -17.0 | 65.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Quinn Hughes | 2+ assists | 12h → 6h | 99.0 → 26.0 | -73.0 | 23.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Quinn Hughes | 3+ assists | 12h → 6h | 32.0 → 9.0 | -23.0 | 6.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kyle Connor | 1+ assists | 12h → 6h | 64.0 → 41.0 | -23.0 | 41.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kyle Connor | 2+ assists | 12h → 6h | 33.0 → 11.0 | -22.0 | 10.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Morgan Barron | 1+ assists | 12h → 6h | 47.0 → 21.0 | -26.0 | 17.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Joel Eriksson Ek | 1+ goals | 12h → 6h | 35.0 → 31.0 | -4.0 | 30.0 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kirill Kaprizov | 1+ goals | 12h → 6h | 47.0 → 43.0 | -4.0 | 39.4 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Bobby Brink | 1+ points | 12h → 6h | 46.0 → 38.0 | -8.0 | 41.5 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Bobby Brink | 2+ points | 12h → 6h | 15.0 → 11.0 | -4.0 | 10.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Blake Coleman | 1+ points | 12h → 6h | 50.0 → 46.0 | -4.0 | 49.2 | Market moving away from model (edge growing) |
+| 12-26 07:08 | WPG @ MIN | Blake Coleman | 2+ points | 12h → 6h | 18.0 → 14.0 | -4.0 | 13.8 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Joel Eriksson Ek | 1+ points | 12h → 6h | 67.0 → 60.0 | -7.0 | 53.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Joel Eriksson Ek | 2+ points | 12h → 6h | 32.0 → 26.0 | -6.0 | 20.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Joel Eriksson Ek | 3+ points | 12h → 6h | 14.0 → 9.0 | -5.0 | 6.3 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kirill Kaprizov | 1+ points | 12h → 6h | 82.0 → 76.0 | -6.0 | 71.4 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kirill Kaprizov | 2+ points | 12h → 6h | 49.0 → 41.0 | -8.0 | 39.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kirill Kaprizov | 3+ points | 12h → 6h | 25.0 → 17.0 | -8.0 | 16.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kirill Kaprizov | 4+ points | 12h → 6h | 99.0 → 8.0 | -91.0 | 6.0 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Matt Boldy | 1+ points | 12h → 6h | 77.0 → 71.0 | -6.0 | 68.0 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Matt Boldy | 2+ points | 12h → 6h | 41.0 → 34.0 | -7.0 | 32.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Matt Boldy | 3+ points | 12h → 6h | 21.0 → 15.0 | -6.0 | 11.5 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Quinn Hughes | 1+ points | 12h → 6h | 78.0 → 69.0 | -9.0 | 69.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Quinn Hughes | 2+ points | 12h → 6h | 41.0 → 34.0 | -7.0 | 32.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Quinn Hughes | 3+ points | 12h → 6h | 20.0 → 12.0 | -8.0 | 9.7 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kyle Connor | 1+ points | 12h → 6h | 71.0 → 62.0 | -9.0 | 62.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kyle Connor | 2+ points | 12h → 6h | 34.0 → 29.0 | -5.0 | 27.1 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Kyle Connor | 3+ points | 12h → 6h | 16.0 → 11.0 | -5.0 | 10.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | WPG @ MIN | Morgan Barron | 1+ points | 12h → 6h | 41.0 → 34.0 | -7.0 | 38.1 | Market moving away from model (edge growing) |
+| 12-26 07:08 | WPG @ MIN | Morgan Barron | 2+ points | 12h → 6h | 14.0 → 9.0 | -5.0 | 7.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ ORL | Desmond Bane | 3+ threes | 12h → 6h | 62.0 → 66.0 | +4.0 | 71.2 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ ORL | Desmond Bane | 4+ threes | 12h → 6h | 42.0 → 46.0 | +4.0 | 53.6 | Market moving toward model (edge shrinking) |
+| 12-26 07:08 | TOR @ ORL | Desmond Bane | 5+ threes | 12h → 6h | 24.0 → 28.0 | +4.0 | 33.3 | Market moving toward model (edge shrinking) |
 | 12-26 06:12 | TB @ FLA | Jake Guentzel | 1+ assists | 12h → 6h | 60.0 → 42.0 | -18.0 | 39.1 | Market moving toward model (edge shrinking) |
 | 12-26 06:12 | TB @ FLA | Jake Guentzel | 2+ assists | 12h → 6h | 33.0 → 11.0 | -22.0 | 7.6 | Market moving toward model (edge shrinking) |
 | 12-26 06:12 | TB @ FLA | Nikita Kucherov | 1+ assists | 12h → 6h | 61.0 → 57.0 | -4.0 | 53.6 | Market moving toward model (edge shrinking) |
