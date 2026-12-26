@@ -1,40 +1,128 @@
 # Injury news vs line moves
 
-Updated 2026-12-26 02:11 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-26 03:08 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 30+ points | over ↓ | 11% | 11% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 25+ points | over ↓ | 27% | 27% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 20+ points | over ↓ | 50% | 50% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 15+ points | over ↓ | 74% | 74% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 10+ points | over ↓ | 91% | 91% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 8+ rebounds | over ↓ | 36% | 36% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ rebounds | over ↓ | 61% | 61% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ rebounds | over ↓ | 85% | 85% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 10+ rebounds | over ↓ | 17% | 17% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ assists | over ↓ | 14% | 14% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 2+ assists | over ↓ | 54% | 54% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ threes | over ↓ | 13% | 13% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 5+ threes | over ↓ | 24% | 24% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ threes | over ↓ | 42% | 42% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 3+ threes | over ↓ | 62% | 62% | +0 | just seen |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 2+ threes | over ↓ | 81% | 81% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 15+ points | over ↓ | 3% | 3% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 10+ points | over ↓ | 16% | 16% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 5+ points | over ↓ | 55% | 55% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 20+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 15+ points | over ↓ | 26% | 26% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 10+ points | over ↓ | 57% | 57% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 25+ points | over ↓ | 22% | 22% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 20+ points | over ↓ | 45% | 45% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 15+ points | over ↓ | 71% | 71% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 10+ points | over ↓ | 90% | 90% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 25+ points | over ↓ | 13% | 13% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 20+ points | over ↓ | 32% | 32% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 15+ points | over ↓ | 60% | 60% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 10+ points | over ↓ | 86% | 86% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 25+ points | over ↓ | 8% | 8% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 20+ points | over ↓ | 24% | 24% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 15+ points | over ↓ | 52% | 52% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 10+ points | over ↓ | 81% | 81% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 5+ points | over ↓ | 87% | 87% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 20+ points | over ↓ | 7% | 7% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 15+ points | over ↓ | 23% | 23% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 10+ points | over ↓ | 53% | 53% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 12+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 8+ rebounds | over ↓ | 35% | 35% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 6+ rebounds | over ↓ | 59% | 59% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 4+ rebounds | over ↓ | 84% | 84% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 10+ rebounds | over ↓ | 17% | 17% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 8+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 6+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ rebounds | over ↓ | 48% | 48% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ rebounds | over ↓ | 83% | 83% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 8+ rebounds | over ↓ | 38% | 38% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 6+ rebounds | over ↓ | 65% | 65% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ rebounds | over ↓ | 88% | 88% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 10+ rebounds | over ↓ | 19% | 19% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 8+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 6+ rebounds | over ↓ | 25% | 25% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 4+ rebounds | over ↓ | 57% | 57% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 2+ rebounds | over ↓ | 88% | 88% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 8+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 6+ rebounds | over ↓ | 32% | 32% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 4+ rebounds | over ↓ | 64% | 64% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 8+ rebounds | over ↓ | 39% | 39% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 6+ rebounds | over ↓ | 62% | 62% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 4+ rebounds | over ↓ | 85% | 85% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 12+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 10+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 8+ assists | over ↓ | 24% | 24% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 6+ assists | over ↓ | 51% | 51% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 4+ assists | over ↓ | 81% | 81% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 2+ assists | over ↓ | 98% | 98% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ assists | over ↓ | 18% | 18% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 2+ assists | over ↓ | 61% | 61% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 6+ assists | over ↓ | 4% | 4% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ assists | over ↓ | 14% | 14% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ assists | over ↓ | 55% | 55% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 8+ assists | over ↓ | 8% | 8% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 6+ assists | over ↓ | 26% | 26% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 4+ assists | over ↓ | 59% | 59% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 2+ assists | over ↓ | 90% | 90% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 4+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 2+ assists | over ↓ | 33% | 33% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 6+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 4+ assists | over ↓ | 26% | 26% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 2+ assists | over ↓ | 69% | 69% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 5+ threes | over ↓ | 5% | 5% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ threes | over ↓ | 11% | 11% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 3+ threes | over ↓ | 25% | 25% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ threes | over ↓ | 49% | 49% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 1+ threes | over ↓ | 79% | 79% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 5+ threes | over ↓ | 19% | 19% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ threes | over ↓ | 35% | 35% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 3+ threes | over ↓ | 59% | 59% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 2+ threes | over ↓ | 78% | 78% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 1+ threes | over ↓ | 94% | 94% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 4+ threes | over ↓ | 14% | 14% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 3+ threes | over ↓ | 31% | 31% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 2+ threes | over ↓ | 56% | 56% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 1+ threes | over ↓ | 84% | 84% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 5+ threes | over ↓ | 2% | 2% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 4+ threes | over ↓ | 5% | 5% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 3+ threes | over ↓ | 15% | 15% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 2+ threes | over ↓ | 35% | 35% | +0 | just seen |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 1+ threes | over ↓ | 69% | 69% | +0 | just seen |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 30+ points | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 25+ points | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 20+ points | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 15+ points | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 10+ points | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 8+ rebounds | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ rebounds | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ rebounds | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 10+ rebounds | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ assists | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 2+ assists | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ threes | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 5+ threes | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ threes | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 3+ threes | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 2+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 20+ points | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 15+ points | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 10+ points | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 15+ points | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 10+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 5+ points | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 20+ points | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 20+ points | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 15+ points | over ↓ | 41% | 40% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 10+ points | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 20+ points | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 15+ points | over ↓ | 21% | 22% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 10+ points | over ↓ | 55% | 56% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 20+ points | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 15+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 10+ points | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 20+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 15+ points | over ↓ | 42% | 43% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 10+ points | over ↓ | 72% | 73% | +1 | **NOT PRICED YET** |
@@ -53,9 +141,9 @@ Updated 2026-12-26 02:11 PT. Status changes in the last 48h for star prop player
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 6+ rebounds | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 4+ rebounds | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 2+ rebounds | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 16+ rebounds | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 14+ rebounds | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 12+ rebounds | over ↓ | 44% | 45% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 16+ rebounds | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 14+ rebounds | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 12+ rebounds | over ↓ | 44% | 43% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 10+ rebounds | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 8+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 8+ rebounds | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
