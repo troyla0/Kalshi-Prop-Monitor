@@ -1,11 +1,126 @@
 # Injury news vs line moves
 
-Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-26 09:10 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 25+ points | over ↑ | 23% | 23% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 20+ points | over ↑ | 47% | 47% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 15+ points | over ↑ | 73% | 73% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 10+ points | over ↑ | 93% | 93% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 5+ points | over ↑ | 95% | 95% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 20+ points | over ↑ | 15% | 15% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 15+ points | over ↑ | 41% | 41% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 10+ points | over ↑ | 72% | 72% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 25+ points | over ↑ | 30% | 30% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 20+ points | over ↑ | 55% | 55% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 15+ points | over ↑ | 80% | 80% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 10+ points | over ↑ | 95% | 95% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 6+ rebounds | over ↑ | 7% | 7% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 4+ rebounds | over ↑ | 29% | 29% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 2+ rebounds | over ↑ | 74% | 74% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 8+ rebounds | over ↑ | 46% | 46% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 6+ rebounds | over ↑ | 72% | 72% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 4+ rebounds | over ↑ | 92% | 92% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 2+ rebounds | over ↑ | 98% | 98% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 8+ rebounds | over ↑ | 44% | 44% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 6+ rebounds | over ↑ | 73% | 73% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 4+ rebounds | over ↑ | 92% | 92% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 10+ rebounds | over ↑ | 23% | 23% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 8+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 8+ assists | over ↑ | 59% | 59% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 6+ assists | over ↑ | 83% | 83% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 4+ assists | over ↑ | 95% | 95% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 12+ assists | over ↑ | 17% | 17% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 10+ assists | over ↑ | 35% | 35% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 4+ assists | over ↑ | 13% | 13% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 2+ assists | over ↑ | 54% | 54% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 6+ assists | over ↑ | 19% | 19% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 4+ assists | over ↑ | 49% | 49% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 2+ assists | over ↑ | 86% | 86% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 5+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 4+ threes | over ↑ | 19% | 19% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 3+ threes | over ↑ | 41% | 41% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 2+ threes | over ↑ | 67% | 67% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 1+ threes | over ↑ | 90% | 90% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 4+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 3+ threes | over ↑ | 17% | 17% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 2+ threes | over ↑ | 45% | 45% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 1+ threes | over ↑ | 74% | 74% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 4+ threes | over ↑ | 7% | 7% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 3+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 2+ threes | over ↑ | 35% | 35% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 1+ threes | over ↑ | 71% | 71% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 25+ points | over ↑ | 23% | 23% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 20+ points | over ↑ | 47% | 47% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 15+ points | over ↑ | 73% | 73% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 10+ points | over ↑ | 93% | 93% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 5+ points | over ↑ | 95% | 95% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 20+ points | over ↑ | 15% | 15% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 15+ points | over ↑ | 41% | 41% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 10+ points | over ↑ | 72% | 72% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 25+ points | over ↑ | 30% | 30% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 20+ points | over ↑ | 55% | 55% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 15+ points | over ↑ | 80% | 80% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 10+ points | over ↑ | 95% | 95% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 30+ points | over ↑ | 26% | 26% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 25+ points | over ↑ | 45% | 45% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 20+ points | over ↑ | 70% | 70% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 15+ points | over ↑ | 91% | 91% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 16+ rebounds | over ↑ | 17% | 17% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 6+ rebounds | over ↑ | 7% | 7% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 4+ rebounds | over ↑ | 29% | 29% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 2+ rebounds | over ↑ | 74% | 74% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 8+ rebounds | over ↑ | 46% | 46% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 6+ rebounds | over ↑ | 72% | 72% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 4+ rebounds | over ↑ | 92% | 92% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 2+ rebounds | over ↑ | 98% | 98% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 8+ rebounds | over ↑ | 44% | 44% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 6+ rebounds | over ↑ | 73% | 73% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 4+ rebounds | over ↑ | 92% | 92% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 10+ rebounds | over ↑ | 23% | 23% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 8+ rebounds | over ↑ | 87% | 87% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 6+ rebounds | over ↑ | 96% | 96% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 14+ rebounds | over ↑ | 30% | 30% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 12+ rebounds | over ↑ | 48% | 48% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 10+ rebounds | over ↑ | 71% | 71% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 8+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 8+ assists | over ↑ | 59% | 59% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 6+ assists | over ↑ | 83% | 83% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 4+ assists | over ↑ | 95% | 95% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 12+ assists | over ↑ | 17% | 17% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 10+ assists | over ↑ | 35% | 35% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 4+ assists | over ↑ | 13% | 13% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 2+ assists | over ↑ | 54% | 54% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 6+ assists | over ↑ | 19% | 19% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 4+ assists | over ↑ | 49% | 49% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 2+ assists | over ↑ | 86% | 86% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 6+ assists | over ↑ | 8% | 8% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 4+ assists | over ↑ | 29% | 29% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 2+ assists | over ↑ | 77% | 77% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 5+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 4+ threes | over ↑ | 19% | 19% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 3+ threes | over ↑ | 41% | 41% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 2+ threes | over ↑ | 67% | 67% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 1+ threes | over ↑ | 90% | 90% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 4+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 3+ threes | over ↑ | 17% | 17% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 2+ threes | over ↑ | 45% | 45% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 1+ threes | over ↑ | 74% | 74% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 4+ threes | over ↑ | 7% | 7% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 3+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 2+ threes | over ↑ | 35% | 35% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 1+ threes | over ↑ | 71% | 71% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 4+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 3+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 2+ threes | over ↑ | 17% | 17% | +0 | just seen |
+| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 1+ threes | over ↑ | 45% | 45% | +0 | just seen |
 | 12-26 07:08 | VGK @ SJ | Michael Misa (SJ, prop): Active → Day-To-Day | Michael Misa 2+ goals | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
 | 12-26 07:08 | VGK @ SJ | Michael Misa (SJ, prop): Active → Day-To-Day | Michael Misa 1+ goals | over ↓ | 20% | 17% | -3 | priced in |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 375+ passing yards | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
@@ -13,7 +128,7 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 325+ passing yards | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 300+ passing yards | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 275+ passing yards | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 250+ passing yards | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 250+ passing yards | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 225+ passing yards | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 200+ passing yards | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 175+ passing yards | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
@@ -30,7 +145,7 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 70+ rushing yards | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 60+ rushing yards | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 50+ rushing yards | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 45+ rushing yards | over ↓ | 52% | 53% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 45+ rushing yards | over ↓ | 52% | 54% | +2 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 40+ rushing yards | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 30+ rushing yards | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 25+ rushing yards | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
@@ -38,10 +153,10 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 110+ rushing yards | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 100+ rushing yards | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 90+ rushing yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 80+ rushing yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 70+ rushing yards | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 60+ rushing yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 50+ rushing yards | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 80+ rushing yards | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 70+ rushing yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 60+ rushing yards | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 50+ rushing yards | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 40+ rushing yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 30+ rushing yards | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 25+ rushing yards | over ↓ | 67% | 66% | -1 | **NOT PRICED YET** |
@@ -49,8 +164,8 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 30+ receiving yards | over ↓ | 20% | 15% | -5 | priced in |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 25+ receiving yards | over ↓ | 21% | 20% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 20+ receiving yards | over ↓ | 21% | 25% | +4 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 15+ receiving yards | over ↓ | 34% | 26% | -8 | priced in |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 10+ receiving yards | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 15+ receiving yards | over ↓ | 34% | 28% | -6 | priced in |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 10+ receiving yards | over ↓ | 30% | 31% | +1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 25+ receiving yards | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 20+ receiving yards | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 15+ receiving yards | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
@@ -67,16 +182,16 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 80+ receiving yards | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 70+ receiving yards | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 60+ receiving yards | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 50+ receiving yards | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 50+ receiving yards | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 40+ receiving yards | over ↓ | 63% | 63% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 30+ receiving yards | over ↓ | 74% | 75% | +1 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 25+ receiving yards | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 25+ receiving yards | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 20+ receiving yards | over ↓ | 85% | 86% | +1 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 110+ receiving yards | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 110+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 100+ receiving yards | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 50+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 40+ receiving yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 30+ receiving yards | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 30+ receiving yards | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 25+ receiving yards | over ↓ | 30% | 28% | -2 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 20+ receiving yards | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 15+ receiving yards | over ↓ | 48% | 47% | -1 | **NOT PRICED YET** |
@@ -86,13 +201,13 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 70+ receiving yards | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 60+ receiving yards | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 50+ receiving yards | over ↓ | 51% | 52% | +1 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 40+ receiving yards | over ↓ | 63% | 62% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 40+ receiving yards | over ↓ | 63% | 64% | +1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 30+ receiving yards | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 25+ receiving yards | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 20+ receiving yards | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 20+ receiving yards | over ↓ | 83% | 84% | +1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 15+ receiving yards | over ↓ | 89% | 88% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 110+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 100+ receiving yards | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 100+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 5+ receptions | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 4+ receptions | over ↓ | 10% | 7% | -3 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 3+ receptions | over ↓ | 10% | 5% | -5 | priced in |
@@ -101,21 +216,21 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 6+ receptions | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 5+ receptions | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 4+ receptions | over ↓ | 29% | 27% | -2 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 3+ receptions | over ↓ | 50% | 48% | -2 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 3+ receptions | over ↓ | 50% | 47% | -3 | priced in |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 2+ receptions | over ↓ | 72% | 70% | -2 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 9+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 8+ receptions | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 7+ receptions | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 6+ receptions | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 5+ receptions | over ↓ | 52% | 53% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 6+ receptions | over ↓ | 35% | 36% | +1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 5+ receptions | over ↓ | 52% | 54% | +2 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 4+ receptions | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 3+ receptions | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 3+ receptions | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 2+ receptions | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 11+ receptions | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 10+ receptions | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 6+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 5+ receptions | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 4+ receptions | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 5+ receptions | over ↓ | 8% | 5% | -3 | priced in |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 4+ receptions | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 3+ receptions | over ↓ | 28% | 26% | -2 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 2+ receptions | over ↓ | 53% | 51% | -2 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 4+ receptions | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
@@ -129,34 +244,34 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 5+ receptions | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 4+ receptions | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 3+ receptions | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 2+ receptions | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 2+ receptions | over ↓ | 89% | 90% | +1 | **NOT PRICED YET** |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 10+ receptions | over ↓ | 5% | 3% | -2 | **NOT PRICED YET** |
 | 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ points | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ points | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
 | 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ goals | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ goals | over ↓ | 27% | 24% | -3 | priced in |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ assists | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ goals | over ↓ | 27% | 23% | -4 | priced in |
+| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ assists | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ assists | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
-| 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 2+ points | over ↓ | 15% | 12% | -3 | priced in |
+| 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 2+ points | over ↓ | 15% | 11% | -4 | priced in |
 | 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 1+ points | over ↓ | 46% | 40% | -6 | priced in |
 | 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 2+ goals | over ↓ | 3% | 6% | +3 | **NOT PRICED YET** |
 | 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 1+ goals | over ↓ | 23% | 19% | -4 | priced in |
 | 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 1+ assists | over ↓ | 26% | 24% | -2 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 15+ points | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 15+ points | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 10+ points | over ↓ | 16% | 17% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 5+ points | over ↓ | 55% | 56% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 20+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 15+ points | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 10+ points | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 25+ points | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 25+ points | over ↓ | 22% | 24% | +2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 20+ points | over ↓ | 45% | 47% | +2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 15+ points | over ↓ | 71% | 73% | +2 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 10+ points | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 10+ points | over ↓ | 90% | 92% | +2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 25+ points | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 20+ points | over ↓ | 32% | 33% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 15+ points | over ↓ | 60% | 61% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 10+ points | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 25+ points | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 25+ points | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 20+ points | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 15+ points | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 10+ points | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
@@ -165,18 +280,18 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 15+ points | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 10+ points | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 12+ rebounds | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 8+ rebounds | over ↓ | 35% | 32% | -3 | priced in |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 8+ rebounds | over ↓ | 35% | 31% | -4 | priced in |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 6+ rebounds | over ↓ | 59% | 56% | -3 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 4+ rebounds | over ↓ | 84% | 82% | -2 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 10+ rebounds | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 4+ rebounds | over ↓ | 84% | 81% | -3 | priced in |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 10+ rebounds | over ↓ | 17% | 15% | -2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 8+ rebounds | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 6+ rebounds | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ rebounds | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ rebounds | over ↓ | 48% | 49% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ rebounds | over ↓ | 83% | 84% | +1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 8+ rebounds | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 6+ rebounds | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 8+ rebounds | over ↓ | 38% | 36% | -2 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 6+ rebounds | over ↓ | 65% | 63% | -2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ rebounds | over ↓ | 88% | 87% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 10+ rebounds | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 10+ rebounds | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 8+ rebounds | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 6+ rebounds | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 4+ rebounds | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
@@ -185,11 +300,11 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 6+ rebounds | over ↓ | 32% | 30% | -2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 4+ rebounds | over ↓ | 64% | 62% | -2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 2+ rebounds | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 8+ rebounds | over ↓ | 39% | 32% | -7 | priced in |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 8+ rebounds | over ↓ | 39% | 31% | -8 | priced in |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 6+ rebounds | over ↓ | 62% | 56% | -6 | priced in |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 4+ rebounds | over ↓ | 85% | 81% | -4 | priced in |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 12+ rebounds | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 10+ rebounds | over ↓ | 20% | 16% | -4 | priced in |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 12+ rebounds | over ↓ | 9% | 6% | -3 | priced in |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 10+ rebounds | over ↓ | 20% | 15% | -5 | priced in |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 8+ assists | over ↓ | 24% | 22% | -2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 6+ assists | over ↓ | 51% | 49% | -2 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 4+ assists | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
@@ -198,33 +313,33 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ assists | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 2+ assists | over ↓ | 61% | 62% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 6+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ assists | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ assists | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ assists | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 8+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 6+ assists | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 4+ assists | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 2+ assists | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 4+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 2+ assists | over ↓ | 33% | 34% | +1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 6+ assists | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 4+ assists | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Yves Missi 2+ assists | over ↓ | 33% | 37% | +4 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 6+ assists | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 4+ assists | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 2+ assists | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 5+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Derik Queen 2+ assists | over ↓ | 69% | 68% | -1 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 5+ threes | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 4+ threes | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 3+ threes | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ threes | over ↓ | 49% | 51% | +2 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 3+ threes | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 2+ threes | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Saddiq Bey 1+ threes | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 5+ threes | over ↓ | 19% | 20% | +1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ threes | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 4+ threes | over ↓ | 35% | 36% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 3+ threes | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 2+ threes | over ↓ | 78% | 80% | +2 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 2+ threes | over ↓ | 78% | 79% | +1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Michael Porter Jr. 1+ threes | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 4+ threes | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 3+ threes | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 2+ threes | over ↓ | 56% | 55% | -1 | **NOT PRICED YET** |
-| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 1+ threes | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jalen Green 1+ threes | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 5+ threes | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 4+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-26 03:08 | NO @ BKN | Zion Williamson (NO, prop): Out → Active | Jeremiah Fears 3+ threes | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
@@ -233,100 +348,100 @@ Updated 2026-12-26 08:08 PT. Status changes in the last 48h for star prop player
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 30+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 25+ points | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 20+ points | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 15+ points | over ↓ | 74% | 75% | +1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 15+ points | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 10+ points | over ↓ | 91% | 92% | +1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 8+ rebounds | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ rebounds | over ↓ | 61% | 63% | +2 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ rebounds | over ↓ | 85% | 87% | +2 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 10+ rebounds | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ assists | over ↓ | 14% | 15% | +1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 2+ assists | over ↓ | 54% | 55% | +1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 6+ threes | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 5+ threes | over ↓ | 24% | 25% | +1 | **NOT PRICED YET** |
 | 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 4+ threes | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 3+ threes | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
-| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 2+ threes | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 3+ threes | over ↓ | 62% | 63% | +1 | **NOT PRICED YET** |
+| 12-26 02:11 | IND @ UTAH | Lauri Markkanen (UTAH, prop): Active → Day-To-Day | Lauri Markkanen 2+ threes | over ↓ | 81% | 83% | +2 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 20+ points | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 15+ points | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 10+ points | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 15+ points | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 10+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 5+ points | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 20+ points | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 15+ points | over ↓ | 41% | 40% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 10+ points | over ↓ | 67% | 68% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 15+ points | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 10+ points | over ↓ | 21% | 20% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 5+ points | over ↓ | 62% | 60% | -2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 20+ points | over ↓ | 17% | 15% | -2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 15+ points | over ↓ | 41% | 39% | -2 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 10+ points | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 20+ points | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 20+ points | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 15+ points | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 10+ points | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 20+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 15+ points | over ↓ | 42% | 44% | +2 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 10+ points | over ↓ | 72% | 75% | +3 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 30+ points | over ↓ | 23% | 24% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 25+ points | over ↓ | 49% | 48% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 20+ points | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 30+ points | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 25+ points | over ↓ | 49% | 47% | -2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 20+ points | over ↓ | 72% | 73% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 15+ points | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 6+ rebounds | over ↓ | 12% | 10% | -2 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ rebounds | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 2+ rebounds | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 8+ rebounds | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 6+ rebounds | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 4+ rebounds | over ↓ | 38% | 39% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 2+ rebounds | over ↓ | 76% | 78% | +2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 8+ rebounds | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 6+ rebounds | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 4+ rebounds | over ↓ | 38% | 36% | -2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Sidy Cissoko 2+ rebounds | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 8+ rebounds | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 6+ rebounds | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 6+ rebounds | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 4+ rebounds | over ↓ | 53% | 54% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 2+ rebounds | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 16+ rebounds | over ↓ | 16% | 13% | -3 | priced in |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 14+ rebounds | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 12+ rebounds | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 10+ rebounds | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 8+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 8+ rebounds | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 6+ rebounds | over ↓ | 34% | 36% | +2 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ rebounds | over ↓ | 67% | 69% | +2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 2+ rebounds | over ↓ | 86% | 88% | +2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 16+ rebounds | over ↓ | 16% | 11% | -5 | priced in |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 14+ rebounds | over ↓ | 27% | 25% | -2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 12+ rebounds | over ↓ | 44% | 41% | -3 | priced in |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 10+ rebounds | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 8+ rebounds | over ↓ | 82% | 81% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 8+ rebounds | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 6+ rebounds | over ↓ | 34% | 37% | +3 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ rebounds | over ↓ | 67% | 70% | +3 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 2+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 12+ rebounds | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 10+ rebounds | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 8+ rebounds | over ↓ | 53% | 51% | -2 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 6+ rebounds | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ rebounds | over ↓ | 93% | 92% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 6+ assists | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ assists | over ↓ | 28% | 29% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 2+ assists | over ↓ | 69% | 71% | +2 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 8+ assists | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 12+ rebounds | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 10+ rebounds | over ↓ | 29% | 30% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 8+ rebounds | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 6+ rebounds | over ↓ | 76% | 78% | +2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 6+ assists | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ assists | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 2+ assists | over ↓ | 69% | 70% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 8+ assists | over ↓ | 12% | 10% | -2 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 6+ assists | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 4+ assists | over ↓ | 64% | 65% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 2+ assists | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 6+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 4+ assists | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 4+ assists | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Donovan Clingan 2+ assists | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ assists | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 2+ assists | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 10+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 8+ assists | over ↓ | 35% | 33% | -2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 10+ assists | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 8+ assists | over ↓ | 35% | 32% | -3 | priced in |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 6+ assists | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ assists | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ assists | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 4+ threes | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 3+ threes | over ↓ | 29% | 30% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 2+ threes | over ↓ | 53% | 54% | +1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 3+ threes | over ↓ | 29% | 31% | +2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 2+ threes | over ↓ | 53% | 55% | +2 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Scoot Henderson 1+ threes | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 5+ threes | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 4+ threes | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 3+ threes | over ↓ | 36% | 37% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 2+ threes | over ↓ | 60% | 62% | +2 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 3+ threes | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 2+ threes | over ↓ | 60% | 61% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Jrue Holiday 1+ threes | over ↓ | 85% | 86% | +1 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 5+ threes | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 5+ threes | over ↓ | 18% | 21% | +3 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 4+ threes | over ↓ | 34% | 35% | +1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 3+ threes | over ↓ | 57% | 56% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 2+ threes | over ↓ | 78% | 80% | +2 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Toumani Camara 1+ threes | over ↓ | 93% | 92% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 3+ threes | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
-| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 2+ threes | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 4+ threes | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 3+ threes | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
+| 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 2+ threes | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
 | 12-25 22:14 | POR @ WSH | Ja Morant (POR, prop): Out → Active | Deni Avdija 1+ threes | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
 | 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 5+ points | over ↓ | 83% | 83% | +0 | game started |
 | 12-25 19:19 | DEN @ GS | Draymond Green (GS, prop): Out → Active | Brandon Williams 20+ points | over ↓ | 9% | 9% | +0 | game started |

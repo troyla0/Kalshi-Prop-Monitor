@@ -15603,5 +15603,40 @@
   ],
   "book_pct": 90.3,
   "books": 4
+ },
+ {
+  "key": "KXNBAPTS-26DEC26PORWAS-PORDCLINGAN23-5|YES",
+  "ticker": "KXNBAPTS-26DEC26PORWAS-PORDCLINGAN23-5",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-26 10:00",
+  "added": "2026-12-26T17:10:08.435836+00:00",
+  "result": "Pending",
+  "row": [
+   "12/26/2026",
+   "NBA",
+   "POR @ WSH",
+   "Points",
+   "Donovan Clingan 5+ Points",
+   "Over",
+   "-733",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "12",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 1h before start (game Dec 26 10:00 AM PT). YES ask 88\u00a2 (implied 88%); model 88.5%; this side hit in 14 of last 15 games. Edge +0.5 pts. Sportsbooks agree: 88.9% no-vig across 3 books (+0.9 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.9 pts vs price): 11 contracts, $9.68 + $0.09 fee, wins $1.23. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC26PORWAS-PORDCLINGAN23-5-YES"
+  ],
+  "book_pct": 88.9,
+  "books": 3
  }
 ]
