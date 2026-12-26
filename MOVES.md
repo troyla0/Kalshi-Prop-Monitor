@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-26 10:47 PT.
+Updated 2026-12-26 11:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-26 11:39 | PIT @ CAR | Evgeni Malkin | 2+ goals | 6h → 3h | 4.0 → 9.0 | +5.0 | 5.5 | Market moving away from model (edge growing) |
+| 12-26 11:39 | NYI @ BOS | David Pastrnak | 1+ points | 6h → 3h | 73.0 → 69.0 | -4.0 | 66.3 | Market moving toward model (edge shrinking) |
 | 12-26 10:47 | TB @ FLA | Brady Tkachuk | 2+ points | 6h → 3h | 25.0 → 21.0 | -4.0 | 21.6 | Market moving toward model (edge shrinking) |
 | 12-26 10:04 | UTA @ LA | Alex Laferriere | 1+ assists | 12h → 6h | 43.0 → 37.0 | -6.0 | 39.2 | Market moving toward model (edge shrinking) |
 | 12-26 10:04 | UTA @ LA | Artemi Panarin | 1+ assists | 12h → 6h | 58.0 → 51.0 | -7.0 | 58.2 | Market moving away from model (edge growing) |
