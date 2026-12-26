@@ -1217,3 +1217,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-26 10:04,NHL,UTA @ LA,2026-12-26 19:00,Artemi Panarin,2+ assists,12h,6h,22.0,17.0,-5.0,19.8,Market moving away from model (edge growing),KXNHLAST-26DEC26UTALA-LAAPANARIN10-2
 2026-12-26 10:04,NHL,UTA @ LA,2026-12-26 19:00,Artemi Panarin,1+ assists,12h,6h,58.0,51.0,-7.0,58.2,Market moving away from model (edge growing),KXNHLAST-26DEC26UTALA-LAAPANARIN10-1
 2026-12-26 10:04,NHL,UTA @ LA,2026-12-26 19:00,Alex Laferriere,1+ assists,12h,6h,43.0,37.0,-6.0,39.2,Market moving toward model (edge shrinking),KXNHLAST-26DEC26UTALA-LAALAFERRIERE14-1
+2026-12-26 10:47,NHL,TB @ FLA,2026-12-26 15:00,Brady Tkachuk,2+ points,6h,3h,25.0,21.0,-4.0,21.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC26TBFLA-FLABTKACHUK8-2
