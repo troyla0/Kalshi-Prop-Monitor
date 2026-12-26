@@ -1,8 +1,12 @@
 # Line moves (last 48h)
-Updated 2026-12-25 17:09 PT.
+Updated 2026-12-25 18:20 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-25 18:20 | DEN @ GS | Jamal Murray | 6+ assists | 3h → 1h | 64.0 → 60.0 | -4.0 | 55.3 | Market moving toward model (edge shrinking) |
+| 12-25 18:20 | DEN @ GS | Jamal Murray | 20+ points | 3h → 1h | 72.0 → 76.0 | +4.0 | 73.2 | Market moving away from model (edge growing) |
+| 12-25 18:20 | DEN @ GS | Jamal Murray | 25+ points | 3h → 1h | 49.0 → 53.0 | +4.0 | 51.7 | Market moving toward model (edge shrinking) |
+| 12-25 18:20 | DEN @ GS | Jamal Murray | 30+ points | 3h → 1h | 26.0 → 30.0 | +4.0 | 31.8 | Market moving toward model (edge shrinking) |
 | 12-25 13:14 | PHI @ LAL | Jaylen Brown | 3+ threes | 3h → 1h | 21.0 → 26.0 | +5.0 | 25.0 | Market moving toward model (edge shrinking) |
 | 12-25 09:17 | GB @ CHI | Josh Jacobs | 3+ receptions | 3h → 1h | 58.0 → 54.0 | -4.0 | 49.4 | Market moving toward model (edge shrinking) |
 | 12-25 09:17 | GB @ CHI | Jordan Love | 10+ rushing yards | 3h → 1h | 35.0 → 39.0 | +4.0 | 36.3 | Market moving away from model (edge growing) |

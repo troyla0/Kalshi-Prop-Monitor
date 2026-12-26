@@ -15145,5 +15145,40 @@
   ],
   "book_pct": 86.8,
   "books": 2
+ },
+ {
+  "key": "KXNBAAST-26DEC25DENGSW-GSWSCURRY30-8|NO",
+  "ticker": "KXNBAAST-26DEC25DENGSW-GSWSCURRY30-8",
+  "side": "NO",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-25 19:30",
+  "added": "2026-12-26T02:20:41.890155+00:00",
+  "result": "Pending",
+  "row": [
+   "12/25/2026",
+   "NBA",
+   "DEN @ GS",
+   "Assists",
+   "Stephen Curry Under 7.5 Assists (No on 8+)",
+   "Under",
+   "-1011",
+   "Kalshi API",
+   "Sportsbook API",
+   "",
+   "25",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 1h before start (game Dec 25 7:30 PM PT). NO ask 91\u00a2 (implied 91%); model 91.1%; this side hit in 15 of last 15 games. Edge +0.1 pts. Sportsbooks agree: 90.0% no-vig across 4 books (-1.0 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -1.0 pts vs price): 5 contracts, $4.55 + $0.03 fee, wins $0.42. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC25DENGSW-GSWSCURRY30-8-NO"
+  ],
+  "book_pct": 90.0,
+  "books": 4
  }
 ]
