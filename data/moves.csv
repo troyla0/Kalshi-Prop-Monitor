@@ -1251,3 +1251,13 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-27 07:37,NHL,BOS @ NJ,2026-12-27 16:00,Nico Hischier,1+ goals,12h,6h,34.0,38.0,4.0,40.6,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC27BOSNJ-NJNHISCHIER13-1
 2026-12-27 07:37,NHL,PHI @ CHI,2026-12-27 12:00,Roman Kantserov,2+ points,6h,3h,18.0,13.0,-5.0,16.8,Market moving away from model (edge growing),KXNHLPTS-26DEC27PHICHI-CHIRKANTSEROV80-2
 2026-12-27 07:37,NHL,PHI @ CHI,2026-12-27 12:00,Travis Konecny,2+ points,6h,3h,22.0,17.0,-5.0,20.2,Market moving away from model (edge growing),KXNHLPTS-26DEC27PHICHI-PHITKONECNY11-2
+2026-12-27 08:40,NFL,JAX @ DAL,2026-12-27 17:20,Javonte Williams,70+ rushing yards,12h,6h,35.0,31.0,-4.0,30.7,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-70
+2026-12-27 08:40,NFL,JAX @ DAL,2026-12-27 17:20,Parker Washington,80+ receiving yards,12h,6h,46.0,50.0,4.0,49.3,Market moving toward model (edge shrinking),KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-80
+2026-12-27 08:40,NFL,TEN @ LV,2026-12-27 13:05,Brock Bowers,8+ receptions,6h,3h,32.0,37.0,5.0,39.5,Market moving toward model (edge shrinking),KXNFLREC-26DEC27TENLV-LVBBOWERS89-8
+2026-12-27 08:40,NFL,TEN @ LV,2026-12-27 13:05,Brock Bowers,6+ receptions,6h,3h,60.0,65.0,5.0,65.9,Market moving toward model (edge shrinking),KXNFLREC-26DEC27TENLV-LVBBOWERS89-6
+2026-12-27 08:40,NFL,TEN @ LV,2026-12-27 13:05,Tony Pollard,4+ receptions,6h,3h,41.0,36.0,-5.0,35.3,Market moving toward model (edge shrinking),KXNFLREC-26DEC27TENLV-TENTPOLLARD20-4
+2026-12-27 08:40,NFL,TEN @ LV,2026-12-27 13:05,Tony Pollard,3+ receptions,6h,3h,62.0,58.0,-4.0,54.9,Market moving toward model (edge shrinking),KXNFLREC-26DEC27TENLV-TENTPOLLARD20-3
+2026-12-27 08:40,NBA,IND @ DEN,2026-12-27 17:00,Nikola Jokić,25+ points,12h,6h,54.0,50.0,-4.0,45.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC27INDDEN-DENNJOKIC15-25
+2026-12-27 08:40,NBA,IND @ DEN,2026-12-27 17:00,Andrew Nembhard,15+ points,12h,6h,48.0,44.0,-4.0,36.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC27INDDEN-INDANEMBHARD2-15
+2026-12-27 08:40,NBA,OKC @ HOU,2026-12-27 12:30,Kevin Durant,4+ rebounds,6h,3h,70.0,66.0,-4.0,61.1,Market moving toward model (edge shrinking),KXNBAREB-26DEC27OKCHOU-HOUKDURANT7-4
+2026-12-27 08:40,NBA,OKC @ HOU,2026-12-27 12:30,Alperen Sengun,10+ rebounds,6h,3h,45.0,41.0,-4.0,40.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC27OKCHOU-HOUASENGUN28-10

@@ -1,8 +1,18 @@
 # Line moves (last 48h)
-Updated 2026-12-27 07:37 PT.
+Updated 2026-12-27 08:40 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-27 08:40 | OKC @ HOU | Alperen Sengun | 10+ rebounds | 6h → 3h | 45.0 → 41.0 | -4.0 | 40.2 | Market moving toward model (edge shrinking) |
+| 12-27 08:40 | OKC @ HOU | Kevin Durant | 4+ rebounds | 6h → 3h | 70.0 → 66.0 | -4.0 | 61.1 | Market moving toward model (edge shrinking) |
+| 12-27 08:40 | IND @ DEN | Andrew Nembhard | 15+ points | 12h → 6h | 48.0 → 44.0 | -4.0 | 36.0 | Market moving toward model (edge shrinking) |
+| 12-27 08:40 | IND @ DEN | Nikola Jokić | 25+ points | 12h → 6h | 54.0 → 50.0 | -4.0 | 45.3 | Market moving toward model (edge shrinking) |
+| 12-27 08:40 | TEN @ LV | Tony Pollard | 3+ receptions | 6h → 3h | 62.0 → 58.0 | -4.0 | 54.9 | Market moving toward model (edge shrinking) |
+| 12-27 08:40 | TEN @ LV | Tony Pollard | 4+ receptions | 6h → 3h | 41.0 → 36.0 | -5.0 | 35.3 | Market moving toward model (edge shrinking) |
+| 12-27 08:40 | TEN @ LV | Brock Bowers | 6+ receptions | 6h → 3h | 60.0 → 65.0 | +5.0 | 65.9 | Market moving toward model (edge shrinking) |
+| 12-27 08:40 | TEN @ LV | Brock Bowers | 8+ receptions | 6h → 3h | 32.0 → 37.0 | +5.0 | 39.5 | Market moving toward model (edge shrinking) |
+| 12-27 08:40 | JAX @ DAL | Parker Washington | 80+ receiving yards | 12h → 6h | 46.0 → 50.0 | +4.0 | 49.3 | Market moving toward model (edge shrinking) |
+| 12-27 08:40 | JAX @ DAL | Javonte Williams | 70+ rushing yards | 12h → 6h | 35.0 → 31.0 | -4.0 | 30.7 | Market moving toward model (edge shrinking) |
 | 12-27 07:37 | PHI @ CHI | Travis Konecny | 2+ points | 6h → 3h | 22.0 → 17.0 | -5.0 | 20.2 | Market moving away from model (edge growing) |
 | 12-27 07:37 | PHI @ CHI | Roman Kantserov | 2+ points | 6h → 3h | 18.0 → 13.0 | -5.0 | 16.8 | Market moving away from model (edge growing) |
 | 12-27 07:37 | BOS @ NJ | Nico Hischier | 1+ goals | 12h → 6h | 34.0 → 38.0 | +4.0 | 40.6 | Market moving toward model (edge shrinking) |
@@ -240,5 +250,3 @@ Updated 2026-12-27 07:37 PT.
 | 12-25 09:17 | GB @ CHI | Josh Jacobs | 3+ receptions | 3h → 1h | 58.0 → 54.0 | -4.0 | 49.4 | Market moving toward model (edge shrinking) |
 | 12-25 09:17 | GB @ CHI | Jordan Love | 10+ rushing yards | 3h → 1h | 35.0 → 39.0 | +4.0 | 36.3 | Market moving away from model (edge growing) |
 | 12-25 09:17 | GB @ CHI | Jordan Love | 275+ passing yards | 3h → 1h | 43.0 → 47.0 | +4.0 | 42.4 | Market moving away from model (edge growing) |
-| 12-25 08:18 | SA @ NY | Karl-Anthony Towns | 14+ rebounds | 3h → 1h | 44.0 → 40.0 | -4.0 | 38.4 | Market moving toward model (edge shrinking) |
-| 12-25 08:18 | SA @ NY | Jalen Brunson | 25+ points | 3h → 1h | 58.0 → 54.0 | -4.0 | 49.1 | Market moving toward model (edge shrinking) |
