@@ -74,8 +74,9 @@ def candle_price(series, ticker, ts):
         j = M.get_json(f"{M.KALSHI}/historical/markets/{ticker}/candlesticks?{q}")
     cs = [c for c in (j or {}).get("candlesticks", []) if c.get("end_period_ts", 0) <= ts]
     for c in reversed(cs):
-        b = (c.get("yes_bid") or {}).get("close_dollars")
-        a = (c.get("yes_ask") or {}).get("close_dollars")
+        # live endpoint: close_dollars; /historical endpoint: close
+        b = (c.get("yes_bid") or {}).get("close_dollars", (c.get("yes_bid") or {}).get("close"))
+        a = (c.get("yes_ask") or {}).get("close_dollars", (c.get("yes_ask") or {}).get("close"))
         if a not in (None, "") and b not in (None, ""):
             a, b = float(a), float(b)
             if 0 < a <= 1 and 0 <= b < 1 and a > b:

@@ -5,7 +5,7 @@ on:
     inputs:
       per_series:
         description: "Settled props sampled per series (other sports)"
-        default: "100"
+        default: "300"
       hours_before:
         description: "Price this many hours before the market's expected end"
         default: "6"
@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python sports_replay.py --per-series "${{ inputs.per_series || '100' }}" --hours-before "${{ inputs.hours_before || '6' }}"
+      - run: python sports_replay.py --per-series "${{ inputs.per_series || '300' }}" --hours-before "${{ inputs.hours_before || '6' }}"
       - name: Commit report
         if: always()
         run: |

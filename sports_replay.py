@@ -55,7 +55,7 @@ def ts_of(s):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--per-series", type=int, default=100)
+    ap.add_argument("--per-series", type=int, default=300)
     ap.add_argument("--baseline-per-series", type=int, default=25)
     ap.add_argument("--hours-before", type=float, default=6)
     args = ap.parse_args()
