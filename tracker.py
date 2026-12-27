@@ -23,6 +23,8 @@ import monitor as M
 import paper as P
 
 MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 87, 91, 85, 1   # Dec 12: cap 95 -> 91 (losses were at 92-95c); Dec 24: floor 80 -> 87 (84-86c went 57-21)
+BOOK_BELOW_PRICE = 0   # Dec 26: books' no-vig % must be >= the Kalshi ask (books below the ask went 97-17, -5.3%; at/above 122-6, +6.6%)
+REQUIRE_BOOKS = True   # Dec 26: no model-only fallback when no book prices the game (those went 25-3, -4.7%)
 UNIT = 10.0   # $ per unit of stake (Dec 12: user set 1u = $10)
 
 
@@ -79,7 +81,7 @@ def sides(r):
 
 
 def candidates(rows):
-    """Every side that passes the model rule: priced 80-95c, model >= 85% and no more than 1 pt below the price."""
+    """Every side that passes the model rule: priced MIN_PRICE-MAX_PRICE (now 87-91c), model >= 85% and no more than 1 pt below the price."""
     out = []
     for r in rows:
         if r.get("flag") in ("PLAYER OUT", "NO STATS"):
@@ -92,7 +94,7 @@ def candidates(rows):
 
 def safest(rows, books=None):
     """The game's safest bet. books: {(ticker, side): (book_pct, n_books)} from odds.book_pct.
-    With sportsbook odds: only sides the books confirm (book % >= 85 and >= price - 1), highest book % first.
+    With sportsbook odds: only sides the books confirm (book % >= 85 and >= price), highest book % first.
     If the books price none of the candidates (or there is no odds key), fall back to the highest model %.
     Returns (row, side, ask, model, hit, book) where book is (pct, n) or None."""
     cs = candidates(rows)
@@ -100,8 +102,10 @@ def safest(rows, books=None):
     priced = [c for c in cs if (c[0]["ticker"], c[1]) in books]
     if priced:
         ok = [c + (books[(c[0]["ticker"], c[1])],) for c in priced]
-        ok = [c for c in ok if c[5][0] >= MIN_MODEL and c[5][0] >= c[2] - MAX_BELOW_PRICE]
+        ok = [c for c in ok if c[5][0] >= MIN_MODEL and c[5][0] >= c[2] - BOOK_BELOW_PRICE]
         return max(ok, key=lambda c: (c[5][0], c[3])) if ok else None
+    if REQUIRE_BOOKS:
+        return None
     return (*max(cs, key=lambda c: c[3]), None) if cs else None
 
 
@@ -115,7 +119,7 @@ def qualifying(rows, books=None):
         s = safest(rows, books)
         return [s] if s else []
     ok = [c + (books[(c[0]["ticker"], c[1])],) for c in cs if (c[0]["ticker"], c[1]) in books]
-    ok = [c for c in ok if c[5][0] >= MIN_MODEL and c[5][0] >= c[2] - MAX_BELOW_PRICE]
+    ok = [c for c in ok if c[5][0] >= MIN_MODEL and c[5][0] >= c[2] - BOOK_BELOW_PRICE]
     best = {}
     for c in sorted(ok, key=lambda c: (-c[5][0], -c[3])):
         best.setdefault((c[0]["player"], c[0]["ticker"].split("-")[0]), c)
@@ -252,8 +256,8 @@ def preview_md(rows, path, now):
     for r in rows:
         by_game.setdefault((r["league"], r["game"], r["start_pt"]), []).append(r)
     out = [f"# Safest picks preview ({now.astimezone(M.PT).strftime('%b %-d %-I:%M %p')} PT)", "",
-           "Rule: Kalshi side priced 80-95c, model >= 85% and >= price - 1, and the sportsbooks' no-vig % >= 85 and "
-           ">= price - 1. Every qualifying bet is a pick, best line per player per stat. Prices move; the morning run makes the official picks.", ""]
+           "Rule: Kalshi side priced 87-91c, model >= 85% and >= price - 1, and the sportsbooks' no-vig % >= 85 and "
+           ">= the price (no book line, no pick). Every qualifying bet is a pick, best line per player per stat. Prices move; the morning run makes the official picks.", ""]
     picks = []
     for (lg, game, start), rs in sorted(by_game.items(), key=lambda kv: kv[0][2]):
         cs = candidates(rs)
@@ -261,13 +265,13 @@ def preview_md(rows, path, now):
         got = qualifying(rs, books)
         out.append(f"## {lg} {game} ({start[5:]} PT)")
         if not cs:
-            out += ["No candidate (nothing priced 80-95c that the model agrees with).", ""]
+            out += ["No candidate (nothing priced 87-91c that the model agrees with).", ""]
             continue
         for r, side, ask, m, h in sorted(cs, key=lambda c: -c[3]):
             b = books.get((r["ticker"], side))
             sel = f"{r['player']} {r['prop']}" if side == "YES" else f"{r['player']} under {r['line']} ({r['prop']} NO)"
             bt = f"books {b[0]:.1f}% ({b[1]})" if b else "no book line"
-            ok = b and b[0] >= MIN_MODEL and b[0] >= ask - MAX_BELOW_PRICE
+            ok = b and b[0] >= MIN_MODEL and b[0] >= ask - BOOK_BELOW_PRICE
             mark = "PICK" if any(g[0] is r and g[1] == side for g in got) else ("pass, same player/stat" if ok else ("reject" if b else "-"))
             out.append(f"- {mark}: {sel}, {side} {ask:.0f}c, model {m:.1f}%, {bt}")
         picks += [(lg, game, start, g) for g in got]

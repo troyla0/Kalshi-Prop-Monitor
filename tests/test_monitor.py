@@ -198,9 +198,18 @@ class SportsbookOdds(unittest.TestCase):
                  ticker="KXNHLAST-26DEC08EDMVAN-EDMAB1-2")   # model 95% NO
         j = dict(base, player="J K", prop="3+ points", line="2.5", yes_ask_c="10", no_ask_c="91", true_pct="8",
                  ticker="KXNHLPTS-26DEC08EDMVAN-EDMJK5-3")   # model 92% NO
-        # no odds: model-only pick (highest model)
-        self.assertEqual(T.safest([a, j])[0]["player"], "A B")
-        self.assertIsNone(T.safest([a, j])[5])
+        # no odds: no pick (Dec 26: books required)
+        self.assertIsNone(T.safest([a, j]))
+        # with the fallback switched on: model-only pick (highest model)
+        T.REQUIRE_BOOKS = False
+        try:
+            self.assertEqual(T.safest([a, j])[0]["player"], "A B")
+            self.assertIsNone(T.safest([a, j])[5])
+        finally:
+            T.REQUIRE_BOOKS = True
+        # books at or above the ask pass; one point below no longer does
+        self.assertIsNone(T.safest([j], {(j["ticker"], "NO"): (90.5, 3)}))
+        self.assertEqual(T.safest([j], {(j["ticker"], "NO"): (91.0, 3)})[0]["player"], "J K")
         # books say A B under is only 90% (< 93c - 1) and J K under 95%: J K wins
         books = {(a["ticker"], "NO"): (87.0, 3), (j["ticker"], "NO"): (95.0, 4)}
         s = T.safest([a, j], books)
@@ -387,6 +396,8 @@ class Paper(unittest.TestCase):
 class Tracker(unittest.TestCase):
     def test_queue_picks(self):
         import tracker as T
+        self.addCleanup(setattr, T, 'REQUIRE_BOOKS', True)
+        T.REQUIRE_BOOKS = False   # these check queueing, not the book rule
         now = datetime(2026, 12, 9, 2, 0, tzinfo=timezone.utc)
         base = {"snapshot": "1h", "league": "NHL", "start_pt": "2026-12-08 19:00", "game": "EDM @ VAN",
                 "games_used": "15", "line": "1.5", "weather": "Indoor"}
@@ -412,6 +423,8 @@ class Tracker(unittest.TestCase):
 
     def test_one_safest_per_game_across_snapshots(self):
         import tracker as T
+        self.addCleanup(setattr, T, 'REQUIRE_BOOKS', True)
+        T.REQUIRE_BOOKS = False   # these check queueing, not the book rule
         now = datetime(2026, 12, 9, 0, 0, tzinfo=timezone.utc)
         base = {"league": "NHL", "start_pt": "2026-12-08 19:00", "game": "EDM @ VAN", "games_used": "15",
                 "line": "1.5", "weather": "Indoor", "flag": "", "best_side": "", "hit_rate_pct": "0"}
