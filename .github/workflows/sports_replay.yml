@@ -1,0 +1,34 @@
+name: Other sports replay
+
+on:
+  workflow_dispatch:
+    inputs:
+      per_series:
+        description: "Settled props sampled per series (other sports)"
+        default: "100"
+      hours_before:
+        description: "Price this many hours before the market's expected end"
+        default: "6"
+
+permissions:
+  contents: write
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python sports_replay.py --per-series "${{ inputs.per_series || '100' }}" --hours-before "${{ inputs.hours_before || '6' }}"
+      - name: Commit report
+        if: always()
+        run: |
+          git config user.name "prop-monitor-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add SPORTS_REPLAY.md data/sports_replay.csv || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Other sports replay $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M') PT"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
