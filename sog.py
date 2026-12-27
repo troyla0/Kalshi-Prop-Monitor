@@ -18,7 +18,7 @@ import odds as O
 import paper as P
 
 STAT = "shots_onGoal"
-PROMPT_NAME = "Sportsbook API v2"   # Dec 26: tracked separately from the original "Sportsbook API" picks
+PROMPT_NAME = "Book-Backed"   # Dec 26: tracked separately from the original "Sportsbook API" picks
 LO, HI, MIN_P, VIG_ALLOW = 87, 91, 85, 3.0   # Dec 12: price cap 95 -> 91; Dec 24: floor 80 -> 87
 BOOK_NAME = {"draftkings": "DK", "fanduel": "FanDuel", "betmgm": "BetMGM", "caesars": "Caesars",
              "espnbet": "ESPN BET", "bovada": "Bovada", "williamhill": "Caesars", "pointsbet": "PointsBet",

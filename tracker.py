@@ -24,7 +24,7 @@ import paper as P
 
 MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 87, 91, 85, 1   # Dec 12: cap 95 -> 91 (losses were at 92-95c); Dec 24: floor 80 -> 87 (84-86c went 57-21)
 BOOK_BELOW_PRICE = 0   # Dec 26: books' no-vig % must be >= the Kalshi ask (books below the ask went 97-17, -5.3%; at/above 122-6, +6.6%)
-PROMPT_NAME = "Sportsbook API v2"   # Dec 26: Bet Log "Prompt" column for picks under the 87-91c + books>=ask rules (was "Sportsbook API")
+PROMPT_NAME = "Book-Backed"   # Dec 26: Bet Log "Prompt" column for picks under the 87-91c + books>=ask rules (was "Sportsbook API")
 REQUIRE_BOOKS = True   # Dec 26: no model-only fallback when no book prices the game (those went 25-3, -4.7%)
 UNIT = 10.0   # $ per unit of stake (Dec 12: user set 1u = $10)
 
