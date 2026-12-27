@@ -1261,3 +1261,6 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-27 08:40,NBA,IND @ DEN,2026-12-27 17:00,Andrew Nembhard,15+ points,12h,6h,48.0,44.0,-4.0,36.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC27INDDEN-INDANEMBHARD2-15
 2026-12-27 08:40,NBA,OKC @ HOU,2026-12-27 12:30,Kevin Durant,4+ rebounds,6h,3h,70.0,66.0,-4.0,61.1,Market moving toward model (edge shrinking),KXNBAREB-26DEC27OKCHOU-HOUKDURANT7-4
 2026-12-27 08:40,NBA,OKC @ HOU,2026-12-27 12:30,Alperen Sengun,10+ rebounds,6h,3h,45.0,41.0,-4.0,40.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC27OKCHOU-HOUASENGUN28-10
+2026-12-27 09:36,NFL,SF @ KC,2026-12-27 13:25,Kenneth Walker III,70+ rushing yards,6h,3h,61.0,57.0,-4.0,58.1,Market moving toward model (edge shrinking),KXNFLRSHYDS-26DEC27SFKC-KCKWALKER9-70
+2026-12-27 09:36,NFL,SF @ KC,2026-12-27 13:25,George Kittle,100+ receiving yards,6h,3h,20.0,24.0,4.0,16.9,Market moving away from model (edge growing),KXNFLRECYDS-26DEC27SFKC-SFGKITTLE85-100
+2026-12-27 09:36,NFL,SF @ KC,2026-12-27 13:25,Christian McCaffrey,6+ receptions,6h,3h,28.0,33.0,5.0,26.6,Market moving away from model (edge growing),KXNFLREC-26DEC27SFKC-SFCMCCAFFREY23-6
