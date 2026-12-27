@@ -1,6 +1,6 @@
 # Paper trading (pretend money, no real bets)
 
-Updated 2026-12-27 12:06 PT.
+Updated 2026-12-27 12:43 PT.
 
 **Rule being tested:** buy YES on every NHL star prop at the 1-hour snapshot, at the Kalshi ask, sized so each win nets about $10 after Kalshi's fee (whole contracts). Each loss costs the stake plus fee. NFL and NBA are logged with the same rule for comparison. Bets settle from Kalshi's result after the game.
 
@@ -10,7 +10,7 @@ Judge it on **games**, not bets: props in the same game win or lose together. Gi
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| NHL_YES | 33 | 4355 (115 games) | 22.9% | 25¢ | $22,077 | **−$2,097.86** | -9.5% |
+| NHL_YES | 80 | 4355 (115 games) | 22.9% | 25¢ | $22,077 | **−$2,097.86** | -9.5% |
 | NFL_YES | 425 | 3369 (36 games) | 32.7% | 35¢ | $45,363 | **−$2,435.72** | -5.4% |
 | NBA_YES | 34 | 5694 (123 games) | 43.6% | 46¢ | $160,478 | **−$6,771.87** | -4.2% |
 
@@ -18,15 +18,15 @@ Judge it on **games**, not bets: props in the same game win or lose together. Gi
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| KXNHLAST | 10 | 1319 (115 games) | 22.8% | 25¢ | $5,958 | **−$618.48** | -10.4% |
-| KXNHLGOAL | 10 | 1272 (115 games) | 15.7% | 17¢ | $3,271 | **−$396.30** | -12.1% |
-| KXNHLPTS | 13 | 1764 (115 games) | 28.2% | 31¢ | $12,848 | **−$1,083.08** | -8.4% |
+| KXNHLAST | 24 | 1319 (115 games) | 22.8% | 25¢ | $5,958 | **−$618.48** | -10.4% |
+| KXNHLGOAL | 24 | 1272 (115 games) | 15.7% | 17¢ | $3,271 | **−$396.30** | -12.1% |
+| KXNHLPTS | 32 | 1764 (115 games) | 28.2% | 31¢ | $12,848 | **−$1,083.08** | -8.4% |
 
 ## NHL by week
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| Week of 2026-12-21 | 33 | 989 (27 games) | 23.1% | 25¢ | $4,853 | **−$358.29** | -7.4% |
+| Week of 2026-12-21 | 80 | 989 (27 games) | 23.1% | 25¢ | $4,853 | **−$358.29** | -7.4% |
 | Week of 2026-12-14 | 0 | 2051 (54 games) | 22.7% | 25¢ | $10,481 | **−$1,033.26** | -9.9% |
 | Week of 2026-12-07 | 0 | 1315 (34 games) | 23.2% | 26¢ | $6,743 | **−$706.31** | -10.5% |
 

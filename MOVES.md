@@ -1,8 +1,18 @@
 # Line moves (last 48h)
-Updated 2026-12-27 12:06 PT.
+Updated 2026-12-27 12:43 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-27 12:43 | IND @ DEN | Andrew Nembhard | 1+ threes | 6h → 3h | 82.0 → 86.0 | +4.0 | 81.9 | Market moving away from model (edge growing) |
+| 12-27 12:43 | IND @ DEN | Andrew Nembhard | 2+ threes | 6h → 3h | 53.0 → 57.0 | +4.0 | 54.3 | Market moving away from model (edge growing) |
+| 12-27 12:43 | IND @ DEN | Andrew Nembhard | 12+ assists | 6h → 3h | 15.0 → 19.0 | +4.0 | 15.0 | Market moving away from model (edge growing) |
+| 12-27 12:43 | IND @ DEN | Andrew Nembhard | 10+ points | 6h → 3h | 76.0 → 87.0 | +11.0 | 77.1 | Market moving away from model (edge growing) |
+| 12-27 12:43 | IND @ DEN | Andrew Nembhard | 15+ points | 6h → 3h | 44.0 → 61.0 | +17.0 | 47.8 | Market moving away from model (edge growing) |
+| 12-27 12:43 | IND @ DEN | Andrew Nembhard | 20+ points | 6h → 3h | 20.0 → 34.0 | +14.0 | 24.6 | Market moving away from model (edge growing) |
+| 12-27 12:43 | IND @ DEN | Ivica Zubac | 10+ points | 6h → 3h | 74.0 → 85.0 | +11.0 | 80.2 | Market moving toward model (edge shrinking) |
+| 12-27 12:43 | IND @ DEN | Ivica Zubac | 15+ points | 6h → 3h | 38.0 → 55.0 | +17.0 | 47.9 | Market moving toward model (edge shrinking) |
+| 12-27 12:43 | IND @ DEN | Ivica Zubac | 20+ points | 6h → 3h | 16.0 → 29.0 | +13.0 | 23.2 | Market moving toward model (edge shrinking) |
+| 12-27 12:43 | IND @ DEN | Andrew Nembhard | 25+ points | 6h → 3h | 8.0 → 15.0 | +7.0 | 10.7 | Market moving away from model (edge growing) |
 | 12-27 12:06 | BOS @ NJ | Timo Meier | 2+ points | 6h → 3h | 25.0 → 19.0 | -6.0 | 24.0 | Market moving away from model (edge growing) |
 | 12-27 12:06 | POR @ DET | Donovan Clingan | 10+ rebounds | 6h → 3h | 63.0 → 73.0 | +10.0 | 69.1 | Market moving toward model (edge shrinking) |
 | 12-27 12:06 | POR @ DET | Donovan Clingan | 12+ rebounds | 6h → 3h | 43.0 → 54.0 | +11.0 | 49.8 | Market moving toward model (edge shrinking) |
