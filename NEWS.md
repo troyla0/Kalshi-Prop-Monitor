@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-26 18:52 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-26 19:52 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -411,8 +411,8 @@ Updated 2026-12-26 18:52 PT. Status changes in the last 48h for star prop player
 | 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 3+ threes | over ↑ | 8% | 8% | +0 | game started |
 | 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 2+ threes | over ↑ | 17% | 17% | +0 | game started |
 | 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 1+ threes | over ↑ | 45% | 45% | +0 | game started |
-| 12-26 07:08 | VGK @ SJ | Michael Misa (SJ, prop): Active → Day-To-Day | Michael Misa 2+ goals | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-26 07:08 | VGK @ SJ | Michael Misa (SJ, prop): Active → Day-To-Day | Michael Misa 1+ goals | over ↓ | 20% | 17% | -3 | priced in |
+| 12-26 07:08 | VGK @ SJ | Michael Misa (SJ, prop): Active → Day-To-Day | Michael Misa 2+ goals | over ↓ | 4% | 3% | -1 | game started |
+| 12-26 07:08 | VGK @ SJ | Michael Misa (SJ, prop): Active → Day-To-Day | Michael Misa 1+ goals | over ↓ | 20% | 17% | -3 | game started |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 375+ passing yards | over ↓ | 4% | 6% | +2 | game started |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 350+ passing yards | over ↓ | 8% | 9% | +1 | game started |
 | 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 325+ passing yards | over ↓ | 14% | 14% | +0 | game started |

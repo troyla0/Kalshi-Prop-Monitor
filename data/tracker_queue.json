@@ -15266,7 +15266,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-26 16:00",
   "added": "2026-12-26T11:08:05.878169+00:00",
-  "result": "Pending",
+  "result": "Loss",
   "row": [
    "12/26/2026",
    "NBA",
@@ -15284,7 +15284,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Loss",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 26 4:00 PM PT). NO ask 88\u00a2 (implied 88%); model 90.1%; this side hit in 15 of last 15 games. Edge +2.1 pts. Sportsbooks agree: 87.9% no-vig across 4 books (-0.1 pts vs Kalshi). Safest bet in the game. Stake 0.5u ($5) sized by edge (books -0.1 pts vs price): 5 contracts, $4.40 + $0.04 fee, wins $0.56. Auto-added; not placed.",
@@ -15292,7 +15292,8 @@
    "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC26TORORL-ORLDBANE3-6-NO"
   ],
   "book_pct": 87.9,
-  "books": 4
+  "books": 4,
+  "settled": "2026-12-27T03:52:28.813028+00:00"
  },
  {
   "key": "KXNBAREB-26DEC26PHXDAL-DALCFLAGG32-4|YES",
