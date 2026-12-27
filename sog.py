@@ -18,6 +18,7 @@ import odds as O
 import paper as P
 
 STAT = "shots_onGoal"
+PROMPT_NAME = "Sportsbook API v2"   # Dec 26: tracked separately from the original "Sportsbook API" picks
 LO, HI, MIN_P, VIG_ALLOW = 87, 91, 85, 3.0   # Dec 12: price cap 95 -> 91; Dec 24: floor 80 -> 87
 BOOK_NAME = {"draftkings": "DK", "fanduel": "FanDuel", "betmgm": "BetMGM", "caesars": "Caesars",
              "espnbet": "ESPN BET", "bovada": "Bovada", "williamhill": "Caesars", "pointsbet": "PointsBet",
@@ -155,7 +156,7 @@ def _entry(c, lg, game, start, snapshot, rank):
     key = f"sog|{game}|{start}|{M.norm(c['player'])}|{c['line']:g}|{c['side']}"
     link = c["link"] or f"https://sportsbook.draftkings.com/#{key.replace('|', '-').replace(' ', '')}"
     row = [st.strftime("%m/%d/%Y"), lg, game, "Shots on Goal", sel, ou, c["american"], "Sportsbook API",
-           "Sportsbook API", "", str(rank), "Not Placed", book, "", "", "", "Pending", "", "", note, "INDOOR", link]
+           PROMPT_NAME, "", str(rank), "Not Placed", book, "", "", "", "Pending", "", "", note, "INDOOR", link]
     return {"key": key, "ticker": None, "side": c["side"], "kind": "SAFEST", "source": "book", "start_pt": start,
             "added": None, "result": "Pending", "row": row, "book_pct": round(c["fair"], 1), "books": c["books"],
             "grade": {"league": lg, "player": c["player"], "line": c["line"], "side": c["side"], "stat": "shotsTotal"}}

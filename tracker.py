@@ -24,6 +24,7 @@ import paper as P
 
 MIN_PRICE, MAX_PRICE, MIN_MODEL, MAX_BELOW_PRICE = 87, 91, 85, 1   # Dec 12: cap 95 -> 91 (losses were at 92-95c); Dec 24: floor 80 -> 87 (84-86c went 57-21)
 BOOK_BELOW_PRICE = 0   # Dec 26: books' no-vig % must be >= the Kalshi ask (books below the ask went 97-17, -5.3%; at/above 122-6, +6.6%)
+PROMPT_NAME = "Sportsbook API v2"   # Dec 26: Bet Log "Prompt" column for picks under the 87-91c + books>=ask rules (was "Sportsbook API")
 REQUIRE_BOOKS = True   # Dec 26: no model-only fallback when no book prices the game (those went 25-3, -4.7%)
 UNIT = 10.0   # $ per unit of stake (Dec 12: user set 1u = $10)
 
@@ -161,7 +162,7 @@ def _entry(r, side, ask, m, h, kind, rank, book=None):
     weather = r.get("weather") or ""
     weather = "INDOOR" if weather.lower() in ("indoor", "") and r["league"] != "NFL" else weather
     link = f"https://kalshi.com/markets/{r['ticker'].split('-')[0].lower()}#{r['ticker']}-{side}"
-    row = [st.strftime("%m/%d/%Y"), r["league"], r["game"], stat, sel, ou, american(p), "Kalshi API", "Sportsbook API",
+    row = [st.strftime("%m/%d/%Y"), r["league"], r["game"], stat, sel, ou, american(p), "Kalshi API", PROMPT_NAME,
            "", str(rank), "Not Placed", "Kalshi", "", "", "", "Pending", "", "", note, weather, link]
     return {"key": f"{r['ticker']}|{side}", "ticker": r["ticker"], "side": side, "kind": kind,
             "start_pt": r["start_pt"], "added": None, "result": "Pending", "row": row}
