@@ -1,8 +1,17 @@
 # Line moves (last 48h)
-Updated 2026-12-27 06:38 PT.
+Updated 2026-12-27 07:37 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-27 07:37 | PHI @ CHI | Travis Konecny | 2+ points | 6h → 3h | 22.0 → 17.0 | -5.0 | 20.2 | Market moving away from model (edge growing) |
+| 12-27 07:37 | PHI @ CHI | Roman Kantserov | 2+ points | 6h → 3h | 18.0 → 13.0 | -5.0 | 16.8 | Market moving away from model (edge growing) |
+| 12-27 07:37 | BOS @ NJ | Nico Hischier | 1+ goals | 12h → 6h | 34.0 → 38.0 | +4.0 | 40.6 | Market moving toward model (edge shrinking) |
+| 12-27 07:37 | OTT @ NYI | Tim Stutzle | 2+ assists | 12h → 6h | 17.0 → 13.0 | -4.0 | 10.9 | Market moving toward model (edge shrinking) |
+| 12-27 07:37 | POR @ DET | Deni Avdija | 10+ assists | 12h → 6h | 19.0 → 12.0 | -7.0 | 11.9 | Market moving toward model (edge shrinking) |
+| 12-27 07:37 | POR @ DET | Deni Avdija | 4+ assists | 12h → 6h | 88.0 → 84.0 | -4.0 | 84.4 | Market moving toward model (edge shrinking) |
+| 12-27 07:37 | POR @ DET | Deni Avdija | 6+ assists | 12h → 6h | 61.0 → 56.0 | -5.0 | 59.3 | Market moving away from model (edge growing) |
+| 12-27 07:37 | POR @ DET | Deni Avdija | 8+ assists | 12h → 6h | 33.0 → 28.0 | -5.0 | 28.6 | Market moving toward model (edge shrinking) |
+| 12-27 07:37 | POR @ DET | Deni Avdija | 10+ rebounds | 12h → 6h | 31.0 → 26.0 | -5.0 | 28.7 | Market moving away from model (edge growing) |
 | 12-27 06:38 | MIL @ ORL | Tyler Herro | 2+ threes | 12h → 6h | 78.0 → 73.0 | -5.0 | 75.1 | Market moving toward model (edge shrinking) |
 | 12-27 06:38 | MIL @ ORL | Tyler Herro | 3+ threes | 12h → 6h | 56.0 → 50.0 | -6.0 | 52.4 | Market moving toward model (edge shrinking) |
 | 12-27 06:38 | MIL @ ORL | Tyler Herro | 4+ threes | 12h → 6h | 34.0 → 29.0 | -5.0 | 30.8 | Market moving toward model (edge shrinking) |
@@ -233,4 +242,3 @@ Updated 2026-12-27 06:38 PT.
 | 12-25 09:17 | GB @ CHI | Jordan Love | 275+ passing yards | 3h → 1h | 43.0 → 47.0 | +4.0 | 42.4 | Market moving away from model (edge growing) |
 | 12-25 08:18 | SA @ NY | Karl-Anthony Towns | 14+ rebounds | 3h → 1h | 44.0 → 40.0 | -4.0 | 38.4 | Market moving toward model (edge shrinking) |
 | 12-25 08:18 | SA @ NY | Jalen Brunson | 25+ points | 3h → 1h | 58.0 → 54.0 | -4.0 | 49.1 | Market moving toward model (edge shrinking) |
-| 12-25 07:22 | MIA @ BOS | Bam Adebayo | 20+ points | 6h → 3h | 42.0 → 37.0 | -5.0 | 40.1 | Market moving away from model (edge growing) |

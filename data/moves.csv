@@ -1242,3 +1242,12 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-27 06:38,NBA,MIL @ ORL,2026-12-27 15:00,Tyler Herro,4+ threes,12h,6h,34.0,29.0,-5.0,30.8,Market moving toward model (edge shrinking),KXNBA3PT-26DEC27MILORL-MILTHERRO11-4
 2026-12-27 06:38,NBA,MIL @ ORL,2026-12-27 15:00,Tyler Herro,3+ threes,12h,6h,56.0,50.0,-6.0,52.4,Market moving toward model (edge shrinking),KXNBA3PT-26DEC27MILORL-MILTHERRO11-3
 2026-12-27 06:38,NBA,MIL @ ORL,2026-12-27 15:00,Tyler Herro,2+ threes,12h,6h,78.0,73.0,-5.0,75.1,Market moving toward model (edge shrinking),KXNBA3PT-26DEC27MILORL-MILTHERRO11-2
+2026-12-27 07:37,NBA,POR @ DET,2026-12-27 16:00,Deni Avdija,10+ rebounds,12h,6h,31.0,26.0,-5.0,28.7,Market moving away from model (edge growing),KXNBAREB-26DEC27PORDET-PORDAVDIJA8-10
+2026-12-27 07:37,NBA,POR @ DET,2026-12-27 16:00,Deni Avdija,8+ assists,12h,6h,33.0,28.0,-5.0,28.6,Market moving toward model (edge shrinking),KXNBAAST-26DEC27PORDET-PORDAVDIJA8-8
+2026-12-27 07:37,NBA,POR @ DET,2026-12-27 16:00,Deni Avdija,6+ assists,12h,6h,61.0,56.0,-5.0,59.3,Market moving away from model (edge growing),KXNBAAST-26DEC27PORDET-PORDAVDIJA8-6
+2026-12-27 07:37,NBA,POR @ DET,2026-12-27 16:00,Deni Avdija,4+ assists,12h,6h,88.0,84.0,-4.0,84.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC27PORDET-PORDAVDIJA8-4
+2026-12-27 07:37,NBA,POR @ DET,2026-12-27 16:00,Deni Avdija,10+ assists,12h,6h,19.0,12.0,-7.0,11.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC27PORDET-PORDAVDIJA8-10
+2026-12-27 07:37,NHL,OTT @ NYI,2026-12-27 16:00,Tim Stutzle,2+ assists,12h,6h,17.0,13.0,-4.0,10.9,Market moving toward model (edge shrinking),KXNHLAST-26DEC27OTTNYI-OTTTSTUTZLE18-2
+2026-12-27 07:37,NHL,BOS @ NJ,2026-12-27 16:00,Nico Hischier,1+ goals,12h,6h,34.0,38.0,4.0,40.6,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC27BOSNJ-NJNHISCHIER13-1
+2026-12-27 07:37,NHL,PHI @ CHI,2026-12-27 12:00,Roman Kantserov,2+ points,6h,3h,18.0,13.0,-5.0,16.8,Market moving away from model (edge growing),KXNHLPTS-26DEC27PHICHI-CHIRKANTSEROV80-2
+2026-12-27 07:37,NHL,PHI @ CHI,2026-12-27 12:00,Travis Konecny,2+ points,6h,3h,22.0,17.0,-5.0,20.2,Market moving away from model (edge growing),KXNHLPTS-26DEC27PHICHI-PHITKONECNY11-2
