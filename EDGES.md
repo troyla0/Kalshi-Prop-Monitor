@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-27 13:37 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-27 14:14 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -26,7 +26,6 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-27 18:00 | 3h | PHI @ LAC | Tyrese Maxey | 6+ assists | NO (under) | 54.0% | -117 | 59.8% | **+5.8** | 73.3% of 15 | 4.06 | LAC allows 91% of avg to G | Indoor | Active |
 | 12-27 15:00 | 1h | CHA @ MIA | Davion Mitchell | 8+ assists | YES (over) | 46.0% | +117 | 51.7% | **+5.7** | 73.3% of 15 | 7.43 | CHA allows 88% of avg to G | Indoor | Active |
 | 12-27 16:00 | 3h | DAL @ MTL | Oliver Kapanen | 1+ points | YES (over) | 31.0% | +223 | 36.5% | **+5.5** | 53.3% of 15 |  | 0.888 | Indoor | Active |
-| 12-27 14:00 | 1h | NYR @ STL | Jimmy Snuggerud | 1+ goals | YES (over) | 35.0% | +186 | 40.4% | **+5.4** | 53.3% of 15 |  | 0.991 | Indoor | Active |
 | 12-27 17:00 | 3h | IND @ DEN | Nikola Jokić | 6+ rebounds | NO (under) | 7.0% | +1329 | 12.2% | **+5.2** | 26.7% of 15 | 8.44 | IND allows 75% of avg to C | Indoor | Active |
 | 12-27 17:30 | 3h | MIN @ GS | Stephen Curry | 5+ threes | YES (over) | 44.0% | +127 | 49.2% | **+5.2** | 66.7% of 15 | 5.96 | MIN allows 117% of avg to G | Indoor | Day-To-Day |
 | 12-27 15:00 | 1h | MIL @ ORL | Desmond Bane | 6+ assists | NO (under) | 72.0% | -257 | 77.1% | **+5.1** | 93.3% of 15 | 3.79 | MIL allows 101% of avg to G | Indoor | Active |
@@ -53,24 +52,18 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-27 18:00 | 3h | MEM @ LAL | Austin Reaves | 8+ assists | NO (under) | 66.0% | -194 | 70.3% | **+4.3** | 80.0% of 15 | 5.28 | MEM allows 95% of avg to G | Indoor | Active |
 | 12-27 15:00 | 1h | BKN @ NY | Karl-Anthony Towns | 4+ assists | YES (over) | 50.0% | -100 | 54.2% | **+4.2** | 66.7% of 15 | 3.38 | BKN allows 43% of avg to C | Indoor | Active |
 | 12-27 16:00 | 3h | BOS @ NJ | David Pastrnak | 1+ goals | NO (under) | 66.0% | -194 | 70.2% | **+4.2** | 80.0% of 15 |  | 0.923 | Indoor | Active |
-| 12-27 14:00 | 1h | NYR @ STL | Mika Zibanejad | 1+ goals | YES (over) | 30.0% | +233 | 34.1% | **+4.1** | 46.7% of 15 |  | 1.021 | Indoor | Active |
-| 12-27 14:00 | 1h | NYR @ STL | Alexis Lafreniere | 2+ points | YES (over) | 19.0% | +426 | 23.1% | **+4.1** | 33.3% of 15 |  | 1.021 | Indoor | Active |
 | 12-27 16:00 | 3h | ATL @ SA | Stephon Castle | 2+ threes | YES (over) | 64.0% | -178 | 68.1% | **+4.1** | 80.0% of 15 | 2.63 | ATL allows 110% of avg to G | Indoor | Active |
 | 12-27 15:00 | 1h | EDM @ CBJ | Charlie Coyle | 1+ goals | YES (over) | 24.0% | +317 | 28.1% | **+4.1** | 40.0% of 15 |  | 0.887 | Indoor | Active |
 | 12-27 17:00 | 3h | IND @ DEN | Andrew Nembhard | 3+ threes | NO (under) | 70.0% | -233 | 74.1% | **+4.1** | 86.7% of 15 | 1.62 | DEN allows 102% of avg to G | Indoor | Active, 25.7% of team usage out |
-| 12-27 14:00 | 1h | NYR @ STL | Robert Thomas | 1+ assists | YES (over) | 56.0% | -127 | 60.0% | **+4.0** | 73.3% of 15 |  | 0.991 | Indoor | Active |
 | 12-27 17:20 | 3h | JAX @ DAL | George Pickens | 5+ receptions | NO (under) | 38.0% | +163 | 42.0% | **+4.0** | 38.5% of 13 | 6.4 | JAX allows 112% of avg to WR | Indoor / dome | Active |
 | 12-27 17:30 | 3h | MIN @ GS | Rudy Gobert | 8+ rebounds | NO (under) | 16.0% | +525 | 20.0% | **+4.0** | 33.3% of 15 | 10.28 | GS allows 98% of avg to C | Indoor | Active |
 | 12-27 17:30 | 3h | MIN @ GS | LaMelo Ball | 4+ assists | NO (under) | 9.0% | +1011 | 13.0% | **+4.0** | 20.0% of 15 | 7.02 | GS allows 100% of avg to G | Indoor | Active |
 | 12-27 17:00 | 3h | COL @ ANA | Jackson LaCombe | 1+ points | YES (over) | 51.0% | -104 | 55.0% | **+4.0** | 73.3% of 15 |  | 0.92 | Indoor | Active |
-| 12-27 14:00 | 1h | NYR @ STL | Robert Thomas | 2+ points | YES (over) | 30.0% | +233 | 33.9% | **+3.9** | 46.7% of 15 |  | 0.991 | Indoor | Active |
 | 12-27 17:30 | 3h | MIN @ GS | Stephen Curry | 30+ points | YES (over) | 36.0% | +178 | 39.9% | **+3.9** | 53.3% of 15 | 36.1 | MIN allows 129% of avg to G | Indoor | Day-To-Day |
 | 12-27 18:00 | 3h | MEM @ LAL | Austin Reaves | 20+ points | NO (under) | 16.0% | +525 | 19.9% | **+3.9** | 33.3% of 15 | 25.27 | MEM allows 97% of avg to G | Indoor | Active |
-| 12-27 14:00 | 1h | NYR @ STL | Will Cuylle | 1+ goals | YES (over) | 21.0% | +376 | 24.8% | **+3.8** | 26.7% of 15 |  | 1.021 | Indoor | Active |
 | 12-27 17:30 | 3h | MIN @ GS | Rudy Gobert | 2+ assists | YES (over) | 65.0% | -186 | 68.8% | **+3.8** | 80.0% of 15 | 3.32 | GS allows 117% of avg to C | Indoor | Active |
 | 12-27 15:00 | 1h | BKN @ NY | Julius Randle | 8+ rebounds | YES (over) | 37.0% | +170 | 40.8% | **+3.8** | 53.3% of 15 | 7.74 | NY allows 106% of avg to F | Indoor | Active |
 | 12-27 15:00 | 1h | CHA @ MIA | Davion Mitchell | 2+ threes | NO (under) | 52.0% | -108 | 55.7% | **+3.7** | 73.3% of 15 | 1.24 | CHA allows 95% of avg to G | Indoor | Active |
-| 12-27 14:00 | 1h | NYR @ STL | Jimmy Snuggerud | 2+ points | YES (over) | 24.0% | +317 | 27.7% | **+3.7** | 40.0% of 15 |  | 0.991 | Indoor | Active |
 | 12-27 16:00 | 3h | POR @ DET | Donovan Clingan | 14+ rebounds | NO (under) | 67.0% | -203 | 70.7% | **+3.7** | 80.0% of 15 | 11.21 | DET allows 115% of avg to C | Indoor | Active |
 | 12-27 17:20 | 3h | JAX @ DAL | Trevor Lawrence | 325+ passing yards | YES (over) | 18.0% | +456 | 21.7% | **+3.7** | 15.4% of 13 | 276.53 | DAL allows 108% of avg to QB | Indoor / dome | Active |
 | 12-27 16:00 | 3h | BOS @ NJ | Timo Meier | 1+ goals | YES (over) | 34.0% | +194 | 37.7% | **+3.7** | 46.7% of 15 |  | 1.003 | Indoor | Active |
@@ -89,7 +82,6 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-27 17:00 | 3h | COL @ ANA | Artturi Lehkonen | 1+ assists | YES (over) | 31.0% | +223 | 34.5% | **+3.5** | 46.7% of 15 |  | 1.105 | Indoor | Active |
 | 12-27 15:00 | 1h | UTAH @ SAC | Darius Acuff Jr. | 25+ points | NO (under) | 45.0% | +122 | 48.4% | **+3.4** | 60.0% of 15 | 25.77 | UTAH allows 129% of avg to G | Indoor | Active |
 | 12-27 15:00 | 1h | MIL @ ORL | Tyler Herro | 10+ points | NO (under) | 9.0% | +1011 | 12.4% | **+3.4** | 20.0% of 15 | 18.46 | ORL allows 86% of avg to G | Indoor | Active |
-| 12-27 14:00 | 1h | NYR @ STL | Dylan Holloway | 1+ goals | YES (over) | 28.0% | +257 | 31.3% | **+3.3** | 40.0% of 15 |  | 0.991 | Indoor | Active |
 | 12-27 16:00 | 3h | POR @ DET | Deni Avdija | 6+ assists | YES (over) | 56.0% | -127 | 59.3% | **+3.3** | 73.3% of 15 | 5.92 | DET allows 71% of avg to F | Indoor | Active |
 | 12-27 15:00 | 1h | EDM @ CBJ | Charlie Coyle | 1+ assists | NO (under) | 69.0% | -223 | 72.3% | **+3.3** | 80.0% of 15 |  | 0.887 | Indoor | Active |
 | 12-27 16:00 | 3h | BOS @ NJ | Nico Hischier | 1+ goals | YES (over) | 37.0% | +170 | 40.3% | **+3.3** | 46.7% of 15 |  | 1.003 | Indoor | Active |
