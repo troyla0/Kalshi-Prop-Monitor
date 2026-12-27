@@ -1,0 +1,29 @@
+name: Sport coverage check
+
+on:
+  schedule:
+    # Sundays 6:41 AM PT (14:41 UTC): which sports have Kalshi player props in the Book-Backed price window?
+    - cron: "41 14 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python coverage.py
+      - name: Commit report
+        run: |
+          git config user.name "prop-monitor-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add COVERAGE.md data/coverage.csv
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Coverage check $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M') PT"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
