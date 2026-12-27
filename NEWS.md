@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-27 02:39 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -17,12 +17,12 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 20+ points | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 15+ points | over ↑ | 41% | 42% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 10+ points | over ↑ | 72% | 72% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 20+ points | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 20+ points | over ↑ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 15+ points | over ↑ | 35% | 36% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 10+ points | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 20+ points | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 15+ points | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 10+ points | over ↑ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 10+ points | over ↑ | 48% | 47% | -1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 5+ points | over ↑ | 84% | 85% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 8+ rebounds | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 6+ rebounds | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
@@ -34,12 +34,12 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 8+ rebounds | over ↑ | 75% | 74% | -1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 6+ rebounds | over ↑ | 89% | 90% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 6+ rebounds | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 4+ rebounds | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 2+ rebounds | over ↑ | 78% | 77% | -1 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 8+ rebounds | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 6+ rebounds | over ↑ | 50% | 50% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 4+ rebounds | over ↑ | 79% | 77% | -2 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 2+ rebounds | over ↑ | 97% | 97% | +0 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 4+ rebounds | over ↑ | 35% | 34% | -1 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 2+ rebounds | over ↑ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 8+ rebounds | over ↑ | 25% | 23% | -2 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 6+ rebounds | over ↑ | 50% | 46% | -4 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 4+ rebounds | over ↑ | 79% | 76% | -3 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 2+ rebounds | over ↑ | 97% | 96% | -1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 8+ rebounds | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 6+ rebounds | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 4+ rebounds | over ↑ | 39% | 39% | +0 | **NOT PRICED YET** |
@@ -54,7 +54,7 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 6+ assists | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 4+ assists | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 2+ assists | over ↑ | 79% | 79% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 6+ assists | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 6+ assists | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 4+ assists | over ↑ | 30% | 31% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 2+ assists | over ↑ | 74% | 75% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 8+ assists | over ↑ | 17% | 18% | +1 | **NOT PRICED YET** |
@@ -63,26 +63,26 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 2+ assists | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 5+ threes | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 4+ threes | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 3+ threes | over ↑ | 26% | 26% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 2+ threes | over ↑ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 3+ threes | over ↑ | 26% | 27% | +1 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 2+ threes | over ↑ | 51% | 52% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 1+ threes | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 6+ threes | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 5+ threes | over ↑ | 24% | 24% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 4+ threes | over ↑ | 40% | 39% | -1 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 6+ threes | over ↑ | 14% | 15% | +1 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 5+ threes | over ↑ | 24% | 26% | +2 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 4+ threes | over ↑ | 40% | 40% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 3+ threes | over ↑ | 61% | 61% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 2+ threes | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 2+ threes | over ↑ | 81% | 82% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 5+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 4+ threes | over ↑ | 26% | 26% | +0 | **NOT PRICED YET** |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 3+ threes | over ↑ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 3+ threes | over ↑ | 45% | 46% | +1 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 2+ threes | over ↑ | 68% | 68% | +0 | **NOT PRICED YET** |
 | 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 1+ threes | over ↑ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 350+ passing yards | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 325+ passing yards | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 300+ passing yards | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 275+ passing yards | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 275+ passing yards | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 250+ passing yards | over ↑ | 26% | 26% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 225+ passing yards | over ↑ | 39% | 38% | -1 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 200+ passing yards | over ↑ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 200+ passing yards | over ↑ | 48% | 49% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 175+ passing yards | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 150+ passing yards | over ↑ | 78% | 78% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 125+ passing yards | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
@@ -92,11 +92,11 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 1+ passing touchdowns | over ↑ | 72% | 73% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 40+ rushing yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 30+ rushing yards | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 25+ rushing yards | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 25+ rushing yards | over ↑ | 16% | 17% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 20+ rushing yards | over ↑ | 23% | 24% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 15+ rushing yards | over ↑ | 34% | 33% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Daniel Jones 10+ rushing yards | over ↑ | 50% | 50% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Khalil Herbert 40+ rushing yards | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Khalil Herbert 40+ rushing yards | over ↑ | 7% | 8% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Khalil Herbert 30+ rushing yards | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Khalil Herbert 25+ rushing yards | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Khalil Herbert 20+ rushing yards | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
@@ -111,8 +111,8 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Brian Robinson 70+ rushing yards | over ↑ | 40% | 41% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Brian Robinson 60+ rushing yards | over ↑ | 53% | 53% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Brian Robinson 50+ rushing yards | over ↑ | 63% | 64% | +1 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Brian Robinson 40+ rushing yards | over ↑ | 74% | 74% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Brian Robinson 30+ rushing yards | over ↑ | 85% | 86% | +1 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Brian Robinson 40+ rushing yards | over ↑ | 74% | 73% | -1 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Brian Robinson 30+ rushing yards | over ↑ | 85% | 84% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Jahan Dotson 120+ receiving yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Jahan Dotson 110+ receiving yards | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Jahan Dotson 100+ receiving yards | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
@@ -126,10 +126,10 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Jahan Dotson 25+ receiving yards | over ↑ | 72% | 72% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Jahan Dotson 20+ receiving yards | over ↑ | 78% | 78% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Jahan Dotson 15+ receiving yards | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 100+ receiving yards | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 100+ receiving yards | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 90+ receiving yards | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 80+ receiving yards | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 70+ receiving yards | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 80+ receiving yards | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 70+ receiving yards | over ↑ | 17% | 15% | -2 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 60+ receiving yards | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 50+ receiving yards | over ↑ | 33% | 33% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 40+ receiving yards | over ↑ | 44% | 43% | -1 | **NOT PRICED YET** |
@@ -139,7 +139,7 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 15+ receiving yards | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 10+ receiving yards | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Kyle Pitts Sr. 90+ receiving yards | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Kyle Pitts Sr. 80+ receiving yards | over ↑ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Kyle Pitts Sr. 80+ receiving yards | over ↑ | 17% | 15% | -2 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Kyle Pitts Sr. 70+ receiving yards | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Kyle Pitts Sr. 60+ receiving yards | over ↑ | 31% | 31% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Kyle Pitts Sr. 50+ receiving yards | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
@@ -168,9 +168,9 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Jahan Dotson 4+ receptions | over ↑ | 38% | 38% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Jahan Dotson 3+ receptions | over ↑ | 60% | 60% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Jahan Dotson 2+ receptions | over ↑ | 80% | 80% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 10+ receptions | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 10+ receptions | over ↑ | 8% | 6% | -2 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 9+ receptions | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 8+ receptions | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 8+ receptions | over ↑ | 6% | 7% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 7+ receptions | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 6+ receptions | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 5+ receptions | over ↑ | 30% | 28% | -2 | **NOT PRICED YET** |
@@ -178,8 +178,8 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 3+ receptions | over ↑ | 67% | 65% | -2 | **NOT PRICED YET** |
 | 12-26 22:56 | TB @ ATL | Bijan Robinson (ATL, regular 40%): Active → Out | Zachariah Branch 2+ receptions | over ↑ | 84% | 83% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | NE @ NYJ | Tommy DeVito (NE, prop): Active → Questionable | Tommy DeVito 300+ passing yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | NE @ NYJ | Tommy DeVito (NE, prop): Active → Questionable | Tommy DeVito 275+ passing yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | NE @ NYJ | Tommy DeVito (NE, prop): Active → Questionable | Tommy DeVito 250+ passing yards | over ↓ | 20% | 21% | +1 | **NOT PRICED YET** |
+| 12-26 22:56 | NE @ NYJ | Tommy DeVito (NE, prop): Active → Questionable | Tommy DeVito 275+ passing yards | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
+| 12-26 22:56 | NE @ NYJ | Tommy DeVito (NE, prop): Active → Questionable | Tommy DeVito 250+ passing yards | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | NE @ NYJ | Tommy DeVito (NE, prop): Active → Questionable | Tommy DeVito 225+ passing yards | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | NE @ NYJ | Tommy DeVito (NE, prop): Active → Questionable | Tommy DeVito 200+ passing yards | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | NE @ NYJ | Tommy DeVito (NE, prop): Active → Questionable | Tommy DeVito 175+ passing yards | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
@@ -208,7 +208,7 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Malik Willis 3+ passing touchdowns | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Malik Willis 2+ passing touchdowns | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Malik Willis 1+ passing touchdowns | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Malik Willis 80+ rushing yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Malik Willis 80+ rushing yards | over ↓ | 5% | 6% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Malik Willis 70+ rushing yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Malik Willis 60+ rushing yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Malik Willis 50+ rushing yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
@@ -223,7 +223,7 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Kevin Coleman Jr. 40+ receiving yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Kevin Coleman Jr. 30+ receiving yards | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Kevin Coleman Jr. 25+ receiving yards | over ↓ | 31% | 32% | +1 | **NOT PRICED YET** |
-| 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Kevin Coleman Jr. 20+ receiving yards | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
+| 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Kevin Coleman Jr. 20+ receiving yards | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Kevin Coleman Jr. 15+ receiving yards | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Kevin Coleman Jr. 10+ receiving yards | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 90+ receiving yards | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
@@ -231,9 +231,9 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 70+ receiving yards | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 60+ receiving yards | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 50+ receiving yards | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 40+ receiving yards | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 40+ receiving yards | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 30+ receiving yards | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 25+ receiving yards | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 25+ receiving yards | over ↓ | 57% | 58% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 20+ receiving yards | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 15+ receiving yards | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | LAC @ MIA | Ollie Gordon II (MIA, prop): Out → Active | Greg Dulcich 10+ receiving yards | over ↓ | 82% | 83% | +1 | **NOT PRICED YET** |
@@ -296,7 +296,7 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Shedeur Sanders 150+ passing yards | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Shedeur Sanders 125+ passing yards | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Shedeur Sanders 4+ passing touchdowns | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Shedeur Sanders 3+ passing touchdowns | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Shedeur Sanders 3+ passing touchdowns | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Shedeur Sanders 2+ passing touchdowns | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Shedeur Sanders 1+ passing touchdowns | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Dylan Sampson 40+ rushing yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
@@ -310,7 +310,7 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Raheim Sanders 30+ rushing yards | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Raheim Sanders 25+ rushing yards | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Raheim Sanders 20+ rushing yards | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Raheim Sanders 15+ rushing yards | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Raheim Sanders 15+ rushing yards | over ↓ | 41% | 40% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Raheim Sanders 10+ rushing yards | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Shedeur Sanders 70+ rushing yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Shedeur Sanders 60+ rushing yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
@@ -332,10 +332,10 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 70+ receiving yards | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 60+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 50+ receiving yards | over ↓ | 15% | 13% | -2 | **NOT PRICED YET** |
-| 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 40+ receiving yards | over ↓ | 21% | 23% | +2 | **NOT PRICED YET** |
+| 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 40+ receiving yards | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 30+ receiving yards | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 25+ receiving yards | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 20+ receiving yards | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
+| 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 20+ receiving yards | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 15+ receiving yards | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Jerry Jeudy 10+ receiving yards | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | KC Concepcion Jr. 90+ receiving yards | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
@@ -351,7 +351,7 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | KC Concepcion Jr. 110+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | KC Concepcion Jr. 100+ receiving yards | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Harold Fannin Jr. 90+ receiving yards | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Harold Fannin Jr. 80+ receiving yards | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
+| 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Harold Fannin Jr. 80+ receiving yards | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Harold Fannin Jr. 70+ receiving yards | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Harold Fannin Jr. 60+ receiving yards | over ↓ | 44% | 45% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | CLE @ BAL | Quinshon Judkins (CLE, prop): Out → Active | Harold Fannin Jr. 50+ receiving yards | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
@@ -425,8 +425,8 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 110+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 100+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 9+ receptions | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 8+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 7+ receptions | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 8+ receptions | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
+| 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 7+ receptions | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 6+ receptions | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 5+ receptions | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
 | 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 4+ receptions | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
@@ -1542,104 +1542,3 @@ Updated 2026-12-27 01:42 PT. Status changes in the last 48h for star prop player
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 3+ threes | over ↓ | 28% | 29% | +1 | game started |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 2+ threes | over ↓ | 52% | 53% | +1 | game started |
 | 12-25 05:31 | OKC @ MIN | Jonathan Kuminga (MIN, prop): Active → Day-To-Day | Jonathan Kuminga 1+ threes | over ↓ | 82% | 83% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 15+ points | over ↓ | 4% | 4% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 10+ points | over ↓ | 18% | 15% | -3 | game started |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 5+ points | over ↓ | 61% | 53% | -8 | game started |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 8+ rebounds | over ↓ | 27% | 24% | -3 | game started |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 6+ rebounds | over ↓ | 50% | 51% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 4+ rebounds | over ↓ | 78% | 77% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | Adem Bona (PHI, prop): Active → Day-To-Day | Adem Bona 2+ rebounds | over ↓ | 96% | 94% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 15+ points | over ↓ | 4% | 4% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 10+ points | over ↓ | 18% | 15% | -3 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 5+ points | over ↓ | 61% | 53% | -8 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 15+ points | over ↓ | 8% | 10% | +2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 10+ points | over ↓ | 27% | 28% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 5+ points | over ↓ | 66% | 66% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 30+ points | over ↑ | 10% | 9% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 10+ points | over ↓ | 9% | 9% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 5+ points | over ↓ | 44% | 43% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 20+ points | over ↓ | 15% | 15% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 15+ points | over ↓ | 42% | 41% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 10+ points | over ↓ | 72% | 73% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 25+ points | over ↑ | 25% | 25% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 20+ points | over ↑ | 49% | 52% | +3 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 15+ points | over ↑ | 76% | 77% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 10+ points | over ↑ | 92% | 92% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 35+ points | over ↓ | 13% | 13% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 30+ points | over ↓ | 28% | 30% | +2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 25+ points | over ↓ | 54% | 53% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 20+ points | over ↓ | 77% | 76% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 30+ points | over ↓ | 18% | 17% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 25+ points | over ↓ | 40% | 36% | -4 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 20+ points | over ↓ | 66% | 64% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 15+ points | over ↓ | 85% | 85% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 8+ rebounds | over ↓ | 27% | 24% | -3 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 6+ rebounds | over ↓ | 50% | 51% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 4+ rebounds | over ↓ | 78% | 77% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Adem Bona 2+ rebounds | over ↓ | 96% | 94% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 8+ rebounds | over ↓ | 8% | 7% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 6+ rebounds | over ↓ | 23% | 21% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 4+ rebounds | over ↓ | 52% | 50% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 2+ rebounds | over ↓ | 86% | 84% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 8+ rebounds | over ↓ | 22% | 21% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 6+ rebounds | over ↓ | 48% | 46% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 4+ rebounds | over ↓ | 77% | 77% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 2+ rebounds | over ↓ | 97% | 97% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 10+ rebounds | over ↑ | 16% | 16% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 8+ rebounds | over ↑ | 35% | 34% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 6+ rebounds | over ↑ | 64% | 61% | -3 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 4+ rebounds | over ↑ | 86% | 85% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 8+ rebounds | over ↓ | 4% | 5% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 6+ rebounds | over ↓ | 15% | 14% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 4+ rebounds | over ↓ | 45% | 45% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 2+ rebounds | over ↓ | 84% | 84% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 8+ rebounds | over ↓ | 24% | 22% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 6+ rebounds | over ↓ | 50% | 48% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 4+ rebounds | over ↓ | 79% | 78% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 2+ rebounds | over ↓ | 97% | 97% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 8+ assists | over ↓ | 8% | 8% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 6+ assists | over ↓ | 25% | 26% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 4+ assists | over ↓ | 59% | 61% | +2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 2+ assists | over ↓ | 90% | 90% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 10+ assists | over ↑ | 18% | 20% | +2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 8+ assists | over ↑ | 41% | 43% | +2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 6+ assists | over ↑ | 67% | 71% | +4 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 4+ assists | over ↑ | 89% | 92% | +3 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 8+ assists | over ↓ | 14% | 13% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 6+ assists | over ↓ | 37% | 37% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 4+ assists | over ↓ | 71% | 71% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 2+ assists | over ↓ | 96% | 94% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 8+ assists | over ↓ | 3% | 4% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 6+ assists | over ↓ | 15% | 14% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 4+ assists | over ↓ | 45% | 45% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 2+ assists | over ↓ | 83% | 83% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 5+ threes | over ↓ | 2% | 5% | +3 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 5+ threes | over ↓ | 4% | 5% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 4+ threes | over ↓ | 9% | 10% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 3+ threes | over ↓ | 21% | 23% | +2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 2+ threes | over ↓ | 43% | 45% | +2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Anfernee Simons 1+ threes | over ↓ | 74% | 74% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 4+ threes | over ↓ | 4% | 4% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 3+ threes | over ↓ | 10% | 10% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 2+ threes | over ↓ | 27% | 28% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Dean Wade 1+ threes | over ↓ | 60% | 60% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 5+ threes | over ↓ | 4% | 4% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 4+ threes | over ↓ | 10% | 9% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 3+ threes | over ↓ | 23% | 23% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 2+ threes | over ↓ | 47% | 47% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | VJ Edgecombe 1+ threes | over ↓ | 78% | 78% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 5+ threes | over ↑ | 8% | 7% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 4+ threes | over ↑ | 17% | 15% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 3+ threes | over ↑ | 32% | 33% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 2+ threes | over ↑ | 57% | 57% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | LeBron James 1+ threes | over ↑ | 84% | 84% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 5+ threes | over ↓ | 12% | 11% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 4+ threes | over ↓ | 23% | 25% | +2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 3+ threes | over ↓ | 43% | 41% | -2 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 2+ threes | over ↓ | 68% | 67% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Tyrese Maxey 1+ threes | over ↓ | 90% | 89% | -1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 5+ threes | over ↓ | 4% | 4% | +0 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 4+ threes | over ↓ | 9% | 10% | +1 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 3+ threes | over ↓ | 21% | 26% | +5 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 2+ threes | over ↓ | 47% | 50% | +3 | game started |
-| 12-25 02:23 | PHI @ LAL | LeBron James (PHI, prop): Out → Day-To-Day | Jaylen Brown 1+ threes | over ↓ | 78% | 79% | +1 | game started |

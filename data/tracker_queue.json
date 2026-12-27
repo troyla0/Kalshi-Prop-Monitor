@@ -15806,5 +15806,40 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "KXNBA3PT-26DEC27BKNNYK-NYKJBRUNSON11-1|YES",
+  "ticker": "KXNBA3PT-26DEC27BKNNYK-NYKJBRUNSON11-1",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-27 15:00",
+  "added": "2026-12-27T10:39:24.463237+00:00",
+  "result": "Pending",
+  "row": [
+   "12/27/2026",
+   "NBA",
+   "BKN @ NY",
+   "Threes",
+   "Jalen Brunson 1+ Threes",
+   "Over",
+   "-809",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "4",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 12h before start (game Dec 27 3:00 PM PT). YES ask 89\u00a2 (implied 89%); model 88.3%; this side hit in 15 of last 15 games. Edge -0.7 pts. Sportsbooks agree: 89.6% no-vig across 4 books (+0.6 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.6 pts vs price): 11 contracts, $9.79 + $0.08 fee, wins $1.13. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnba3pt#KXNBA3PT-26DEC27BKNNYK-NYKJBRUNSON11-1-YES"
+  ],
+  "book_pct": 89.6,
+  "books": 4
  }
 ]
