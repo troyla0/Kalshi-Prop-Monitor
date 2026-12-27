@@ -1287,3 +1287,24 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-27 12:43,NBA,IND @ DEN,2026-12-27 17:00,Andrew Nembhard,12+ assists,6h,3h,15.0,19.0,4.0,15.0,Market moving away from model (edge growing),KXNBAAST-26DEC27INDDEN-INDANEMBHARD2-12
 2026-12-27 12:43,NBA,IND @ DEN,2026-12-27 17:00,Andrew Nembhard,2+ threes,6h,3h,53.0,57.0,4.0,54.3,Market moving away from model (edge growing),KXNBA3PT-26DEC27INDDEN-INDANEMBHARD2-2
 2026-12-27 12:43,NBA,IND @ DEN,2026-12-27 17:00,Andrew Nembhard,1+ threes,6h,3h,82.0,86.0,4.0,81.9,Market moving away from model (edge growing),KXNBA3PT-26DEC27INDDEN-INDANEMBHARD2-1
+2026-12-27 13:37,NBA,MEM @ LAL,2026-12-27 18:00,Cedric Coward,6+ assists,6h,3h,15.0,19.0,4.0,20.2,Market moving toward model (edge shrinking),KXNBAAST-26DEC27MEMLAL-MEMCCOWARD23-6
+2026-12-27 13:37,NBA,MEM @ LAL,2026-12-27 18:00,Cedric Coward,4+ assists,6h,3h,44.0,52.0,8.0,52.1,Market moving toward model (edge shrinking),KXNBAAST-26DEC27MEMLAL-MEMCCOWARD23-4
+2026-12-27 13:37,NBA,MEM @ LAL,2026-12-27 18:00,Cedric Coward,2+ assists,6h,3h,83.0,88.0,5.0,86.1,Market moving toward model (edge shrinking),KXNBAAST-26DEC27MEMLAL-MEMCCOWARD23-2
+2026-12-27 13:37,NBA,MIN @ GS,2026-12-27 17:30,Stephen Curry,6+ assists,6h,3h,23.0,27.0,4.0,29.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC27MINGSW-GSWSCURRY30-6
+2026-12-27 13:37,NBA,MIN @ GS,2026-12-27 17:30,Stephen Curry,4+ assists,6h,3h,56.0,62.0,6.0,59.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC27MINGSW-GSWSCURRY30-4
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Tyrese Maxey,30+ points,6h,3h,29.0,35.0,6.0,30.9,Market moving away from model (edge growing),KXNBAPTS-26DEC27PHILAC-PHITMAXEY0-30
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Tyrese Maxey,25+ points,6h,3h,53.0,60.0,7.0,52.5,Market moving away from model (edge growing),KXNBAPTS-26DEC27PHILAC-PHITMAXEY0-25
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,30+ points,6h,3h,13.0,20.0,7.0,20.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC27PHILAC-PHIJBROWN7-30
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,25+ points,6h,3h,29.0,40.0,11.0,38.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC27PHILAC-PHIJBROWN7-25
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,20+ points,6h,3h,55.0,65.0,10.0,62.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC27PHILAC-PHIJBROWN7-20
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,15+ points,6h,3h,79.0,86.0,7.0,81.1,Market moving away from model (edge growing),KXNBAPTS-26DEC27PHILAC-PHIJBROWN7-15
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,8+ rebounds,6h,3h,18.0,22.0,4.0,21.5,Market moving toward model (edge shrinking),KXNBAREB-26DEC27PHILAC-PHIJBROWN7-8
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,6+ rebounds,6h,3h,42.0,48.0,6.0,45.4,Market moving toward model (edge shrinking),KXNBAREB-26DEC27PHILAC-PHIJBROWN7-6
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,4+ rebounds,6h,3h,74.0,78.0,4.0,72.8,Market moving away from model (edge growing),KXNBAREB-26DEC27PHILAC-PHIJBROWN7-4
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Tyrese Maxey,8+ assists,6h,3h,12.0,21.0,9.0,15.3,Market moving away from model (edge growing),KXNBAAST-26DEC27PHILAC-PHITMAXEY0-8
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Tyrese Maxey,6+ assists,6h,3h,33.0,47.0,14.0,40.2,Market moving toward model (edge shrinking),KXNBAAST-26DEC27PHILAC-PHITMAXEY0-6
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Tyrese Maxey,4+ assists,6h,3h,68.0,80.0,12.0,76.4,Market moving toward model (edge shrinking),KXNBAAST-26DEC27PHILAC-PHITMAXEY0-4
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,8+ assists,6h,3h,4.0,9.0,5.0,6.1,Market moving away from model (edge growing),KXNBAAST-26DEC27PHILAC-PHIJBROWN7-8
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,6+ assists,6h,3h,15.0,27.0,12.0,20.6,Market moving away from model (edge growing),KXNBAAST-26DEC27PHILAC-PHIJBROWN7-6
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,4+ assists,6h,3h,44.0,57.0,13.0,52.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC27PHILAC-PHIJBROWN7-4
+2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,2+ assists,6h,3h,84.0,90.0,6.0,87.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC27PHILAC-PHIJBROWN7-2

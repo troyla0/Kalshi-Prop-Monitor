@@ -1,8 +1,29 @@
 # Line moves (last 48h)
-Updated 2026-12-27 12:43 PT.
+Updated 2026-12-27 13:37 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 2+ assists | 6h → 3h | 84.0 → 90.0 | +6.0 | 87.7 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 4+ assists | 6h → 3h | 44.0 → 57.0 | +13.0 | 52.7 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 6+ assists | 6h → 3h | 15.0 → 27.0 | +12.0 | 20.6 | Market moving away from model (edge growing) |
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 8+ assists | 6h → 3h | 4.0 → 9.0 | +5.0 | 6.1 | Market moving away from model (edge growing) |
+| 12-27 13:37 | PHI @ LAC | Tyrese Maxey | 4+ assists | 6h → 3h | 68.0 → 80.0 | +12.0 | 76.4 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | PHI @ LAC | Tyrese Maxey | 6+ assists | 6h → 3h | 33.0 → 47.0 | +14.0 | 40.2 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | PHI @ LAC | Tyrese Maxey | 8+ assists | 6h → 3h | 12.0 → 21.0 | +9.0 | 15.3 | Market moving away from model (edge growing) |
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 4+ rebounds | 6h → 3h | 74.0 → 78.0 | +4.0 | 72.8 | Market moving away from model (edge growing) |
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 6+ rebounds | 6h → 3h | 42.0 → 48.0 | +6.0 | 45.4 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 8+ rebounds | 6h → 3h | 18.0 → 22.0 | +4.0 | 21.5 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 15+ points | 6h → 3h | 79.0 → 86.0 | +7.0 | 81.1 | Market moving away from model (edge growing) |
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 20+ points | 6h → 3h | 55.0 → 65.0 | +10.0 | 62.0 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 25+ points | 6h → 3h | 29.0 → 40.0 | +11.0 | 38.6 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | PHI @ LAC | Jaylen Brown | 30+ points | 6h → 3h | 13.0 → 20.0 | +7.0 | 20.1 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | PHI @ LAC | Tyrese Maxey | 25+ points | 6h → 3h | 53.0 → 60.0 | +7.0 | 52.5 | Market moving away from model (edge growing) |
+| 12-27 13:37 | PHI @ LAC | Tyrese Maxey | 30+ points | 6h → 3h | 29.0 → 35.0 | +6.0 | 30.9 | Market moving away from model (edge growing) |
+| 12-27 13:37 | MIN @ GS | Stephen Curry | 4+ assists | 6h → 3h | 56.0 → 62.0 | +6.0 | 59.4 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | MIN @ GS | Stephen Curry | 6+ assists | 6h → 3h | 23.0 → 27.0 | +4.0 | 29.4 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | MEM @ LAL | Cedric Coward | 2+ assists | 6h → 3h | 83.0 → 88.0 | +5.0 | 86.1 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | MEM @ LAL | Cedric Coward | 4+ assists | 6h → 3h | 44.0 → 52.0 | +8.0 | 52.1 | Market moving toward model (edge shrinking) |
+| 12-27 13:37 | MEM @ LAL | Cedric Coward | 6+ assists | 6h → 3h | 15.0 → 19.0 | +4.0 | 20.2 | Market moving toward model (edge shrinking) |
 | 12-27 12:43 | IND @ DEN | Andrew Nembhard | 1+ threes | 6h → 3h | 82.0 → 86.0 | +4.0 | 81.9 | Market moving away from model (edge growing) |
 | 12-27 12:43 | IND @ DEN | Andrew Nembhard | 2+ threes | 6h → 3h | 53.0 → 57.0 | +4.0 | 54.3 | Market moving away from model (edge growing) |
 | 12-27 12:43 | IND @ DEN | Andrew Nembhard | 12+ assists | 6h → 3h | 15.0 → 19.0 | +4.0 | 15.0 | Market moving away from model (edge growing) |
@@ -272,4 +293,3 @@ Updated 2026-12-27 12:43 PT.
 | 12-25 18:20 | DEN @ GS | Jamal Murray | 20+ points | 3h → 1h | 72.0 → 76.0 | +4.0 | 73.2 | Market moving away from model (edge growing) |
 | 12-25 18:20 | DEN @ GS | Jamal Murray | 25+ points | 3h → 1h | 49.0 → 53.0 | +4.0 | 51.7 | Market moving toward model (edge shrinking) |
 | 12-25 18:20 | DEN @ GS | Jamal Murray | 30+ points | 3h → 1h | 26.0 → 30.0 | +4.0 | 31.8 | Market moving toward model (edge shrinking) |
-| 12-25 13:14 | PHI @ LAL | Jaylen Brown | 3+ threes | 3h → 1h | 21.0 → 26.0 | +5.0 | 25.0 | Market moving toward model (edge shrinking) |

@@ -15701,7 +15701,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-27 10:00",
   "added": "2026-12-27T05:46:31.185715+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/27/2026",
    "NFL",
@@ -15719,7 +15719,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 27 10:00 AM PT). YES ask 88\u00a2 (implied 88%); model 88.0%; this side hit in 13 of last 14 games. Edge +0.0 pts. Sportsbooks agree: 88.9% no-vig across 5 books (+0.9 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.9 pts vs price): 11 contracts, $9.68 + $0.09 fee, wins $1.23. Auto-added; not placed.",
@@ -15727,7 +15727,8 @@
    "https://kalshi.com/markets/kxnflrec#KXNFLREC-26DEC27ARINO-NOCOLAVE12-3-YES"
   ],
   "book_pct": 88.9,
-  "books": 5
+  "books": 5,
+  "settled": "2026-12-27T21:37:01.007451+00:00"
  },
  {
   "key": "KXNFLPASSYDS-26DEC27CARPIT-CARBYOUNG9-150|YES",
@@ -15736,7 +15737,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-27 10:00",
   "added": "2026-12-27T05:46:31.185715+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/27/2026",
    "NFL",
@@ -15754,7 +15755,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 27 10:00 AM PT). YES ask 88\u00a2 (implied 88%); model 88.0%; this side hit in 14 of last 14 games. Edge +0.0 pts. Sportsbooks agree: 88.4% no-vig across 6 books (+0.4 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.4 pts vs price): 11 contracts, $9.68 + $0.09 fee, wins $1.23. Auto-added; not placed.",
@@ -15762,7 +15763,8 @@
    "https://kalshi.com/markets/kxnflpassyds#KXNFLPASSYDS-26DEC27CARPIT-CARBYOUNG9-150-YES"
   ],
   "book_pct": 88.4,
-  "books": 6
+  "books": 6,
+  "settled": "2026-12-27T21:37:01.007451+00:00"
  },
  {
   "key": "sog|PHI @ CHI|2026-12-27 12:00|traviskonecny|0.5|over",
@@ -16021,7 +16023,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-27 10:00",
   "added": "2026-12-27T13:49:47.499135+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/27/2026",
    "NFL",
@@ -16039,7 +16041,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 3h before start (game Dec 27 10:00 AM PT). YES ask 87\u00a2 (implied 87%); model 86.7%; this side hit in 13 of last 14 games. Edge -0.3 pts. Sportsbooks agree: 87.3% no-vig across 5 books (+0.3 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.3 pts vs price): 11 contracts, $9.57 + $0.09 fee, wins $1.34. Auto-added; not placed.",
@@ -16047,7 +16049,8 @@
    "https://kalshi.com/markets/kxnflrecyds#KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-30-YES"
   ],
   "book_pct": 87.3,
-  "books": 5
+  "books": 5,
+  "settled": "2026-12-27T21:37:01.007451+00:00"
  },
  {
   "key": "sog|NYR @ STL|2026-12-27 14:00|dylanholloway|0.5|over",
@@ -16406,5 +16409,110 @@
   ],
   "book_pct": 87.3,
   "books": 3
+ },
+ {
+  "key": "KXNBAREB-26DEC27WASCLE-CLEDMITCHELL45-2|YES",
+  "ticker": "KXNBAREB-26DEC27WASCLE-CLEDMITCHELL45-2",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-27 15:00",
+  "added": "2026-12-27T21:37:01.007451+00:00",
+  "result": "Pending",
+  "row": [
+   "12/27/2026",
+   "NBA",
+   "WSH @ CLE",
+   "Rebounds",
+   "Donovan Mitchell 2+ Rebounds",
+   "Over",
+   "-900",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "20",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 1h before start (game Dec 27 3:00 PM PT). YES ask 90\u00a2 (implied 90%); model 90.0%; this side hit in 14 of last 15 games. Edge +0.0 pts. Sportsbooks agree: 90.5% no-vig across 2 books (+0.5 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.5 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC27WASCLE-CLEDMITCHELL45-2-YES"
+  ],
+  "book_pct": 90.5,
+  "books": 2
+ },
+ {
+  "key": "KXNBAPTS-26DEC27WASCLE-WASADAVIS23-15|YES",
+  "ticker": "KXNBAPTS-26DEC27WASCLE-WASADAVIS23-15",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-27 15:00",
+  "added": "2026-12-27T21:37:01.007451+00:00",
+  "result": "Pending",
+  "row": [
+   "12/27/2026",
+   "NBA",
+   "WSH @ CLE",
+   "Points",
+   "Anthony Davis 15+ Points",
+   "Over",
+   "-669",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "21",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 1h before start (game Dec 27 3:00 PM PT). YES ask 87\u00a2 (implied 87%); model 86.0%; this side hit in 13 of last 15 games. Edge -1.0 pts. Sportsbooks agree: 87.9% no-vig across 6 books (+0.9 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.9 pts vs price): 11 contracts, $9.57 + $0.09 fee, wins $1.34. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC27WASCLE-WASADAVIS23-15-YES"
+  ],
+  "book_pct": 87.9,
+  "books": 6
+ },
+ {
+  "key": "KXNBAAST-26DEC27WASCLE-WASTYOUNG3-6|YES",
+  "ticker": "KXNBAAST-26DEC27WASCLE-WASTYOUNG3-6",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-27 15:00",
+  "added": "2026-12-27T21:37:01.007451+00:00",
+  "result": "Pending",
+  "row": [
+   "12/27/2026",
+   "NBA",
+   "WSH @ CLE",
+   "Assists",
+   "Trae Young 6+ Assists",
+   "Over",
+   "-669",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "22",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 1h before start (game Dec 27 3:00 PM PT). YES ask 87\u00a2 (implied 87%); model 87.9%; this side hit in 14 of last 15 games. Edge +0.9 pts. Sportsbooks agree: 87.0% no-vig across 4 books (+0.0 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.0 pts vs price): 11 contracts, $9.57 + $0.09 fee, wins $1.34. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC27WASCLE-WASTYOUNG3-6-YES"
+  ],
+  "book_pct": 87.0,
+  "books": 4
  }
 ]

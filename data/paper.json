@@ -257007,7 +257007,10 @@
 "contracts":16,
 "stake":5.6,
 "fee":0.26,
-"status":"open"
+"status":"won",
+"payout":16.0,
+"pnl":10.14,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257023,7 +257026,10 @@
 "contracts":19,
 "stake":8.55,
 "fee":0.33,
-"status":"open"
+"status":"won",
+"payout":19.0,
+"pnl":10.12,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257039,7 +257045,10 @@
 "contracts":24,
 "stake":13.44,
 "fee":0.42,
-"status":"open"
+"status":"won",
+"payout":24.0,
+"pnl":10.14,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257055,7 +257064,10 @@
 "contracts":32,
 "stake":21.44,
 "fee":0.5,
-"status":"open"
+"status":"won",
+"payout":32.0,
+"pnl":10.06,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257071,7 +257083,10 @@
 "contracts":63,
 "stake":52.29,
 "fee":0.63,
-"status":"open"
+"status":"won",
+"payout":63.0,
+"pnl":10.08,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257087,7 +257102,10 @@
 "contracts":31,
 "stake":20.46,
 "fee":0.49,
-"status":"open"
+"status":"won",
+"payout":31.0,
+"pnl":10.05,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257103,7 +257121,10 @@
 "contracts":20,
 "stake":9.2,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.55,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257119,7 +257140,10 @@
 "contracts":47,
 "stake":36.19,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":47.0,
+"pnl":10.22,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257135,7 +257159,10 @@
 "contracts":14,
 "stake":3.78,
 "fee":0.2,
-"status":"open"
+"status":"won",
+"payout":14.0,
+"pnl":10.02,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257151,7 +257178,10 @@
 "contracts":17,
 "stake":6.29,
 "fee":0.28,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.43,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257167,7 +257197,10 @@
 "contracts":14,
 "stake":3.78,
 "fee":0.2,
-"status":"open"
+"status":"won",
+"payout":14.0,
+"pnl":10.02,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257183,7 +257216,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.25,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257199,7 +257235,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257215,7 +257254,10 @@
 "contracts":16,
 "stake":5.44,
 "fee":0.26,
-"status":"open"
+"status":"won",
+"payout":16.0,
+"pnl":10.3,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257231,7 +257273,10 @@
 "contracts":22,
 "stake":11.22,
 "fee":0.39,
-"status":"open"
+"status":"won",
+"payout":22.0,
+"pnl":10.39,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257247,7 +257292,10 @@
 "contracts":40,
 "stake":29.2,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":40.0,
+"pnl":10.24,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257263,7 +257311,10 @@
 "contracts":12,
 "stake":1.8,
 "fee":0.11,
-"status":"open"
+"status":"won",
+"payout":12.0,
+"pnl":10.09,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257279,7 +257330,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.25,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257295,7 +257349,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"won",
+"payout":12.0,
+"pnl":10.21,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257311,7 +257368,10 @@
 "contracts":63,
 "stake":52.29,
 "fee":0.63,
-"status":"open"
+"status":"won",
+"payout":63.0,
+"pnl":10.08,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257327,7 +257387,10 @@
 "contracts":67,
 "stake":56.28,
 "fee":0.64,
-"status":"open"
+"status":"won",
+"payout":67.0,
+"pnl":10.08,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257343,7 +257406,10 @@
 "contracts":20,
 "stake":9.4,
 "fee":0.35,
-"status":"open"
+"status":"won",
+"payout":20.0,
+"pnl":10.25,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257359,7 +257425,10 @@
 "contracts":21,
 "stake":10.5,
 "fee":0.37,
-"status":"open"
+"status":"won",
+"payout":21.0,
+"pnl":10.13,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257375,7 +257444,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257391,7 +257463,10 @@
 "contracts":14,
 "stake":3.22,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.4,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257407,7 +257482,10 @@
 "contracts":27,
 "stake":16.47,
 "fee":0.45,
-"status":"open"
+"status":"won",
+"payout":27.0,
+"pnl":10.08,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257423,7 +257501,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257439,7 +257520,10 @@
 "contracts":14,
 "stake":3.22,
 "fee":0.18,
-"status":"open"
+"status":"won",
+"payout":14.0,
+"pnl":10.6,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257455,7 +257539,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.11,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257471,7 +257558,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257487,7 +257577,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.52,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257503,7 +257596,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257519,7 +257615,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257535,7 +257634,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"won",
+"payout":12.0,
+"pnl":10.59,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257551,7 +257653,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257567,7 +257672,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257583,7 +257691,10 @@
 "contracts":16,
 "stake":5.44,
 "fee":0.26,
-"status":"open"
+"status":"won",
+"payout":16.0,
+"pnl":10.3,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257599,7 +257710,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257615,7 +257729,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257631,7 +257748,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257647,7 +257767,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257663,7 +257786,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"won",
+"payout":11.0,
+"pnl":10.06,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257679,7 +257805,10 @@
 "contracts":358,
 "stake":347.26,
 "fee":0.73,
-"status":"open"
+"status":"won",
+"payout":358.0,
+"pnl":10.01,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257695,7 +257824,10 @@
 "contracts":20,
 "stake":9.6,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.95,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257711,7 +257843,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.62,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257727,7 +257862,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.48,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257743,7 +257881,10 @@
 "contracts":16,
 "stake":5.6,
 "fee":0.26,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.86,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257759,7 +257900,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.73,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257775,7 +257919,10 @@
 "contracts":14,
 "stake":3.64,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257791,7 +257938,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257807,7 +257957,10 @@
 "contracts":16,
 "stake":5.44,
 "fee":0.26,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.7,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257823,7 +257976,10 @@
 "contracts":29,
 "stake":18.27,
 "fee":0.48,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-18.75,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257839,7 +257995,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.87,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257855,7 +258014,10 @@
 "contracts":22,
 "stake":11.22,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.61,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257871,7 +258033,10 @@
 "contracts":19,
 "stake":8.55,
 "fee":0.33,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-8.88,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257887,7 +258052,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257903,7 +258071,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257919,7 +258090,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257935,7 +258109,10 @@
 "contracts":22,
 "stake":11.22,
 "fee":0.39,
-"status":"open"
+"status":"won",
+"payout":22.0,
+"pnl":10.39,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257951,7 +258128,10 @@
 "contracts":43,
 "stake":32.25,
 "fee":0.57,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-32.82,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257967,7 +258147,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257983,7 +258166,10 @@
 "contracts":27,
 "stake":16.47,
 "fee":0.45,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-16.92,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -257999,7 +258185,10 @@
 "contracts":30,
 "stake":19.2,
 "fee":0.49,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-19.69,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258015,7 +258204,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-30.9,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258031,7 +258223,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258047,7 +258242,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.87,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258063,7 +258261,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258079,7 +258280,10 @@
 "contracts":29,
 "stake":18.27,
 "fee":0.48,
-"status":"open"
+"status":"won",
+"payout":29.0,
+"pnl":10.25,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258095,7 +258299,10 @@
 "contracts":71,
 "stake":60.35,
 "fee":0.64,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-60.99,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258111,7 +258318,10 @@
 "contracts":37,
 "stake":26.27,
 "fee":0.54,
-"status":"open"
+"status":"won",
+"payout":37.0,
+"pnl":10.19,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258127,7 +258337,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258143,7 +258356,10 @@
 "contracts":49,
 "stake":38.22,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":49.0,
+"pnl":10.19,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258159,7 +258375,10 @@
 "contracts":43,
 "stake":32.25,
 "fee":0.57,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-32.82,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258175,7 +258394,10 @@
 "contracts":77,
 "stake":66.22,
 "fee":0.65,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-66.87,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258191,7 +258413,10 @@
 "contracts":16,
 "stake":5.12,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.37,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258207,7 +258432,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258223,7 +258451,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258239,7 +258470,10 @@
 "contracts":82,
 "stake":71.34,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":82.0,
+"pnl":10.01,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258255,7 +258489,10 @@
 "contracts":89,
 "stake":78.32,
 "fee":0.66,
-"status":"open"
+"status":"won",
+"payout":89.0,
+"pnl":10.02,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258271,7 +258508,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258287,7 +258527,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258303,7 +258546,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258319,7 +258565,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258335,7 +258584,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258351,7 +258603,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258367,7 +258622,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258383,7 +258641,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258399,7 +258660,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258431,7 +258695,10 @@
 "contracts":22,
 "stake":11.44,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258463,7 +258730,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258479,7 +258749,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258511,7 +258784,10 @@
 "contracts":14,
 "stake":3.5,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.69,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258559,7 +258835,10 @@
 "contracts":82,
 "stake":71.34,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":82.0,
+"pnl":10.01,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258575,7 +258854,10 @@
 "contracts":49,
 "stake":38.22,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":49.0,
+"pnl":10.19,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258591,7 +258873,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258607,7 +258892,10 @@
 "contracts":45,
 "stake":34.2,
 "fee":0.58,
-"status":"open"
+"status":"won",
+"payout":45.0,
+"pnl":10.22,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258639,7 +258927,10 @@
 "contracts":17,
 "stake":6.29,
 "fee":0.28,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.57,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258655,7 +258946,10 @@
 "contracts":89,
 "stake":78.32,
 "fee":0.66,
-"status":"open"
+"status":"won",
+"payout":89.0,
+"pnl":10.02,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258671,7 +258965,10 @@
 "contracts":12,
 "stake":1.8,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.91,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258687,7 +258984,10 @@
 "contracts":17,
 "stake":6.29,
 "fee":0.28,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.57,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258703,7 +259003,10 @@
 "contracts":30,
 "stake":19.5,
 "fee":0.48,
-"status":"open"
+"status":"won",
+"payout":30.0,
+"pnl":10.02,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258719,7 +259022,10 @@
 "contracts":21,
 "stake":10.5,
 "fee":0.37,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-10.87,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258735,7 +259041,10 @@
 "contracts":21,
 "stake":10.29,
 "fee":0.37,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-10.66,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258751,7 +259060,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258767,7 +259079,10 @@
 "contracts":17,
 "stake":6.29,
 "fee":0.28,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.43,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258783,7 +259098,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258799,7 +259117,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258815,7 +259136,10 @@
 "contracts":22,
 "stake":11.22,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.61,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258831,7 +259155,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258847,7 +259174,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258863,7 +259193,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.25,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258879,7 +259212,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258895,7 +259231,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258911,7 +259250,10 @@
 "contracts":22,
 "stake":11.44,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258927,7 +259269,10 @@
 "contracts":29,
 "stake":18.27,
 "fee":0.48,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-18.75,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258943,7 +259288,10 @@
 "contracts":49,
 "stake":38.22,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":49.0,
+"pnl":10.19,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258959,7 +259307,10 @@
 "contracts":51,
 "stake":40.29,
 "fee":0.6,
-"status":"open"
+"status":"won",
+"payout":51.0,
+"pnl":10.11,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -258975,7 +259326,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.87,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259007,7 +259361,10 @@
 "contracts":43,
 "stake":32.25,
 "fee":0.57,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-32.82,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259023,7 +259380,10 @@
 "contracts":71,
 "stake":60.35,
 "fee":0.64,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-60.99,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259039,7 +259399,10 @@
 "contracts":14,
 "stake":3.64,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259087,7 +259450,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259103,7 +259469,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259135,7 +259504,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259151,7 +259523,10 @@
 "contracts":32,
 "stake":21.44,
 "fee":0.5,
-"status":"open"
+"status":"won",
+"payout":32.0,
+"pnl":10.06,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259167,7 +259542,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259183,7 +259561,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.73,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259199,7 +259580,10 @@
 "contracts":17,
 "stake":6.63,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.92,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259215,7 +259599,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259231,7 +259618,10 @@
 "contracts":27,
 "stake":16.47,
 "fee":0.45,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-16.92,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259247,7 +259637,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259263,7 +259656,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259279,7 +259675,10 @@
 "contracts":107,
 "stake":96.3,
 "fee":0.68,
-"status":"open"
+"status":"won",
+"payout":107.0,
+"pnl":10.02,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259295,7 +259694,10 @@
 "contracts":36,
 "stake":25.2,
 "fee":0.53,
-"status":"open"
+"status":"won",
+"payout":36.0,
+"pnl":10.27,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259311,7 +259713,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259327,7 +259732,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259343,7 +259751,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259359,7 +259770,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259375,7 +259789,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259391,7 +259808,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259407,7 +259827,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259423,7 +259846,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259439,7 +259865,10 @@
 "contracts":17,
 "stake":6.12,
 "fee":0.28,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.4,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259455,7 +259884,10 @@
 "contracts":20,
 "stake":9.4,
 "fee":0.35,
-"status":"open"
+"status":"won",
+"payout":20.0,
+"pnl":10.25,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259471,7 +259903,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259487,7 +259922,10 @@
 "contracts":15,
 "stake":4.35,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.57,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259503,7 +259941,10 @@
 "contracts":20,
 "stake":9.4,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.75,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259519,7 +259960,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259535,7 +259979,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259551,7 +259998,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.87,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259567,7 +260017,10 @@
 "contracts":28,
 "stake":17.36,
 "fee":0.47,
-"status":"open"
+"status":"won",
+"payout":28.0,
+"pnl":10.17,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259583,7 +260036,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259599,7 +260055,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259615,7 +260074,10 @@
 "contracts":15,
 "stake":4.2,
 "fee":0.22,
-"status":"open"
+"status":"won",
+"payout":15.0,
+"pnl":10.58,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259631,7 +260093,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.38,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259647,7 +260112,10 @@
 "contracts":15,
 "stake":4.65,
 "fee":0.23,
-"status":"open"
+"status":"won",
+"payout":15.0,
+"pnl":10.12,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259663,7 +260131,10 @@
 "contracts":25,
 "stake":14.25,
 "fee":0.43,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-14.68,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259679,7 +260150,10 @@
 "contracts":21,
 "stake":10.5,
 "fee":0.37,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-10.87,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259695,7 +260169,10 @@
 "contracts":22,
 "stake":11.22,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.61,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259711,7 +260188,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259727,7 +260207,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259743,7 +260226,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.48,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259759,7 +260245,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259775,7 +260264,10 @@
 "contracts":14,
 "stake":3.5,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.69,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259791,7 +260283,10 @@
 "contracts":25,
 "stake":14.25,
 "fee":0.43,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-14.68,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259807,7 +260302,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-30.9,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259823,7 +260321,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.11,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259839,7 +260340,10 @@
 "contracts":19,
 "stake":8.55,
 "fee":0.33,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-8.88,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259855,7 +260359,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"won",
+"payout":12.0,
+"pnl":10.47,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259871,7 +260378,10 @@
 "contracts":34,
 "stake":23.46,
 "fee":0.51,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-23.97,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259887,7 +260397,10 @@
 "contracts":34,
 "stake":23.46,
 "fee":0.51,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-23.97,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259903,7 +260416,10 @@
 "contracts":45,
 "stake":34.2,
 "fee":0.58,
-"status":"open"
+"status":"won",
+"payout":45.0,
+"pnl":10.22,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259919,7 +260435,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259935,7 +260454,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259951,7 +260473,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259967,7 +260492,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259983,7 +260511,10 @@
 "contracts":21,
 "stake":10.5,
 "fee":0.37,
-"status":"open"
+"status":"won",
+"payout":21.0,
+"pnl":10.13,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -259999,7 +260530,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.62,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260015,7 +260549,10 @@
 "contracts":54,
 "stake":43.2,
 "fee":0.61,
-"status":"open"
+"status":"won",
+"payout":54.0,
+"pnl":10.19,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260031,7 +260568,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":41.0,
+"pnl":10.1,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260047,7 +260587,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260063,7 +260606,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"won",
+"payout":12.0,
+"pnl":10.21,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260079,7 +260625,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"won",
+"payout":15.0,
+"pnl":10.27,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260095,7 +260644,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260111,7 +260663,10 @@
 "contracts":12,
 "stake":1.8,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.91,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260127,7 +260682,10 @@
 "contracts":24,
 "stake":13.44,
 "fee":0.42,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-13.86,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260143,7 +260701,10 @@
 "contracts":36,
 "stake":25.2,
 "fee":0.53,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-25.73,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260159,7 +260720,10 @@
 "contracts":59,
 "stake":48.38,
 "fee":0.61,
-"status":"open"
+"status":"won",
+"payout":59.0,
+"pnl":10.01,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260175,7 +260739,10 @@
 "contracts":16,
 "stake":5.12,
 "fee":0.25,
-"status":"open"
+"status":"won",
+"payout":16.0,
+"pnl":10.63,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260191,7 +260758,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260207,7 +260777,10 @@
 "contracts":25,
 "stake":14.5,
 "fee":0.43,
-"status":"open"
+"status":"won",
+"payout":25.0,
+"pnl":10.07,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260223,7 +260796,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260239,7 +260815,10 @@
 "contracts":54,
 "stake":43.2,
 "fee":0.61,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-43.81,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260255,7 +260834,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260271,7 +260853,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260287,7 +260872,10 @@
 "contracts":22,
 "stake":11.44,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260303,7 +260891,10 @@
 "contracts":15,
 "stake":4.65,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.88,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260319,7 +260910,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260335,7 +260929,10 @@
 "contracts":34,
 "stake":23.46,
 "fee":0.51,
-"status":"open"
+"status":"won",
+"payout":34.0,
+"pnl":10.03,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260351,7 +260948,10 @@
 "contracts":15,
 "stake":4.2,
 "fee":0.22,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.42,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260367,7 +260967,10 @@
 "contracts":17,
 "stake":6.63,
 "fee":0.29,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.08,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260383,7 +260986,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"won",
+"payout":14.0,
+"pnl":10.46,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260399,7 +261005,10 @@
 "contracts":56,
 "stake":45.36,
 "fee":0.61,
-"status":"open"
+"status":"won",
+"payout":56.0,
+"pnl":10.03,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260415,7 +261024,10 @@
 "contracts":28,
 "stake":17.36,
 "fee":0.47,
-"status":"open"
+"status":"won",
+"payout":28.0,
+"pnl":10.17,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260431,7 +261043,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260447,7 +261062,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260463,7 +261081,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260479,7 +261100,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.69,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260495,7 +261119,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260511,7 +261138,10 @@
 "contracts":27,
 "stake":16.47,
 "fee":0.45,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-16.92,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260527,7 +261157,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.69,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260543,7 +261176,10 @@
 "contracts":98,
 "stake":87.22,
 "fee":0.68,
-"status":"open"
+"status":"won",
+"payout":98.0,
+"pnl":10.1,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260559,7 +261195,10 @@
 "contracts":98,
 "stake":87.22,
 "fee":0.68,
-"status":"open"
+"status":"won",
+"payout":98.0,
+"pnl":10.1,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260575,7 +261214,10 @@
 "contracts":38,
 "stake":27.36,
 "fee":0.54,
-"status":"open"
+"status":"won",
+"payout":38.0,
+"pnl":10.1,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260591,7 +261233,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260607,7 +261252,10 @@
 "contracts":49,
 "stake":38.22,
 "fee":0.59,
-"status":"open"
+"status":"won",
+"payout":49.0,
+"pnl":10.19,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260623,7 +261271,10 @@
 "contracts":12,
 "stake":1.68,
 "fee":0.11,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.79,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260639,7 +261290,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260655,7 +261309,10 @@
 "contracts":21,
 "stake":10.5,
 "fee":0.37,
-"status":"open"
+"status":"won",
+"payout":21.0,
+"pnl":10.13,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260671,7 +261328,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260687,7 +261347,10 @@
 "contracts":14,
 "stake":3.5,
 "fee":0.19,
-"status":"open"
+"status":"won",
+"payout":14.0,
+"pnl":10.31,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260703,7 +261366,10 @@
 "contracts":29,
 "stake":18.27,
 "fee":0.48,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-18.75,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260719,7 +261385,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"won",
+"payout":18.0,
+"pnl":10.31,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260735,7 +261404,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260751,7 +261423,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.52,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260767,7 +261442,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260783,7 +261461,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260799,7 +261480,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260815,7 +261499,10 @@
 "contracts":12,
 "stake":1.32,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.41,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260831,7 +261518,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260847,7 +261537,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260863,7 +261556,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"won",
+"payout":18.0,
+"pnl":10.13,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260879,7 +261575,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"won",
+"payout":13.0,
+"pnl":10.52,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260895,7 +261594,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260911,7 +261613,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260927,7 +261632,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260943,7 +261651,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260959,7 +261670,10 @@
 "contracts":82,
 "stake":71.34,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":82.0,
+"pnl":10.01,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NFL_YES",
@@ -260975,7 +261689,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"won",
+"payout":12.0,
+"pnl":10.85,
+"settled":"2026-12-27T21:37:01.007451+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -265615,6 +266332,4534 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-NYKJBRUNSON11-3",
+"price":0.41,
+"contracts":18,
+"stake":7.38,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-NYKKTOWNS32-4",
+"price":0.5,
+"contracts":21,
+"stake":10.5,
+"fee":0.37,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-NYKJBRUNSON11-2",
+"price":0.67,
+"contracts":32,
+"stake":21.44,
+"fee":0.5,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-BKNJRANDLE30-8",
+"price":0.37,
+"contracts":17,
+"stake":6.29,
+"fee":0.28,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-BKNJRANDLE30-20",
+"price":0.54,
+"contracts":23,
+"stake":12.42,
+"fee":0.4,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"10+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-NYKKTOWNS32-10",
+"price":0.78,
+"contracts":49,
+"stake":38.22,
+"fee":0.59,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-BKNJRANDLE30-2",
+"price":0.52,
+"contracts":22,
+"stake":11.44,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-NYKJBRUNSON11-4",
+"price":0.22,
+"contracts":14,
+"stake":3.08,
+"fee":0.17,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-NYKKTOWNS32-6",
+"price":0.18,
+"contracts":13,
+"stake":2.34,
+"fee":0.14,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-BKNJRANDLE30-25",
+"price":0.3,
+"contracts":15,
+"stake":4.5,
+"fee":0.23,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-NYKKTOWNS32-15",
+"price":0.8,
+"contracts":54,
+"stake":43.2,
+"fee":0.61,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-BKNJRANDLE30-6",
+"price":0.27,
+"contracts":14,
+"stake":3.78,
+"fee":0.2,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-BKNJRANDLE30-15",
+"price":0.79,
+"contracts":51,
+"stake":40.29,
+"fee":0.6,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-NYKKTOWNS32-20",
+"price":0.54,
+"contracts":23,
+"stake":12.42,
+"fee":0.4,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-BKNJRANDLE30-4",
+"price":0.87,
+"contracts":82,
+"stake":71.34,
+"fee":0.65,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-BKNJRANDLE30-6",
+"price":0.64,
+"contracts":30,
+"stake":19.2,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-NYKKTOWNS32-3",
+"price":0.24,
+"contracts":14,
+"stake":3.36,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-NYKKTOWNS32-8",
+"price":0.9,
+"contracts":107,
+"stake":96.3,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"12+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-NYKKTOWNS32-12",
+"price":0.58,
+"contracts":25,
+"stake":14.5,
+"fee":0.43,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-NYKJBRUNSON11-6",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-BKNJRANDLE30-3",
+"price":0.27,
+"contracts":14,
+"stake":3.78,
+"fee":0.2,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-BKNJRANDLE30-30",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"16+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-NYKKTOWNS32-16",
+"price":0.21,
+"contracts":13,
+"stake":2.73,
+"fee":0.16,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-BKNJRANDLE30-4",
+"price":0.6,
+"contracts":27,
+"stake":16.2,
+"fee":0.46,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-NYKJBRUNSON11-20",
+"price":0.76,
+"contracts":45,
+"stake":34.2,
+"fee":0.58,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"2+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-NYKKTOWNS32-2",
+"price":0.87,
+"contracts":82,
+"stake":71.34,
+"fee":0.65,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-NYKJBRUNSON11-30",
+"price":0.27,
+"contracts":14,
+"stake":3.78,
+"fee":0.2,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-NYKJBRUNSON11-25",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-NYKKTOWNS32-30",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-NYKJBRUNSON11-5",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-NYKKTOWNS32-25",
+"price":0.29,
+"contracts":15,
+"stake":4.35,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"10+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-BKNJRANDLE30-10",
+"price":0.94,
+"contracts":179,
+"stake":168.26,
+"fee":0.71,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"10+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-BKNJRANDLE30-10",
+"price":0.17,
+"contracts":13,
+"stake":2.21,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"14+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-NYKKTOWNS32-14",
+"price":0.38,
+"contracts":17,
+"stake":6.46,
+"fee":0.29,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"2+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-BKNJRANDLE30-2",
+"price":0.9,
+"contracts":107,
+"stake":96.3,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-BKNJRANDLE30-4",
+"price":0.12,
+"contracts":12,
+"stake":1.44,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-NYKKTOWNS32-4",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"35+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-NYKJBRUNSON11-35",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-NYKJBRUNSON11-8",
+"price":0.28,
+"contracts":15,
+"stake":4.2,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-NYKJBRUNSON11-4",
+"price":0.34,
+"contracts":16,
+"stake":5.44,
+"fee":0.26,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"10+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-NYKJBRUNSON11-10",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-BKNJRANDLE30-1",
+"price":0.81,
+"contracts":56,
+"stake":45.36,
+"fee":0.61,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-NYKKTOWNS32-2",
+"price":0.48,
+"contracts":20,
+"stake":9.6,
+"fee":0.35,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27BKNNYK-NYKJBRUNSON11-15",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-NYKKTOWNS32-8",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-NYKJBRUNSON11-6",
+"price":0.58,
+"contracts":25,
+"stake":14.5,
+"fee":0.43,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-NYKJBRUNSON11-4",
+"price":0.85,
+"contracts":71,
+"stake":60.35,
+"fee":0.64,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-NYKKTOWNS32-5",
+"price":0.04,
+"contracts":11,
+"stake":0.44,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27BKNNYK-NYKJBRUNSON11-2",
+"price":0.79,
+"contracts":51,
+"stake":40.29,
+"fee":0.6,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-BKNJRANDLE30-5",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Karl-Anthony Towns",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-NYKKTOWNS32-1",
+"price":0.79,
+"contracts":51,
+"stake":40.29,
+"fee":0.6,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Jalen Brunson",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27BKNNYK-NYKJBRUNSON11-1",
+"price":0.9,
+"contracts":107,
+"stake":96.3,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"BKN @ NY",
+"player":"Julius Randle",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27BKNNYK-BKNJRANDLE30-8",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27MILORL-ORLDBANE3-4",
+"price":0.59,
+"contracts":26,
+"stake":15.34,
+"fee":0.45,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27MILORL-ORLDBANE3-6",
+"price":0.26,
+"contracts":14,
+"stake":3.64,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27MILORL-ORLDBANE3-6",
+"price":0.29,
+"contracts":15,
+"stake":4.35,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27MILORL-ORLDBANE3-4",
+"price":0.55,
+"contracts":24,
+"stake":13.2,
+"fee":0.42,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"10+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27MILORL-MILTHERRO11-10",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27MILORL-MILTHERRO11-20",
+"price":0.5,
+"contracts":21,
+"stake":10.5,
+"fee":0.37,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27MILORL-ORLDBANE3-3",
+"price":0.75,
+"contracts":43,
+"stake":32.25,
+"fee":0.57,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27MILORL-MILTHERRO11-2",
+"price":0.72,
+"contracts":38,
+"stake":27.36,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27MILORL-ORLDBANE3-20",
+"price":0.61,
+"contracts":27,
+"stake":16.47,
+"fee":0.45,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27MILORL-MILTHERRO11-4",
+"price":0.29,
+"contracts":15,
+"stake":4.35,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27MILORL-MILTHERRO11-3",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27MILORL-MILTHERRO11-30",
+"price":0.12,
+"contracts":12,
+"stake":1.44,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27MILORL-ORLDBANE3-2",
+"price":0.9,
+"contracts":107,
+"stake":96.3,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27MILORL-ORLDBANE3-8",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27MILORL-ORLDBANE3-5",
+"price":0.35,
+"contracts":16,
+"stake":5.6,
+"fee":0.26,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27MILORL-ORLDBANE3-8",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27MILORL-MILTHERRO11-1",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27MILORL-MILTHERRO11-2",
+"price":0.87,
+"contracts":82,
+"stake":71.34,
+"fee":0.65,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27MILORL-ORLDBANE3-25",
+"price":0.37,
+"contracts":17,
+"stake":6.29,
+"fee":0.28,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27MILORL-MILTHERRO11-4",
+"price":0.63,
+"contracts":29,
+"stake":18.27,
+"fee":0.48,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"6+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27MILORL-ORLDBANE3-6",
+"price":0.21,
+"contracts":13,
+"stake":2.73,
+"fee":0.16,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27MILORL-ORLDBANE3-4",
+"price":0.64,
+"contracts":30,
+"stake":19.2,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27MILORL-MILTHERRO11-8",
+"price":0.06,
+"contracts":11,
+"stake":0.66,
+"fee":0.05,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"2+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27MILORL-ORLDBANE3-2",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27MILORL-MILTHERRO11-15",
+"price":0.76,
+"contracts":45,
+"stake":34.2,
+"fee":0.58,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27MILORL-MILTHERRO11-5",
+"price":0.15,
+"contracts":12,
+"stake":1.8,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27MILORL-ORLDBANE3-2",
+"price":0.89,
+"contracts":98,
+"stake":87.22,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27MILORL-ORLDBANE3-30",
+"price":0.18,
+"contracts":13,
+"stake":2.34,
+"fee":0.14,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27MILORL-MILTHERRO11-4",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27MILORL-MILTHERRO11-8",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27MILORL-MILTHERRO11-6",
+"price":0.31,
+"contracts":15,
+"stake":4.65,
+"fee":0.23,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27MILORL-MILTHERRO11-6",
+"price":0.2,
+"contracts":13,
+"stake":2.6,
+"fee":0.15,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27MILORL-MILTHERRO11-25",
+"price":0.28,
+"contracts":15,
+"stake":4.2,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Desmond Bane",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27MILORL-ORLDBANE3-15",
+"price":0.85,
+"contracts":71,
+"stake":60.35,
+"fee":0.64,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"MIL @ ORL",
+"player":"Tyler Herro",
+"prop":"2+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27MILORL-MILTHERRO11-2",
+"price":0.91,
+"contracts":119,
+"stake":108.29,
+"fee":0.69,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-UTAKGEORGE3-6",
+"price":0.77,
+"contracts":47,
+"stake":36.19,
+"fee":0.59,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-UTAKGEORGE3-4",
+"price":0.93,
+"contracts":153,
+"stake":142.29,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-SACDACUFF5-25",
+"price":0.56,
+"contracts":24,
+"stake":13.44,
+"fee":0.42,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-SACDSABONIS11-20",
+"price":0.22,
+"contracts":14,
+"stake":3.08,
+"fee":0.17,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"12+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-UTAKGEORGE3-12",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-SACDSABONIS11-4",
+"price":0.55,
+"contracts":24,
+"stake":13.2,
+"fee":0.42,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27UTASAC-UTAKGEORGE3-4",
+"price":0.21,
+"contracts":13,
+"stake":2.73,
+"fee":0.16,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"10+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-SACDSABONIS11-10",
+"price":0.81,
+"contracts":56,
+"stake":45.36,
+"fee":0.61,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"2+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-SACDSABONIS11-2",
+"price":0.88,
+"contracts":89,
+"stake":78.32,
+"fee":0.66,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27UTASAC-SACDACUFF5-3",
+"price":0.53,
+"contracts":23,
+"stake":12.19,
+"fee":0.41,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27UTASAC-UTAKGEORGE3-5",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27UTASAC-SACDACUFF5-1",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-SACDACUFF5-6",
+"price":0.15,
+"contracts":12,
+"stake":1.8,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-SACDSABONIS11-8",
+"price":0.89,
+"contracts":98,
+"stake":87.22,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-UTAKGEORGE3-8",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"16+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-SACDSABONIS11-16",
+"price":0.23,
+"contracts":14,
+"stake":3.22,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-SACDACUFF5-15",
+"price":0.91,
+"contracts":119,
+"stake":108.29,
+"fee":0.69,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-UTAKGEORGE3-2",
+"price":0.86,
+"contracts":77,
+"stake":66.22,
+"fee":0.65,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-SACDACUFF5-30",
+"price":0.31,
+"contracts":15,
+"stake":4.65,
+"fee":0.23,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"12+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-SACDACUFF5-12",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-UTAKGEORGE3-20",
+"price":0.55,
+"contracts":24,
+"stake":13.2,
+"fee":0.42,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-UTAKGEORGE3-6",
+"price":0.2,
+"contracts":13,
+"stake":2.6,
+"fee":0.15,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27UTASAC-UTAKGEORGE3-1",
+"price":0.88,
+"contracts":89,
+"stake":78.32,
+"fee":0.66,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-SACDSABONIS11-25",
+"price":0.07,
+"contracts":11,
+"stake":0.77,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-UTAKGEORGE3-15",
+"price":0.79,
+"contracts":51,
+"stake":40.29,
+"fee":0.6,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-SACDACUFF5-20",
+"price":0.77,
+"contracts":47,
+"stake":36.19,
+"fee":0.59,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-SACDACUFF5-2",
+"price":0.84,
+"contracts":67,
+"stake":56.28,
+"fee":0.64,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"10+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-SACDACUFF5-10",
+"price":0.26,
+"contracts":14,
+"stake":3.64,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"35+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-SACDACUFF5-35",
+"price":0.15,
+"contracts":12,
+"stake":1.8,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-UTAKGEORGE3-8",
+"price":0.06,
+"contracts":11,
+"stake":0.66,
+"fee":0.05,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-UTAKGEORGE3-4",
+"price":0.53,
+"contracts":23,
+"stake":12.19,
+"fee":0.41,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-SACDACUFF5-4",
+"price":0.46,
+"contracts":20,
+"stake":9.2,
+"fee":0.35,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-SACDACUFF5-6",
+"price":0.74,
+"contracts":41,
+"stake":30.34,
+"fee":0.56,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27UTASAC-UTAKGEORGE3-3",
+"price":0.41,
+"contracts":18,
+"stake":7.38,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-SACDACUFF5-8",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-SACDACUFF5-4",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"10+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-UTAKGEORGE3-10",
+"price":0.94,
+"contracts":179,
+"stake":168.26,
+"fee":0.71,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"12+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-SACDSABONIS11-12",
+"price":0.59,
+"contracts":26,
+"stake":15.34,
+"fee":0.45,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-SACDSABONIS11-6",
+"price":0.24,
+"contracts":14,
+"stake":3.36,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27UTASAC-UTAKGEORGE3-2",
+"price":0.66,
+"contracts":31,
+"stake":20.46,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27UTASAC-SACDACUFF5-5",
+"price":0.17,
+"contracts":13,
+"stake":2.21,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-UTAKGEORGE3-30",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-UTAKGEORGE3-25",
+"price":0.28,
+"contracts":15,
+"stake":4.2,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-SACDACUFF5-8",
+"price":0.49,
+"contracts":21,
+"stake":10.29,
+"fee":0.37,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27UTASAC-SACDSABONIS11-15",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"10+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-SACDSABONIS11-10",
+"price":0.77,
+"contracts":47,
+"stake":36.19,
+"fee":0.59,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27UTASAC-SACDACUFF5-4",
+"price":0.32,
+"contracts":16,
+"stake":5.12,
+"fee":0.25,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Darius Acuff Jr.",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27UTASAC-SACDACUFF5-2",
+"price":0.75,
+"contracts":43,
+"stake":32.25,
+"fee":0.57,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Keyonte George",
+"prop":"10+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-UTAKGEORGE3-10",
+"price":0.28,
+"contracts":15,
+"stake":4.2,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"14+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27UTASAC-SACDSABONIS11-14",
+"price":0.4,
+"contracts":18,
+"stake":7.2,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"UTAH @ SAC",
+"player":"Domantas Sabonis",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27UTASAC-SACDSABONIS11-8",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27CHAMIA-MIADMITCHELL2-8",
+"price":0.46,
+"contracts":20,
+"stake":9.2,
+"fee":0.35,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"14+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-14",
+"price":0.24,
+"contracts":14,
+"stake":3.36,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27CHAMIA-MIADMITCHELL2-2",
+"price":0.49,
+"contracts":21,
+"stake":10.29,
+"fee":0.37,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"10+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27CHAMIA-MIADMITCHELL2-10",
+"price":0.67,
+"contracts":32,
+"stake":21.44,
+"fee":0.5,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"12+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-12",
+"price":0.43,
+"contracts":19,
+"stake":8.17,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"10+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27CHAMIA-MIADMITCHELL2-10",
+"price":0.23,
+"contracts":14,
+"stake":3.22,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"16+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-16",
+"price":0.13,
+"contracts":12,
+"stake":1.56,
+"fee":0.1,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27CHAMIA-MIADMITCHELL2-20",
+"price":0.12,
+"contracts":12,
+"stake":1.44,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27CHAMIA-MIADMITCHELL2-2",
+"price":0.72,
+"contracts":38,
+"stake":27.36,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27CHAMIA-MIADMITCHELL2-6",
+"price":0.72,
+"contracts":38,
+"stake":27.36,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"12+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27CHAMIA-MIADMITCHELL2-12",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-30",
+"price":0.32,
+"contracts":16,
+"stake":5.12,
+"fee":0.25,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-20",
+"price":0.8,
+"contracts":54,
+"stake":43.2,
+"fee":0.61,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27CHAMIA-MIADMITCHELL2-4",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27CHAMIA-MIADMITCHELL2-3",
+"price":0.25,
+"contracts":14,
+"stake":3.5,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-4",
+"price":0.74,
+"contracts":41,
+"stake":30.34,
+"fee":0.56,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27CHAMIA-MIADMITCHELL2-1",
+"price":0.79,
+"contracts":51,
+"stake":40.29,
+"fee":0.6,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"2+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-2",
+"price":0.95,
+"contracts":215,
+"stake":204.25,
+"fee":0.72,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27CHAMIA-MIADMITCHELL2-4",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-6",
+"price":0.93,
+"contracts":153,
+"stake":142.29,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-25",
+"price":0.56,
+"contracts":24,
+"stake":13.44,
+"fee":0.42,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"10+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-10",
+"price":0.63,
+"contracts":29,
+"stake":18.27,
+"fee":0.48,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"35+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-35",
+"price":0.14,
+"contracts":12,
+"stake":1.68,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27CHAMIA-MIADMITCHELL2-6",
+"price":0.06,
+"contracts":11,
+"stake":0.66,
+"fee":0.05,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-8",
+"price":0.82,
+"contracts":59,
+"stake":48.38,
+"fee":0.61,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27CHAMIA-MIADMITCHELL2-4",
+"price":0.27,
+"contracts":14,
+"stake":3.78,
+"fee":0.2,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27CHAMIA-MIADMITCHELL2-5",
+"price":0.04,
+"contracts":11,
+"stake":0.44,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-6",
+"price":0.41,
+"contracts":18,
+"stake":7.38,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Davion Mitchell",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27CHAMIA-MIADMITCHELL2-15",
+"price":0.34,
+"contracts":16,
+"stake":5.44,
+"fee":0.26,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"CHA @ MIA",
+"player":"Giannis Antetokounmpo",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27CHAMIA-MIAGANTETOKOUNMPO7-8",
+"price":0.17,
+"contracts":13,
+"stake":2.21,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-CLEJHARDEN1-3",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-CLEJHARDEN1-25",
+"price":0.2,
+"contracts":13,
+"stake":2.6,
+"fee":0.15,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-CLEJHARDEN1-20",
+"price":0.45,
+"contracts":19,
+"stake":8.55,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"14+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-WASADAVIS23-14",
+"price":0.25,
+"contracts":14,
+"stake":3.5,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-CLEJHARDEN1-2",
+"price":0.74,
+"contracts":41,
+"stake":30.34,
+"fee":0.56,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"12+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-WASADAVIS23-12",
+"price":0.44,
+"contracts":19,
+"stake":8.36,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-CLEJHARDEN1-4",
+"price":0.29,
+"contracts":15,
+"stake":4.35,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-WASADAVIS23-4",
+"price":0.27,
+"contracts":14,
+"stake":3.78,
+"fee":0.2,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-CLEJHARDEN1-30",
+"price":0.07,
+"contracts":11,
+"stake":0.77,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-WASTYOUNG3-2",
+"price":0.72,
+"contracts":38,
+"stake":27.36,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-CLEDMITCHELL45-6",
+"price":0.26,
+"contracts":14,
+"stake":3.64,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-WASADAVIS23-6",
+"price":0.06,
+"contracts":11,
+"stake":0.66,
+"fee":0.05,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"10+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-WASADAVIS23-10",
+"price":0.65,
+"contracts":30,
+"stake":19.5,
+"fee":0.48,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"10+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-WASTYOUNG3-10",
+"price":0.46,
+"contracts":20,
+"stake":9.2,
+"fee":0.35,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"16+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-WASADAVIS23-16",
+"price":0.14,
+"contracts":12,
+"stake":1.68,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-WASTYOUNG3-5",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"10+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-WASTYOUNG3-10",
+"price":0.88,
+"contracts":89,
+"stake":78.32,
+"fee":0.66,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-WASTYOUNG3-4",
+"price":0.23,
+"contracts":14,
+"stake":3.22,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-WASADAVIS23-30",
+"price":0.21,
+"contracts":13,
+"stake":2.73,
+"fee":0.16,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-CLEJHARDEN1-4",
+"price":0.64,
+"contracts":30,
+"stake":19.2,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"10+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-CLEJHARDEN1-10",
+"price":0.21,
+"contracts":13,
+"stake":2.73,
+"fee":0.16,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-CLEDMITCHELL45-3",
+"price":0.47,
+"contracts":20,
+"stake":9.4,
+"fee":0.35,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-CLEJHARDEN1-6",
+"price":0.71,
+"contracts":37,
+"stake":26.27,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-WASTYOUNG3-2",
+"price":0.67,
+"contracts":32,
+"stake":21.44,
+"fee":0.5,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-CLEJHARDEN1-5",
+"price":0.14,
+"contracts":12,
+"stake":1.68,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-CLEJHARDEN1-15",
+"price":0.73,
+"contracts":40,
+"stake":29.2,
+"fee":0.56,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-CLEDMITCHELL45-20",
+"price":0.78,
+"contracts":49,
+"stake":38.22,
+"fee":0.59,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-CLEDMITCHELL45-4",
+"price":0.6,
+"contracts":27,
+"stake":16.2,
+"fee":0.46,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-CLEJHARDEN1-8",
+"price":0.44,
+"contracts":19,
+"stake":8.36,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-WASTYOUNG3-20",
+"price":0.39,
+"contracts":17,
+"stake":6.63,
+"fee":0.29,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-WASADAVIS23-20",
+"price":0.67,
+"contracts":32,
+"stake":21.44,
+"fee":0.5,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-CLEDMITCHELL45-8",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-WASTYOUNG3-6",
+"price":0.87,
+"contracts":82,
+"stake":71.34,
+"fee":0.65,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-CLEJHARDEN1-4",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-WASTYOUNG3-3",
+"price":0.43,
+"contracts":19,
+"stake":8.17,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-CLEDMITCHELL45-2",
+"price":0.72,
+"contracts":38,
+"stake":27.36,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-WASTYOUNG3-4",
+"price":0.27,
+"contracts":14,
+"stake":3.78,
+"fee":0.2,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-CLEJHARDEN1-8",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-WASTYOUNG3-8",
+"price":0.68,
+"contracts":33,
+"stake":22.44,
+"fee":0.51,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-CLEDMITCHELL45-15",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-CLEDMITCHELL45-30",
+"price":0.29,
+"contracts":15,
+"stake":4.35,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"12+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-CLEJHARDEN1-12",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-CLEJHARDEN1-1",
+"price":0.93,
+"contracts":153,
+"stake":142.29,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"12+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-WASTYOUNG3-12",
+"price":0.24,
+"contracts":14,
+"stake":3.36,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"35+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-CLEDMITCHELL45-35",
+"price":0.13,
+"contracts":12,
+"stake":1.56,
+"fee":0.1,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-WASADAVIS23-8",
+"price":0.83,
+"contracts":63,
+"stake":52.29,
+"fee":0.63,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-WASTYOUNG3-25",
+"price":0.17,
+"contracts":13,
+"stake":2.21,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-CLEDMITCHELL45-25",
+"price":0.53,
+"contracts":23,
+"stake":12.19,
+"fee":0.41,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"14+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-WASTYOUNG3-14",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-CLEDMITCHELL45-4",
+"price":0.27,
+"contracts":14,
+"stake":3.78,
+"fee":0.2,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-WASADAVIS23-25",
+"price":0.43,
+"contracts":19,
+"stake":8.17,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-WASADAVIS23-15",
+"price":0.87,
+"contracts":82,
+"stake":71.34,
+"fee":0.65,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-CLEJHARDEN1-6",
+"price":0.3,
+"contracts":15,
+"stake":4.5,
+"fee":0.23,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-CLEDMITCHELL45-2",
+"price":0.9,
+"contracts":107,
+"stake":96.3,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-CLEDMITCHELL45-6",
+"price":0.42,
+"contracts":18,
+"stake":7.56,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-WASTYOUNG3-6",
+"price":0.06,
+"contracts":11,
+"stake":0.66,
+"fee":0.05,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-CLEDMITCHELL45-1",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-CLEDMITCHELL45-8",
+"price":0.17,
+"contracts":13,
+"stake":2.21,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"2+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-CLEDMITCHELL45-2",
+"price":0.95,
+"contracts":215,
+"stake":204.25,
+"fee":0.72,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-CLEDMITCHELL45-5",
+"price":0.13,
+"contracts":12,
+"stake":1.56,
+"fee":0.1,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-WASADAVIS23-6",
+"price":0.93,
+"contracts":153,
+"stake":142.29,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Donovan Mitchell",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-CLEDMITCHELL45-4",
+"price":0.75,
+"contracts":43,
+"stake":32.25,
+"fee":0.57,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-26DEC27WASCLE-WASTYOUNG3-1",
+"price":0.89,
+"contracts":98,
+"stake":87.22,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Trae Young",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-WASTYOUNG3-15",
+"price":0.67,
+"contracts":32,
+"stake":21.44,
+"fee":0.5,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-26DEC27WASCLE-CLEJHARDEN1-2",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"Anthony Davis",
+"prop":"2+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-26DEC27WASCLE-WASADAVIS23-2",
+"price":0.71,
+"contracts":37,
+"stake":26.27,
+"fee":0.54,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NBA",
+"game":"WSH @ CLE",
+"player":"James Harden",
+"prop":"10+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-26DEC27WASCLE-CLEJHARDEN1-10",
+"price":0.93,
+"contracts":153,
+"stake":142.29,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Connor McDavid",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-EDMCMCDAVID97-1",
+"price":0.45,
+"contracts":19,
+"stake":8.55,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Luca Del Bel Belluz",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-CBJLDELBELBELLUZ93-1",
+"price":0.18,
+"contracts":13,
+"stake":2.34,
+"fee":0.14,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Evan Bouchard",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-EDMEBOUCHARD2-1",
+"price":0.6,
+"contracts":27,
+"stake":16.2,
+"fee":0.46,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Charlie Coyle",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-CBJCCOYLE3-1",
+"price":0.24,
+"contracts":14,
+"stake":3.36,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Luca Del Bel Belluz",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-CBJLDELBELBELLUZ93-1",
+"price":0.41,
+"contracts":18,
+"stake":7.38,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Charlie Coyle",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-CBJCCOYLE3-1",
+"price":0.32,
+"contracts":16,
+"stake":5.12,
+"fee":0.25,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Evan Bouchard",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMEBOUCHARD2-1",
+"price":0.69,
+"contracts":34,
+"stake":23.46,
+"fee":0.51,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Leon Draisaitl",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-EDMLDRAISAITL29-1",
+"price":0.49,
+"contracts":21,
+"stake":10.29,
+"fee":0.37,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Connor McDavid",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-EDMCMCDAVID97-2",
+"price":0.34,
+"contracts":16,
+"stake":5.44,
+"fee":0.26,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Connor McDavid",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-EDMCMCDAVID97-2",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Leon Draisaitl",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMLDRAISAITL29-2",
+"price":0.46,
+"contracts":20,
+"stake":9.2,
+"fee":0.35,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Zach Werenski",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-CBJZWERENSKI8-1",
+"price":0.2,
+"contracts":13,
+"stake":2.6,
+"fee":0.15,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Luca Del Bel Belluz",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-CBJLDELBELBELLUZ93-2",
+"price":0.03,
+"contracts":11,
+"stake":0.33,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Evan Bouchard",
+"prop":"1+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-EDMEBOUCHARD2-1",
+"price":0.21,
+"contracts":13,
+"stake":2.73,
+"fee":0.16,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Connor McDavid",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMCMCDAVID97-1",
+"price":0.84,
+"contracts":67,
+"stake":56.28,
+"fee":0.64,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Evan Bouchard",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMEBOUCHARD2-3",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Leon Draisaitl",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-EDMLDRAISAITL29-1",
+"price":0.58,
+"contracts":25,
+"stake":14.5,
+"fee":0.43,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Evan Bouchard",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-EDMEBOUCHARD2-2",
+"price":0.24,
+"contracts":14,
+"stake":3.36,
+"fee":0.18,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Connor McDavid",
+"prop":"3+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-EDMCMCDAVID97-3",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Charlie Coyle",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-CBJCCOYLE3-1",
+"price":0.5,
+"contracts":21,
+"stake":10.5,
+"fee":0.37,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Charlie Coyle",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-CBJCCOYLE3-2",
+"price":0.04,
+"contracts":11,
+"stake":0.44,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Zach Werenski",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-CBJZWERENSKI8-2",
+"price":0.21,
+"contracts":13,
+"stake":2.73,
+"fee":0.16,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Evan Bouchard",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMEBOUCHARD2-2",
+"price":0.31,
+"contracts":15,
+"stake":4.65,
+"fee":0.23,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Connor McDavid",
+"prop":"3+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-EDMCMCDAVID97-3",
+"price":0.03,
+"contracts":11,
+"stake":0.33,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Leon Draisaitl",
+"prop":"4+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMLDRAISAITL29-4",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Leon Draisaitl",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMLDRAISAITL29-3",
+"price":0.19,
+"contracts":13,
+"stake":2.47,
+"fee":0.15,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Connor McDavid",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMCMCDAVID97-2",
+"price":0.56,
+"contracts":24,
+"stake":13.44,
+"fee":0.42,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Charlie Coyle",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-CBJCCOYLE3-2",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Connor McDavid",
+"prop":"4+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMCMCDAVID97-4",
+"price":0.11,
+"contracts":12,
+"stake":1.32,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Connor McDavid",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMCMCDAVID97-3",
+"price":0.25,
+"contracts":14,
+"stake":3.5,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Leon Draisaitl",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-EDMLDRAISAITL29-1",
+"price":0.79,
+"contracts":51,
+"stake":40.29,
+"fee":0.6,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Leon Draisaitl",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-EDMLDRAISAITL29-2",
+"price":0.14,
+"contracts":12,
+"stake":1.68,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Connor McDavid",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-EDMCMCDAVID97-1",
+"price":0.68,
+"contracts":33,
+"stake":22.44,
+"fee":0.51,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Zach Werenski",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-CBJZWERENSKI8-2",
+"price":0.13,
+"contracts":12,
+"stake":1.56,
+"fee":0.1,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Zach Werenski",
+"prop":"3+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-CBJZWERENSKI8-3",
+"price":0.07,
+"contracts":11,
+"stake":0.77,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Zach Werenski",
+"prop":"1+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-CBJZWERENSKI8-1",
+"price":0.59,
+"contracts":26,
+"stake":15.34,
+"fee":0.45,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Zach Werenski",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-CBJZWERENSKI8-2",
+"price":0.03,
+"contracts":11,
+"stake":0.33,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Leon Draisaitl",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-EDMLDRAISAITL29-2",
+"price":0.22,
+"contracts":14,
+"stake":3.08,
+"fee":0.17,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Luca Del Bel Belluz",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-CBJLDELBELBELLUZ93-2",
+"price":0.13,
+"contracts":12,
+"stake":1.56,
+"fee":0.1,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Charlie Coyle",
+"prop":"2+ points",
+"series":"KXNHLPTS",
+"ticker":"KXNHLPTS-26DEC27EDMCBJ-CBJCCOYLE3-2",
+"price":0.15,
+"contracts":12,
+"stake":1.8,
+"fee":0.11,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Luca Del Bel Belluz",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-CBJLDELBELBELLUZ93-1",
+"price":0.28,
+"contracts":15,
+"stake":4.2,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Zach Werenski",
+"prop":"1+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-CBJZWERENSKI8-1",
+"price":0.49,
+"contracts":21,
+"stake":10.29,
+"fee":0.37,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Leon Draisaitl",
+"prop":"3+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-EDMLDRAISAITL29-3",
+"price":0.04,
+"contracts":11,
+"stake":0.44,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Evan Bouchard",
+"prop":"3+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-EDMEBOUCHARD2-3",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Evan Bouchard",
+"prop":"2+ goals",
+"series":"KXNHLGOAL",
+"ticker":"KXNHLGOAL-26DEC27EDMCBJ-EDMEBOUCHARD2-2",
+"price":0.04,
+"contracts":11,
+"stake":0.44,
+"fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Luca Del Bel Belluz",
+"prop":"2+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-CBJLDELBELBELLUZ93-2",
+"price":0.06,
+"contracts":11,
+"stake":0.66,
+"fee":0.05,
+"status":"open"
+},
+{
+"strategy":"NHL_YES",
+"placed":"2026-12-27T21:37:01.007451+00:00",
+"start_pt":"2026-12-27 15:00",
+"league":"NHL",
+"game":"EDM @ CBJ",
+"player":"Leon Draisaitl",
+"prop":"3+ assists",
+"series":"KXNHLAST",
+"ticker":"KXNHLAST-26DEC27EDMCBJ-EDMLDRAISAITL29-3",
+"price":0.08,
+"contracts":11,
+"stake":0.88,
+"fee":0.06,
 "status":"open"
 }
 ]
