@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-27 04:52 PT.
+Updated 2026-12-27 05:49 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-27 05:49 | CLE @ BAL | Zay Flowers | 3+ receptions | 6h → 3h | 93.0 → 89.0 | -4.0 | 87.8 | Market moving toward model (edge shrinking) |
 | 12-26 15:06 | PIT @ CAR | Evgeni Malkin | 2+ goals | 3h → 1h | 9.0 → 5.0 | -4.0 | 4.2 | Market moving toward model (edge shrinking) |
 | 12-26 12:39 | CBJ @ WSH | Cole Hutson | 1+ assists | 6h → 3h | 50.0 → 46.0 | -4.0 | 44.8 | Market moving toward model (edge shrinking) |
 | 12-26 12:39 | DET @ CHI | Norman Powell | 2+ rebounds | 6h → 3h | 70.0 → 74.0 | +4.0 | 72.8 | Market moving toward model (edge shrinking) |
@@ -218,5 +219,3 @@ Updated 2026-12-27 04:52 PT.
 | 12-25 08:18 | SA @ NY | Karl-Anthony Towns | 14+ rebounds | 3h → 1h | 44.0 → 40.0 | -4.0 | 38.4 | Market moving toward model (edge shrinking) |
 | 12-25 08:18 | SA @ NY | Jalen Brunson | 25+ points | 3h → 1h | 58.0 → 54.0 | -4.0 | 49.1 | Market moving toward model (edge shrinking) |
 | 12-25 07:22 | MIA @ BOS | Bam Adebayo | 20+ points | 6h → 3h | 42.0 → 37.0 | -5.0 | 40.1 | Market moving away from model (edge growing) |
-| 12-25 05:31 | SA @ NY | Jalen Brunson | 25+ points | 6h → 3h | 54.0 → 58.0 | +4.0 | 51.5 | Market moving away from model (edge growing) |
-| 12-25 05:31 | BUF @ DEN | Pat Bryant | 2+ receptions | 12h → 6h | 98.0 → 94.0 | -4.0 | 89.7 | Market moving toward model (edge shrinking) |
