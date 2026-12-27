@@ -15763,5 +15763,48 @@
   ],
   "book_pct": 88.4,
   "books": 6
+ },
+ {
+  "key": "sog|PHI @ CHI|2026-12-27 12:00|traviskonecny|0.5|over",
+  "ticker": null,
+  "side": "over",
+  "kind": "SAFEST",
+  "source": "book",
+  "start_pt": "2026-12-27 12:00",
+  "added": "2026-12-27T08:47:43.833031+00:00",
+  "result": "Pending",
+  "row": [
+   "12/27/2026",
+   "NHL",
+   "PHI @ CHI",
+   "Shots on Goal",
+   "Travis Konecny Over 0.5 Shots on Goal",
+   "Over",
+   "-900",
+   "Sportsbook API",
+   "Book-Backed",
+   "",
+   "3",
+   "Not Placed",
+   "DK",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 12h before start (game Dec 27 12:00 PM PT). DK -900 (implied 90.0%); books no-vig 87.7% across 4 books; model 87.4%; this side hit in 14 of last 15 games. Price is +2.3 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.56. Auto-added; not placed.",
+   "INDOOR",
+   "https://sportsbook.draftkings.com/event/35244449?outcomes=0QA400132071%232417271860_13L42133Q11360344399Q20"
+  ],
+  "book_pct": 87.7,
+  "books": 4,
+  "grade": {
+   "league": "NHL",
+   "player": "Travis Konecny",
+   "line": 0.5,
+   "side": "over",
+   "stat": "shotsTotal"
+  }
  }
 ]
