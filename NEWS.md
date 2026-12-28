@@ -1,18 +1,18 @@
 # Injury news vs line moves
 
-Updated 2026-12-28 08:28 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-28 09:25 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ points | over ↓ | 7% | 7% | +0 | just seen |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ points | over ↓ | 33% | 33% | +0 | just seen |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ goals | over ↓ | 7% | 7% | +0 | just seen |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ assists | over ↓ | 6% | 6% | +0 | just seen |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ assists | over ↓ | 27% | 27% | +0 | just seen |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ points | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ goals | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ assists | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ assists | over ↓ | 27% | 28% | +1 | **NOT PRICED YET** |
 | 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 21% | -3 | **NOT PRICED YET** |
+| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 20% | -4 | **NOT PRICED YET** |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 15+ points | over ↓ | 18% | 18% | +0 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 10+ points | over ↓ | 41% | 41% | +0 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 5+ points | over ↓ | 82% | 82% | +0 | game started |
@@ -1515,118 +1515,3 @@ Updated 2026-12-28 08:28 PT. Status changes in the last 48h for star prop player
 | 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 3+ threes | over ↑ | 44% | 44% | +0 | game started |
 | 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 2+ threes | over ↑ | 69% | 69% | +0 | game started |
 | 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 1+ threes | over ↑ | 90% | 90% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 25+ points | over ↑ | 23% | 23% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 20+ points | over ↑ | 47% | 47% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 15+ points | over ↑ | 73% | 73% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 10+ points | over ↑ | 93% | 93% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 5+ points | over ↑ | 95% | 95% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 20+ points | over ↑ | 15% | 15% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 15+ points | over ↑ | 41% | 41% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 10+ points | over ↑ | 72% | 72% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 25+ points | over ↑ | 30% | 30% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 20+ points | over ↑ | 55% | 55% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 15+ points | over ↑ | 80% | 80% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 10+ points | over ↑ | 95% | 95% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 6+ rebounds | over ↑ | 7% | 7% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 4+ rebounds | over ↑ | 29% | 29% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 2+ rebounds | over ↑ | 74% | 74% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 8+ rebounds | over ↑ | 46% | 46% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 6+ rebounds | over ↑ | 72% | 72% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 4+ rebounds | over ↑ | 92% | 92% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 2+ rebounds | over ↑ | 98% | 98% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 8+ rebounds | over ↑ | 44% | 44% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 6+ rebounds | over ↑ | 73% | 73% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 4+ rebounds | over ↑ | 92% | 92% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 10+ rebounds | over ↑ | 23% | 23% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 8+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 8+ assists | over ↑ | 59% | 59% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 6+ assists | over ↑ | 83% | 83% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 4+ assists | over ↑ | 95% | 95% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 12+ assists | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 10+ assists | over ↑ | 35% | 35% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 6+ assists | over ↑ | 4% | 4% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 4+ assists | over ↑ | 13% | 13% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 2+ assists | over ↑ | 54% | 54% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 6+ assists | over ↑ | 19% | 19% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 4+ assists | over ↑ | 49% | 49% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 2+ assists | over ↑ | 86% | 86% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 5+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 5+ threes | over ↑ | 9% | 9% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 4+ threes | over ↑ | 19% | 19% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 3+ threes | over ↑ | 41% | 41% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 2+ threes | over ↑ | 67% | 67% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Trae Young 1+ threes | over ↑ | 90% | 90% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 4+ threes | over ↑ | 8% | 8% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 3+ threes | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 2+ threes | over ↑ | 45% | 45% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | Alex Sarr 1+ threes | over ↑ | 74% | 74% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 4+ threes | over ↑ | 7% | 7% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 3+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 2+ threes | over ↑ | 35% | 35% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Anthony Davis (WSH, prop): Day-To-Day → Out | AJ Dybantsa 1+ threes | over ↑ | 71% | 71% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 25+ points | over ↑ | 23% | 23% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 20+ points | over ↑ | 47% | 47% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 15+ points | over ↑ | 73% | 73% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 10+ points | over ↑ | 93% | 93% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 5+ points | over ↑ | 95% | 95% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 20+ points | over ↑ | 15% | 15% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 15+ points | over ↑ | 41% | 41% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 10+ points | over ↑ | 72% | 72% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 25+ points | over ↑ | 30% | 30% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 20+ points | over ↑ | 55% | 55% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 15+ points | over ↑ | 80% | 80% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 10+ points | over ↑ | 95% | 95% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 30+ points | over ↑ | 26% | 26% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 25+ points | over ↑ | 45% | 45% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 20+ points | over ↑ | 70% | 70% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 15+ points | over ↑ | 91% | 91% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 16+ rebounds | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 6+ rebounds | over ↑ | 7% | 7% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 4+ rebounds | over ↑ | 29% | 29% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 2+ rebounds | over ↑ | 74% | 74% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 8+ rebounds | over ↑ | 46% | 46% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 6+ rebounds | over ↑ | 72% | 72% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 4+ rebounds | over ↑ | 92% | 92% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 2+ rebounds | over ↑ | 98% | 98% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 8+ rebounds | over ↑ | 44% | 44% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 6+ rebounds | over ↑ | 73% | 73% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 4+ rebounds | over ↑ | 92% | 92% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 10+ rebounds | over ↑ | 23% | 23% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 8+ rebounds | over ↑ | 87% | 87% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 6+ rebounds | over ↑ | 96% | 96% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 14+ rebounds | over ↑ | 30% | 30% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 12+ rebounds | over ↑ | 48% | 48% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 10+ rebounds | over ↑ | 71% | 71% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 8+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 8+ assists | over ↑ | 59% | 59% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 6+ assists | over ↑ | 83% | 83% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 4+ assists | over ↑ | 95% | 95% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 12+ assists | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 10+ assists | over ↑ | 35% | 35% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 6+ assists | over ↑ | 4% | 4% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 4+ assists | over ↑ | 13% | 13% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 2+ assists | over ↑ | 54% | 54% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 6+ assists | over ↑ | 19% | 19% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 4+ assists | over ↑ | 49% | 49% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 2+ assists | over ↑ | 86% | 86% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 6+ assists | over ↑ | 8% | 8% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 4+ assists | over ↑ | 29% | 29% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 2+ assists | over ↑ | 77% | 77% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 5+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 5+ threes | over ↑ | 9% | 9% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 4+ threes | over ↑ | 19% | 19% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 3+ threes | over ↑ | 41% | 41% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 2+ threes | over ↑ | 67% | 67% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Trae Young 1+ threes | over ↑ | 90% | 90% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 4+ threes | over ↑ | 8% | 8% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 3+ threes | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 2+ threes | over ↑ | 45% | 45% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Alex Sarr 1+ threes | over ↑ | 74% | 74% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 4+ threes | over ↑ | 7% | 7% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 3+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 2+ threes | over ↑ | 35% | 35% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | AJ Dybantsa 1+ threes | over ↑ | 71% | 71% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 4+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 3+ threes | over ↑ | 8% | 8% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 2+ threes | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 1+ threes | over ↑ | 45% | 45% | +0 | game started |

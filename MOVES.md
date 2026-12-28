@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-28 08:28 PT.
+Updated 2026-12-28 09:25 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -137,18 +137,3 @@ Updated 2026-12-28 08:28 PT.
 | 12-26 10:04 | VAN @ CGY | Joel Farabee | 1+ points | 12h → 6h | 66.0 → 58.0 | -8.0 | 56.7 | Market moving toward model (edge shrinking) |
 | 12-26 10:04 | VAN @ CGY | Joel Farabee | 2+ points | 12h → 6h | 28.0 → 22.0 | -6.0 | 21.4 | Market moving toward model (edge shrinking) |
 | 12-26 10:04 | VAN @ CGY | Marco Rossi | 1+ points | 12h → 6h | 58.0 → 53.0 | -5.0 | 53.7 | Market moving toward model (edge shrinking) |
-| 12-26 09:10 | POR @ WSH | Anthony Davis | 3+ threes | 3h → 1h | 4.0 → 8.0 | +4.0 | 4.0 | Market moving away from model (edge growing) |
-| 12-26 09:10 | POR @ WSH | Trae Young | 1+ threes | 3h → 1h | 86.0 → 90.0 | +4.0 | 88.7 | Market moving toward model (edge shrinking) |
-| 12-26 09:10 | POR @ WSH | Trae Young | 2+ threes | 3h → 1h | 62.0 → 67.0 | +5.0 | 70.2 | Market moving toward model (edge shrinking) |
-| 12-26 09:10 | POR @ WSH | Trae Young | 10+ assists | 3h → 1h | 29.0 → 35.0 | +6.0 | 39.5 | Market moving toward model (edge shrinking) |
-| 12-26 09:10 | POR @ WSH | Trae Young | 12+ assists | 3h → 1h | 13.0 → 17.0 | +4.0 | 19.2 | Market moving toward model (edge shrinking) |
-| 12-26 09:10 | POR @ WSH | Trae Young | 6+ assists | 3h → 1h | 77.0 → 83.0 | +6.0 | 82.3 | Market moving toward model (edge shrinking) |
-| 12-26 09:10 | POR @ WSH | Trae Young | 8+ assists | 3h → 1h | 53.0 → 59.0 | +6.0 | 60.5 | Market moving toward model (edge shrinking) |
-| 12-26 09:10 | POR @ WSH | Anthony Davis | 10+ rebounds | 3h → 1h | 66.0 → 71.0 | +5.0 | 46.9 | Market moving away from model (edge growing) |
-| 12-26 09:10 | POR @ WSH | Anthony Davis | 14+ rebounds | 3h → 1h | 26.0 → 30.0 | +4.0 | 19.1 | Market moving away from model (edge growing) |
-| 12-26 09:10 | POR @ WSH | Donovan Clingan | 16+ rebounds | 3h → 1h | 15.0 → 11.0 | -4.0 | 10.4 | Market moving toward model (edge shrinking) |
-| 12-26 09:10 | POR @ WSH | Anthony Davis | 30+ points | 3h → 1h | 20.0 → 26.0 | +6.0 | 16.1 | Market moving away from model (edge growing) |
-| 12-26 09:10 | POR @ WSH | Trae Young | 10+ points | 3h → 1h | 88.0 → 93.0 | +5.0 | 92.3 | Market moving toward model (edge shrinking) |
-| 12-26 09:10 | POR @ WSH | Trae Young | 15+ points | 3h → 1h | 67.0 → 73.0 | +6.0 | 72.6 | Market moving toward model (edge shrinking) |
-| 12-26 09:10 | POR @ WSH | Trae Young | 20+ points | 3h → 1h | 38.0 → 47.0 | +9.0 | 42.5 | Market moving away from model (edge growing) |
-| 12-26 09:10 | POR @ WSH | Trae Young | 25+ points | 3h → 1h | 16.0 → 23.0 | +7.0 | 19.2 | Market moving away from model (edge growing) |
