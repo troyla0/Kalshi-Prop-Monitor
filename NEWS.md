@@ -1,13 +1,13 @@
 # Injury news vs line moves
 
-Updated 2026-12-28 05:00 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-28 06:10 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 4% | +0 | just seen |
-| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 24% | +0 | just seen |
+| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 23% | -1 | **NOT PRICED YET** |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 15+ points | over ↓ | 18% | 18% | +0 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 10+ points | over ↓ | 41% | 41% | +0 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 5+ points | over ↓ | 82% | 82% | +0 | game started |
@@ -1627,132 +1627,3 @@ Updated 2026-12-28 05:00 PT. Status changes in the last 48h for star prop player
 | 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 1+ threes | over ↑ | 45% | 45% | +0 | game started |
 | 12-26 07:08 | VGK @ SJ | Michael Misa (SJ, prop): Active → Day-To-Day | Michael Misa 2+ goals | over ↓ | 4% | 3% | -1 | game started |
 | 12-26 07:08 | VGK @ SJ | Michael Misa (SJ, prop): Active → Day-To-Day | Michael Misa 1+ goals | over ↓ | 20% | 17% | -3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 375+ passing yards | over ↓ | 4% | 6% | +2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 350+ passing yards | over ↓ | 8% | 9% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 325+ passing yards | over ↓ | 14% | 14% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 300+ passing yards | over ↓ | 24% | 24% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 275+ passing yards | over ↓ | 34% | 36% | +2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 250+ passing yards | over ↓ | 50% | 51% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 225+ passing yards | over ↓ | 65% | 67% | +2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 200+ passing yards | over ↓ | 76% | 77% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 175+ passing yards | over ↓ | 86% | 89% | +3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 5+ passing touchdowns | over ↓ | 5% | 4% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 4+ passing touchdowns | over ↓ | 11% | 10% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 3+ passing touchdowns | over ↓ | 28% | 27% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 2+ passing touchdowns | over ↓ | 58% | 59% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 1+ passing touchdowns | over ↓ | 88% | 87% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 20+ rushing yards | over ↓ | 9% | 7% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 15+ rushing yards | over ↓ | 12% | 10% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Kirk Cousins 10+ rushing yards | over ↓ | 18% | 18% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 90+ rushing yards | over ↓ | 12% | 9% | -3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 80+ rushing yards | over ↓ | 17% | 15% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 70+ rushing yards | over ↓ | 24% | 22% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 60+ rushing yards | over ↓ | 34% | 34% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 50+ rushing yards | over ↓ | 46% | 45% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 45+ rushing yards | over ↓ | 52% | 50% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 40+ rushing yards | over ↓ | 60% | 58% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 30+ rushing yards | over ↓ | 73% | 72% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 25+ rushing yards | over ↓ | 81% | 78% | -3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 20+ rushing yards | over ↓ | 86% | 85% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 110+ rushing yards | over ↓ | 9% | 7% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 100+ rushing yards | over ↓ | 10% | 7% | -3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 90+ rushing yards | over ↓ | 7% | 6% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 80+ rushing yards | over ↓ | 8% | 7% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 70+ rushing yards | over ↓ | 12% | 12% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 60+ rushing yards | over ↓ | 19% | 18% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 50+ rushing yards | over ↓ | 29% | 28% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 40+ rushing yards | over ↓ | 43% | 43% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 30+ rushing yards | over ↓ | 59% | 60% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 25+ rushing yards | over ↓ | 67% | 68% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 20+ rushing yards | over ↓ | 77% | 77% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 30+ receiving yards | over ↓ | 20% | 14% | -6 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 25+ receiving yards | over ↓ | 21% | 19% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 20+ receiving yards | over ↓ | 21% | 25% | +4 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 15+ receiving yards | over ↓ | 34% | 26% | -8 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 10+ receiving yards | over ↓ | 30% | 35% | +5 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 25+ receiving yards | over ↓ | 6% | 5% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 20+ receiving yards | over ↓ | 8% | 7% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 15+ receiving yards | over ↓ | 13% | 12% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 10+ receiving yards | over ↓ | 22% | 21% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 60+ receiving yards | over ↓ | 6% | 6% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 50+ receiving yards | over ↓ | 9% | 8% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 40+ receiving yards | over ↓ | 15% | 16% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 30+ receiving yards | over ↓ | 26% | 25% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 25+ receiving yards | over ↓ | 33% | 34% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 20+ receiving yards | over ↓ | 43% | 44% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 15+ receiving yards | over ↓ | 55% | 55% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 10+ receiving yards | over ↓ | 67% | 67% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 90+ receiving yards | over ↓ | 13% | 14% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 80+ receiving yards | over ↓ | 20% | 20% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 70+ receiving yards | over ↓ | 28% | 28% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 60+ receiving yards | over ↓ | 37% | 39% | +2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 50+ receiving yards | over ↓ | 50% | 50% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 40+ receiving yards | over ↓ | 63% | 62% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 30+ receiving yards | over ↓ | 74% | 74% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 25+ receiving yards | over ↓ | 81% | 80% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 20+ receiving yards | over ↓ | 85% | 86% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 110+ receiving yards | over ↓ | 8% | 6% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 100+ receiving yards | over ↓ | 10% | 9% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 50+ receiving yards | over ↓ | 8% | 8% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 40+ receiving yards | over ↓ | 13% | 12% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 30+ receiving yards | over ↓ | 23% | 19% | -4 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 25+ receiving yards | over ↓ | 30% | 27% | -3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 20+ receiving yards | over ↓ | 36% | 36% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 15+ receiving yards | over ↓ | 48% | 46% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 10+ receiving yards | over ↓ | 60% | 59% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 90+ receiving yards | over ↓ | 17% | 16% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 80+ receiving yards | over ↓ | 23% | 23% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 70+ receiving yards | over ↓ | 31% | 31% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 60+ receiving yards | over ↓ | 40% | 38% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 50+ receiving yards | over ↓ | 51% | 50% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 40+ receiving yards | over ↓ | 63% | 62% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 30+ receiving yards | over ↓ | 74% | 72% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 25+ receiving yards | over ↓ | 78% | 78% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 20+ receiving yards | over ↓ | 83% | 85% | +2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 15+ receiving yards | over ↓ | 89% | 88% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 110+ receiving yards | over ↓ | 8% | 9% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 100+ receiving yards | over ↓ | 12% | 10% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 5+ receptions | over ↓ | 7% | 12% | +5 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 4+ receptions | over ↓ | 10% | 4% | -6 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 3+ receptions | over ↓ | 10% | 7% | -3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Cody White 2+ receptions | over ↓ | 20% | 17% | -3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 7+ receptions | over ↓ | 5% | 7% | +2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 6+ receptions | over ↓ | 9% | 8% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 5+ receptions | over ↓ | 16% | 14% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 4+ receptions | over ↓ | 29% | 29% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 3+ receptions | over ↓ | 50% | 48% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Aaron Jones Sr. 2+ receptions | over ↓ | 72% | 71% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 9+ receptions | over ↓ | 9% | 9% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 8+ receptions | over ↓ | 13% | 15% | +2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 7+ receptions | over ↓ | 23% | 24% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 6+ receptions | over ↓ | 35% | 37% | +2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 5+ receptions | over ↓ | 52% | 55% | +3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 4+ receptions | over ↓ | 69% | 71% | +2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 3+ receptions | over ↓ | 84% | 85% | +1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 2+ receptions | over ↓ | 95% | 97% | +2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 11+ receptions | over ↓ | 6% | 6% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | T.J. Hockenson 10+ receptions | over ↓ | 7% | 5% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 6+ receptions | over ↓ | 5% | 4% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 5+ receptions | over ↓ | 8% | 6% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 4+ receptions | over ↓ | 13% | 12% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 3+ receptions | over ↓ | 28% | 26% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Myles Price 2+ receptions | over ↓ | 53% | 51% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 4+ receptions | over ↓ | 4% | 4% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 3+ receptions | over ↓ | 8% | 7% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 2+ receptions | over ↓ | 21% | 21% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Mason 1+ receptions | over ↓ | 54% | 53% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 9+ receptions | over ↓ | 6% | 5% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 8+ receptions | over ↓ | 10% | 7% | -3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 7+ receptions | over ↓ | 14% | 13% | -1 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 6+ receptions | over ↓ | 25% | 23% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 5+ receptions | over ↓ | 41% | 39% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 4+ receptions | over ↓ | 59% | 57% | -2 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 3+ receptions | over ↓ | 78% | 75% | -3 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 2+ receptions | over ↓ | 89% | 89% | +0 | game started |
-| 12-26 05:25 | WSH @ MIN | Justin Jefferson (MIN, prop): Out → Active | Jordan Addison 10+ receptions | over ↓ | 5% | 4% | -1 | game started |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ points | over ↓ | 17% | 15% | -2 | game started |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ points | over ↓ | 49% | 50% | +1 | game started |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ goals | over ↓ | 4% | 4% | +0 | game started |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ goals | over ↓ | 27% | 23% | -4 | game started |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ assists | over ↓ | 10% | 7% | -3 | game started |
-| 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ assists | over ↓ | 34% | 38% | +4 | game started |
