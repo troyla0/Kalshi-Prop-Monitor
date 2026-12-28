@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2026-12-28 07:23 PT.
+Updated 2026-12-28 08:28 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-28 08:28 | NO @ TOR | Zion Williamson | 20+ points | 12h → 6h | 61.0 → 65.0 | +4.0 | 67.4 | Market moving toward model (edge shrinking) |
+| 12-28 08:28 | NYG @ DET | Malik Nabers | 4+ receptions | 12h → 6h | 80.0 → 85.0 | +5.0 | 82.6 | Market moving toward model (edge shrinking) |
+| 12-28 08:28 | NYG @ DET | Malik Nabers | 5+ receptions | 12h → 6h | 68.0 → 73.0 | +5.0 | 72.1 | Market moving toward model (edge shrinking) |
+| 12-28 08:28 | NYG @ DET | Malik Nabers | 6+ receptions | 12h → 6h | 53.0 → 60.0 | +7.0 | 58.5 | Market moving toward model (edge shrinking) |
+| 12-28 08:28 | NYG @ DET | Malik Nabers | 7+ receptions | 12h → 6h | 37.0 → 43.0 | +6.0 | 41.8 | Market moving toward model (edge shrinking) |
+| 12-28 08:28 | NYG @ DET | Malik Nabers | 8+ receptions | 12h → 6h | 25.0 → 30.0 | +5.0 | 27.2 | Market moving away from model (edge growing) |
 | 12-28 07:23 | VGK @ MIN | Joel Eriksson Ek | 2+ points | 6h → 3h | 21.0 → 17.0 | -4.0 | 15.9 | Market moving toward model (edge shrinking) |
 | 12-27 17:23 | PHI @ LAC | Tyrese Maxey | 4+ rebounds | 3h → 1h | 51.0 → 46.0 | -5.0 | 46.2 | Market moving toward model (edge shrinking) |
 | 12-27 17:23 | PHI @ LAC | Tyrese Maxey | 25+ points | 3h → 1h | 60.0 → 56.0 | -4.0 | 51.3 | Market moving toward model (edge shrinking) |
@@ -146,8 +152,3 @@ Updated 2026-12-28 07:23 PT.
 | 12-26 09:10 | POR @ WSH | Trae Young | 15+ points | 3h → 1h | 67.0 → 73.0 | +6.0 | 72.6 | Market moving toward model (edge shrinking) |
 | 12-26 09:10 | POR @ WSH | Trae Young | 20+ points | 3h → 1h | 38.0 → 47.0 | +9.0 | 42.5 | Market moving away from model (edge growing) |
 | 12-26 09:10 | POR @ WSH | Trae Young | 25+ points | 3h → 1h | 16.0 → 23.0 | +7.0 | 19.2 | Market moving away from model (edge growing) |
-| 12-26 08:08 | DET @ CHI | Josh Giddey | 10+ assists | 12h → 6h | 36.0 → 31.0 | -5.0 | 34.3 | Market moving away from model (edge growing) |
-| 12-26 08:08 | DET @ CHI | Josh Giddey | 12+ assists | 12h → 6h | 19.0 → 15.0 | -4.0 | 18.2 | Market moving away from model (edge growing) |
-| 12-26 08:08 | DET @ CHI | Josh Giddey | 6+ assists | 12h → 6h | 83.0 → 79.0 | -4.0 | 79.1 | Market moving toward model (edge shrinking) |
-| 12-26 08:08 | DET @ CHI | Josh Giddey | 15+ points | 12h → 6h | 33.0 → 29.0 | -4.0 | 27.1 | Market moving toward model (edge shrinking) |
-| 12-26 08:08 | CHA @ ATL | Nickeil Alexander-Walker | 25+ points | 6h → 3h | 42.0 → 38.0 | -4.0 | 31.0 | Market moving toward model (edge shrinking) |

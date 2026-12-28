@@ -1311,3 +1311,9 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-27 17:23,NBA,PHI @ LAC,2026-12-27 18:00,Tyrese Maxey,25+ points,3h,1h,60.0,56.0,-4.0,51.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC27PHILAC-PHITMAXEY0-25
 2026-12-27 17:23,NBA,PHI @ LAC,2026-12-27 18:00,Tyrese Maxey,4+ rebounds,3h,1h,51.0,46.0,-5.0,46.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC27PHILAC-PHITMAXEY0-4
 2026-12-28 07:23,NHL,VGK @ MIN,2026-12-28 11:00,Joel Eriksson Ek,2+ points,6h,3h,21.0,17.0,-4.0,15.9,Market moving toward model (edge shrinking),KXNHLPTS-26DEC28VGKMIN-MINJERIKSSONEK14-2
+2026-12-28 08:28,NFL,NYG @ DET,2026-12-28 17:15,Malik Nabers,8+ receptions,12h,6h,25.0,30.0,5.0,27.2,Market moving away from model (edge growing),KXNFLREC-26DEC28NYGDET-NYGMNABERS1-8
+2026-12-28 08:28,NFL,NYG @ DET,2026-12-28 17:15,Malik Nabers,7+ receptions,12h,6h,37.0,43.0,6.0,41.8,Market moving toward model (edge shrinking),KXNFLREC-26DEC28NYGDET-NYGMNABERS1-7
+2026-12-28 08:28,NFL,NYG @ DET,2026-12-28 17:15,Malik Nabers,6+ receptions,12h,6h,53.0,60.0,7.0,58.5,Market moving toward model (edge shrinking),KXNFLREC-26DEC28NYGDET-NYGMNABERS1-6
+2026-12-28 08:28,NFL,NYG @ DET,2026-12-28 17:15,Malik Nabers,5+ receptions,12h,6h,68.0,73.0,5.0,72.1,Market moving toward model (edge shrinking),KXNFLREC-26DEC28NYGDET-NYGMNABERS1-5
+2026-12-28 08:28,NFL,NYG @ DET,2026-12-28 17:15,Malik Nabers,4+ receptions,12h,6h,80.0,85.0,5.0,82.6,Market moving toward model (edge shrinking),KXNFLREC-26DEC28NYGDET-NYGMNABERS1-4
+2026-12-28 08:28,NBA,NO @ TOR,2026-12-28 16:30,Zion Williamson,20+ points,12h,6h,61.0,65.0,4.0,67.4,Market moving toward model (edge shrinking),KXNBAPTS-26DEC28NOPTOR-NOPZWILLIAMSON1-20
