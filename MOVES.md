@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-28 12:15 PT.
+Updated 2026-12-28 13:15 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-28 13:15 | CLE @ BOS | Donovan Mitchell | 20+ points | 6h → 3h | 68.0 → 64.0 | -4.0 | 68.3 | Market moving away from model (edge growing) |
+| 12-28 13:15 | CLE @ BOS | Donovan Mitchell | 25+ points | 6h → 3h | 43.0 → 38.0 | -5.0 | 43.2 | Market moving away from model (edge growing) |
 | 12-28 10:19 | VGK @ MIN | Joel Eriksson Ek | 2+ points | 3h → 1h | 17.0 → 21.0 | +4.0 | 17.9 | Market moving away from model (edge growing) |
 | 12-28 10:19 | VGK @ MIN | Matt Boldy | 2+ points | 3h → 1h | 30.0 → 34.0 | +4.0 | 31.5 | Market moving away from model (edge growing) |
 | 12-28 08:28 | NO @ TOR | Zion Williamson | 20+ points | 12h → 6h | 61.0 → 65.0 | +4.0 | 67.4 | Market moving toward model (edge shrinking) |
@@ -97,8 +99,3 @@ Updated 2026-12-28 12:15 PT.
 | 12-27 06:38 | UTAH @ SAC | Darius Acuff Jr. | 30+ points | 12h → 6h | 27.0 → 32.0 | +5.0 | 29.7 | Market moving toward model (edge shrinking) |
 | 12-27 05:49 | CLE @ BAL | Zay Flowers | 3+ receptions | 6h → 3h | 93.0 → 89.0 | -4.0 | 87.8 | Market moving toward model (edge shrinking) |
 | 12-26 15:06 | PIT @ CAR | Evgeni Malkin | 2+ goals | 3h → 1h | 9.0 → 5.0 | -4.0 | 4.2 | Market moving toward model (edge shrinking) |
-| 12-26 12:39 | CBJ @ WSH | Cole Hutson | 1+ assists | 6h → 3h | 50.0 → 46.0 | -4.0 | 44.8 | Market moving toward model (edge shrinking) |
-| 12-26 12:39 | DET @ CHI | Norman Powell | 2+ rebounds | 6h → 3h | 70.0 → 74.0 | +4.0 | 72.8 | Market moving toward model (edge shrinking) |
-| 12-26 12:39 | DET @ CHI | Norman Powell | 20+ points | 6h → 3h | 62.0 → 57.0 | -5.0 | 53.7 | Market moving toward model (edge shrinking) |
-| 12-26 12:39 | DET @ CHI | Norman Powell | 25+ points | 6h → 3h | 36.0 → 32.0 | -4.0 | 31.3 | Market moving toward model (edge shrinking) |
-| 12-26 12:39 | DET @ CHI | Norman Powell | 30+ points | 6h → 3h | 18.0 → 14.0 | -4.0 | 15.4 | Market moving toward model (edge shrinking) |

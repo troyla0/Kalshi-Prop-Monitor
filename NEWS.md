@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-28 12:15 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-28 13:15 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -13,7 +13,7 @@ Updated 2026-12-28 12:15 PT. Status changes in the last 48h for star prop player
 | 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ assists | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ points | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ points | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ goals | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ goals | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ assists | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ assists | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
 | 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
@@ -1313,146 +1313,3 @@ Updated 2026-12-28 12:15 PT. Status changes in the last 48h for star prop player
 | 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 3+ threes | over ↓ | 13% | 13% | +0 | game started |
 | 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 2+ threes | over ↓ | 32% | 32% | +0 | game started |
 | 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 1+ threes | over ↓ | 65% | 63% | -2 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 425+ passing yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 400+ passing yards | over ↑ | 10% | 10% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 375+ passing yards | over ↑ | 16% | 16% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 350+ passing yards | over ↑ | 25% | 25% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 325+ passing yards | over ↑ | 35% | 35% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 300+ passing yards | over ↑ | 51% | 51% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 275+ passing yards | over ↑ | 65% | 65% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 250+ passing yards | over ↑ | 77% | 77% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 225+ passing yards | over ↑ | 85% | 85% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 200+ passing yards | over ↑ | 92% | 92% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 6+ passing touchdowns | over ↑ | 5% | 5% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 5+ passing touchdowns | over ↑ | 11% | 11% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 4+ passing touchdowns | over ↑ | 27% | 27% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 3+ passing touchdowns | over ↑ | 54% | 54% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 2+ passing touchdowns | over ↑ | 80% | 80% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 1+ passing touchdowns | over ↑ | 97% | 97% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 110+ rushing yards | over ↑ | 10% | 10% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 100+ rushing yards | over ↑ | 15% | 15% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 90+ rushing yards | over ↑ | 20% | 20% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 80+ rushing yards | over ↑ | 29% | 29% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 70+ rushing yards | over ↑ | 37% | 37% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 60+ rushing yards | over ↑ | 50% | 50% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 50+ rushing yards | over ↑ | 63% | 63% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 40+ rushing yards | over ↑ | 73% | 73% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 30+ rushing yards | over ↑ | 84% | 84% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 25+ rushing yards | over ↑ | 88% | 88% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 20+ rushing yards | over ↑ | 93% | 93% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 15+ rushing yards | over ↑ | 96% | 96% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 10+ rushing yards | over ↑ | 98% | 98% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 40+ rushing yards | over ↑ | 5% | 5% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 30+ rushing yards | over ↑ | 10% | 10% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 25+ rushing yards | over ↑ | 15% | 15% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 20+ rushing yards | over ↑ | 23% | 23% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 15+ rushing yards | over ↑ | 32% | 32% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Joe Burrow 10+ rushing yards | over ↑ | 46% | 46% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 50+ receiving yards | over ↑ | 16% | 16% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 40+ receiving yards | over ↑ | 25% | 25% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 30+ receiving yards | over ↑ | 41% | 41% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 25+ receiving yards | over ↑ | 46% | 46% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 20+ receiving yards | over ↑ | 60% | 60% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 15+ receiving yards | over ↑ | 72% | 72% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 10+ receiving yards | over ↑ | 85% | 85% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Dohnte Meyers 40+ receiving yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Dohnte Meyers 30+ receiving yards | over ↑ | 15% | 15% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Dohnte Meyers 25+ receiving yards | over ↑ | 19% | 19% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Dohnte Meyers 20+ receiving yards | over ↑ | 21% | 21% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Dohnte Meyers 15+ receiving yards | over ↑ | 34% | 34% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Dohnte Meyers 10+ receiving yards | over ↑ | 45% | 45% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 50+ receiving yards | over ↑ | 7% | 7% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 40+ receiving yards | over ↑ | 13% | 13% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 30+ receiving yards | over ↑ | 20% | 20% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 25+ receiving yards | over ↑ | 26% | 26% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 20+ receiving yards | over ↑ | 34% | 34% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 15+ receiving yards | over ↑ | 43% | 43% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 10+ receiving yards | over ↑ | 55% | 55% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 160+ receiving yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 150+ receiving yards | over ↑ | 9% | 9% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 140+ receiving yards | over ↑ | 12% | 12% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 130+ receiving yards | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 120+ receiving yards | over ↑ | 21% | 21% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 110+ receiving yards | over ↑ | 24% | 24% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 100+ receiving yards | over ↑ | 31% | 31% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 90+ receiving yards | over ↑ | 38% | 38% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 80+ receiving yards | over ↑ | 47% | 47% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 70+ receiving yards | over ↑ | 55% | 55% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 60+ receiving yards | over ↑ | 65% | 65% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 50+ receiving yards | over ↑ | 74% | 74% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 40+ receiving yards | over ↑ | 82% | 82% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 30+ receiving yards | over ↑ | 88% | 88% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 80+ receiving yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 70+ receiving yards | over ↑ | 8% | 8% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 60+ receiving yards | over ↑ | 11% | 11% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 50+ receiving yards | over ↑ | 18% | 18% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 40+ receiving yards | over ↑ | 27% | 27% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 30+ receiving yards | over ↑ | 40% | 40% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 25+ receiving yards | over ↑ | 49% | 49% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 20+ receiving yards | over ↑ | 58% | 58% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 15+ receiving yards | over ↑ | 65% | 65% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 10+ receiving yards | over ↑ | 75% | 75% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Jack Endries 40+ receiving yards | over ↑ | 6% | 6% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Jack Endries 30+ receiving yards | over ↑ | 13% | 13% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Jack Endries 25+ receiving yards | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Jack Endries 20+ receiving yards | over ↑ | 24% | 24% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Jack Endries 15+ receiving yards | over ↑ | 35% | 35% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Jack Endries 10+ receiving yards | over ↑ | 48% | 48% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 180+ receiving yards | over ↑ | 8% | 8% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 170+ receiving yards | over ↑ | 11% | 11% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 160+ receiving yards | over ↑ | 12% | 12% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 150+ receiving yards | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 140+ receiving yards | over ↑ | 22% | 22% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 130+ receiving yards | over ↑ | 27% | 27% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 120+ receiving yards | over ↑ | 37% | 37% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 110+ receiving yards | over ↑ | 41% | 41% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 100+ receiving yards | over ↑ | 50% | 50% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 90+ receiving yards | over ↑ | 59% | 59% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 80+ receiving yards | over ↑ | 66% | 66% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 70+ receiving yards | over ↑ | 74% | 74% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 60+ receiving yards | over ↑ | 81% | 81% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 50+ receiving yards | over ↑ | 87% | 87% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 8+ receptions | over ↑ | 6% | 6% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 7+ receptions | over ↑ | 9% | 9% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 6+ receptions | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 5+ receptions | over ↑ | 31% | 31% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 4+ receptions | over ↑ | 47% | 47% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 3+ receptions | over ↑ | 69% | 69% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Samaje Perine 2+ receptions | over ↑ | 89% | 89% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 9+ receptions | over ↑ | 8% | 8% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 8+ receptions | over ↑ | 14% | 14% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 7+ receptions | over ↑ | 24% | 24% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 6+ receptions | over ↑ | 37% | 37% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 5+ receptions | over ↑ | 55% | 55% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 4+ receptions | over ↑ | 73% | 73% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 3+ receptions | over ↑ | 86% | 86% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 11+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Tee Higgins 10+ receptions | over ↑ | 5% | 5% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 6+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 5+ receptions | over ↑ | 7% | 7% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 4+ receptions | over ↑ | 16% | 16% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 3+ receptions | over ↑ | 34% | 34% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Mike Gesicki 2+ receptions | over ↑ | 60% | 60% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Jack Endries 5+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Jack Endries 4+ receptions | over ↑ | 10% | 10% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Jack Endries 3+ receptions | over ↑ | 21% | 21% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Jack Endries 2+ receptions | over ↑ | 44% | 44% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 9+ receptions | over ↑ | 34% | 34% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 8+ receptions | over ↑ | 49% | 49% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 7+ receptions | over ↑ | 62% | 62% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 6+ receptions | over ↑ | 74% | 74% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 5+ receptions | over ↑ | 85% | 85% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 4+ receptions | over ↑ | 93% | 93% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 14+ receptions | over ↑ | 5% | 5% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 13+ receptions | over ↑ | 7% | 7% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 12+ receptions | over ↑ | 9% | 9% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 11+ receptions | over ↑ | 15% | 15% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Ja'Marr Chase 10+ receptions | over ↑ | 23% | 23% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Dohnte Meyers 4+ receptions | over ↑ | 5% | 5% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Dohnte Meyers 3+ receptions | over ↑ | 13% | 13% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Dohnte Meyers 2+ receptions | over ↑ | 33% | 33% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Dohnte Meyers 1+ receptions | over ↑ | 67% | 67% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 5+ receptions | over ↑ | 4% | 4% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 4+ receptions | over ↑ | 7% | 7% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 3+ receptions | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 2+ receptions | over ↑ | 38% | 38% | +0 | game started |
