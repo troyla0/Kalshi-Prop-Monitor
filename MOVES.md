@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-27 17:49 PT.
+Updated 2026-12-27 18:53 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -291,7 +291,3 @@ Updated 2026-12-27 17:49 PT.
 | 12-26 06:12 | TB @ FLA | Nikita Kucherov | 1+ points | 12h → 6h | 76.0 → 70.0 | -6.0 | 69.4 | Market moving toward model (edge shrinking) |
 | 12-26 06:12 | TB @ FLA | Nikita Kucherov | 2+ points | 12h → 6h | 39.0 → 34.0 | -5.0 | 33.2 | Market moving toward model (edge shrinking) |
 | 12-26 06:12 | TB @ FLA | Nikita Kucherov | 4+ points | 12h → 6h | 23.0 → 5.0 | -18.0 | 4.5 | Market moving toward model (edge shrinking) |
-| 12-25 18:20 | DEN @ GS | Jamal Murray | 6+ assists | 3h → 1h | 64.0 → 60.0 | -4.0 | 55.3 | Market moving toward model (edge shrinking) |
-| 12-25 18:20 | DEN @ GS | Jamal Murray | 20+ points | 3h → 1h | 72.0 → 76.0 | +4.0 | 73.2 | Market moving away from model (edge growing) |
-| 12-25 18:20 | DEN @ GS | Jamal Murray | 25+ points | 3h → 1h | 49.0 → 53.0 | +4.0 | 51.7 | Market moving toward model (edge shrinking) |
-| 12-25 18:20 | DEN @ GS | Jamal Murray | 30+ points | 3h → 1h | 26.0 → 30.0 | +4.0 | 31.8 | Market moving toward model (edge shrinking) |
