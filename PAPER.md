@@ -1,6 +1,6 @@
 # Paper trading (pretend money, no real bets)
 
-Updated 2026-12-28 13:15 PT.
+Updated 2026-12-28 14:17 PT.
 
 **Rule being tested:** buy YES on every NHL star prop at the 1-hour snapshot, at the Kalshi ask, sized so each win nets about $10 after Kalshi's fee (whole contracts). Each loss costs the stake plus fee. NFL and NBA are logged with the same rule for comparison. Bets settle from Kalshi's result after the game.
 
@@ -10,7 +10,7 @@ Judge it on **games**, not bets: props in the same game win or lose together. Gi
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| NHL_YES | 61 | 4638 (122 games) | 23.0% | 25¢ | $23,472 | **−$2,133.74** | -9.1% |
+| NHL_YES | 0 | 4699 (123 games) | 23.1% | 25¢ | $23,800 | **−$2,096.40** | -8.8% |
 | NFL_YES | 0 | 3964 (43 games) | 31.8% | 35¢ | $53,643 | **−$4,212.99** | -7.9% |
 | NBA_YES | 0 | 6212 (135 games) | 43.9% | 46¢ | $176,171 | **−$6,595.82** | -3.7% |
 
@@ -18,15 +18,15 @@ Judge it on **games**, not bets: props in the same game win or lose together. Gi
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| KXNHLAST | 18 | 1405 (122 games) | 23.3% | 25¢ | $6,340 | **−$563.77** | -8.9% |
-| KXNHLGOAL | 18 | 1356 (122 games) | 15.4% | 17¢ | $3,475 | **−$465.10** | -13.4% |
-| KXNHLPTS | 25 | 1877 (122 games) | 28.3% | 31¢ | $13,656 | **−$1,104.87** | -8.1% |
+| KXNHLAST | 0 | 1423 (123 games) | 23.4% | 25¢ | $6,432 | **−$532.38** | -8.3% |
+| KXNHLGOAL | 0 | 1374 (123 games) | 15.4% | 17¢ | $3,519 | **−$480.99** | -13.7% |
+| KXNHLPTS | 0 | 1902 (123 games) | 28.4% | 31¢ | $13,848 | **−$1,083.03** | -7.8% |
 
 ## NHL by week
 
 | | Open | Settled | Hit rate | Avg price | Staked | Profit/loss | Return |
 |---|---|---|---|---|---|---|---|
-| Week of 2026-12-28 | 61 | 0 | | | | | |
+| Week of 2026-12-28 | 0 | 61 (1 games) | 26.2% | 26¢ | $328 | **+$37.34** | +11.4% |
 | Week of 2026-12-21 | 0 | 1272 (34 games) | 23.4% | 25¢ | $6,247 | **−$394.17** | -6.3% |
 | Week of 2026-12-14 | 0 | 2051 (54 games) | 22.7% | 25¢ | $10,481 | **−$1,033.26** | -9.9% |
 | Week of 2026-12-07 | 0 | 1315 (34 games) | 23.2% | 26¢ | $6,743 | **−$706.31** | -10.5% |
@@ -35,28 +35,28 @@ Judge it on **games**, not bets: props in the same game win or lose together. Gi
 
 | Game start (PT) | Game | Player | Prop | Price | Contracts | Stake | Result | P/L |
 |---|---|---|---|---|---|---|---|---|
-| 12-27 17:00 | COL @ ANA | Devon Toews | 1+ assists | 36¢ | 17 | $6.12 | lost | -6.40 |
-| 12-27 17:00 | COL @ ANA | Devon Toews | 1+ goals | 15¢ | 12 | $1.80 | lost | -1.91 |
-| 12-27 17:00 | COL @ ANA | T.J. Hughes | 2+ points | 13¢ | 12 | $1.56 | lost | -1.66 |
-| 12-27 17:00 | COL @ ANA | Brock Nelson | 1+ assists | 34¢ | 16 | $5.44 | won | +10.30 |
-| 12-27 17:00 | COL @ ANA | T.J. Hughes | 1+ assists | 33¢ | 16 | $5.28 | lost | -5.53 |
-| 12-27 17:00 | COL @ ANA | T.J. Hughes | 1+ points | 45¢ | 19 | $8.55 | lost | -8.88 |
-| 12-27 17:00 | COL @ ANA | Jackson LaCombe | 1+ points | 51¢ | 22 | $11.22 | lost | -11.61 |
-| 12-27 17:00 | COL @ ANA | Jackson LaCombe | 1+ assists | 47¢ | 20 | $9.40 | lost | -9.75 |
-| 12-27 17:00 | COL @ ANA | T.J. Hughes | 2+ assists | 7¢ | 11 | $0.77 | lost | -0.83 |
-| 12-27 17:00 | COL @ ANA | Brock Nelson | 1+ points | 55¢ | 24 | $13.20 | won | +10.38 |
-| 12-27 17:00 | COL @ ANA | Cale Makar | 3+ assists | 5¢ | 11 | $0.55 | lost | -0.59 |
-| 12-27 17:00 | COL @ ANA | Artturi Lehkonen | 1+ assists | 32¢ | 16 | $5.12 | lost | -5.37 |
-| 12-27 17:00 | COL @ ANA | Brock Nelson | 2+ points | 18¢ | 13 | $2.34 | won | +10.52 |
-| 12-27 17:00 | COL @ ANA | Cale Makar | 2+ assists | 19¢ | 13 | $2.47 | lost | -2.62 |
-| 12-27 17:00 | COL @ ANA | T.J. Hughes | 1+ goals | 18¢ | 13 | $2.34 | lost | -2.48 |
-| 12-27 17:00 | COL @ ANA | Cale Makar | 3+ points | 11¢ | 12 | $1.32 | lost | -1.41 |
-| 12-27 17:00 | COL @ ANA | Artturi Lehkonen | 2+ points | 18¢ | 13 | $2.34 | lost | -2.48 |
-| 12-27 17:00 | COL @ ANA | Brock Nelson | 2+ goals | 5¢ | 11 | $0.55 | lost | -0.59 |
-| 12-27 17:00 | COL @ ANA | Beckett Sennecke | 1+ assists | 40¢ | 18 | $7.20 | lost | -7.51 |
-| 12-27 17:00 | COL @ ANA | Martin Necas | 1+ points | 64¢ | 30 | $19.20 | won | +10.31 |
-| 12-27 17:00 | COL @ ANA | Artturi Lehkonen | 1+ points | 53¢ | 23 | $12.19 | lost | -12.60 |
-| 12-27 17:00 | COL @ ANA | Beckett Sennecke | 1+ goals | 33¢ | 16 | $5.28 | lost | -5.53 |
-| 12-27 17:00 | COL @ ANA | Beckett Sennecke | 2+ points | 24¢ | 14 | $3.36 | lost | -3.54 |
-| 12-27 17:00 | COL @ ANA | Martin Necas | 2+ assists | 14¢ | 12 | $1.68 | lost | -1.79 |
-| 12-27 17:00 | COL @ ANA | Artturi Lehkonen | 1+ goals | 32¢ | 16 | $5.12 | lost | -5.37 |
+| 12-28 11:00 | VGK @ MIN | Bobby Brink | 1+ goals | 16¢ | 13 | $2.08 | lost | -2.21 |
+| 12-28 11:00 | VGK @ MIN | Blake Coleman | 1+ points | 40¢ | 18 | $7.20 | lost | -7.51 |
+| 12-28 11:00 | VGK @ MIN | Blake Coleman | 1+ goals | 21¢ | 13 | $2.73 | lost | -2.89 |
+| 12-28 11:00 | VGK @ MIN | Joel Eriksson Ek | 1+ assists | 37¢ | 17 | $6.29 | lost | -6.57 |
+| 12-28 11:00 | VGK @ MIN | Matt Boldy | 1+ goals | 39¢ | 17 | $6.63 | won | +10.08 |
+| 12-28 11:00 | VGK @ MIN | Joel Eriksson Ek | 1+ points | 56¢ | 24 | $13.44 | lost | -13.86 |
+| 12-28 11:00 | VGK @ MIN | Bobby Brink | 1+ points | 38¢ | 17 | $6.46 | lost | -6.75 |
+| 12-28 11:00 | VGK @ MIN | Kirill Kaprizov | 1+ goals | 44¢ | 19 | $8.36 | lost | -8.69 |
+| 12-28 11:00 | VGK @ MIN | William Karlsson | 1+ goals | 23¢ | 14 | $3.22 | won | +10.60 |
+| 12-28 11:00 | VGK @ MIN | Mitch Marner | 1+ points | 66¢ | 31 | $20.46 | won | +10.05 |
+| 12-28 11:00 | VGK @ MIN | William Karlsson | 2+ goals | 3¢ | 11 | $0.33 | lost | -0.36 |
+| 12-28 11:00 | VGK @ MIN | Blake Coleman | 1+ assists | 23¢ | 14 | $3.22 | lost | -3.40 |
+| 12-28 11:00 | VGK @ MIN | Mitch Marner | 1+ assists | 55¢ | 24 | $13.20 | won | +10.38 |
+| 12-28 11:00 | VGK @ MIN | Kirill Kaprizov | 2+ assists | 16¢ | 13 | $2.08 | won | +10.79 |
+| 12-28 11:00 | VGK @ MIN | Quinn Hughes | 1+ points | 68¢ | 33 | $22.44 | won | +10.05 |
+| 12-28 11:00 | VGK @ MIN | Quinn Hughes | 1+ goals | 20¢ | 13 | $2.60 | lost | -2.75 |
+| 12-28 11:00 | VGK @ MIN | Blake Coleman | 2+ points | 11¢ | 12 | $1.32 | lost | -1.41 |
+| 12-28 11:00 | VGK @ MIN | Mitch Marner | 1+ goals | 27¢ | 14 | $3.78 | lost | -3.98 |
+| 12-28 11:00 | VGK @ MIN | Matt Boldy | 2+ points | 34¢ | 16 | $5.44 | won | +10.30 |
+| 12-28 11:00 | VGK @ MIN | Mitch Marner | 2+ points | 30¢ | 15 | $4.50 | lost | -4.73 |
+| 12-28 11:00 | VGK @ MIN | Kirill Kaprizov | 1+ points | 74¢ | 41 | $30.34 | won | +10.10 |
+| 12-28 11:00 | VGK @ MIN | William Karlsson | 1+ assists | 26¢ | 14 | $3.64 | lost | -3.83 |
+| 12-28 11:00 | VGK @ MIN | Matt Boldy | 1+ assists | 47¢ | 20 | $9.40 | won | +10.25 |
+| 12-28 11:00 | VGK @ MIN | Joel Eriksson Ek | 2+ goals | 6¢ | 11 | $0.66 | lost | -0.71 |
+| 12-28 11:00 | VGK @ MIN | Jack Eichel | 1+ goals | 33¢ | 16 | $5.28 | lost | -5.53 |
