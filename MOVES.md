@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-27 16:07 PT.
+Updated 2026-12-27 17:23 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-27 17:23 | PHI @ LAC | Tyrese Maxey | 4+ rebounds | 3h → 1h | 51.0 → 46.0 | -5.0 | 46.2 | Market moving toward model (edge shrinking) |
+| 12-27 17:23 | PHI @ LAC | Tyrese Maxey | 25+ points | 3h → 1h | 60.0 → 56.0 | -4.0 | 51.3 | Market moving toward model (edge shrinking) |
 | 12-27 13:37 | PHI @ LAC | Jaylen Brown | 2+ assists | 6h → 3h | 84.0 → 90.0 | +6.0 | 87.7 | Market moving toward model (edge shrinking) |
 | 12-27 13:37 | PHI @ LAC | Jaylen Brown | 4+ assists | 6h → 3h | 44.0 → 57.0 | +13.0 | 52.7 | Market moving toward model (edge shrinking) |
 | 12-27 13:37 | PHI @ LAC | Jaylen Brown | 6+ assists | 6h → 3h | 15.0 → 27.0 | +12.0 | 20.6 | Market moving away from model (edge growing) |

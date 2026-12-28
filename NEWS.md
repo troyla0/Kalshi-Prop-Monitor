@@ -1,11 +1,113 @@
 # Injury news vs line moves
 
-Updated 2026-12-27 16:07 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-27 17:23 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 15+ points | over ↑ | 6% | 6% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 10+ points | over ↑ | 23% | 23% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 5+ points | over ↑ | 64% | 64% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 15+ points | over ↑ | 5% | 5% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 10+ points | over ↑ | 18% | 18% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 5+ points | over ↑ | 58% | 58% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 25+ points | over ↑ | 6% | 6% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 10+ points | over ↑ | 96% | 96% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 15+ points | over ↑ | 3% | 3% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 10+ points | over ↑ | 18% | 18% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 5+ points | over ↑ | 51% | 51% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 20+ points | over ↑ | 19% | 19% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 15+ points | over ↑ | 44% | 44% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 10+ points | over ↑ | 77% | 77% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 35+ points | over ↑ | 15% | 15% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 30+ points | over ↑ | 32% | 32% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 25+ points | over ↑ | 56% | 56% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 20+ points | over ↑ | 78% | 78% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 15+ points | over ↑ | 93% | 93% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 30+ points | over ↑ | 20% | 20% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 25+ points | over ↑ | 41% | 41% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 20+ points | over ↑ | 67% | 67% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 15+ points | over ↑ | 86% | 86% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 6+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 4+ rebounds | over ↑ | 25% | 25% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 2+ rebounds | over ↑ | 72% | 72% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 8+ rebounds | over ↑ | 10% | 10% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 6+ rebounds | over ↑ | 31% | 31% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 4+ rebounds | over ↑ | 64% | 64% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 2+ rebounds | over ↑ | 92% | 92% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 10+ rebounds | over ↑ | 28% | 28% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 8+ rebounds | over ↑ | 30% | 30% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 6+ rebounds | over ↑ | 44% | 44% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 4+ rebounds | over ↑ | 72% | 72% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 2+ rebounds | over ↑ | 95% | 95% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 8+ rebounds | over ↑ | 23% | 23% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 6+ rebounds | over ↑ | 49% | 49% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 4+ rebounds | over ↑ | 80% | 80% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 2+ rebounds | over ↑ | 97% | 97% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 8+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 6+ rebounds | over ↑ | 17% | 17% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 4+ rebounds | over ↑ | 46% | 46% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 2+ rebounds | over ↑ | 87% | 87% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 8+ rebounds | over ↑ | 20% | 20% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 6+ rebounds | over ↑ | 46% | 46% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 4+ rebounds | over ↑ | 76% | 76% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 2+ rebounds | over ↑ | 97% | 97% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 8+ assists | over ↑ | 13% | 13% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 6+ assists | over ↑ | 37% | 37% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 4+ assists | over ↑ | 70% | 70% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 2+ assists | over ↑ | 94% | 94% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 8+ assists | over ↑ | 20% | 20% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 6+ assists | over ↑ | 47% | 47% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 4+ assists | over ↑ | 80% | 80% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 2+ assists | over ↑ | 97% | 97% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 8+ assists | over ↑ | 7% | 7% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 6+ assists | over ↑ | 26% | 26% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 4+ assists | over ↑ | 60% | 60% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 2+ assists | over ↑ | 91% | 91% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 4+ threes | over ↑ | 7% | 7% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 3+ threes | over ↑ | 16% | 16% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 2+ threes | over ↑ | 37% | 37% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 1+ threes | over ↑ | 72% | 72% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 4+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 3+ threes | over ↑ | 14% | 14% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 2+ threes | over ↑ | 34% | 34% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 1+ threes | over ↑ | 68% | 68% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 4+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 3+ threes | over ↑ | 22% | 22% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 2+ threes | over ↑ | 46% | 46% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 1+ threes | over ↑ | 79% | 79% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 5+ threes | over ↑ | 11% | 11% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 4+ threes | over ↑ | 24% | 24% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 3+ threes | over ↑ | 44% | 44% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 2+ threes | over ↑ | 69% | 69% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 1+ threes | over ↑ | 91% | 91% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 4+ threes | over ↑ | 8% | 8% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 3+ threes | over ↑ | 22% | 22% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 2+ threes | over ↑ | 45% | 45% | +0 | just seen |
+| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 1+ threes | over ↑ | 79% | 79% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 35+ points | over ↓ | 22% | 22% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 30+ points | over ↓ | 44% | 44% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 25+ points | over ↓ | 65% | 65% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 20+ points | over ↓ | 84% | 84% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 8+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 6+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 4+ rebounds | over ↓ | 62% | 62% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 2+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 2+ assists | over ↓ | 99% | 99% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 10+ assists | over ↓ | 14% | 14% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 8+ assists | over ↓ | 34% | 34% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 6+ assists | over ↓ | 61% | 61% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 4+ assists | over ↓ | 87% | 87% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 5+ threes | over ↓ | 13% | 13% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 4+ threes | over ↓ | 27% | 27% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 3+ threes | over ↓ | 47% | 47% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 2+ threes | over ↓ | 72% | 72% | +0 | just seen |
+| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 1+ threes | over ↓ | 91% | 91% | +0 | just seen |
 | 12-27 14:14 | BKN @ NY | Landry Shamet (NY, prop): Out → Active | OG Anunoby 25+ points | over ↓ | 11% | 11% | +0 | game started |
 | 12-27 14:14 | BKN @ NY | Landry Shamet (NY, prop): Out → Active | OG Anunoby 20+ points | over ↓ | 30% | 30% | +0 | game started |
 | 12-27 14:14 | BKN @ NY | Landry Shamet (NY, prop): Out → Active | OG Anunoby 15+ points | over ↓ | 58% | 58% | +0 | game started |
@@ -91,12 +193,12 @@ Updated 2026-12-27 16:07 PT. Status changes in the last 48h for star prop player
 | 12-27 14:14 | BKN @ NY | Landry Shamet (NY, prop): Out → Active | Jalen Brunson 2+ threes | over ↓ | 67% | 67% | +0 | game started |
 | 12-27 14:14 | BKN @ NY | Landry Shamet (NY, prop): Out → Active | Jalen Brunson 1+ threes | over ↓ | 89% | 89% | +0 | game started |
 | 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 5+ points | over ↓ | 56% | 55% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 15+ points | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 10+ points | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 8+ rebounds | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 6+ rebounds | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 4+ rebounds | over ↓ | 51% | 50% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 2+ rebounds | over ↓ | 87% | 86% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 15+ points | over ↓ | 4% | 6% | +2 | **NOT PRICED YET** |
+| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 10+ points | over ↓ | 17% | 19% | +2 | **NOT PRICED YET** |
+| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 8+ rebounds | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 6+ rebounds | over ↓ | 20% | 22% | +2 | **NOT PRICED YET** |
+| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 4+ rebounds | over ↓ | 51% | 52% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | MEM @ LAL | Kris Murray (MEM, prop): Active → Day-To-Day | Kris Murray 2+ rebounds | over ↓ | 87% | 95% | +8 | **NOT PRICED YET** |
 | 12-27 13:37 | ATL @ SA | Stephon Castle (SA, prop): Active → Day-To-Day | Stephon Castle 10+ points | over ↓ | 94% | 94% | +0 | game started |
 | 12-27 13:37 | ATL @ SA | Stephon Castle (SA, prop): Active → Day-To-Day | Stephon Castle 30+ points | over ↓ | 13% | 12% | -1 | game started |
 | 12-27 13:37 | ATL @ SA | Stephon Castle (SA, prop): Active → Day-To-Day | Stephon Castle 25+ points | over ↓ | 30% | 28% | -2 | game started |
@@ -129,175 +231,175 @@ Updated 2026-12-27 16:07 PT. Status changes in the last 48h for star prop player
 | 12-27 13:37 | PHI @ LAC | Baba Miller (LAC, prop): Active → Day-To-Day | Baba Miller 2+ assists | over ↓ | 72% | 70% | -2 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 5+ points | over ↑ | 91% | 89% | -2 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 15+ points | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 10+ points | over ↑ | 32% | 30% | -2 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 5+ points | over ↑ | 71% | 71% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 25+ points | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 20+ points | over ↑ | 31% | 31% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 15+ points | over ↑ | 58% | 57% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 10+ points | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 5+ points | over ↑ | 71% | 72% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 25+ points | over ↑ | 14% | 11% | -3 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 20+ points | over ↑ | 31% | 30% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 15+ points | over ↑ | 58% | 56% | -2 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 10+ points | over ↑ | 81% | 82% | +1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 15+ points | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 10+ points | over ↑ | 54% | 54% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 5+ points | over ↑ | 88% | 86% | -2 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 20+ points | over ↑ | 19% | 21% | +2 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 15+ points | over ↑ | 24% | 27% | +3 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 10+ points | over ↑ | 54% | 57% | +3 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 5+ points | over ↑ | 88% | 89% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 20+ points | over ↑ | 19% | 22% | +3 | priced in |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 15+ points | over ↑ | 44% | 48% | +4 | priced in |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 10+ points | over ↑ | 76% | 77% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 10+ points | over ↑ | 76% | 78% | +2 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 20+ points | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 15+ points | over ↑ | 27% | 28% | +1 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 10+ points | over ↑ | 61% | 60% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 20+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 15+ points | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 10+ points | over ↑ | 64% | 64% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 8+ rebounds | over ↑ | 21% | 18% | -3 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 6+ rebounds | over ↑ | 42% | 42% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 4+ rebounds | over ↑ | 70% | 69% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 2+ rebounds | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 8+ rebounds | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 6+ rebounds | over ↑ | 30% | 31% | +1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 4+ rebounds | over ↑ | 63% | 63% | +0 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 20+ points | over ↑ | 11% | 14% | +3 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 15+ points | over ↑ | 32% | 33% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 10+ points | over ↑ | 64% | 67% | +3 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 8+ rebounds | over ↑ | 21% | 20% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 6+ rebounds | over ↑ | 42% | 43% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 4+ rebounds | over ↑ | 70% | 71% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Yanic Konan Niederhäuser 2+ rebounds | over ↑ | 92% | 93% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 8+ rebounds | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 6+ rebounds | over ↑ | 30% | 32% | +2 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 4+ rebounds | over ↑ | 63% | 64% | +1 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 2+ rebounds | over ↑ | 92% | 90% | -2 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 8+ rebounds | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 6+ rebounds | over ↑ | 35% | 36% | +1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 4+ rebounds | over ↑ | 66% | 65% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 8+ rebounds | over ↑ | 13% | 16% | +3 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 6+ rebounds | over ↑ | 35% | 42% | +7 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 4+ rebounds | over ↑ | 66% | 70% | +4 | priced in |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 2+ rebounds | over ↑ | 94% | 93% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 8+ rebounds | over ↑ | 22% | 23% | +1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 6+ rebounds | over ↑ | 48% | 48% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 4+ rebounds | over ↑ | 77% | 77% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 2+ rebounds | over ↑ | 96% | 96% | +0 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 8+ rebounds | over ↑ | 22% | 26% | +4 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 6+ rebounds | over ↑ | 48% | 51% | +3 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 4+ rebounds | over ↑ | 77% | 80% | +3 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 2+ rebounds | over ↑ | 96% | 97% | +1 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 8+ rebounds | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 6+ rebounds | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 4+ rebounds | over ↑ | 84% | 83% | -1 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 2+ rebounds | over ↑ | 98% | 98% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 8+ rebounds | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 6+ rebounds | over ↑ | 31% | 30% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 4+ rebounds | over ↑ | 61% | 61% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 2+ rebounds | over ↑ | 92% | 91% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 8+ assists | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 6+ assists | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 8+ rebounds | over ↑ | 11% | 15% | +4 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 6+ rebounds | over ↑ | 31% | 35% | +4 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 4+ rebounds | over ↑ | 61% | 67% | +6 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 2+ rebounds | over ↑ | 92% | 93% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 8+ assists | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 6+ assists | over ↑ | 19% | 17% | -2 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 4+ assists | over ↑ | 50% | 49% | -1 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 2+ assists | over ↑ | 87% | 86% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 6+ assists | over ↑ | 11% | 12% | +1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 4+ assists | over ↑ | 38% | 39% | +1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 2+ assists | over ↑ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 6+ assists | over ↑ | 11% | 14% | +3 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 4+ assists | over ↑ | 38% | 44% | +6 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 2+ assists | over ↑ | 80% | 82% | +2 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 6+ assists | over ↑ | 6% | 7% | +1 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 4+ assists | over ↑ | 28% | 26% | -2 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Baba Miller 2+ assists | over ↑ | 72% | 70% | -2 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 6+ assists | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 6+ assists | over ↑ | 3% | 2% | -1 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 4+ assists | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 2+ assists | over ↑ | 51% | 48% | -3 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 5+ threes | over ↑ | 5% | 6% | +1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 4+ threes | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 3+ threes | over ↑ | 27% | 28% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 2+ assists | over ↑ | 51% | 52% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 5+ threes | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 4+ threes | over ↑ | 13% | 11% | -2 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 3+ threes | over ↑ | 27% | 26% | -1 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 2+ threes | over ↑ | 53% | 53% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 1+ threes | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 5+ threes | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 4+ threes | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 3+ threes | over ↑ | 39% | 38% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 2+ threes | over ↑ | 61% | 62% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Keaton Wagler 1+ threes | over ↑ | 81% | 80% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 5+ threes | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 4+ threes | over ↑ | 20% | 21% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 3+ threes | over ↑ | 39% | 40% | +1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 2+ threes | over ↑ | 61% | 63% | +2 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Max Strus 1+ threes | over ↑ | 87% | 86% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 5+ threes | over ↑ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 5+ threes | over ↑ | 2% | 3% | +1 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 4+ threes | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 3+ threes | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 3+ threes | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 2+ threes | over ↑ | 33% | 33% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 1+ threes | over ↑ | 67% | 66% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Aaron Gordon 1+ threes | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
 | 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 5+ threes | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 4+ threes | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 3+ threes | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 2+ threes | over ↑ | 45% | 46% | +1 | **NOT PRICED YET** |
-| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 1+ threes | over ↑ | 78% | 76% | -2 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 25+ points | over ↑ | 12% | 9% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 25+ points | over ↑ | 21% | 15% | -6 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 25+ points | over ↑ | 90% | 14% | -76 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 20+ points | over ↑ | 90% | 31% | -59 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 15+ points | over ↑ | 93% | 58% | -35 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 10+ points | over ↑ | 91% | 81% | -10 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 25+ points | over ↑ | 15% | 12% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 20+ points | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 15+ points | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 10+ points | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 20+ points | over ↑ | 40% | 40% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 15+ points | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 10+ points | over ↑ | 88% | 89% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 20+ points | over ↑ | 34% | 31% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 15+ points | over ↑ | 61% | 59% | -2 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 10+ points | over ↑ | 87% | 86% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 8+ rebounds | over ↑ | 28% | 18% | -10 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 6+ rebounds | over ↑ | 48% | 42% | -6 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 4+ rebounds | over ↑ | 75% | 72% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 2+ rebounds | over ↑ | 95% | 95% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 8+ rebounds | over ↑ | 18% | 14% | -4 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 6+ rebounds | over ↑ | 40% | 39% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 4+ rebounds | over ↑ | 70% | 70% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 2+ rebounds | over ↑ | 94% | 93% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 8+ rebounds | over ↑ | 79% | 81% | +2 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 6+ rebounds | over ↑ | 92% | 93% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 14+ rebounds | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 12+ rebounds | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 10+ rebounds | over ↑ | 60% | 61% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 6+ rebounds | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 4+ rebounds | over ↑ | 33% | 32% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 2+ rebounds | over ↑ | 75% | 76% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 8+ assists | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 6+ assists | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 4+ assists | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 12+ assists | over ↑ | 19% | 18% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 10+ assists | over ↑ | 34% | 31% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 5+ threes | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 4+ threes | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 3+ threes | over ↑ | 35% | 34% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 2+ threes | over ↑ | 58% | 59% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 1+ threes | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 5+ threes | over ↑ | 9% | 6% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 4+ threes | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 3+ threes | over ↑ | 31% | 32% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 2+ threes | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 1+ threes | over ↑ | 86% | 85% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 25+ points | over ↑ | 12% | 9% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 25+ points | over ↑ | 21% | 15% | -6 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 25+ points | over ↑ | 90% | 14% | -76 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 20+ points | over ↑ | 90% | 31% | -59 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 15+ points | over ↑ | 93% | 58% | -35 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 10+ points | over ↑ | 91% | 81% | -10 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 25+ points | over ↑ | 15% | 12% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 20+ points | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 15+ points | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 10+ points | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 20+ points | over ↑ | 40% | 40% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 15+ points | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 10+ points | over ↑ | 88% | 89% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 20+ points | over ↑ | 34% | 31% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 15+ points | over ↑ | 61% | 59% | -2 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 10+ points | over ↑ | 87% | 86% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 8+ rebounds | over ↑ | 28% | 18% | -10 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 6+ rebounds | over ↑ | 48% | 42% | -6 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 4+ rebounds | over ↑ | 75% | 72% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 2+ rebounds | over ↑ | 95% | 95% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 8+ rebounds | over ↑ | 18% | 14% | -4 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 6+ rebounds | over ↑ | 40% | 39% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 4+ rebounds | over ↑ | 70% | 70% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 2+ rebounds | over ↑ | 94% | 93% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 8+ rebounds | over ↑ | 79% | 81% | +2 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 6+ rebounds | over ↑ | 92% | 93% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 14+ rebounds | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 12+ rebounds | over ↑ | 41% | 41% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 10+ rebounds | over ↑ | 60% | 61% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 6+ rebounds | over ↑ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 4+ rebounds | over ↑ | 33% | 32% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 2+ rebounds | over ↑ | 75% | 76% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 8+ assists | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 6+ assists | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 4+ assists | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 12+ assists | over ↑ | 19% | 18% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 10+ assists | over ↑ | 34% | 31% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 5+ threes | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 4+ threes | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 3+ threes | over ↑ | 35% | 34% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 2+ threes | over ↑ | 58% | 59% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 1+ threes | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 5+ threes | over ↑ | 9% | 6% | -3 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 4+ threes | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 3+ threes | over ↑ | 31% | 32% | +1 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 2+ threes | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
-| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 1+ threes | over ↑ | 86% | 85% | -1 | **NOT PRICED YET** |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 4+ threes | over ↑ | 8% | 11% | +3 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 3+ threes | over ↑ | 22% | 25% | +3 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 2+ threes | over ↑ | 45% | 51% | +6 | priced in |
+| 12-27 13:37 | PHI @ LAC | Brandon Ingram (LAC, prop): Active → Out | Brook Lopez 1+ threes | over ↑ | 78% | 80% | +2 | **NOT PRICED YET** |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 25+ points | over ↑ | 12% | 9% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 25+ points | over ↑ | 21% | 15% | -6 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 25+ points | over ↑ | 90% | 14% | -76 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 20+ points | over ↑ | 90% | 31% | -59 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 15+ points | over ↑ | 93% | 58% | -35 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 10+ points | over ↑ | 91% | 81% | -10 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 25+ points | over ↑ | 15% | 12% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 20+ points | over ↑ | 29% | 29% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 15+ points | over ↑ | 55% | 55% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 10+ points | over ↑ | 85% | 85% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 20+ points | over ↑ | 40% | 40% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 15+ points | over ↑ | 67% | 67% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 10+ points | over ↑ | 88% | 89% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 20+ points | over ↑ | 34% | 31% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 15+ points | over ↑ | 61% | 59% | -2 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 10+ points | over ↑ | 87% | 86% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 8+ rebounds | over ↑ | 28% | 18% | -10 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 6+ rebounds | over ↑ | 48% | 42% | -6 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 4+ rebounds | over ↑ | 75% | 72% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Obi Toppin 2+ rebounds | over ↑ | 95% | 95% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 8+ rebounds | over ↑ | 18% | 14% | -4 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 6+ rebounds | over ↑ | 40% | 39% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 4+ rebounds | over ↑ | 70% | 70% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 2+ rebounds | over ↑ | 94% | 93% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 8+ rebounds | over ↑ | 79% | 81% | +2 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 6+ rebounds | over ↑ | 92% | 93% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 14+ rebounds | over ↑ | 22% | 22% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 12+ rebounds | over ↑ | 41% | 41% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Ivica Zubac 10+ rebounds | over ↑ | 60% | 61% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 6+ rebounds | over ↑ | 8% | 7% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 4+ rebounds | over ↑ | 33% | 32% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 2+ rebounds | over ↑ | 75% | 76% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 8+ assists | over ↑ | 55% | 55% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 6+ assists | over ↑ | 80% | 79% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 4+ assists | over ↑ | 94% | 94% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 12+ assists | over ↑ | 19% | 18% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 10+ assists | over ↑ | 34% | 31% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 5+ threes | over ↑ | 6% | 6% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 4+ threes | over ↑ | 17% | 17% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 3+ threes | over ↑ | 35% | 34% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 2+ threes | over ↑ | 58% | 59% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Kelly Oubre Jr. 1+ threes | over ↑ | 85% | 85% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 5+ threes | over ↑ | 9% | 6% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 4+ threes | over ↑ | 16% | 15% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 3+ threes | over ↑ | 31% | 32% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 2+ threes | over ↑ | 57% | 57% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Pascal Siakam (IND, regular 13%): Active → Out | Andrew Nembhard 1+ threes | over ↑ | 86% | 85% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 25+ points | over ↑ | 12% | 9% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 25+ points | over ↑ | 21% | 15% | -6 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 25+ points | over ↑ | 90% | 14% | -76 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 20+ points | over ↑ | 90% | 31% | -59 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 15+ points | over ↑ | 93% | 58% | -35 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 10+ points | over ↑ | 91% | 81% | -10 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 25+ points | over ↑ | 15% | 12% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 20+ points | over ↑ | 29% | 29% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 15+ points | over ↑ | 55% | 55% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 10+ points | over ↑ | 85% | 85% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 20+ points | over ↑ | 40% | 40% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 15+ points | over ↑ | 67% | 67% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 10+ points | over ↑ | 88% | 89% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 20+ points | over ↑ | 34% | 31% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 15+ points | over ↑ | 61% | 59% | -2 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 10+ points | over ↑ | 87% | 86% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 8+ rebounds | over ↑ | 28% | 18% | -10 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 6+ rebounds | over ↑ | 48% | 42% | -6 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 4+ rebounds | over ↑ | 75% | 72% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Obi Toppin 2+ rebounds | over ↑ | 95% | 95% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 8+ rebounds | over ↑ | 18% | 14% | -4 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 6+ rebounds | over ↑ | 40% | 39% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 4+ rebounds | over ↑ | 70% | 70% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 2+ rebounds | over ↑ | 94% | 93% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 8+ rebounds | over ↑ | 79% | 81% | +2 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 6+ rebounds | over ↑ | 92% | 93% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 14+ rebounds | over ↑ | 22% | 22% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 12+ rebounds | over ↑ | 41% | 41% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Ivica Zubac 10+ rebounds | over ↑ | 60% | 61% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 6+ rebounds | over ↑ | 8% | 7% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 4+ rebounds | over ↑ | 33% | 32% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 2+ rebounds | over ↑ | 75% | 76% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 8+ assists | over ↑ | 55% | 55% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 6+ assists | over ↑ | 80% | 79% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 4+ assists | over ↑ | 94% | 94% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 12+ assists | over ↑ | 19% | 18% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 10+ assists | over ↑ | 34% | 31% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 5+ threes | over ↑ | 6% | 6% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 4+ threes | over ↑ | 17% | 17% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 3+ threes | over ↑ | 35% | 34% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 2+ threes | over ↑ | 58% | 59% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Kelly Oubre Jr. 1+ threes | over ↑ | 85% | 85% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 5+ threes | over ↑ | 9% | 6% | -3 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 4+ threes | over ↑ | 16% | 15% | -1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 3+ threes | over ↑ | 31% | 32% | +1 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 2+ threes | over ↑ | 57% | 57% | +0 | game started |
+| 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 1+ threes | over ↑ | 86% | 85% | -1 | game started |
 | 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 35+ points | over ↓ | 13% | 12% | -1 | game started |
 | 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Grant Williams 20+ points | over ↓ | 7% | 7% | +0 | game started |
 | 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Grant Williams 15+ points | over ↓ | 20% | 21% | +1 | game started |
@@ -423,23 +525,23 @@ Updated 2026-12-27 16:07 PT. Status changes in the last 48h for star prop player
 | 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 4+ threes | over ↑ | 39% | 39% | +0 | game started |
 | 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 3+ threes | over ↑ | 60% | 60% | +0 | game started |
 | 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 2+ threes | over ↑ | 81% | 81% | +0 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 35+ points | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
+| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 35+ points | over ↓ | 18% | 20% | +2 | **NOT PRICED YET** |
 | 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 30+ points | over ↓ | 35% | 38% | +3 | **NOT PRICED YET** |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 25+ points | over ↓ | 58% | 59% | +1 | **NOT PRICED YET** |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 20+ points | over ↓ | 78% | 80% | +2 | **NOT PRICED YET** |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 8+ rebounds | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 25+ points | over ↓ | 58% | 60% | +2 | **NOT PRICED YET** |
+| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 20+ points | over ↓ | 78% | 79% | +1 | **NOT PRICED YET** |
+| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 8+ rebounds | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 6+ rebounds | over ↓ | 24% | 22% | -2 | **NOT PRICED YET** |
 | 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 4+ rebounds | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 2+ rebounds | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
+| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 8+ assists | over ↓ | 7% | 9% | +2 | **NOT PRICED YET** |
 | 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 6+ assists | over ↓ | 23% | 27% | +4 | **NOT PRICED YET** |
 | 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 4+ assists | over ↓ | 57% | 61% | +4 | **NOT PRICED YET** |
 | 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 2+ assists | over ↓ | 89% | 91% | +2 | **NOT PRICED YET** |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 7+ threes | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 6+ threes | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 5+ threes | over ↓ | 43% | 44% | +1 | **NOT PRICED YET** |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 4+ threes | over ↓ | 61% | 62% | +1 | **NOT PRICED YET** |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 3+ threes | over ↓ | 78% | 79% | +1 | **NOT PRICED YET** |
+| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 7+ threes | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
+| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 6+ threes | over ↓ | 28% | 29% | +1 | **NOT PRICED YET** |
+| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 5+ threes | over ↓ | 43% | 45% | +2 | **NOT PRICED YET** |
+| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 4+ threes | over ↓ | 61% | 64% | +3 | **NOT PRICED YET** |
+| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 3+ threes | over ↓ | 78% | 80% | +2 | **NOT PRICED YET** |
 | 12-27 04:52 | POR @ DET | Jalen Duren (DET, prop): Day-To-Day → Out | Paul Reed 20+ points | over ↑ | 8% | 17% | +9 | game started |
 | 12-27 04:52 | POR @ DET | Jalen Duren (DET, prop): Day-To-Day → Out | Paul Reed 15+ points | over ↑ | 28% | 44% | +16 | game started |
 | 12-27 04:52 | POR @ DET | Jalen Duren (DET, prop): Day-To-Day → Out | Paul Reed 10+ points | over ↑ | 60% | 76% | +16 | game started |
