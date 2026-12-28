@@ -1,15 +1,20 @@
 # Injury news vs line moves
 
-Updated 2026-12-28 10:19 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-28 11:27 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 2+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ points | over ↓ | 37% | 37% | +0 | just seen |
+| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 2+ goals | over ↓ | 3% | 3% | +0 | just seen |
+| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ goals | over ↓ | 18% | 18% | +0 | just seen |
+| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ assists | over ↓ | 23% | 23% | +0 | just seen |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ points | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ points | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ goals | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ assists | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ assists | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ assists | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
 | 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 21% | -3 | **NOT PRICED YET** |
