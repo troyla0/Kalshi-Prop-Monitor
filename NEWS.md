@@ -1,13 +1,13 @@
 # Injury news vs line moves
 
-Updated 2026-12-28 06:10 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-28 07:23 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
 | 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 23% | -1 | **NOT PRICED YET** |
+| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 21% | -3 | **NOT PRICED YET** |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 15+ points | over ↓ | 18% | 18% | +0 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 10+ points | over ↓ | 41% | 41% | +0 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 5+ points | over ↓ | 82% | 82% | +0 | game started |
@@ -1625,5 +1625,3 @@ Updated 2026-12-28 06:10 PT. Status changes in the last 48h for star prop player
 | 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 3+ threes | over ↑ | 8% | 8% | +0 | game started |
 | 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 2+ threes | over ↑ | 17% | 17% | +0 | game started |
 | 12-26 09:10 | POR @ WSH | Kyshawn George (WSH, regular 14%): Day-To-Day → Out | Anthony Davis 1+ threes | over ↑ | 45% | 45% | +0 | game started |
-| 12-26 07:08 | VGK @ SJ | Michael Misa (SJ, prop): Active → Day-To-Day | Michael Misa 2+ goals | over ↓ | 4% | 3% | -1 | game started |
-| 12-26 07:08 | VGK @ SJ | Michael Misa (SJ, prop): Active → Day-To-Day | Michael Misa 1+ goals | over ↓ | 20% | 17% | -3 | game started |

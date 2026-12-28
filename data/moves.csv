@@ -1310,3 +1310,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-27 13:37,NBA,PHI @ LAC,2026-12-27 18:00,Jaylen Brown,2+ assists,6h,3h,84.0,90.0,6.0,87.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC27PHILAC-PHIJBROWN7-2
 2026-12-27 17:23,NBA,PHI @ LAC,2026-12-27 18:00,Tyrese Maxey,25+ points,3h,1h,60.0,56.0,-4.0,51.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC27PHILAC-PHITMAXEY0-25
 2026-12-27 17:23,NBA,PHI @ LAC,2026-12-27 18:00,Tyrese Maxey,4+ rebounds,3h,1h,51.0,46.0,-5.0,46.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC27PHILAC-PHITMAXEY0-4
+2026-12-28 07:23,NHL,VGK @ MIN,2026-12-28 11:00,Joel Eriksson Ek,2+ points,6h,3h,21.0,17.0,-4.0,15.9,Market moving toward model (edge shrinking),KXNHLPTS-26DEC28VGKMIN-MINJERIKSSONEK14-2
