@@ -1,11 +1,13 @@
 # Injury news vs line moves
 
-Updated 2026-12-28 03:51 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-28 05:00 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 4% | +0 | just seen |
+| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 24% | +0 | just seen |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 15+ points | over ↓ | 18% | 18% | +0 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 10+ points | over ↓ | 41% | 41% | +0 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 5+ points | over ↓ | 82% | 82% | +0 | game started |
@@ -1754,8 +1756,3 @@ Updated 2026-12-28 03:51 PT. Status changes in the last 48h for star prop player
 | 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ goals | over ↓ | 27% | 23% | -4 | game started |
 | 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 2+ assists | over ↓ | 10% | 7% | -3 | game started |
 | 12-26 05:25 | CBJ @ WSH | Adam Fantilli (CBJ, prop): Active → Day-To-Day | Adam Fantilli 1+ assists | over ↓ | 34% | 38% | +4 | game started |
-| 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 2+ points | over ↓ | 15% | 11% | -4 | game started |
-| 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 1+ points | over ↓ | 46% | 39% | -7 | game started |
-| 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 2+ goals | over ↓ | 3% | 4% | +1 | game started |
-| 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 1+ goals | over ↓ | 23% | 19% | -4 | game started |
-| 12-26 04:08 | NJ @ BUF | Jiri Kulich (BUF, prop): Active → Day-To-Day | Jiri Kulich 1+ assists | over ↓ | 26% | 22% | -4 | game started |
