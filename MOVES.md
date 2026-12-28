@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-28 14:17 PT.
+Updated 2026-12-28 15:20 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-28 15:20 | MIN @ DEN | Rudy Gobert | 10+ rebounds | 6h → 3h | 62.0 → 66.0 | +4.0 | 63.2 | Market moving away from model (edge growing) |
+| 12-28 15:20 | MIN @ DEN | Rudy Gobert | 12+ rebounds | 6h → 3h | 43.0 → 47.0 | +4.0 | 45.2 | Market moving toward model (edge shrinking) |
+| 12-28 15:20 | MIN @ DEN | Rudy Gobert | 15+ points | 6h → 3h | 27.0 → 31.0 | +4.0 | 29.1 | Market moving toward model (edge shrinking) |
 | 12-28 13:15 | CLE @ BOS | Donovan Mitchell | 20+ points | 6h → 3h | 68.0 → 64.0 | -4.0 | 68.3 | Market moving away from model (edge growing) |
 | 12-28 13:15 | CLE @ BOS | Donovan Mitchell | 25+ points | 6h → 3h | 43.0 → 38.0 | -5.0 | 43.2 | Market moving away from model (edge growing) |
 | 12-28 10:19 | VGK @ MIN | Joel Eriksson Ek | 2+ points | 3h → 1h | 17.0 → 21.0 | +4.0 | 17.9 | Market moving away from model (edge growing) |
@@ -98,4 +101,3 @@ Updated 2026-12-28 14:17 PT.
 | 12-27 06:38 | UTAH @ SAC | Darius Acuff Jr. | 25+ points | 12h → 6h | 50.0 → 57.0 | +7.0 | 52.3 | Market moving away from model (edge growing) |
 | 12-27 06:38 | UTAH @ SAC | Darius Acuff Jr. | 30+ points | 12h → 6h | 27.0 → 32.0 | +5.0 | 29.7 | Market moving toward model (edge shrinking) |
 | 12-27 05:49 | CLE @ BAL | Zay Flowers | 3+ receptions | 6h → 3h | 93.0 → 89.0 | -4.0 | 87.8 | Market moving toward model (edge shrinking) |
-| 12-26 15:06 | PIT @ CAR | Evgeni Malkin | 2+ goals | 3h → 1h | 9.0 → 5.0 | -4.0 | 4.2 | Market moving toward model (edge shrinking) |

@@ -1321,3 +1321,6 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-28 10:19,NHL,VGK @ MIN,2026-12-28 11:00,Joel Eriksson Ek,2+ points,3h,1h,17.0,21.0,4.0,17.9,Market moving away from model (edge growing),KXNHLPTS-26DEC28VGKMIN-MINJERIKSSONEK14-2
 2026-12-28 13:15,NBA,CLE @ BOS,2026-12-28 17:00,Donovan Mitchell,25+ points,6h,3h,43.0,38.0,-5.0,43.2,Market moving away from model (edge growing),KXNBAPTS-26DEC28CLEBOS-CLEDMITCHELL45-25
 2026-12-28 13:15,NBA,CLE @ BOS,2026-12-28 17:00,Donovan Mitchell,20+ points,6h,3h,68.0,64.0,-4.0,68.3,Market moving away from model (edge growing),KXNBAPTS-26DEC28CLEBOS-CLEDMITCHELL45-20
+2026-12-28 15:20,NBA,MIN @ DEN,2026-12-28 19:30,Rudy Gobert,15+ points,6h,3h,27.0,31.0,4.0,29.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC28MINDEN-MINRGOBERT27-15
+2026-12-28 15:20,NBA,MIN @ DEN,2026-12-28 19:30,Rudy Gobert,12+ rebounds,6h,3h,43.0,47.0,4.0,45.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC28MINDEN-MINRGOBERT27-12
+2026-12-28 15:20,NBA,MIN @ DEN,2026-12-28 19:30,Rudy Gobert,10+ rebounds,6h,3h,62.0,66.0,4.0,63.2,Market moving away from model (edge growing),KXNBAREB-26DEC28MINDEN-MINRGOBERT27-10
