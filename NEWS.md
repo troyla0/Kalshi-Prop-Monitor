@@ -1,16 +1,16 @@
 # Injury news vs line moves
 
-Updated 2026-12-28 11:27 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-28 12:15 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 2+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ points | over ↓ | 37% | 37% | +0 | just seen |
-| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 2+ goals | over ↓ | 3% | 3% | +0 | just seen |
-| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ goals | over ↓ | 18% | 18% | +0 | just seen |
-| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ assists | over ↓ | 23% | 23% | +0 | just seen |
+| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 2+ points | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ points | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 2+ goals | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ goals | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ assists | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ points | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ points | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ goals | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
@@ -1456,67 +1456,3 @@ Updated 2026-12-28 11:27 PT. Status changes in the last 48h for star prop player
 | 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 4+ receptions | over ↑ | 7% | 7% | +0 | game started |
 | 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 3+ receptions | over ↑ | 17% | 17% | +0 | game started |
 | 12-26 12:39 | CIN @ IND | Chase Brown (CIN, regular 27%): Questionable → Out | Andrei Iosivas 2+ receptions | over ↑ | 38% | 38% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 5+ points | over ↑ | 91% | 91% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 20+ points | over ↑ | 8% | 8% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 15+ points | over ↑ | 30% | 30% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 10+ points | over ↑ | 63% | 63% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 15+ points | over ↑ | 11% | 11% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 10+ points | over ↑ | 40% | 40% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 5+ points | over ↑ | 80% | 80% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 30+ points | over ↑ | 21% | 21% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 25+ points | over ↑ | 43% | 43% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 20+ points | over ↑ | 66% | 66% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 15+ points | over ↑ | 86% | 86% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 25+ points | over ↑ | 22% | 22% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 20+ points | over ↑ | 47% | 47% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 15+ points | over ↑ | 74% | 74% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 10+ points | over ↑ | 92% | 92% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 4+ rebounds | over ↑ | 95% | 95% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 8+ rebounds | over ↑ | 2% | 2% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 6+ rebounds | over ↑ | 8% | 8% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 4+ rebounds | over ↑ | 35% | 35% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 2+ rebounds | over ↑ | 77% | 77% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 12+ rebounds | over ↑ | 16% | 16% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 10+ rebounds | over ↑ | 33% | 33% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 8+ rebounds | over ↑ | 56% | 56% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 6+ rebounds | over ↑ | 78% | 78% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 4+ rebounds | over ↑ | 93% | 93% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 8+ rebounds | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 6+ rebounds | over ↑ | 41% | 41% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 4+ rebounds | over ↑ | 72% | 72% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 2+ rebounds | over ↑ | 95% | 95% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 14+ rebounds | over ↑ | 11% | 11% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 12+ rebounds | over ↑ | 22% | 22% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 10+ rebounds | over ↑ | 42% | 42% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 8+ rebounds | over ↑ | 66% | 66% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 6+ rebounds | over ↑ | 85% | 85% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 8+ assists | over ↑ | 19% | 19% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 6+ assists | over ↑ | 43% | 43% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 4+ assists | over ↑ | 74% | 74% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 2+ assists | over ↑ | 96% | 96% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 6+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 4+ assists | over ↑ | 16% | 16% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Ryan Kalkbrenner 2+ assists | over ↑ | 57% | 57% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 8+ assists | over ↑ | 6% | 6% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 6+ assists | over ↑ | 17% | 17% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 4+ assists | over ↑ | 49% | 49% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 2+ assists | over ↑ | 87% | 87% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 6+ assists | over ↑ | 9% | 9% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 4+ assists | over ↑ | 35% | 35% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 2+ assists | over ↑ | 78% | 78% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 6+ threes | over ↑ | 10% | 10% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 5+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 4+ threes | over ↑ | 5% | 5% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 3+ threes | over ↑ | 14% | 14% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 2+ threes | over ↑ | 33% | 33% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Dennis Schröder 1+ threes | over ↑ | 67% | 67% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 5+ threes | over ↑ | 21% | 21% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 4+ threes | over ↑ | 38% | 38% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 3+ threes | over ↑ | 59% | 59% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 2+ threes | over ↑ | 80% | 80% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Brandon Miller 1+ threes | over ↑ | 94% | 94% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 5+ threes | over ↑ | 11% | 11% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 4+ threes | over ↑ | 24% | 24% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 3+ threes | over ↑ | 44% | 44% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 2+ threes | over ↑ | 69% | 69% | +0 | game started |
-| 12-26 11:39 | CHA @ ATL | Grayson Allen (CHA, regular 12%): Day-To-Day → Out | Naz Reid 1+ threes | over ↑ | 90% | 90% | +0 | game started |
