@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-29 10:55 PT.
+Updated 2026-12-29 11:53 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -78,10 +78,3 @@ Updated 2026-12-29 10:55 PT.
 | 12-27 12:06 | POR @ DET | Donovan Clingan | 14+ rebounds | 6h → 3h | 27.0 → 34.0 | +7.0 | 29.3 | Market moving away from model (edge growing) |
 | 12-27 12:06 | POR @ DET | Donovan Clingan | 8+ rebounds | 6h → 3h | 81.0 → 86.0 | +5.0 | 84.4 | Market moving toward model (edge shrinking) |
 | 12-27 12:06 | POR @ DET | Donovan Clingan | 16+ rebounds | 6h → 3h | 15.0 → 20.0 | +5.0 | 15.7 | Market moving away from model (edge growing) |
-| 12-27 11:17 | BKN @ NY | Julius Randle | 20+ points | 6h → 3h | 63.0 → 56.0 | -7.0 | 58.9 | Market moving toward model (edge shrinking) |
-| 12-27 11:17 | BKN @ NY | Julius Randle | 25+ points | 6h → 3h | 38.0 → 31.0 | -7.0 | 33.0 | Market moving toward model (edge shrinking) |
-| 12-27 11:17 | BKN @ NY | Julius Randle | 30+ points | 6h → 3h | 18.0 → 14.0 | -4.0 | 13.7 | Market moving toward model (edge shrinking) |
-| 12-27 11:17 | WSH @ CLE | Trae Young | 10+ assists | 6h → 3h | 38.0 → 45.0 | +7.0 | 47.9 | Market moving toward model (edge shrinking) |
-| 12-27 11:17 | WSH @ CLE | Trae Young | 12+ assists | 6h → 3h | 19.0 → 24.0 | +5.0 | 24.1 | Market moving toward model (edge shrinking) |
-| 12-27 11:17 | WSH @ CLE | Trae Young | 8+ assists | 6h → 3h | 62.0 → 69.0 | +7.0 | 69.3 | Market moving toward model (edge shrinking) |
-| 12-27 11:17 | CHA @ MIA | Davion Mitchell | 8+ assists | 6h → 3h | 50.0 → 46.0 | -4.0 | 51.7 | Market moving away from model (edge growing) |

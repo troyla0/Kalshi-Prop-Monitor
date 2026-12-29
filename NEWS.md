@@ -1,140 +1,140 @@
 # Injury news vs line moves
 
-Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-29 11:53 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 30+ points | over ↓ | 15% | 15% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 25+ points | over ↓ | 32% | 32% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 20+ points | over ↓ | 56% | 56% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 15+ points | over ↓ | 81% | 81% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 8+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 6+ rebounds | over ↓ | 44% | 44% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 4+ rebounds | over ↓ | 75% | 75% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 8+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 6+ assists | over ↓ | 16% | 16% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 4+ assists | over ↓ | 43% | 43% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 2+ assists | over ↓ | 84% | 84% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 4+ threes | over ↓ | 9% | 9% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 3+ threes | over ↓ | 23% | 23% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 2+ threes | over ↓ | 46% | 46% | +0 | just seen |
-| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 1+ threes | over ↓ | 78% | 78% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 25+ points | over ↑ | 12% | 12% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 25+ points | over ↑ | 9% | 9% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 30+ points | over ↑ | 12% | 12% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 25+ points | over ↑ | 28% | 28% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 20+ points | over ↑ | 49% | 49% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 15+ points | over ↑ | 75% | 75% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 10+ points | over ↑ | 92% | 92% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 5+ points | over ↑ | 72% | 72% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 15+ points | over ↑ | 9% | 9% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 10+ points | over ↑ | 31% | 31% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 5+ points | over ↑ | 74% | 74% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 15+ points | over ↑ | 10% | 10% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 10+ points | over ↑ | 33% | 33% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 20+ points | over ↑ | 26% | 26% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 15+ points | over ↑ | 52% | 52% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 10+ points | over ↑ | 82% | 82% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 20+ points | over ↑ | 32% | 32% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 15+ points | over ↑ | 59% | 59% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 10+ points | over ↑ | 85% | 85% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 5+ points | over ↑ | 86% | 86% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 20+ points | over ↑ | 11% | 11% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 15+ points | over ↑ | 27% | 27% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 10+ points | over ↑ | 55% | 55% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 8+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 6+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 4+ rebounds | over ↑ | 49% | 49% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 2+ rebounds | over ↑ | 85% | 85% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 8+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 6+ rebounds | over ↑ | 17% | 17% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 4+ rebounds | over ↑ | 45% | 45% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 2+ rebounds | over ↑ | 81% | 81% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 8+ rebounds | over ↑ | 4% | 4% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 6+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 4+ rebounds | over ↑ | 44% | 44% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 2+ rebounds | over ↑ | 81% | 81% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 8+ rebounds | over ↑ | 75% | 75% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 6+ rebounds | over ↑ | 90% | 90% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 14+ rebounds | over ↑ | 19% | 19% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 12+ rebounds | over ↑ | 35% | 35% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 10+ rebounds | over ↑ | 54% | 54% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 8+ rebounds | over ↑ | 30% | 30% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 6+ rebounds | over ↑ | 56% | 56% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 4+ rebounds | over ↑ | 82% | 82% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 2+ rebounds | over ↑ | 97% | 97% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 6+ rebounds | over ↑ | 7% | 7% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 4+ rebounds | over ↑ | 27% | 27% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 2+ rebounds | over ↑ | 69% | 69% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 8+ assists | over ↑ | 9% | 9% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 8+ assists | over ↑ | 14% | 14% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 6+ assists | over ↑ | 34% | 34% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 4+ assists | over ↑ | 66% | 66% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 2+ assists | over ↑ | 92% | 92% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 8+ assists | over ↑ | 7% | 7% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 6+ assists | over ↑ | 22% | 22% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 4+ assists | over ↑ | 52% | 52% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 2+ assists | over ↑ | 85% | 85% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 4+ assists | over ↑ | 10% | 10% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 2+ assists | over ↑ | 48% | 48% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 6+ assists | over ↑ | 25% | 25% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 4+ assists | over ↑ | 59% | 59% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 2+ assists | over ↑ | 90% | 90% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 6+ assists | over ↑ | 5% | 5% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 4+ assists | over ↑ | 20% | 20% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 2+ assists | over ↑ | 61% | 61% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 5+ threes | over ↑ | 17% | 17% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 4+ threes | over ↑ | 32% | 32% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 3+ threes | over ↑ | 53% | 53% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 2+ threes | over ↑ | 76% | 76% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 1+ threes | over ↑ | 93% | 93% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 4+ threes | over ↑ | 5% | 5% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 3+ threes | over ↑ | 13% | 13% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 2+ threes | over ↑ | 33% | 33% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 1+ threes | over ↑ | 67% | 67% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 4+ threes | over ↑ | 9% | 9% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 3+ threes | over ↑ | 22% | 22% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 2+ threes | over ↑ | 44% | 44% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 1+ threes | over ↑ | 77% | 77% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 4+ threes | over ↑ | 10% | 10% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 3+ threes | over ↑ | 22% | 22% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 2+ threes | over ↑ | 47% | 47% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 1+ threes | over ↑ | 78% | 78% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 5+ threes | over ↑ | 22% | 22% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 4+ threes | over ↑ | 38% | 38% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 3+ threes | over ↑ | 60% | 60% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 2+ threes | over ↑ | 79% | 79% | +0 | just seen |
-| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 1+ threes | over ↑ | 92% | 92% | +0 | just seen |
-| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 2+ points | over ↑ | 17% | 17% | +0 | just seen |
-| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 1+ points | over ↑ | 47% | 47% | +0 | just seen |
-| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 2+ goals | over ↑ | 4% | 4% | +0 | just seen |
-| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 1+ goals | over ↑ | 27% | 27% | +0 | just seen |
-| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 2+ assists | over ↑ | 7% | 7% | +0 | just seen |
-| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 1+ assists | over ↑ | 33% | 33% | +0 | just seen |
-| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 40+ points | over ↓ | 27% | 24% | -3 | priced in |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 30+ points | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 25+ points | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 20+ points | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 15+ points | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 8+ rebounds | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 6+ rebounds | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 4+ rebounds | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 2+ rebounds | over ↓ | 95% | 96% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 8+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 6+ assists | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 4+ assists | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 2+ assists | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 5+ threes | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 4+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 3+ threes | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 2+ threes | over ↓ | 46% | 47% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 1+ threes | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 25+ points | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 25+ points | over ↑ | 9% | 10% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 30+ points | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 25+ points | over ↑ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 20+ points | over ↑ | 49% | 50% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 15+ points | over ↑ | 75% | 76% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 10+ points | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 5+ points | over ↑ | 72% | 71% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 15+ points | over ↑ | 9% | 10% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 10+ points | over ↑ | 31% | 30% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 5+ points | over ↑ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 15+ points | over ↑ | 10% | 11% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 10+ points | over ↑ | 33% | 34% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 20+ points | over ↑ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 15+ points | over ↑ | 52% | 54% | +2 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 10+ points | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 20+ points | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 15+ points | over ↑ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 10+ points | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 5+ points | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 20+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 15+ points | over ↑ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 10+ points | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 8+ rebounds | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 6+ rebounds | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 4+ rebounds | over ↑ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 2+ rebounds | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 8+ rebounds | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 6+ rebounds | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 4+ rebounds | over ↑ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 2+ rebounds | over ↑ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 8+ rebounds | over ↑ | 4% | 5% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 6+ rebounds | over ↑ | 16% | 17% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 4+ rebounds | over ↑ | 44% | 46% | +2 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Nate Ament 2+ rebounds | over ↑ | 81% | 82% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 8+ rebounds | over ↑ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 6+ rebounds | over ↑ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 14+ rebounds | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 12+ rebounds | over ↑ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 10+ rebounds | over ↑ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 8+ rebounds | over ↑ | 30% | 31% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 6+ rebounds | over ↑ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 4+ rebounds | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 2+ rebounds | over ↑ | 97% | 97% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 6+ rebounds | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 4+ rebounds | over ↑ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 2+ rebounds | over ↑ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 8+ assists | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 8+ assists | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 6+ assists | over ↑ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 4+ assists | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 2+ assists | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 8+ assists | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 6+ assists | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 4+ assists | over ↑ | 52% | 51% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 2+ assists | over ↑ | 85% | 84% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 6+ assists | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 4+ assists | over ↑ | 10% | 11% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 2+ assists | over ↑ | 48% | 49% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 6+ assists | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 4+ assists | over ↑ | 59% | 58% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 2+ assists | over ↑ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 6+ assists | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 4+ assists | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 2+ assists | over ↑ | 61% | 59% | -2 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 5+ threes | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 4+ threes | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 3+ threes | over ↑ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 2+ threes | over ↑ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Tyler Herro 1+ threes | over ↑ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 5+ threes | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 4+ threes | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 3+ threes | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 2+ threes | over ↑ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Ousmane Dieng 1+ threes | over ↑ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 5+ threes | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 4+ threes | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 3+ threes | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 2+ threes | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Kel'el Ware 1+ threes | over ↑ | 77% | 75% | -2 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 5+ threes | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 4+ threes | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 3+ threes | over ↑ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 2+ threes | over ↑ | 47% | 48% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | Brayden Burries 1+ threes | over ↑ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 5+ threes | over ↑ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 4+ threes | over ↑ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 3+ threes | over ↑ | 60% | 60% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 2+ threes | over ↑ | 79% | 78% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | MIL @ OKC | Ryan Rollins (MIL, regular 13%): Active → Out | AJ Green 1+ threes | over ↑ | 92% | 92% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 2+ points | over ↑ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 1+ points | over ↑ | 47% | 46% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 2+ goals | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 1+ goals | over ↑ | 27% | 28% | +1 | **NOT PRICED YET** |
+| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 2+ assists | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-29 10:55 | CBJ @ MTL | Adam Fantilli (CBJ, prop): Out → Day-To-Day | Adam Fantilli 1+ assists | over ↑ | 33% | 30% | -3 | **NOT PRICED YET** |
+| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 40+ points | over ↓ | 27% | 23% | -4 | priced in |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 35+ points | over ↓ | 43% | 41% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 30+ points | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
-| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 25+ points | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 25+ points | over ↓ | 82% | 81% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 10+ rebounds | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 8+ rebounds | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ rebounds | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ rebounds | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 2+ rebounds | over ↓ | 98% | 98% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 8+ assists | over ↓ | 44% | 42% | -2 | **NOT PRICED YET** |
-| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ assists | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ assists | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
-| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 10+ assists | over ↓ | 22% | 20% | -2 | **NOT PRICED YET** |
+| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ assists | over ↓ | 71% | 70% | -1 | **NOT PRICED YET** |
+| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ assists | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 10+ assists | over ↓ | 22% | 19% | -3 | priced in |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 7+ threes | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ threes | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 5+ threes | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 5+ threes | over ↓ | 42% | 43% | +1 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ threes | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 3+ threes | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 25+ points | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
@@ -143,40 +143,40 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 10+ points | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 10+ rebounds | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 8+ rebounds | over ↓ | 35% | 33% | -2 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 6+ rebounds | over ↓ | 62% | 59% | -3 | priced in |
+| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 6+ rebounds | over ↓ | 62% | 60% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 4+ rebounds | over ↓ | 87% | 85% | -2 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 8+ assists | over ↓ | 32% | 31% | -1 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 8+ assists | over ↓ | 32% | 30% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 6+ assists | over ↓ | 60% | 59% | -1 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 4+ assists | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 4+ assists | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 2+ assists | over ↓ | 99% | 98% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 5+ threes | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 4+ threes | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 3+ threes | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 3+ threes | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 2+ threes | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 1+ threes | over ↓ | 83% | 82% | -1 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 30+ points | over ↓ | 14% | 16% | +2 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 25+ points | over ↓ | 34% | 37% | +3 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 20+ points | over ↓ | 59% | 60% | +1 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 30+ points | over ↓ | 14% | 15% | +1 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 25+ points | over ↓ | 34% | 36% | +2 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 20+ points | over ↓ | 59% | 61% | +2 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 15+ points | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 12+ rebounds | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 12+ rebounds | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 10+ rebounds | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 8+ rebounds | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 6+ rebounds | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 4+ rebounds | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 6+ rebounds | over ↓ | 80% | 81% | +1 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 4+ rebounds | over ↓ | 94% | 95% | +1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 8+ assists | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 6+ assists | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 4+ assists | over ↓ | 52% | 54% | +2 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 2+ assists | over ↓ | 88% | 89% | +1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 4+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 3+ threes | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 2+ threes | over ↓ | 22% | 24% | +2 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 2+ threes | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 1+ threes | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 20+ points | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 20+ points | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 15+ points | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 10+ points | over ↓ | 58% | 56% | -2 | **NOT PRICED YET** |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 8+ rebounds | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 8+ rebounds | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 6+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 14+ rebounds | over ↓ | 21% | 19% | -2 | **NOT PRICED YET** |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 14+ rebounds | over ↓ | 21% | 20% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 12+ rebounds | over ↓ | 38% | 36% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 10+ rebounds | over ↓ | 57% | 56% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 6+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
@@ -184,15 +184,15 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 2+ assists | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 4+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 3+ threes | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 2+ threes | over ↓ | 23% | 20% | -3 | priced in |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 2+ threes | over ↓ | 23% | 19% | -4 | priced in |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 1+ threes | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 5+ points | over ↓ | 85% | 84% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 20+ points | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 15+ points | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 10+ points | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 25+ points | over ↓ | 19% | 20% | +1 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 10+ points | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 25+ points | over ↓ | 19% | 21% | +2 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 20+ points | over ↓ | 41% | 44% | +3 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 15+ points | over ↓ | 68% | 71% | +3 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 15+ points | over ↓ | 68% | 72% | +4 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 10+ points | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 5+ points | over ↓ | 85% | 86% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 20+ points | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
@@ -200,7 +200,7 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 10+ points | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 5+ points | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 15+ points | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 10+ points | over ↓ | 46% | 44% | -2 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 10+ points | over ↓ | 46% | 45% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 20+ points | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 15+ points | over ↓ | 40% | 39% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 10+ points | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
@@ -208,7 +208,7 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 4+ rebounds | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 2+ rebounds | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 8+ rebounds | over ↓ | 11% | 13% | +2 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 6+ rebounds | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 6+ rebounds | over ↓ | 32% | 33% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 4+ rebounds | over ↓ | 63% | 65% | +2 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 2+ rebounds | over ↓ | 91% | 92% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 8+ rebounds | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
@@ -228,51 +228,51 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 6+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 4+ assists | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 2+ assists | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 4+ assists | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 2+ assists | over ↓ | 59% | 63% | +4 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 8+ assists | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 6+ assists | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 4+ assists | over ↓ | 17% | 19% | +2 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 2+ assists | over ↓ | 59% | 64% | +5 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 8+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 6+ assists | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 4+ assists | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 2+ assists | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 2+ assists | over ↓ | 84% | 85% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 6+ assists | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 4+ assists | over ↓ | 25% | 24% | -1 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 2+ assists | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 2+ assists | over ↓ | 66% | 65% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 6+ assists | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 4+ assists | over ↓ | 26% | 24% | -2 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 4+ assists | over ↓ | 26% | 23% | -3 | priced in |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 2+ assists | over ↓ | 69% | 66% | -3 | priced in |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 5+ threes | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 4+ threes | over ↓ | 10% | 11% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 3+ threes | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 2+ threes | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 1+ threes | over ↓ | 77% | 78% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 5+ threes | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 4+ threes | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 3+ threes | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 4+ threes | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 3+ threes | over ↓ | 57% | 58% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 2+ threes | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 1+ threes | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 5+ threes | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 5+ threes | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 4+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 3+ threes | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 3+ threes | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 2+ threes | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 1+ threes | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 20+ points | over ↓ | 90% | 88% | -2 | **NOT PRICED YET** |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 20+ points | over ↓ | 90% | 87% | -3 | priced in |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 14% | 15% | +1 | **NOT PRICED YET** |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 53% | 51% | -2 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 74% | 73% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 48% | 47% | -1 | **NOT PRICED YET** |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 59% | 61% | +2 | **NOT PRICED YET** |
 | 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 85% | 86% | +1 | **NOT PRICED YET** |
 | 12-29 06:01 | VGK @ CHI | Teuvo Teravainen (CHI, prop): Active → Day-To-Day | Teuvo Teravainen 2+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-29 06:01 | VGK @ CHI | Teuvo Teravainen (CHI, prop): Active → Day-To-Day | Teuvo Teravainen 1+ goals | over ↓ | 14% | 12% | -2 | **NOT PRICED YET** |
@@ -285,14 +285,14 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 30+ points | over ↑ | 10% | 6% | -4 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 5+ points | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 15+ points | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 10+ points | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 10+ points | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 25+ points | over ↑ | 21% | 17% | -4 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 20+ points | over ↑ | 45% | 38% | -7 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 15+ points | over ↑ | 72% | 67% | -5 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 20+ points | over ↑ | 45% | 37% | -8 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 15+ points | over ↑ | 72% | 66% | -6 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 10+ points | over ↑ | 90% | 89% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 5+ points | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 15+ points | over ↓ | 11% | 9% | -2 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 10+ points | over ↓ | 32% | 30% | -2 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 15+ points | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 10+ points | over ↓ | 32% | 31% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 25+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 20+ points | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 15+ points | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
@@ -302,14 +302,14 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 10+ points | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 30+ points | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 25+ points | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 20+ points | over ↓ | 58% | 61% | +3 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 20+ points | over ↓ | 58% | 60% | +2 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 15+ points | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 8+ rebounds | over ↓ | 22% | 18% | -4 | priced in |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 6+ rebounds | over ↓ | 43% | 38% | -5 | priced in |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 4+ rebounds | over ↓ | 70% | 66% | -4 | priced in |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 8+ rebounds | over ↓ | 22% | 17% | -5 | priced in |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 6+ rebounds | over ↓ | 43% | 35% | -8 | priced in |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 4+ rebounds | over ↓ | 70% | 65% | -5 | priced in |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 8+ rebounds | over ↑ | 56% | 52% | -4 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 6+ rebounds | over ↑ | 79% | 77% | -2 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 6+ rebounds | over ↑ | 79% | 76% | -3 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ rebounds | over ↑ | 94% | 93% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 12+ rebounds | over ↑ | 17% | 14% | -3 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 10+ rebounds | over ↑ | 33% | 30% | -3 | **NOT PRICED YET** |
@@ -318,25 +318,25 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 4+ rebounds | over ↓ | 40% | 38% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 2+ rebounds | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 8+ rebounds | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 6+ rebounds | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ rebounds | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 6+ rebounds | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ rebounds | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 6+ rebounds | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ rebounds | over ↓ | 32% | 33% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 6+ rebounds | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ rebounds | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ rebounds | over ↓ | 74% | 75% | +1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 8+ rebounds | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 6+ rebounds | over ↓ | 38% | 35% | -3 | priced in |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ rebounds | over ↓ | 70% | 68% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 8+ assists | over ↓ | 13% | 15% | +2 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 6+ assists | over ↓ | 34% | 37% | +3 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ assists | over ↓ | 67% | 69% | +2 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ assists | over ↓ | 92% | 93% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 6+ assists | over ↓ | 34% | 39% | +5 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ assists | over ↓ | 67% | 70% | +3 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ assists | over ↓ | 92% | 94% | +2 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 6+ assists | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ assists | over ↑ | 29% | 28% | -1 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 2+ assists | over ↑ | 73% | 72% | -1 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 6+ assists | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ assists | over ↓ | 39% | 37% | -2 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ assists | over ↑ | 29% | 27% | -2 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 2+ assists | over ↑ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 6+ assists | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ assists | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ assists | over ↓ | 80% | 79% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 8+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 6+ assists | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
@@ -347,12 +347,12 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 3+ threes | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 2+ threes | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 1+ threes | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 5+ threes | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 5+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ threes | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 3+ threes | over ↑ | 45% | 43% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 2+ threes | over ↑ | 69% | 68% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 1+ threes | over ↑ | 90% | 89% | -1 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 5+ threes | over ↓ | 18% | 16% | -2 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 5+ threes | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ threes | over ↓ | 34% | 31% | -3 | priced in |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 3+ threes | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ threes | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
@@ -366,14 +366,14 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ threes | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 3+ threes | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ threes | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 1+ threes | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 20+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 1+ threes | over ↓ | 94% | 93% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 20+ points | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 15+ points | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 10+ points | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 25+ points | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 25+ points | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 30+ points | over ↑ | 19% | 17% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 25+ points | over ↑ | 39% | 38% | -1 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 20+ points | over ↑ | 65% | 64% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 20+ points | over ↑ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 15+ points | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 25+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 20+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
@@ -384,22 +384,22 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 10+ points | over ↓ | 78% | 77% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 25+ points | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 20+ points | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 15+ points | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 15+ points | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 10+ points | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 20+ points | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 15+ points | over ↓ | 47% | 45% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 10+ points | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 8+ rebounds | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 6+ rebounds | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 6+ rebounds | over ↓ | 33% | 31% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 4+ rebounds | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 2+ rebounds | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 6+ rebounds | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ rebounds | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 2+ rebounds | over ↓ | 77% | 78% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 2+ rebounds | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 14+ rebounds | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 12+ rebounds | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 10+ rebounds | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 8+ rebounds | over ↓ | 82% | 83% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 8+ rebounds | over ↓ | 82% | 84% | +2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 6+ rebounds | over ↓ | 94% | 93% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 8+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 6+ rebounds | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
@@ -426,9 +426,9 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 2+ assists | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 8+ assists | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 6+ assists | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ assists | over ↑ | 44% | 45% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ assists | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ assists | over ↑ | 86% | 84% | -2 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 5+ threes | over ↑ | 7% | 5% | -2 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 5+ threes | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ threes | over ↑ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 3+ threes | over ↑ | 32% | 31% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ threes | over ↑ | 58% | 58% | +0 | **NOT PRICED YET** |
@@ -447,14 +447,14 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ threes | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 3+ threes | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 2+ threes | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 1+ threes | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 20+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 20+ points | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 15+ points | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 10+ points | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 25+ points | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 25+ points | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 30+ points | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 25+ points | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 20+ points | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 20+ points | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 15+ points | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 25+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 20+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
@@ -467,16 +467,16 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 15+ points | over ↓ | 47% | 45% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 10+ points | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 8+ rebounds | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 6+ rebounds | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 6+ rebounds | over ↓ | 33% | 31% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 4+ rebounds | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 2+ rebounds | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 6+ rebounds | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ rebounds | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 2+ rebounds | over ↓ | 77% | 78% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 2+ rebounds | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 14+ rebounds | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 12+ rebounds | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 10+ rebounds | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 8+ rebounds | over ↓ | 82% | 83% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 8+ rebounds | over ↓ | 82% | 84% | +2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 6+ rebounds | over ↓ | 94% | 93% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 8+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 6+ rebounds | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
@@ -496,9 +496,9 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 2+ assists | over ↓ | 60% | 62% | +2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 8+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 6+ assists | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ assists | over ↓ | 44% | 45% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ assists | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ assists | over ↓ | 86% | 84% | -2 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 5+ threes | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 5+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ threes | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 3+ threes | over ↓ | 32% | 31% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ threes | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
@@ -512,9 +512,9 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ threes | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 3+ threes | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 2+ threes | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 1+ threes | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 20+ points | over ↓ | 17% | 19% | +2 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 15+ points | over ↓ | 40% | 47% | +7 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 20+ points | over ↓ | 17% | 20% | +3 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 15+ points | over ↓ | 40% | 48% | +8 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 10+ points | over ↓ | 72% | 77% | +5 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 25+ points | over ↓ | 20% | 24% | +4 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 20+ points | over ↓ | 43% | 44% | +1 | **NOT PRICED YET** |
@@ -524,53 +524,53 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 15+ points | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 10+ points | over ↓ | 61% | 60% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 6+ rebounds | over ↓ | 5% | 8% | +3 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ rebounds | over ↓ | 20% | 25% | +5 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ rebounds | over ↓ | 20% | 24% | +4 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 2+ rebounds | over ↓ | 62% | 67% | +5 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 8+ rebounds | over ↓ | 16% | 13% | -3 | priced in |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 36% | 32% | -4 | priced in |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 36% | 33% | -3 | priced in |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 4+ rebounds | over ↓ | 66% | 63% | -3 | priced in |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 2+ rebounds | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 8+ rebounds | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 6+ rebounds | over ↓ | 47% | 50% | +3 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 6+ rebounds | over ↓ | 47% | 51% | +4 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ rebounds | over ↓ | 77% | 79% | +2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ rebounds | over ↓ | 95% | 96% | +1 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 8+ assists | over ↓ | 36% | 40% | +4 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 6+ assists | over ↓ | 64% | 66% | +2 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 8+ assists | over ↓ | 36% | 39% | +3 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 6+ assists | over ↓ | 64% | 67% | +3 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ assists | over ↓ | 87% | 90% | +3 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 10+ assists | over ↓ | 16% | 21% | +5 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 6+ assists | over ↓ | 12% | 18% | +6 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 37% | 50% | +13 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 6+ assists | over ↓ | 12% | 19% | +7 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 37% | 51% | +14 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ assists | over ↓ | 78% | 85% | +7 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 5+ threes | over ↓ | 2% | 3% | +1 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ threes | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 3+ threes | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ threes | over ↓ | 37% | 35% | -2 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ threes | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 1+ threes | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 5+ threes | over ↓ | 11% | 13% | +2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ threes | over ↓ | 20% | 26% | +6 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 3+ threes | over ↓ | 39% | 42% | +3 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 2+ threes | over ↓ | 64% | 67% | +3 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 3+ threes | over ↓ | 39% | 41% | +2 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 2+ threes | over ↓ | 64% | 68% | +4 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 1+ threes | over ↓ | 88% | 90% | +2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 2+ threes | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 14% | 12% | -2 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 28% | 26% | -2 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 2+ threes | over ↓ | 53% | 51% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 1+ threes | over ↓ | 82% | 80% | -2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 25+ points | over ↓ | 20% | 24% | +4 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 20+ points | over ↓ | 43% | 44% | +1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 15+ points | over ↓ | 69% | 70% | +1 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 10+ points | over ↓ | 88% | 91% | +3 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 6+ rebounds | over ↓ | 5% | 8% | +3 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ rebounds | over ↓ | 20% | 25% | +5 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ rebounds | over ↓ | 20% | 24% | +4 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 2+ rebounds | over ↓ | 62% | 67% | +5 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 8+ assists | over ↓ | 36% | 40% | +4 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 6+ assists | over ↓ | 64% | 66% | +2 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 8+ assists | over ↓ | 36% | 39% | +3 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 6+ assists | over ↓ | 64% | 67% | +3 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ assists | over ↓ | 87% | 90% | +3 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 10+ assists | over ↓ | 16% | 21% | +5 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 5+ threes | over ↓ | 11% | 13% | +2 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ threes | over ↓ | 20% | 26% | +6 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 3+ threes | over ↓ | 39% | 42% | +3 | **NOT PRICED YET** |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 2+ threes | over ↓ | 64% | 67% | +3 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 3+ threes | over ↓ | 39% | 41% | +2 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 2+ threes | over ↓ | 64% | 68% | +4 | **NOT PRICED YET** |
 | 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 1+ threes | over ↓ | 88% | 90% | +2 | **NOT PRICED YET** |
 | 12-29 04:57 | DET @ NYR | Michael Brandsegg-Nygård (DET, prop): Active → Day-To-Day | Michael Brandsegg-Nygård 2+ goals | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-29 04:57 | DET @ NYR | Michael Brandsegg-Nygård (DET, prop): Active → Day-To-Day | Michael Brandsegg-Nygård 1+ goals | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
@@ -1080,128 +1080,3 @@ Updated 2026-12-29 10:55 PT. Status changes in the last 48h for star prop player
 | 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 3+ threes | over ↑ | 31% | 32% | +1 | game started |
 | 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 2+ threes | over ↑ | 57% | 57% | +0 | game started |
 | 12-27 12:43 | IND @ DEN | Aaron Nesmith (IND, regular 12%): Active → Out | Andrew Nembhard 1+ threes | over ↑ | 86% | 85% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 35+ points | over ↓ | 13% | 12% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Grant Williams 20+ points | over ↓ | 7% | 7% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Grant Williams 15+ points | over ↓ | 20% | 21% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Grant Williams 10+ points | over ↓ | 50% | 51% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Grant Williams 5+ points | over ↓ | 83% | 83% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 20+ points | over ↓ | 15% | 15% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 15+ points | over ↓ | 39% | 37% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 10+ points | over ↓ | 70% | 68% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 15+ points | over ↓ | 11% | 12% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 10+ points | over ↓ | 42% | 40% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 5+ points | over ↓ | 80% | 79% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 30+ points | over ↓ | 26% | 26% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 25+ points | over ↓ | 48% | 47% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 20+ points | over ↓ | 71% | 71% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 15+ points | over ↓ | 88% | 88% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Grant Williams 8+ rebounds | over ↓ | 12% | 11% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Grant Williams 6+ rebounds | over ↓ | 29% | 30% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Grant Williams 4+ rebounds | over ↓ | 60% | 60% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Grant Williams 2+ rebounds | over ↓ | 89% | 89% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 8+ rebounds | over ↓ | 4% | 5% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 6+ rebounds | over ↓ | 15% | 15% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 4+ rebounds | over ↓ | 43% | 42% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 2+ rebounds | over ↓ | 82% | 82% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 12+ rebounds | over ↓ | 17% | 17% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 10+ rebounds | over ↓ | 33% | 32% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 8+ rebounds | over ↓ | 55% | 55% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 6+ rebounds | over ↓ | 78% | 77% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 4+ rebounds | over ↓ | 93% | 93% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 8+ rebounds | over ↓ | 20% | 20% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 6+ rebounds | over ↓ | 46% | 44% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 4+ rebounds | over ↓ | 76% | 75% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 2+ rebounds | over ↓ | 95% | 95% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 8+ assists | over ↓ | 18% | 18% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 6+ assists | over ↓ | 46% | 43% | -3 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 4+ assists | over ↓ | 74% | 73% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 2+ assists | over ↓ | 95% | 95% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 6+ assists | over ↓ | 4% | 4% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 4+ assists | over ↓ | 15% | 15% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Ryan Kalkbrenner 2+ assists | over ↓ | 58% | 55% | -3 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 8+ assists | over ↓ | 6% | 6% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 6+ assists | over ↓ | 21% | 19% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 4+ assists | over ↓ | 52% | 51% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 2+ assists | over ↓ | 87% | 87% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 1+ threes | over ↓ | 94% | 94% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 5+ threes | over ↓ | 4% | 4% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 4+ threes | over ↓ | 7% | 6% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 3+ threes | over ↓ | 17% | 16% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 2+ threes | over ↓ | 38% | 38% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Dennis Schröder 1+ threes | over ↓ | 70% | 70% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 6+ threes | over ↓ | 12% | 12% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 5+ threes | over ↓ | 22% | 22% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 4+ threes | over ↓ | 39% | 39% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 3+ threes | over ↓ | 60% | 60% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Grayson Allen (CHA, prop): Out → Active | Brandon Miller 2+ threes | over ↓ | 81% | 81% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 35+ points | over ↑ | 13% | 12% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 25+ points | over ↑ | 10% | 10% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 20+ points | over ↑ | 26% | 25% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 15+ points | over ↑ | 52% | 51% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 10+ points | over ↑ | 79% | 79% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grant Williams 20+ points | over ↑ | 7% | 7% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grant Williams 15+ points | over ↑ | 20% | 21% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grant Williams 10+ points | over ↑ | 50% | 51% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grant Williams 5+ points | over ↑ | 83% | 83% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 20+ points | over ↑ | 15% | 15% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 15+ points | over ↑ | 39% | 37% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 10+ points | over ↑ | 70% | 68% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 15+ points | over ↑ | 11% | 12% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 10+ points | over ↑ | 42% | 40% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 5+ points | over ↑ | 80% | 79% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 30+ points | over ↑ | 26% | 26% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 25+ points | over ↑ | 48% | 47% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 20+ points | over ↑ | 71% | 71% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 15+ points | over ↑ | 88% | 88% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 8+ rebounds | over ↑ | 5% | 6% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 6+ rebounds | over ↑ | 17% | 17% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 4+ rebounds | over ↑ | 44% | 45% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 2+ rebounds | over ↑ | 85% | 84% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grant Williams 8+ rebounds | over ↑ | 12% | 11% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grant Williams 6+ rebounds | over ↑ | 29% | 30% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grant Williams 4+ rebounds | over ↑ | 60% | 60% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grant Williams 2+ rebounds | over ↑ | 89% | 89% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 8+ rebounds | over ↑ | 4% | 5% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 6+ rebounds | over ↑ | 15% | 15% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 4+ rebounds | over ↑ | 43% | 42% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 2+ rebounds | over ↑ | 82% | 82% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 12+ rebounds | over ↑ | 17% | 17% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 10+ rebounds | over ↑ | 33% | 32% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 8+ rebounds | over ↑ | 55% | 55% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 6+ rebounds | over ↑ | 78% | 77% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 4+ rebounds | over ↑ | 93% | 93% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 8+ rebounds | over ↑ | 20% | 20% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 6+ rebounds | over ↑ | 46% | 44% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 4+ rebounds | over ↑ | 76% | 75% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 2+ rebounds | over ↑ | 95% | 95% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 8+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 6+ assists | over ↑ | 17% | 15% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 4+ assists | over ↑ | 44% | 43% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 2+ assists | over ↑ | 84% | 83% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 8+ assists | over ↑ | 18% | 18% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 6+ assists | over ↑ | 46% | 43% | -3 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 4+ assists | over ↑ | 74% | 73% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 2+ assists | over ↑ | 95% | 95% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 6+ assists | over ↑ | 4% | 4% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 4+ assists | over ↑ | 15% | 15% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Ryan Kalkbrenner 2+ assists | over ↑ | 58% | 55% | -3 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 8+ assists | over ↑ | 6% | 6% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 6+ assists | over ↑ | 21% | 19% | -2 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 4+ assists | over ↑ | 52% | 51% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 2+ assists | over ↑ | 87% | 87% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 5+ threes | over ↑ | 17% | 17% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 4+ threes | over ↑ | 31% | 31% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 3+ threes | over ↑ | 51% | 52% | +1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 2+ threes | over ↑ | 74% | 74% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Grayson Allen 1+ threes | over ↑ | 92% | 91% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 1+ threes | over ↑ | 94% | 94% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 5+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 4+ threes | over ↑ | 7% | 6% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 3+ threes | over ↑ | 17% | 16% | -1 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 2+ threes | over ↑ | 38% | 38% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Dennis Schröder 1+ threes | over ↑ | 70% | 70% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 6+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 5+ threes | over ↑ | 22% | 22% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 4+ threes | over ↑ | 39% | 39% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 3+ threes | over ↑ | 60% | 60% | +0 | game started |
-| 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 2+ threes | over ↑ | 81% | 81% | +0 | game started |
