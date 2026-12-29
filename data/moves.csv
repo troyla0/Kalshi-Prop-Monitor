@@ -1348,3 +1348,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-29 10:55,NBA,BKN @ POR,2026-12-29 19:00,Deni Avdija,10+ rebounds,12h,6h,28.0,24.0,-4.0,31.9,Market moving away from model (edge growing),KXNBAREB-26DEC29BKNPOR-PORDAVDIJA8-10
 2026-12-29 12:48,NBA,MIL @ OKC,2026-12-29 17:00,Kel'el Ware,20+ points,6h,3h,22.0,28.0,6.0,27.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC29MILOKC-MILKWARE9-20
 2026-12-29 12:48,NBA,MIL @ OKC,2026-12-29 17:00,Kel'el Ware,15+ points,6h,3h,49.0,54.0,5.0,52.5,Market moving toward model (edge shrinking),KXNBAPTS-26DEC29MILOKC-MILKWARE9-15
+2026-12-29 13:44,NHL,NJ @ UTA,2026-12-29 18:00,Connor Brown,1+ points,6h,3h,42.0,48.0,6.0,50.5,Market moving toward model (edge shrinking),KXNHLPTS-26DEC29NJUTA-NJCBROWN16-1
