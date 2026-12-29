@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-29 06:53 PT.
+Updated 2026-12-29 07:52 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-29 07:52 | CBJ @ MTL | Luca Del Bel Belluz | 1+ assists | 12h → 6h | 37.0 → 29.0 | -8.0 | 29.4 | Market moving toward model (edge shrinking) |
+| 12-29 07:52 | CBJ @ MTL | Luca Del Bel Belluz | 1+ points | 12h → 6h | 48.0 → 43.0 | -5.0 | 46.2 | Market moving away from model (edge growing) |
+| 12-29 07:52 | CHI @ ATL | Josh Giddey | 8+ rebounds | 12h → 6h | 49.0 → 45.0 | -4.0 | 44.9 | Market moving toward model (edge shrinking) |
 | 12-28 16:23 | SJ @ WPG | Macklin Celebrini | 2+ assists | 3h → 1h | 21.0 → 28.0 | +7.0 | 21.4 | Market moving away from model (edge growing) |
 | 12-28 16:23 | SJ @ WPG | Kyle Connor | 1+ assists | 3h → 1h | 52.0 → 57.0 | +5.0 | 39.3 | Market moving away from model (edge growing) |
 | 12-28 16:23 | SJ @ WPG | Kyle Connor | 2+ assists | 3h → 1h | 14.0 → 18.0 | +4.0 | 10.6 | Market moving away from model (edge growing) |
@@ -83,12 +86,3 @@ Updated 2026-12-29 06:53 PT.
 | 12-27 08:40 | TEN @ LV | Brock Bowers | 8+ receptions | 6h → 3h | 32.0 → 37.0 | +5.0 | 39.5 | Market moving toward model (edge shrinking) |
 | 12-27 08:40 | JAX @ DAL | Parker Washington | 80+ receiving yards | 12h → 6h | 46.0 → 50.0 | +4.0 | 49.3 | Market moving toward model (edge shrinking) |
 | 12-27 08:40 | JAX @ DAL | Javonte Williams | 70+ rushing yards | 12h → 6h | 35.0 → 31.0 | -4.0 | 30.7 | Market moving toward model (edge shrinking) |
-| 12-27 07:37 | PHI @ CHI | Travis Konecny | 2+ points | 6h → 3h | 22.0 → 17.0 | -5.0 | 20.2 | Market moving away from model (edge growing) |
-| 12-27 07:37 | PHI @ CHI | Roman Kantserov | 2+ points | 6h → 3h | 18.0 → 13.0 | -5.0 | 16.8 | Market moving away from model (edge growing) |
-| 12-27 07:37 | BOS @ NJ | Nico Hischier | 1+ goals | 12h → 6h | 34.0 → 38.0 | +4.0 | 40.6 | Market moving toward model (edge shrinking) |
-| 12-27 07:37 | OTT @ NYI | Tim Stutzle | 2+ assists | 12h → 6h | 17.0 → 13.0 | -4.0 | 10.9 | Market moving toward model (edge shrinking) |
-| 12-27 07:37 | POR @ DET | Deni Avdija | 10+ assists | 12h → 6h | 19.0 → 12.0 | -7.0 | 11.9 | Market moving toward model (edge shrinking) |
-| 12-27 07:37 | POR @ DET | Deni Avdija | 4+ assists | 12h → 6h | 88.0 → 84.0 | -4.0 | 84.4 | Market moving toward model (edge shrinking) |
-| 12-27 07:37 | POR @ DET | Deni Avdija | 6+ assists | 12h → 6h | 61.0 → 56.0 | -5.0 | 59.3 | Market moving away from model (edge growing) |
-| 12-27 07:37 | POR @ DET | Deni Avdija | 8+ assists | 12h → 6h | 33.0 → 28.0 | -5.0 | 28.6 | Market moving toward model (edge shrinking) |
-| 12-27 07:37 | POR @ DET | Deni Avdija | 10+ rebounds | 12h → 6h | 31.0 → 26.0 | -5.0 | 28.7 | Market moving away from model (edge growing) |
