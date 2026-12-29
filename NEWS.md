@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-29 02:55 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-29 03:48 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -727,79 +727,3 @@ Updated 2026-12-29 02:55 PT. Status changes in the last 48h for star prop player
 | 12-27 04:52 | POR @ DET | Jalen Duren (DET, prop): Day-To-Day → Out | Daniss Jenkins 3+ threes | over ↑ | 41% | 40% | -1 | game started |
 | 12-27 04:52 | POR @ DET | Jalen Duren (DET, prop): Day-To-Day → Out | Daniss Jenkins 2+ threes | over ↑ | 65% | 65% | +0 | game started |
 | 12-27 04:52 | POR @ DET | Jalen Duren (DET, prop): Day-To-Day → Out | Daniss Jenkins 1+ threes | over ↑ | 88% | 89% | +1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 20+ points | over ↓ | 12% | 9% | -3 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 15+ points | over ↓ | 33% | 28% | -5 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 10+ points | over ↓ | 66% | 58% | -8 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 25+ points | over ↓ | 18% | 17% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 20+ points | over ↓ | 41% | 39% | -2 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 15+ points | over ↓ | 69% | 66% | -3 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 10+ points | over ↓ | 91% | 88% | -3 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 30+ points | over ↓ | 9% | 9% | +0 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 25+ points | over ↓ | 22% | 22% | +0 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 20+ points | over ↓ | 46% | 47% | +1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 15+ points | over ↓ | 74% | 74% | +0 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 10+ points | over ↓ | 93% | 92% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 30+ points | over ↑ | 22% | 22% | +0 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 25+ points | over ↑ | 45% | 43% | -2 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 20+ points | over ↑ | 70% | 67% | -3 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 15+ points | over ↑ | 88% | 87% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 6+ rebounds | over ↓ | 8% | 6% | -2 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 4+ rebounds | over ↓ | 28% | 27% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 2+ rebounds | over ↓ | 71% | 72% | +1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 8+ rebounds | over ↓ | 40% | 31% | -9 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 6+ rebounds | over ↓ | 66% | 58% | -8 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 4+ rebounds | over ↓ | 87% | 83% | -4 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 10+ rebounds | over ↓ | 20% | 14% | -6 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 8+ rebounds | over ↓ | 44% | 38% | -6 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 6+ rebounds | over ↓ | 70% | 64% | -6 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 4+ rebounds | over ↓ | 90% | 87% | -3 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 10+ rebounds | over ↓ | 22% | 18% | -4 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 8+ rebounds | over ↑ | 84% | 83% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 16+ rebounds | over ↑ | 17% | 14% | -3 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 14+ rebounds | over ↑ | 29% | 27% | -2 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 12+ rebounds | over ↑ | 47% | 44% | -3 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 10+ rebounds | over ↑ | 68% | 65% | -3 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 8+ assists | over ↓ | 63% | 68% | +5 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 6+ assists | over ↓ | 85% | 87% | +2 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 14+ assists | over ↓ | 9% | 10% | +1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 12+ assists | over ↓ | 20% | 23% | +3 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 10+ assists | over ↓ | 39% | 45% | +6 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 8+ assists | over ↓ | 6% | 5% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 6+ assists | over ↓ | 17% | 17% | +0 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 4+ assists | over ↓ | 45% | 49% | +4 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 2+ assists | over ↓ | 85% | 86% | +1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 6+ assists | over ↑ | 8% | 6% | -2 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 4+ assists | over ↑ | 26% | 26% | +0 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Anthony Davis 2+ assists | over ↑ | 70% | 71% | +1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 5+ threes | over ↓ | 11% | 11% | +0 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 4+ threes | over ↓ | 23% | 23% | +0 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 3+ threes | over ↓ | 42% | 43% | +1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 2+ threes | over ↓ | 66% | 67% | +1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Trae Young 1+ threes | over ↓ | 88% | 89% | +1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 5+ threes | over ↓ | 4% | 3% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 4+ threes | over ↓ | 9% | 8% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 3+ threes | over ↓ | 21% | 20% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 2+ threes | over ↓ | 44% | 43% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | Alex Sarr 1+ threes | over ↓ | 75% | 75% | +0 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 5+ threes | over ↓ | 4% | 3% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 4+ threes | over ↓ | 8% | 6% | -2 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 3+ threes | over ↓ | 19% | 18% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 2+ threes | over ↓ | 41% | 40% | -1 | game started |
-| 12-27 03:43 | WSH @ CLE | Anthony Davis (WSH, prop): Out → Day-To-Day | AJ Dybantsa 1+ threes | over ↓ | 73% | 73% | +0 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 25+ points | over ↓ | 13% | 12% | -1 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 20+ points | over ↓ | 32% | 29% | -3 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 15+ points | over ↓ | 60% | 57% | -3 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 10+ points | over ↓ | 85% | 83% | -2 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 8+ rebounds | over ↓ | 12% | 11% | -1 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 6+ rebounds | over ↓ | 32% | 29% | -3 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 4+ rebounds | over ↓ | 65% | 61% | -4 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 2+ rebounds | over ↓ | 92% | 90% | -2 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 8+ assists | over ↓ | 16% | 15% | -1 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 6+ assists | over ↓ | 38% | 39% | +1 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 4+ assists | over ↓ | 70% | 70% | +0 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 2+ assists | over ↓ | 94% | 93% | -1 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 5+ threes | over ↓ | 11% | 10% | -1 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 4+ threes | over ↓ | 21% | 20% | -1 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 3+ threes | over ↓ | 40% | 39% | -1 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 2+ threes | over ↓ | 64% | 63% | -1 | game started |
-| 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 1+ threes | over ↓ | 89% | 87% | -2 | game started |
