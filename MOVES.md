@@ -1,8 +1,18 @@
 # Line moves (last 48h)
-Updated 2026-12-29 09:48 PT.
+Updated 2026-12-29 10:55 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-29 10:55 | BKN @ POR | Deni Avdija | 10+ rebounds | 12h → 6h | 28.0 → 24.0 | -4.0 | 31.9 | Market moving away from model (edge growing) |
+| 12-29 10:55 | BKN @ POR | Deni Avdija | 8+ rebounds | 12h → 6h | 49.0 → 45.0 | -4.0 | 52.4 | Market moving away from model (edge growing) |
+| 12-29 10:55 | BKN @ POR | Deni Avdija | 25+ points | 12h → 6h | 43.0 → 39.0 | -4.0 | 39.5 | Market moving toward model (edge shrinking) |
+| 12-29 10:55 | HOU @ LAL | Kevin Durant | 4+ rebounds | 12h → 6h | 64.0 → 60.0 | -4.0 | 58.5 | Market moving toward model (edge shrinking) |
+| 12-29 10:55 | PHI @ SAC | Darius Acuff Jr. | 8+ assists | 12h → 6h | 43.0 → 47.0 | +4.0 | 44.1 | Market moving away from model (edge growing) |
+| 12-29 10:55 | PHI @ SAC | Domantas Sabonis | 4+ assists | 12h → 6h | 57.0 → 53.0 | -4.0 | 51.7 | Market moving toward model (edge shrinking) |
+| 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 20+ points | 12h → 6h | 74.0 → 79.0 | +5.0 | 74.3 | Market moving away from model (edge growing) |
+| 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 25+ points | 12h → 6h | 50.0 → 57.0 | +7.0 | 53.7 | Market moving toward model (edge shrinking) |
+| 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 30+ points | 12h → 6h | 29.0 → 33.0 | +4.0 | 32.8 | Market moving toward model (edge shrinking) |
+| 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 35+ points | 12h → 6h | 12.0 → 17.0 | +5.0 | 14.3 | Market moving away from model (edge growing) |
 | 12-29 08:53 | MIL @ OKC | Shai Gilgeous-Alexander | 6+ assists | 12h → 6h | 50.0 → 54.0 | +4.0 | 54.8 | Market moving toward model (edge shrinking) |
 | 12-29 08:53 | MIL @ OKC | Shai Gilgeous-Alexander | 8+ assists | 12h → 6h | 21.0 → 25.0 | +4.0 | 26.5 | Market moving toward model (edge shrinking) |
 | 12-29 07:52 | CBJ @ MTL | Luca Del Bel Belluz | 1+ assists | 12h → 6h | 37.0 → 29.0 | -8.0 | 29.4 | Market moving toward model (edge shrinking) |

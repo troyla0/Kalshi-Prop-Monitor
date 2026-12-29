@@ -1336,3 +1336,13 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-29 07:52,NHL,CBJ @ MTL,2026-12-29 16:00,Luca Del Bel Belluz,1+ assists,12h,6h,37.0,29.0,-8.0,29.4,Market moving toward model (edge shrinking),KXNHLAST-26DEC29CBJMTL-CBJLDELBELBELLUZ93-1
 2026-12-29 08:53,NBA,MIL @ OKC,2026-12-29 17:00,Shai Gilgeous-Alexander,8+ assists,12h,6h,21.0,25.0,4.0,26.5,Market moving toward model (edge shrinking),KXNBAAST-26DEC29MILOKC-OKCSGILGEOUSALEXANDER2-8
 2026-12-29 08:53,NBA,MIL @ OKC,2026-12-29 17:00,Shai Gilgeous-Alexander,6+ assists,12h,6h,50.0,54.0,4.0,54.8,Market moving toward model (edge shrinking),KXNBAAST-26DEC29MILOKC-OKCSGILGEOUSALEXANDER2-6
+2026-12-29 10:55,NBA,PHI @ SAC,2026-12-29 19:00,Tyrese Maxey,35+ points,12h,6h,12.0,17.0,5.0,14.3,Market moving away from model (edge growing),KXNBAPTS-26DEC29PHISAC-PHITMAXEY0-35
+2026-12-29 10:55,NBA,PHI @ SAC,2026-12-29 19:00,Tyrese Maxey,30+ points,12h,6h,29.0,33.0,4.0,32.8,Market moving toward model (edge shrinking),KXNBAPTS-26DEC29PHISAC-PHITMAXEY0-30
+2026-12-29 10:55,NBA,PHI @ SAC,2026-12-29 19:00,Tyrese Maxey,25+ points,12h,6h,50.0,57.0,7.0,53.7,Market moving toward model (edge shrinking),KXNBAPTS-26DEC29PHISAC-PHITMAXEY0-25
+2026-12-29 10:55,NBA,PHI @ SAC,2026-12-29 19:00,Tyrese Maxey,20+ points,12h,6h,74.0,79.0,5.0,74.3,Market moving away from model (edge growing),KXNBAPTS-26DEC29PHISAC-PHITMAXEY0-20
+2026-12-29 10:55,NBA,PHI @ SAC,2026-12-29 19:00,Domantas Sabonis,4+ assists,12h,6h,57.0,53.0,-4.0,51.7,Market moving toward model (edge shrinking),KXNBAAST-26DEC29PHISAC-SACDSABONIS11-4
+2026-12-29 10:55,NBA,PHI @ SAC,2026-12-29 19:00,Darius Acuff Jr.,8+ assists,12h,6h,43.0,47.0,4.0,44.1,Market moving away from model (edge growing),KXNBAAST-26DEC29PHISAC-SACDACUFF5-8
+2026-12-29 10:55,NBA,HOU @ LAL,2026-12-29 19:30,Kevin Durant,4+ rebounds,12h,6h,64.0,60.0,-4.0,58.5,Market moving toward model (edge shrinking),KXNBAREB-26DEC29HOULAL-HOUKDURANT7-4
+2026-12-29 10:55,NBA,BKN @ POR,2026-12-29 19:00,Deni Avdija,25+ points,12h,6h,43.0,39.0,-4.0,39.5,Market moving toward model (edge shrinking),KXNBAPTS-26DEC29BKNPOR-PORDAVDIJA8-25
+2026-12-29 10:55,NBA,BKN @ POR,2026-12-29 19:00,Deni Avdija,8+ rebounds,12h,6h,49.0,45.0,-4.0,52.4,Market moving away from model (edge growing),KXNBAREB-26DEC29BKNPOR-PORDAVDIJA8-8
+2026-12-29 10:55,NBA,BKN @ POR,2026-12-29 19:00,Deni Avdija,10+ rebounds,12h,6h,28.0,24.0,-4.0,31.9,Market moving away from model (edge growing),KXNBAREB-26DEC29BKNPOR-PORDAVDIJA8-10
