@@ -17313,5 +17313,48 @@
   ],
   "book_pct": 90.2,
   "books": 3
+ },
+ {
+  "key": "sog|NJ @ UTA|2026-12-29 18:00|nicohischier|0.5|over",
+  "ticker": null,
+  "side": "over",
+  "kind": "SAFEST",
+  "source": "book",
+  "start_pt": "2026-12-29 18:00",
+  "added": "2026-12-29T17:48:49.886437+00:00",
+  "result": "Pending",
+  "row": [
+   "12/29/2026",
+   "NHL",
+   "NJ @ UTA",
+   "Shots on Goal",
+   "Nico Hischier Over 0.5 Shots on Goal",
+   "Over",
+   "-750",
+   "Sportsbook API",
+   "Book-Backed",
+   "",
+   "6",
+   "Not Placed",
+   "DK",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 6h before start (game Dec 29 6:00 PM PT). DK -750 (implied 88.2%); books no-vig 86.2% across 5 books; model 89.3%; this side hit in 14 of last 15 games. Price is +2.1 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.67. Auto-added; not placed.",
+   "INDOOR",
+   "https://sportsbook.draftkings.com/event/35254670?outcomes=0QA400518043%232419440096_13L42133Q11830375122Q20"
+  ],
+  "book_pct": 86.2,
+  "books": 5,
+  "grade": {
+   "league": "NHL",
+   "player": "Nico Hischier",
+   "line": 0.5,
+   "side": "over",
+   "stat": "shotsTotal"
+  }
  }
 ]
