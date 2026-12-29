@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-29 07:52 PT.
+Updated 2026-12-29 08:53 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-29 08:53 | MIL @ OKC | Shai Gilgeous-Alexander | 6+ assists | 12h → 6h | 50.0 → 54.0 | +4.0 | 54.8 | Market moving toward model (edge shrinking) |
+| 12-29 08:53 | MIL @ OKC | Shai Gilgeous-Alexander | 8+ assists | 12h → 6h | 21.0 → 25.0 | +4.0 | 26.5 | Market moving toward model (edge shrinking) |
 | 12-29 07:52 | CBJ @ MTL | Luca Del Bel Belluz | 1+ assists | 12h → 6h | 37.0 → 29.0 | -8.0 | 29.4 | Market moving toward model (edge shrinking) |
 | 12-29 07:52 | CBJ @ MTL | Luca Del Bel Belluz | 1+ points | 12h → 6h | 48.0 → 43.0 | -5.0 | 46.2 | Market moving away from model (edge growing) |
 | 12-29 07:52 | CHI @ ATL | Josh Giddey | 8+ rebounds | 12h → 6h | 49.0 → 45.0 | -4.0 | 44.9 | Market moving toward model (edge shrinking) |
@@ -76,13 +78,3 @@ Updated 2026-12-29 07:52 PT.
 | 12-27 09:36 | SF @ KC | Christian McCaffrey | 6+ receptions | 6h → 3h | 28.0 → 33.0 | +5.0 | 26.6 | Market moving away from model (edge growing) |
 | 12-27 09:36 | SF @ KC | George Kittle | 100+ receiving yards | 6h → 3h | 20.0 → 24.0 | +4.0 | 16.9 | Market moving away from model (edge growing) |
 | 12-27 09:36 | SF @ KC | Kenneth Walker III | 70+ rushing yards | 6h → 3h | 61.0 → 57.0 | -4.0 | 58.1 | Market moving toward model (edge shrinking) |
-| 12-27 08:40 | OKC @ HOU | Alperen Sengun | 10+ rebounds | 6h → 3h | 45.0 → 41.0 | -4.0 | 40.2 | Market moving toward model (edge shrinking) |
-| 12-27 08:40 | OKC @ HOU | Kevin Durant | 4+ rebounds | 6h → 3h | 70.0 → 66.0 | -4.0 | 61.1 | Market moving toward model (edge shrinking) |
-| 12-27 08:40 | IND @ DEN | Andrew Nembhard | 15+ points | 12h → 6h | 48.0 → 44.0 | -4.0 | 36.0 | Market moving toward model (edge shrinking) |
-| 12-27 08:40 | IND @ DEN | Nikola Jokić | 25+ points | 12h → 6h | 54.0 → 50.0 | -4.0 | 45.3 | Market moving toward model (edge shrinking) |
-| 12-27 08:40 | TEN @ LV | Tony Pollard | 3+ receptions | 6h → 3h | 62.0 → 58.0 | -4.0 | 54.9 | Market moving toward model (edge shrinking) |
-| 12-27 08:40 | TEN @ LV | Tony Pollard | 4+ receptions | 6h → 3h | 41.0 → 36.0 | -5.0 | 35.3 | Market moving toward model (edge shrinking) |
-| 12-27 08:40 | TEN @ LV | Brock Bowers | 6+ receptions | 6h → 3h | 60.0 → 65.0 | +5.0 | 65.9 | Market moving toward model (edge shrinking) |
-| 12-27 08:40 | TEN @ LV | Brock Bowers | 8+ receptions | 6h → 3h | 32.0 → 37.0 | +5.0 | 39.5 | Market moving toward model (edge shrinking) |
-| 12-27 08:40 | JAX @ DAL | Parker Washington | 80+ receiving yards | 12h → 6h | 46.0 → 50.0 | +4.0 | 49.3 | Market moving toward model (edge shrinking) |
-| 12-27 08:40 | JAX @ DAL | Javonte Williams | 70+ rushing yards | 12h → 6h | 35.0 → 31.0 | -4.0 | 30.7 | Market moving toward model (edge shrinking) |

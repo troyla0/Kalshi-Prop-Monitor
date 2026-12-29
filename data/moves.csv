@@ -1334,3 +1334,5 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-29 07:52,NBA,CHI @ ATL,2026-12-29 16:00,Josh Giddey,8+ rebounds,12h,6h,49.0,45.0,-4.0,44.9,Market moving toward model (edge shrinking),KXNBAREB-26DEC29CHIATL-CHIJGIDDEY3-8
 2026-12-29 07:52,NHL,CBJ @ MTL,2026-12-29 16:00,Luca Del Bel Belluz,1+ points,12h,6h,48.0,43.0,-5.0,46.2,Market moving away from model (edge growing),KXNHLPTS-26DEC29CBJMTL-CBJLDELBELBELLUZ93-1
 2026-12-29 07:52,NHL,CBJ @ MTL,2026-12-29 16:00,Luca Del Bel Belluz,1+ assists,12h,6h,37.0,29.0,-8.0,29.4,Market moving toward model (edge shrinking),KXNHLAST-26DEC29CBJMTL-CBJLDELBELBELLUZ93-1
+2026-12-29 08:53,NBA,MIL @ OKC,2026-12-29 17:00,Shai Gilgeous-Alexander,8+ assists,12h,6h,21.0,25.0,4.0,26.5,Market moving toward model (edge shrinking),KXNBAAST-26DEC29MILOKC-OKCSGILGEOUSALEXANDER2-8
+2026-12-29 08:53,NBA,MIL @ OKC,2026-12-29 17:00,Shai Gilgeous-Alexander,6+ assists,12h,6h,50.0,54.0,4.0,54.8,Market moving toward model (edge shrinking),KXNBAAST-26DEC29MILOKC-OKCSGILGEOUSALEXANDER2-6
