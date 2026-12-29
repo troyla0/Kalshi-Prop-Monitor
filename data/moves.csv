@@ -1324,3 +1324,10 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-28 15:20,NBA,MIN @ DEN,2026-12-28 19:30,Rudy Gobert,15+ points,6h,3h,27.0,31.0,4.0,29.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC28MINDEN-MINRGOBERT27-15
 2026-12-28 15:20,NBA,MIN @ DEN,2026-12-28 19:30,Rudy Gobert,12+ rebounds,6h,3h,43.0,47.0,4.0,45.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC28MINDEN-MINRGOBERT27-12
 2026-12-28 15:20,NBA,MIN @ DEN,2026-12-28 19:30,Rudy Gobert,10+ rebounds,6h,3h,62.0,66.0,4.0,63.2,Market moving away from model (edge growing),KXNBAREB-26DEC28MINDEN-MINRGOBERT27-10
+2026-12-28 16:23,NFL,NYG @ DET,2026-12-28 17:15,Jameson Williams,7+ receptions,3h,1h,20.0,16.0,-4.0,12.5,Market moving toward model (edge shrinking),KXNFLREC-26DEC28NYGDET-DETJWILLIAMS1-7
+2026-12-28 16:23,NFL,NYG @ DET,2026-12-28 17:15,Jameson Williams,6+ receptions,3h,1h,32.0,28.0,-4.0,27.0,Market moving toward model (edge shrinking),KXNFLREC-26DEC28NYGDET-DETJWILLIAMS1-6
+2026-12-28 16:23,NHL,SJ @ WPG,2026-12-28 17:00,Kyle Connor,3+ points,3h,1h,14.0,20.0,6.0,13.2,Market moving away from model (edge growing),KXNHLPTS-26DEC28SJWPG-WPGKCONNOR81-3
+2026-12-28 16:23,NHL,SJ @ WPG,2026-12-28 17:00,Macklin Celebrini,3+ points,3h,1h,16.0,22.0,6.0,14.5,Market moving away from model (edge growing),KXNHLPTS-26DEC28SJWPG-SJMCELEBRINI71-3
+2026-12-28 16:23,NHL,SJ @ WPG,2026-12-28 17:00,Kyle Connor,2+ assists,3h,1h,14.0,18.0,4.0,10.6,Market moving away from model (edge growing),KXNHLAST-26DEC28SJWPG-WPGKCONNOR81-2
+2026-12-28 16:23,NHL,SJ @ WPG,2026-12-28 17:00,Kyle Connor,1+ assists,3h,1h,52.0,57.0,5.0,39.3,Market moving away from model (edge growing),KXNHLAST-26DEC28SJWPG-WPGKCONNOR81-1
+2026-12-28 16:23,NHL,SJ @ WPG,2026-12-28 17:00,Macklin Celebrini,2+ assists,3h,1h,21.0,28.0,7.0,21.4,Market moving away from model (edge growing),KXNHLAST-26DEC28SJWPG-SJMCELEBRINI71-2

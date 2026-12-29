@@ -16543,7 +16543,7 @@
   "source": "book",
   "start_pt": "2026-12-28 11:00",
   "added": "2026-12-28T10:04:44.046983+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/28/2026",
    "NHL",
@@ -16561,8 +16561,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "1",
    "",
    "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 6h before start (game Dec 28 11:00 AM PT). DK -700 (implied 87.5%); books no-vig 85.2% across 4 books; model 91.9%; this side hit in 15 of last 15 games. Price is +2.3 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.71. Auto-added; not placed.",
    "INDOOR",
@@ -16576,7 +16576,8 @@
    "line": 0.5,
    "side": "over",
    "stat": "shotsTotal"
-  }
+  },
+  "settled": "2026-12-29T00:23:37.981945+00:00"
  },
  {
   "key": "KXNBAAST-26DEC28CLEBOS-BOSJTATUM0-4|YES",

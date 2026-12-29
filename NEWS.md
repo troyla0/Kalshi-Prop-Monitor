@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-28 15:20 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-28 16:23 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -11,13 +11,13 @@ Updated 2026-12-28 15:20 PT. Status changes in the last 48h for star prop player
 | 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 2+ goals | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ goals | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ assists | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ points | over ↓ | 33% | 30% | -3 | priced in |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ goals | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ assists | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
-| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ assists | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
-| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 22% | -2 | **NOT PRICED YET** |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ points | over ↓ | 7% | 7% | +0 | game started |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ points | over ↓ | 33% | 30% | -3 | game started |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ goals | over ↓ | 7% | 7% | +0 | game started |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ assists | over ↓ | 6% | 4% | -2 | game started |
+| 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ assists | over ↓ | 27% | 26% | -1 | game started |
+| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 3% | -1 | game started |
+| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 22% | -2 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 15+ points | over ↓ | 18% | 18% | +0 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 10+ points | over ↓ | 41% | 41% | +0 | game started |
 | 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 5+ points | over ↓ | 82% | 82% | +0 | game started |
@@ -1230,86 +1230,3 @@ Updated 2026-12-28 15:20 PT. Status changes in the last 48h for star prop player
 | 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 3+ receptions | over ↓ | 72% | 65% | -7 | game started |
 | 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 2+ receptions | over ↓ | 88% | 83% | -5 | game started |
 | 12-26 22:56 | CAR @ PIT | Jalen Coker (CAR, prop): Active → Questionable | Jalen Coker 10+ receptions | over ↓ | 7% | 4% | -3 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 10+ points | over ↓ | 94% | 94% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Tre Jones 20+ points | over ↓ | 8% | 7% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Tre Jones 15+ points | over ↓ | 24% | 21% | -3 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Tre Jones 10+ points | over ↓ | 55% | 54% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 20+ points | over ↓ | 4% | 5% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 15+ points | over ↓ | 14% | 13% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 10+ points | over ↓ | 43% | 44% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 5+ points | over ↓ | 82% | 83% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 30+ points | over ↓ | 13% | 13% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 25+ points | over ↓ | 30% | 30% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 20+ points | over ↓ | 56% | 55% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 15+ points | over ↓ | 79% | 80% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 25+ points | over ↓ | 8% | 8% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 20+ points | over ↓ | 22% | 22% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 15+ points | over ↓ | 48% | 49% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 10+ points | over ↓ | 79% | 79% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 20+ points | over ↓ | 10% | 8% | -2 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 15+ points | over ↓ | 27% | 27% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 10+ points | over ↓ | 60% | 59% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 5+ points | over ↓ | 69% | 70% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 15+ points | over ↓ | 7% | 7% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 10+ points | over ↓ | 28% | 28% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 2+ rebounds | over ↓ | 98% | 97% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 6+ rebounds | over ↓ | 7% | 7% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 4+ rebounds | over ↓ | 29% | 29% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 2+ rebounds | over ↓ | 73% | 73% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 8+ rebounds | over ↓ | 33% | 33% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 6+ rebounds | over ↓ | 58% | 61% | +3 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 4+ rebounds | over ↓ | 83% | 85% | +2 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 10+ rebounds | over ↓ | 15% | 15% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 8+ rebounds | over ↓ | 18% | 17% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 6+ rebounds | over ↓ | 41% | 41% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 4+ rebounds | over ↓ | 73% | 73% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 2+ rebounds | over ↓ | 94% | 94% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 8+ rebounds | over ↓ | 42% | 43% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 6+ rebounds | over ↓ | 69% | 69% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 4+ rebounds | over ↓ | 91% | 90% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 12+ rebounds | over ↓ | 10% | 10% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 10+ rebounds | over ↓ | 23% | 25% | +2 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 6+ rebounds | over ↓ | 9% | 9% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 4+ rebounds | over ↓ | 29% | 30% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 2+ rebounds | over ↓ | 72% | 72% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Tre Jones 8+ assists | over ↓ | 9% | 9% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Tre Jones 6+ assists | over ↓ | 27% | 27% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Tre Jones 4+ assists | over ↓ | 59% | 59% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Tre Jones 2+ assists | over ↓ | 89% | 89% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 6+ assists | over ↓ | 4% | 4% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 4+ assists | over ↓ | 17% | 14% | -3 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Nic Claxton 2+ assists | over ↓ | 53% | 52% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 6+ assists | over ↓ | 4% | 5% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 4+ assists | over ↓ | 19% | 18% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 2+ assists | over ↓ | 62% | 62% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 6+ assists | over ↓ | 3% | 4% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 4+ assists | over ↓ | 14% | 15% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 2+ assists | over ↓ | 54% | 55% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 8+ assists | over ↓ | 53% | 54% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 6+ assists | over ↓ | 78% | 78% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 4+ assists | over ↓ | 94% | 94% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 12+ assists | over ↓ | 14% | 13% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 10+ assists | over ↓ | 31% | 31% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 6+ assists | over ↓ | 3% | 3% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 4+ assists | over ↓ | 9% | 10% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 2+ assists | over ↓ | 46% | 47% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 5+ threes | over ↓ | 12% | 11% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 4+ threes | over ↓ | 25% | 24% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 3+ threes | over ↓ | 44% | 44% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 2+ threes | over ↓ | 69% | 69% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Norman Powell 1+ threes | over ↓ | 90% | 90% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 5+ threes | over ↓ | 8% | 8% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 4+ threes | over ↓ | 18% | 17% | -1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 3+ threes | over ↓ | 36% | 36% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 2+ threes | over ↓ | 61% | 59% | -2 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Matas Buzelis 1+ threes | over ↓ | 86% | 87% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 5+ threes | over ↓ | 4% | 4% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 4+ threes | over ↓ | 7% | 7% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 3+ threes | over ↓ | 18% | 18% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 2+ threes | over ↓ | 40% | 40% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Josh Giddey 1+ threes | over ↓ | 73% | 73% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 5+ threes | over ↓ | 3% | 3% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 4+ threes | over ↓ | 5% | 6% | +1 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 3+ threes | over ↓ | 13% | 13% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 2+ threes | over ↓ | 32% | 32% | +0 | game started |
-| 12-26 15:39 | DET @ CHI | Caleb Wilson (CHI, prop): Out → Active | Isaac Okoro 1+ threes | over ↓ | 65% | 63% | -2 | game started |
