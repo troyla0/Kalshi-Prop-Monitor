@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-28 23:53 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-29 00:58 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -803,73 +803,3 @@ Updated 2026-12-28 23:53 PT. Status changes in the last 48h for star prop player
 | 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 3+ threes | over ↓ | 40% | 39% | -1 | game started |
 | 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 2+ threes | over ↓ | 64% | 63% | -1 | game started |
 | 12-27 03:43 | MIL @ ORL | Tyler Herro (MIL, prop): Out → Active | Ryan Rollins 1+ threes | over ↓ | 89% | 87% | -2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 30+ points | over ↑ | 16% | 15% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 25+ points | over ↑ | 31% | 29% | -2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 20+ points | over ↑ | 57% | 53% | -4 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 15+ points | over ↑ | 80% | 79% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 25+ points | over ↑ | 15% | 11% | -4 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 20+ points | over ↑ | 36% | 28% | -8 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 15+ points | over ↑ | 66% | 56% | -10 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 10+ points | over ↑ | 90% | 85% | -5 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 20+ points | over ↑ | 18% | 19% | +1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 15+ points | over ↑ | 41% | 41% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 10+ points | over ↑ | 72% | 72% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 20+ points | over ↑ | 13% | 13% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 15+ points | over ↑ | 35% | 31% | -4 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 10+ points | over ↑ | 67% | 64% | -3 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 20+ points | over ↑ | 6% | 7% | +1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 15+ points | over ↑ | 18% | 22% | +4 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 10+ points | over ↑ | 48% | 54% | +6 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 5+ points | over ↑ | 84% | 88% | +4 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 8+ rebounds | over ↑ | 5% | 4% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 6+ rebounds | over ↑ | 17% | 15% | -2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 4+ rebounds | over ↑ | 44% | 43% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 2+ rebounds | over ↑ | 85% | 81% | -4 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 14+ rebounds | over ↑ | 19% | 16% | -3 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 12+ rebounds | over ↑ | 34% | 29% | -5 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 10+ rebounds | over ↑ | 54% | 49% | -5 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 8+ rebounds | over ↑ | 75% | 69% | -6 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 6+ rebounds | over ↑ | 89% | 87% | -2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 6+ rebounds | over ↑ | 10% | 8% | -2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 4+ rebounds | over ↑ | 35% | 31% | -4 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 2+ rebounds | over ↑ | 78% | 76% | -2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 8+ rebounds | over ↑ | 25% | 20% | -5 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 6+ rebounds | over ↑ | 50% | 38% | -12 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 4+ rebounds | over ↑ | 79% | 73% | -6 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 2+ rebounds | over ↑ | 97% | 98% | +1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 8+ rebounds | over ↑ | 5% | 4% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 6+ rebounds | over ↑ | 14% | 15% | +1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 4+ rebounds | over ↑ | 39% | 41% | +2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 2+ rebounds | over ↑ | 80% | 80% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 6+ assists | over ↑ | 8% | 8% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 4+ assists | over ↑ | 30% | 28% | -2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 2+ assists | over ↑ | 75% | 71% | -4 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 6+ assists | over ↑ | 11% | 11% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 4+ assists | over ↑ | 37% | 38% | +1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Aday Mara 2+ assists | over ↑ | 78% | 77% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 8+ assists | over ↑ | 4% | 3% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 6+ assists | over ↑ | 14% | 14% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 4+ assists | over ↑ | 41% | 42% | +1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 2+ assists | over ↑ | 79% | 81% | +2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 6+ assists | over ↑ | 8% | 8% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 4+ assists | over ↑ | 30% | 27% | -3 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 2+ assists | over ↑ | 74% | 73% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 8+ assists | over ↑ | 17% | 21% | +4 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 6+ assists | over ↑ | 39% | 44% | +5 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 4+ assists | over ↑ | 69% | 74% | +5 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Nikola Topić 2+ assists | over ↑ | 93% | 95% | +2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 5+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 4+ threes | over ↑ | 13% | 13% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 3+ threes | over ↑ | 26% | 27% | +1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 2+ threes | over ↑ | 51% | 51% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Kenrich Williams 1+ threes | over ↑ | 81% | 81% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 6+ threes | over ↑ | 14% | 14% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 5+ threes | over ↑ | 24% | 23% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 4+ threes | over ↑ | 40% | 39% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 3+ threes | over ↑ | 61% | 62% | +1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Jared McCain 2+ threes | over ↑ | 81% | 80% | -1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 5+ threes | over ↑ | 12% | 14% | +2 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 4+ threes | over ↑ | 26% | 26% | +0 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 3+ threes | over ↑ | 45% | 46% | +1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 2+ threes | over ↑ | 68% | 69% | +1 | game started |
-| 12-27 00:47 | OKC @ HOU | Shai Gilgeous-Alexander (OKC, regular 15%): Active → Out | Bennett Stirtz 1+ threes | over ↑ | 90% | 89% | -1 | game started |
