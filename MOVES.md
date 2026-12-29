@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-29 06:01 PT.
+Updated 2026-12-29 06:53 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -92,18 +92,3 @@ Updated 2026-12-29 06:01 PT.
 | 12-27 07:37 | POR @ DET | Deni Avdija | 6+ assists | 12h → 6h | 61.0 → 56.0 | -5.0 | 59.3 | Market moving away from model (edge growing) |
 | 12-27 07:37 | POR @ DET | Deni Avdija | 8+ assists | 12h → 6h | 33.0 → 28.0 | -5.0 | 28.6 | Market moving toward model (edge shrinking) |
 | 12-27 07:37 | POR @ DET | Deni Avdija | 10+ rebounds | 12h → 6h | 31.0 → 26.0 | -5.0 | 28.7 | Market moving away from model (edge growing) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 2+ threes | 12h → 6h | 78.0 → 73.0 | -5.0 | 75.1 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 3+ threes | 12h → 6h | 56.0 → 50.0 | -6.0 | 52.4 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 4+ threes | 12h → 6h | 34.0 → 29.0 | -5.0 | 30.8 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 4+ assists | 12h → 6h | 68.0 → 62.0 | -6.0 | 63.2 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 2+ rebounds | 12h → 6h | 92.0 → 87.0 | -5.0 | 85.0 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 4+ rebounds | 12h → 6h | 63.0 → 52.0 | -11.0 | 52.0 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 6+ rebounds | 12h → 6h | 30.0 → 21.0 | -9.0 | 20.5 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 8+ rebounds | 12h → 6h | 12.0 → 8.0 | -4.0 | 7.7 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 15+ points | 12h → 6h | 84.0 → 77.0 | -7.0 | 75.2 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 20+ points | 12h → 6h | 62.0 → 52.0 | -10.0 | 47.7 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 25+ points | 12h → 6h | 38.0 → 28.0 | -10.0 | 27.7 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | MIL @ ORL | Tyler Herro | 30+ points | 12h → 6h | 18.0 → 13.0 | -5.0 | 13.9 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | UTAH @ SAC | Darius Acuff Jr. | 20+ points | 12h → 6h | 72.0 → 77.0 | +5.0 | 74.7 | Market moving toward model (edge shrinking) |
-| 12-27 06:38 | UTAH @ SAC | Darius Acuff Jr. | 25+ points | 12h → 6h | 50.0 → 57.0 | +7.0 | 52.3 | Market moving away from model (edge growing) |
-| 12-27 06:38 | UTAH @ SAC | Darius Acuff Jr. | 30+ points | 12h → 6h | 27.0 → 32.0 | +5.0 | 29.7 | Market moving toward model (edge shrinking) |

@@ -17278,5 +17278,40 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "KXNBAAST-26DEC29HOULAL-LALLDONCIC77-4|YES",
+  "ticker": "KXNBAAST-26DEC29HOULAL-LALLDONCIC77-4",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-29 19:30",
+  "added": "2026-12-29T14:53:43.450929+00:00",
+  "result": "Pending",
+  "row": [
+   "12/29/2026",
+   "NBA",
+   "HOU @ LAL",
+   "Assists",
+   "Luka Don\u010di\u0107 4+ Assists",
+   "Over",
+   "-900",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "5",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 12h before start (game Dec 29 7:30 PM PT). YES ask 90\u00a2 (implied 90%); model 90.8%; this side hit in 15 of last 15 games. Edge +0.8 pts. Sportsbooks agree: 90.2% no-vig across 3 books (+0.2 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.2 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed.",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC29HOULAL-LALLDONCIC77-4-YES"
+  ],
+  "book_pct": 90.2,
+  "books": 3
  }
 ]
