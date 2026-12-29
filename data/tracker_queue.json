@@ -17086,7 +17086,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-28 19:30",
   "added": "2026-12-29T02:24:06.693419+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/28/2026",
    "NBA",
@@ -17104,7 +17104,7 @@
    "",
    "",
    "",
-   "Pending",
+   "Win",
    "",
    "",
    "Kalshi API monitor (SAFEST), 1h before start (game Dec 28 7:30 PM PT). YES ask 91\u00a2 (implied 91%); model 91.4%; this side hit in 15 of last 15 games. Edge +0.4 pts. Sportsbooks agree: 91.1% no-vig across 2 books (+0.1 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.1 pts vs price): 10 contracts, $9.10 + $0.06 fee, wins $0.84. Auto-added; not placed.",
@@ -17112,6 +17112,7 @@
    "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC28MINDEN-DENJMURRAY27-2-YES"
   ],
   "book_pct": 91.1,
-  "books": 2
+  "books": 2,
+  "settled": "2026-12-29T07:53:44.064404+00:00"
  }
 ]
