@@ -1364,3 +1364,10 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-29 14:39,NBA,LAC @ IND,2026-12-29 16:00,Ivica Zubac,12+ rebounds,3h,1h,45.0,41.0,-4.0,44.7,Market moving away from model (edge growing),KXNBAREB-26DEC29LACIND-INDIZUBAC40-12
 2026-12-29 14:39,NBA,LAC @ IND,2026-12-29 16:00,Ivica Zubac,10+ rebounds,3h,1h,65.0,60.0,-5.0,64.0,Market moving away from model (edge growing),KXNBAREB-26DEC29LACIND-INDIZUBAC40-10
 2026-12-29 14:39,NBA,LAC @ IND,2026-12-29 16:00,Ivica Zubac,8+ rebounds,3h,1h,84.0,79.0,-5.0,81.9,Market moving away from model (edge growing),KXNBAREB-26DEC29LACIND-INDIZUBAC40-8
+2026-12-29 15:40,NBA,HOU @ LAL,2026-12-29 19:30,Kevin Durant,25+ points,6h,3h,28.0,33.0,5.0,32.8,Market moving toward model (edge shrinking),KXNBAPTS-26DEC29HOULAL-HOUKDURANT7-25
+2026-12-29 15:40,NBA,HOU @ LAL,2026-12-29 19:30,Kevin Durant,20+ points,6h,3h,55.0,60.0,5.0,60.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC29HOULAL-HOUKDURANT7-20
+2026-12-29 15:40,NBA,HOU @ LAL,2026-12-29 19:30,Kevin Durant,6+ rebounds,6h,3h,27.0,32.0,5.0,32.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC29HOULAL-HOUKDURANT7-6
+2026-12-29 15:40,NBA,HOU @ LAL,2026-12-29 19:30,Kevin Durant,4+ rebounds,6h,3h,60.0,64.0,4.0,60.8,Market moving away from model (edge growing),KXNBAREB-26DEC29HOULAL-HOUKDURANT7-4
+2026-12-29 15:40,NBA,HOU @ LAL,2026-12-29 19:30,Austin Reaves,8+ assists,6h,3h,24.0,19.0,-5.0,20.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC29HOULAL-LALAREAVES15-8
+2026-12-29 15:40,NBA,HOU @ LAL,2026-12-29 19:30,Austin Reaves,6+ assists,6h,3h,51.0,44.0,-7.0,47.5,Market moving toward model (edge shrinking),KXNBAAST-26DEC29HOULAL-LALAREAVES15-6
+2026-12-29 15:40,NBA,HOU @ LAL,2026-12-29 19:30,Austin Reaves,4+ assists,6h,3h,80.0,76.0,-4.0,78.6,Market moving away from model (edge growing),KXNBAAST-26DEC29HOULAL-LALAREAVES15-4

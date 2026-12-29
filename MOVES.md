@@ -1,8 +1,15 @@
 # Line moves (last 48h)
-Updated 2026-12-29 14:39 PT.
+Updated 2026-12-29 15:40 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-29 15:40 | HOU @ LAL | Austin Reaves | 4+ assists | 6h → 3h | 80.0 → 76.0 | -4.0 | 78.6 | Market moving away from model (edge growing) |
+| 12-29 15:40 | HOU @ LAL | Austin Reaves | 6+ assists | 6h → 3h | 51.0 → 44.0 | -7.0 | 47.5 | Market moving toward model (edge shrinking) |
+| 12-29 15:40 | HOU @ LAL | Austin Reaves | 8+ assists | 6h → 3h | 24.0 → 19.0 | -5.0 | 20.9 | Market moving toward model (edge shrinking) |
+| 12-29 15:40 | HOU @ LAL | Kevin Durant | 4+ rebounds | 6h → 3h | 60.0 → 64.0 | +4.0 | 60.8 | Market moving away from model (edge growing) |
+| 12-29 15:40 | HOU @ LAL | Kevin Durant | 6+ rebounds | 6h → 3h | 27.0 → 32.0 | +5.0 | 32.6 | Market moving toward model (edge shrinking) |
+| 12-29 15:40 | HOU @ LAL | Kevin Durant | 20+ points | 6h → 3h | 55.0 → 60.0 | +5.0 | 60.1 | Market moving toward model (edge shrinking) |
+| 12-29 15:40 | HOU @ LAL | Kevin Durant | 25+ points | 6h → 3h | 28.0 → 33.0 | +5.0 | 32.8 | Market moving toward model (edge shrinking) |
 | 12-29 14:39 | LAC @ IND | Ivica Zubac | 8+ rebounds | 3h → 1h | 84.0 → 79.0 | -5.0 | 81.9 | Market moving away from model (edge growing) |
 | 12-29 14:39 | LAC @ IND | Ivica Zubac | 10+ rebounds | 3h → 1h | 65.0 → 60.0 | -5.0 | 64.0 | Market moving away from model (edge growing) |
 | 12-29 14:39 | LAC @ IND | Ivica Zubac | 12+ rebounds | 3h → 1h | 45.0 → 41.0 | -4.0 | 44.7 | Market moving away from model (edge growing) |
