@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-29 04:57 PT.
+Updated 2026-12-29 06:01 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -107,4 +107,3 @@ Updated 2026-12-29 04:57 PT.
 | 12-27 06:38 | UTAH @ SAC | Darius Acuff Jr. | 20+ points | 12h → 6h | 72.0 → 77.0 | +5.0 | 74.7 | Market moving toward model (edge shrinking) |
 | 12-27 06:38 | UTAH @ SAC | Darius Acuff Jr. | 25+ points | 12h → 6h | 50.0 → 57.0 | +7.0 | 52.3 | Market moving away from model (edge growing) |
 | 12-27 06:38 | UTAH @ SAC | Darius Acuff Jr. | 30+ points | 12h → 6h | 27.0 → 32.0 | +5.0 | 29.7 | Market moving toward model (edge shrinking) |
-| 12-27 05:49 | CLE @ BAL | Zay Flowers | 3+ receptions | 6h → 3h | 93.0 → 89.0 | -4.0 | 87.8 | Market moving toward model (edge shrinking) |

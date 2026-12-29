@@ -17235,5 +17235,48 @@
    "side": "over",
    "stat": "shotsTotal"
   }
+ },
+ {
+  "key": "sog|VGK @ CHI|2026-12-29 17:00|williamkarlsson|0.5|over",
+  "ticker": null,
+  "side": "over",
+  "kind": "SAFEST",
+  "source": "book",
+  "start_pt": "2026-12-29 17:00",
+  "added": "2026-12-29T14:01:33.336277+00:00",
+  "result": "Pending",
+  "row": [
+   "12/29/2026",
+   "NHL",
+   "VGK @ CHI",
+   "Shots on Goal",
+   "William Karlsson Over 0.5 Shots on Goal",
+   "Over",
+   "-900",
+   "Sportsbook API",
+   "Book-Backed",
+   "",
+   "4",
+   "Not Placed",
+   "DK",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Sportsbook API (SAFEST, shots on goal; not on Kalshi), 12h before start (game Dec 29 5:00 PM PT). DK -900 (implied 90.0%); books no-vig 87.2% across 4 books; model 91.5%; this side hit in 15 of last 15 games. Price is +2.8 pts vs no-vig fair (book margin). Stake 0.5u ($5) sized by edge, wins $0.56. Auto-added; not placed.",
+   "INDOOR",
+   "https://sportsbook.draftkings.com/event/35254668?outcomes=0QA400502909%232419207281_13L42133Q11360344399Q20"
+  ],
+  "book_pct": 87.2,
+  "books": 4,
+  "grade": {
+   "league": "NHL",
+   "player": "William Karlsson",
+   "line": 0.5,
+   "side": "over",
+   "stat": "shotsTotal"
+  }
  }
 ]

@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-29 04:57 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-29 06:01 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -7,32 +7,47 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | Start (PT) | Snap | Game | Player | Prop | Side | Kalshi | Odds | Model | Edge | Hit rate | Proj avg | Defense vs position | Weather | Injury |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 12-29 16:00 | 12h | LAC @ IND | Andrew Nembhard | 15+ points | NO (under) | 55.0% | -122 | 63.2% | **+8.2** | 86.7% of 15 | 9.49 | LAC allows 107% of avg to G | Indoor | Active |
+| 12-29 17:00 | 12h | SJ @ CGY | Will Smith | 1+ goals | YES (over) | 30.0% | +233 | 37.7% | **+7.7** | 60.0% of 15 |  | 1.095 | Indoor | Active |
 | 12-29 16:00 | 12h | ORL @ CHA | Desmond Bane | 4+ rebounds | NO (under) | 49.0% | +104 | 56.2% | **+7.2** | 80.0% of 15 | 3.02 | CHA allows 105% of avg to G | Indoor | Active |
 | 12-29 17:00 | 12h | SA @ MEM | Victor Wembanyama | 12+ rebounds | YES (over) | 48.0% | +108 | 55.2% | **+7.2** | 80.0% of 15 | 14.15 | MEM allows 115% of avg to F | Indoor | Day-To-Day |
+| 12-29 17:00 | 12h | SJ @ CGY | Macklin Celebrini | 1+ assists | YES (over) | 56.0% | -127 | 62.8% | **+6.8** | 86.7% of 15 |  | 1.095 | Indoor | Active |
 | 12-29 16:00 | 12h | CAR @ PIT | Rutger McGroarty | 1+ goals | YES (over) | 14.0% | +614 | 20.6% | **+6.6** | 40.0% of 15 |  | 0.85 | Indoor | Active |
+| 12-29 19:00 | 12h | BKN @ POR | Deni Avdija | 10+ rebounds | YES (over) | 28.0% | +257 | 34.6% | **+6.6** | 33.3% of 15 | 9.39 | BKN allows 104% of avg to F | Indoor | Active (out: Damian Lillard) |
+| 12-29 19:00 | 12h | PHI @ SAC | Tyrese Maxey | 1+ threes | NO (under) | 10.0% | +900 | 16.3% | **+6.3** | 33.3% of 15 | 1.6 | SAC allows 82% of avg to G | Indoor | Active |
+| 12-29 17:00 | 12h | SJ @ CGY | Macklin Celebrini | 2+ points | YES (over) | 37.0% | +170 | 43.2% | **+6.2** | 60.0% of 15 |  | 1.095 | Indoor | Active |
 | 12-29 16:00 | 12h | ORL @ CHA | Desmond Bane | 4+ threes | YES (over) | 45.0% | +122 | 51.0% | **+6.0** | 66.7% of 15 | 4.09 | CHA allows 94% of avg to G | Indoor | Active |
 | 12-29 16:00 | 12h | NSH @ TB | Jonathan Marchessault | 1+ assists | NO (under) | 70.0% | -233 | 75.9% | **+5.9** | 93.3% of 15 |  | 0.985 | Indoor | Active |
 | 12-29 17:00 | 12h | SA @ MEM | Stephon Castle | 2+ threes | YES (over) | 60.0% | -150 | 65.6% | **+5.6** | 80.0% of 15 | 2.51 | MEM allows 99% of avg to G | Indoor | Active |
 | 12-29 16:00 | 12h | CAR @ PIT | Jackson Blake | 1+ points | YES (over) | 59.0% | -144 | 64.5% | **+5.5** | 86.7% of 15 |  | 1.092 | Indoor | Active |
+| 12-29 17:00 | 12h | SJ @ CGY | Ivar Stenberg | 1+ points | YES (over) | 58.0% | -138 | 63.5% | **+5.5** | 86.7% of 15 |  | 1.095 | Indoor | Active |
 | 12-29 16:00 | 12h | DAL @ OTT | Wyatt Johnston | 2+ points | YES (over) | 25.0% | +300 | 30.4% | **+5.4** | 46.7% of 15 |  | 0.894 | Indoor | Active |
 | 12-29 17:00 | 12h | SA @ MEM | Victor Wembanyama | 2+ assists | NO (under) | 27.0% | +270 | 32.1% | **+5.1** | 46.7% of 15 | 2.2 | MEM allows 98% of avg to F | Indoor | Day-To-Day |
 | 12-29 16:00 | 12h | DAL @ OTT | Michael Amadio | 1+ goals | YES (over) | 18.0% | +456 | 23.1% | **+5.1** | 40.0% of 15 |  | 0.89 | Indoor | Active |
 | 12-29 16:00 | 12h | CAR @ PIT | Jackson Blake | 1+ goals | YES (over) | 32.0% | +212 | 37.1% | **+5.1** | 53.3% of 15 |  | 1.092 | Indoor | Active |
+| 12-29 19:00 | 12h | BKN @ POR | Deni Avdija | 6+ assists | YES (over) | 50.0% | -100 | 55.1% | **+5.1** | 66.7% of 15 | 6.77 | BKN allows 102% of avg to F | Indoor | Active (out: Damian Lillard) |
 | 12-29 16:00 | 12h | ORL @ CHA | Brandon Miller | 3+ threes | NO (under) | 44.0% | +127 | 49.0% | **+5.0** | 66.7% of 15 | 2.44 | ORL allows 97% of avg to F | Indoor | Active |
 | 12-29 17:00 | 12h | MIL @ OKC | Kel'el Ware | 2+ assists | YES (over) | 47.0% | +113 | 52.0% | **+5.0** | 66.7% of 15 | 2.05 | OKC allows 102% of avg to C | Indoor | Active |
 | 12-29 16:00 | 12h | NSH @ TB | Roman Josi | 1+ goals | YES (over) | 17.0% | +488 | 22.0% | **+5.0** | 33.3% of 15 |  | 0.985 | Indoor | Active |
 | 12-29 16:00 | 12h | CAR @ PIT | Seth Jarvis | 1+ points | YES (over) | 55.0% | -122 | 59.9% | **+4.9** | 73.3% of 15 |  | 1.092 | Indoor | Active |
+| 12-29 19:00 | 12h | BKN @ POR | Julius Randle | 2+ threes | YES (over) | 48.0% | +108 | 52.8% | **+4.8** | 66.7% of 15 | 1.9 | POR allows 100% of avg to F | Indoor | Active |
+| 12-29 17:00 | 12h | SJ @ CGY | Will Smith | 1+ points | YES (over) | 56.0% | -127 | 60.8% | **+4.8** | 80.0% of 15 |  | 1.095 | Indoor | Active |
 | 12-29 17:00 | 12h | MIA @ DAL | Cooper Flagg | 6+ rebounds | YES (over) | 70.0% | -233 | 74.7% | **+4.7** | 93.3% of 15 | 8.01 | MIA allows 121% of avg to F | Indoor | Active |
 | 12-29 17:00 | 12h | SA @ MEM | Cedric Coward | 4+ threes | YES (over) | 24.0% | +317 | 28.6% | **+4.6** | 40.0% of 15 | 2.51 | SA allows 63% of avg to F | Indoor | Active |
 | 12-29 16:00 | 12h | CAR @ PIT | Nikolaj Ehlers | 1+ assists | YES (over) | 39.0% | +156 | 43.6% | **+4.6** | 53.3% of 15 |  | 1.092 | Indoor | Active |
 | 12-29 17:00 | 12h | MIL @ OKC | Isaiah Hartenstein | 12+ rebounds | YES (over) | 46.0% | +117 | 50.4% | **+4.4** | 53.3% of 15 | 13.11 | MIL allows 121% of avg to C | Indoor | Active |
+| 12-29 17:00 | 12h | SJ @ CGY | Ivar Stenberg | 1+ assists | YES (over) | 37.0% | +170 | 41.4% | **+4.4** | 53.3% of 15 |  | 1.095 | Indoor | Active |
 | 12-29 17:00 | 12h | SA @ MEM | Victor Wembanyama | 2+ threes | YES (over) | 59.0% | -144 | 63.3% | **+4.3** | 80.0% of 15 | 2.16 | MEM allows 90% of avg to F | Indoor | Day-To-Day |
 | 12-29 17:00 | 12h | MIA @ DAL | Davion Mitchell | 8+ assists | YES (over) | 53.0% | -113 | 57.3% | **+4.3** | 73.3% of 15 | 7.31 | DAL allows 81% of avg to G | Indoor | Active |
 | 12-29 16:00 | 12h | DET @ NYR | Andrew Copp | 1+ goals | YES (over) | 19.0% | +426 | 23.3% | **+4.3** | 33.3% of 15 |  | 0.985 | Indoor | Active |
 | 12-29 17:00 | 12h | SA @ MEM | Victor Wembanyama | 40+ points | YES (over) | 14.0% | +614 | 18.2% | **+4.2** | 40.0% of 15 | 33.07 | MEM allows 91% of avg to F | Indoor | Day-To-Day |
 | 12-29 17:00 | 12h | MIA @ DAL | Davion Mitchell | 2+ threes | NO (under) | 50.0% | -100 | 54.2% | **+4.2** | 73.3% of 15 | 1.33 | DAL allows 112% of avg to G | Indoor | Active |
+| 12-29 19:00 | 12h | PHI @ SAC | Joel Embiid | 2+ assists | NO (under) | 12.0% | +733 | 16.2% | **+4.2** | 26.7% of 15 | 4.28 | SAC allows 102% of avg to C | Indoor | Day-To-Day |
+| 12-29 19:00 | 12h | BKN @ POR | Deni Avdija | 1+ threes | NO (under) | 20.0% | +400 | 24.2% | **+4.2** | 40.0% of 15 | 1.38 | BKN allows 74% of avg to F | Indoor | Active (out: Damian Lillard) |
 | 12-29 16:00 | 12h | CAR @ PIT | Erik Karlsson | 1+ assists | YES (over) | 42.0% | +138 | 46.1% | **+4.1** | 66.7% of 15 |  | 0.85 | Indoor | Active |
+| 12-29 17:00 | 12h | VGK @ CHI | William Karlsson | 1+ goals | YES (over) | 25.0% | +300 | 29.1% | **+4.1** | 33.3% of 15 |  | 1.14 | Indoor | Active |
+| 12-29 17:00 | 12h | SJ @ CGY | Ivar Stenberg | 1+ goals | YES (over) | 29.0% | +245 | 33.1% | **+4.1** | 46.7% of 15 |  | 1.095 | Indoor | Active |
 | 12-29 16:00 | 12h | CAR @ PIT | Seth Jarvis | 1+ assists | YES (over) | 38.0% | +163 | 41.9% | **+3.9** | 53.3% of 15 |  | 1.092 | Indoor | Active |
+| 12-29 19:00 | 12h | BKN @ POR | Donovan Clingan | 1+ threes | NO (under) | 46.0% | +117 | 49.9% | **+3.9** | 66.7% of 15 | 0.35 | BKN allows 57% of avg to C | Indoor | Day-To-Day (out: Damian Lillard) |
 | 12-29 17:00 | 12h | SA @ MEM | Dylan Harper | 6+ rebounds | NO (under) | 61.0% | -156 | 64.8% | **+3.8** | 80.0% of 15 | 4.43 | MEM allows 86% of avg to G | Indoor | Active |
 | 12-29 16:00 | 12h | CBJ @ MTL | Charlie Coyle | 1+ goals | YES (over) | 24.0% | +317 | 27.8% | **+3.8** | 40.0% of 15 |  | 0.955 | Indoor | Active |
 | 12-29 16:00 | 12h | CAR @ PIT | Nikolaj Ehlers | 1+ points | YES (over) | 52.0% | -108 | 55.8% | **+3.8** | 66.7% of 15 |  | 1.092 | Indoor | Active |
@@ -45,6 +60,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-29 17:00 | 12h | MIA @ DAL | Cooper Flagg | 35+ points | YES (over) | 31.0% | +223 | 34.5% | **+3.5** | 40.0% of 15 | 33.31 | MIA allows 115% of avg to F | Indoor | Active |
 | 12-29 16:00 | 12h | NSH @ TB | Steven Stamkos | 1+ assists | YES (over) | 35.0% | +186 | 38.5% | **+3.5** | 46.7% of 15 |  | 0.985 | Indoor | Active |
 | 12-29 16:00 | 12h | DET @ NYR | Lucas Raymond | 2+ points | YES (over) | 23.0% | +335 | 26.5% | **+3.5** | 40.0% of 15 |  | 0.985 | Indoor | Active |
+| 12-29 19:00 | 12h | PHI @ SAC | Domantas Sabonis | 20+ points | YES (over) | 21.0% | +376 | 24.5% | **+3.5** | 40.0% of 15 | 15.24 | PHI allows 93% of avg to F | Indoor | Active |
 | 12-29 16:00 | 12h | DAL @ OTT | Tim Stutzle | 1+ assists | NO (under) | 60.0% | -150 | 63.4% | **+3.4** | 73.3% of 15 |  | 0.89 | Indoor | Active |
 | 12-29 17:00 | 12h | MIL @ OKC | Shai Gilgeous-Alexander | 8+ assists | YES (over) | 21.0% | +376 | 24.2% | **+3.2** | 26.7% of 15 | 6.07 | MIL allows 98% of avg to G | Indoor | Active |
 | 12-29 16:00 | 12h | CBJ @ MTL | Oliver Kapanen | 1+ goals | YES (over) | 20.0% | +400 | 23.2% | **+3.2** | 33.3% of 15 |  | 1.042 | Indoor | Active |

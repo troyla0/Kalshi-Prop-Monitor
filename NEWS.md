@@ -1,303 +1,399 @@
 # Injury news vs line moves
 
-Updated 2026-12-29 04:57 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-29 06:01 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 30+ points | over ↑ | 10% | 10% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 5+ points | over ↓ | 50% | 50% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 15+ points | over ↓ | 3% | 3% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 10+ points | over ↓ | 14% | 14% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 25+ points | over ↑ | 21% | 21% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 20+ points | over ↑ | 45% | 45% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 15+ points | over ↑ | 72% | 72% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 10+ points | over ↑ | 90% | 90% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 5+ points | over ↓ | 70% | 70% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 15+ points | over ↓ | 11% | 11% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 10+ points | over ↓ | 32% | 32% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 25+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 20+ points | over ↓ | 24% | 24% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 15+ points | over ↓ | 49% | 49% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 10+ points | over ↓ | 78% | 78% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 20+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 15+ points | over ↓ | 25% | 25% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 10+ points | over ↓ | 57% | 57% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 30+ points | over ↓ | 16% | 16% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 25+ points | over ↓ | 34% | 34% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 20+ points | over ↓ | 58% | 58% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 15+ points | over ↓ | 81% | 81% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 8+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 6+ rebounds | over ↓ | 43% | 43% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 4+ rebounds | over ↓ | 70% | 70% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 8+ rebounds | over ↑ | 56% | 56% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 6+ rebounds | over ↑ | 79% | 79% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ rebounds | over ↑ | 94% | 94% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 12+ rebounds | over ↑ | 17% | 17% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 10+ rebounds | over ↑ | 33% | 33% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 8+ rebounds | over ↓ | 4% | 4% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 6+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 4+ rebounds | over ↓ | 40% | 40% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 2+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 8+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 6+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ rebounds | over ↓ | 43% | 43% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ rebounds | over ↓ | 82% | 82% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 6+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ rebounds | over ↓ | 32% | 32% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ rebounds | over ↓ | 74% | 74% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 8+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 6+ rebounds | over ↓ | 38% | 38% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ rebounds | over ↓ | 70% | 70% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ rebounds | over ↓ | 93% | 93% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 8+ assists | over ↓ | 13% | 13% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 6+ assists | over ↓ | 34% | 34% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ assists | over ↓ | 67% | 67% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ assists | over ↓ | 92% | 92% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 6+ assists | over ↑ | 7% | 7% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ assists | over ↑ | 29% | 29% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 2+ assists | over ↑ | 73% | 73% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 6+ assists | over ↓ | 11% | 11% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ assists | over ↓ | 39% | 39% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ assists | over ↓ | 80% | 80% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 8+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 6+ assists | over ↓ | 14% | 14% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ assists | over ↓ | 42% | 42% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ assists | over ↓ | 82% | 82% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 4+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 3+ threes | over ↓ | 23% | 23% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 2+ threes | over ↓ | 46% | 46% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 1+ threes | over ↓ | 76% | 76% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 5+ threes | over ↑ | 12% | 12% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ threes | over ↑ | 25% | 25% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 3+ threes | over ↑ | 45% | 45% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 2+ threes | over ↑ | 69% | 69% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 1+ threes | over ↑ | 90% | 90% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 5+ threes | over ↓ | 18% | 18% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ threes | over ↓ | 34% | 34% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 3+ threes | over ↓ | 53% | 53% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ threes | over ↓ | 76% | 76% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 1+ threes | over ↓ | 92% | 92% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ threes | over ↓ | 6% | 6% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 3+ threes | over ↓ | 17% | 17% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ threes | over ↓ | 38% | 38% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 1+ threes | over ↓ | 71% | 71% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 5+ threes | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ threes | over ↓ | 36% | 36% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 3+ threes | over ↓ | 58% | 58% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ threes | over ↓ | 79% | 79% | +0 | just seen |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 1+ threes | over ↓ | 94% | 94% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 20+ points | over ↓ | 16% | 16% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 15+ points | over ↓ | 37% | 37% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 10+ points | over ↓ | 66% | 66% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 25+ points | over ↓ | 8% | 8% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 30+ points | over ↑ | 19% | 19% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 25+ points | over ↑ | 39% | 39% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 20+ points | over ↑ | 65% | 65% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 15+ points | over ↑ | 86% | 86% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 25+ points | over ↓ | 7% | 7% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 20+ points | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 15+ points | over ↓ | 46% | 46% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 10+ points | over ↓ | 76% | 76% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 20+ points | over ↓ | 18% | 18% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 15+ points | over ↓ | 45% | 45% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 10+ points | over ↓ | 78% | 78% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 25+ points | over ↓ | 13% | 13% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 20+ points | over ↓ | 31% | 31% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 15+ points | over ↓ | 59% | 59% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 10+ points | over ↓ | 84% | 84% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 20+ points | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 15+ points | over ↓ | 47% | 47% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 10+ points | over ↓ | 76% | 76% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 8+ rebounds | over ↓ | 13% | 13% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 6+ rebounds | over ↓ | 33% | 33% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 4+ rebounds | over ↓ | 61% | 61% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 6+ rebounds | over ↓ | 10% | 10% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ rebounds | over ↓ | 35% | 35% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 2+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 14+ rebounds | over ↓ | 28% | 28% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 12+ rebounds | over ↓ | 45% | 45% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 10+ rebounds | over ↓ | 65% | 65% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 8+ rebounds | over ↓ | 82% | 82% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 6+ rebounds | over ↓ | 94% | 94% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 8+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 6+ rebounds | over ↓ | 33% | 33% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 4+ rebounds | over ↓ | 66% | 66% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 2+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 8+ rebounds | over ↓ | 7% | 7% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 6+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 4+ rebounds | over ↓ | 55% | 55% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 2+ rebounds | over ↓ | 87% | 87% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 8+ rebounds | over ↑ | 24% | 24% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 6+ rebounds | over ↑ | 48% | 48% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ rebounds | over ↑ | 78% | 78% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ rebounds | over ↑ | 98% | 98% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 12+ assists | over ↓ | 15% | 15% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 10+ assists | over ↓ | 34% | 34% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 8+ assists | over ↓ | 58% | 58% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 6+ assists | over ↓ | 81% | 81% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ assists | over ↓ | 94% | 94% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 6+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 4+ assists | over ↓ | 19% | 19% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 2+ assists | over ↓ | 60% | 60% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 6+ assists | over ↓ | 6% | 6% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 4+ assists | over ↓ | 25% | 25% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 2+ assists | over ↓ | 69% | 69% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 8+ assists | over ↑ | 5% | 5% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 6+ assists | over ↑ | 15% | 15% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ assists | over ↑ | 44% | 44% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ assists | over ↑ | 86% | 86% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 5+ threes | over ↑ | 7% | 7% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ threes | over ↑ | 15% | 15% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 3+ threes | over ↑ | 32% | 32% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ threes | over ↑ | 58% | 58% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 1+ threes | over ↑ | 85% | 85% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 4+ threes | over ↓ | 12% | 12% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 3+ threes | over ↓ | 27% | 27% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 2+ threes | over ↓ | 51% | 51% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 5+ threes | over ↓ | 13% | 13% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 4+ threes | over ↓ | 25% | 25% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 3+ threes | over ↓ | 44% | 44% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 2+ threes | over ↓ | 69% | 69% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 1+ threes | over ↓ | 89% | 89% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ threes | over ↓ | 13% | 13% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 3+ threes | over ↓ | 29% | 29% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 2+ threes | over ↓ | 53% | 53% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 20+ points | over ↓ | 16% | 16% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 15+ points | over ↓ | 37% | 37% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 10+ points | over ↓ | 66% | 66% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 25+ points | over ↓ | 8% | 8% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 30+ points | over ↓ | 19% | 19% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 25+ points | over ↓ | 39% | 39% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 20+ points | over ↓ | 65% | 65% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 15+ points | over ↓ | 86% | 86% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 25+ points | over ↓ | 7% | 7% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 20+ points | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 15+ points | over ↓ | 46% | 46% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 10+ points | over ↓ | 76% | 76% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 20+ points | over ↓ | 18% | 18% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 15+ points | over ↓ | 45% | 45% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 10+ points | over ↓ | 78% | 78% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 20+ points | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 15+ points | over ↓ | 47% | 47% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 10+ points | over ↓ | 76% | 76% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 8+ rebounds | over ↓ | 13% | 13% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 6+ rebounds | over ↓ | 33% | 33% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 4+ rebounds | over ↓ | 61% | 61% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 6+ rebounds | over ↓ | 10% | 10% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ rebounds | over ↓ | 35% | 35% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 2+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 14+ rebounds | over ↓ | 28% | 28% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 12+ rebounds | over ↓ | 45% | 45% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 10+ rebounds | over ↓ | 65% | 65% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 8+ rebounds | over ↓ | 82% | 82% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 6+ rebounds | over ↓ | 94% | 94% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 8+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 6+ rebounds | over ↓ | 33% | 33% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 4+ rebounds | over ↓ | 66% | 66% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 2+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 8+ rebounds | over ↓ | 24% | 24% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 6+ rebounds | over ↓ | 48% | 48% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ rebounds | over ↓ | 78% | 78% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ rebounds | over ↓ | 98% | 98% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 12+ assists | over ↓ | 15% | 15% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 10+ assists | over ↓ | 34% | 34% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 8+ assists | over ↓ | 58% | 58% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 6+ assists | over ↓ | 81% | 81% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ assists | over ↓ | 94% | 94% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 6+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 4+ assists | over ↓ | 19% | 19% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 2+ assists | over ↓ | 60% | 60% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 8+ assists | over ↓ | 5% | 5% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 6+ assists | over ↓ | 15% | 15% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ assists | over ↓ | 44% | 44% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ assists | over ↓ | 86% | 86% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ threes | over ↓ | 15% | 15% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 3+ threes | over ↓ | 32% | 32% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ threes | over ↓ | 58% | 58% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 1+ threes | over ↓ | 85% | 85% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 4+ threes | over ↓ | 12% | 12% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 3+ threes | over ↓ | 27% | 27% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 2+ threes | over ↓ | 51% | 51% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ threes | over ↓ | 13% | 13% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 3+ threes | over ↓ | 29% | 29% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 2+ threes | over ↓ | 53% | 53% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 20+ points | over ↓ | 17% | 17% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 15+ points | over ↓ | 40% | 40% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 10+ points | over ↓ | 72% | 72% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 25+ points | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 20+ points | over ↓ | 43% | 43% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 15+ points | over ↓ | 69% | 69% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 10+ points | over ↓ | 88% | 88% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 20+ points | over ↓ | 12% | 12% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 15+ points | over ↓ | 31% | 31% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 10+ points | over ↓ | 61% | 61% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 6+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 2+ rebounds | over ↓ | 62% | 62% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 8+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 36% | 36% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 4+ rebounds | over ↓ | 66% | 66% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 2+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 8+ rebounds | over ↓ | 24% | 24% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 6+ rebounds | over ↓ | 47% | 47% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 8+ assists | over ↓ | 36% | 36% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 6+ assists | over ↓ | 64% | 64% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ assists | over ↓ | 87% | 87% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 10+ assists | over ↓ | 16% | 16% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 6+ assists | over ↓ | 12% | 12% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 37% | 37% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ assists | over ↓ | 78% | 78% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 5+ threes | over ↓ | 2% | 2% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ threes | over ↓ | 6% | 6% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 3+ threes | over ↓ | 15% | 15% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ threes | over ↓ | 37% | 37% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 1+ threes | over ↓ | 70% | 70% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 5+ threes | over ↓ | 11% | 11% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ threes | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 3+ threes | over ↓ | 39% | 39% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 2+ threes | over ↓ | 64% | 64% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 1+ threes | over ↓ | 88% | 88% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 14% | 14% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 28% | 28% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 2+ threes | over ↓ | 53% | 53% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 1+ threes | over ↓ | 82% | 82% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 25+ points | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 20+ points | over ↓ | 43% | 43% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 15+ points | over ↓ | 69% | 69% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 10+ points | over ↓ | 88% | 88% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 6+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 2+ rebounds | over ↓ | 62% | 62% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 8+ assists | over ↓ | 36% | 36% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 6+ assists | over ↓ | 64% | 64% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ assists | over ↓ | 87% | 87% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 10+ assists | over ↓ | 16% | 16% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 5+ threes | over ↓ | 11% | 11% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ threes | over ↓ | 20% | 20% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 3+ threes | over ↓ | 39% | 39% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 2+ threes | over ↓ | 64% | 64% | +0 | just seen |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 1+ threes | over ↓ | 88% | 88% | +0 | just seen |
-| 12-29 04:57 | DET @ NYR | Michael Brandsegg-Nygård (DET, prop): Active → Day-To-Day | Michael Brandsegg-Nygård 2+ goals | over ↓ | 3% | 3% | +0 | just seen |
-| 12-29 04:57 | DET @ NYR | Michael Brandsegg-Nygård (DET, prop): Active → Day-To-Day | Michael Brandsegg-Nygård 1+ goals | over ↓ | 18% | 18% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 5+ points | over ↓ | 85% | 85% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 20+ points | over ↓ | 5% | 5% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 15+ points | over ↓ | 19% | 19% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 10+ points | over ↓ | 49% | 49% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 25+ points | over ↓ | 19% | 19% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 20+ points | over ↓ | 41% | 41% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 15+ points | over ↓ | 68% | 68% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 10+ points | over ↓ | 90% | 90% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 5+ points | over ↓ | 85% | 85% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 20+ points | over ↓ | 4% | 4% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 15+ points | over ↓ | 16% | 16% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 10+ points | over ↓ | 49% | 49% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 5+ points | over ↓ | 80% | 80% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 15+ points | over ↓ | 17% | 17% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 10+ points | over ↓ | 46% | 46% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 20+ points | over ↓ | 15% | 15% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 15+ points | over ↓ | 40% | 40% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 10+ points | over ↓ | 72% | 72% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 6+ rebounds | over ↓ | 4% | 4% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 4+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 2+ rebounds | over ↓ | 62% | 62% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 8+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 6+ rebounds | over ↓ | 32% | 32% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 4+ rebounds | over ↓ | 63% | 63% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 2+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 8+ rebounds | over ↓ | 3% | 3% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 6+ rebounds | over ↓ | 13% | 13% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 4+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 2+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 8+ rebounds | over ↓ | 84% | 84% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 16+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 14+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 12+ rebounds | over ↓ | 46% | 46% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 10+ rebounds | over ↓ | 67% | 67% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 8+ rebounds | over ↓ | 56% | 56% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 6+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 4+ rebounds | over ↓ | 92% | 92% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 12+ rebounds | over ↓ | 18% | 18% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 10+ rebounds | over ↓ | 34% | 34% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 6+ assists | over ↓ | 4% | 4% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 4+ assists | over ↓ | 20% | 20% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 2+ assists | over ↓ | 62% | 62% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 4+ assists | over ↓ | 17% | 17% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 2+ assists | over ↓ | 59% | 59% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 8+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 6+ assists | over ↓ | 17% | 17% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 4+ assists | over ↓ | 48% | 48% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 2+ assists | over ↓ | 84% | 84% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 6+ assists | over ↓ | 6% | 6% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 4+ assists | over ↓ | 25% | 25% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 2+ assists | over ↓ | 66% | 66% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 6+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 4+ assists | over ↓ | 26% | 26% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 2+ assists | over ↓ | 69% | 69% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 4+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 3+ threes | over ↓ | 23% | 23% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 2+ threes | over ↓ | 47% | 47% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 1+ threes | over ↓ | 77% | 77% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 5+ threes | over ↓ | 21% | 21% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 4+ threes | over ↓ | 39% | 39% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 3+ threes | over ↓ | 57% | 57% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 2+ threes | over ↓ | 79% | 79% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 1+ threes | over ↓ | 94% | 94% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 5+ threes | over ↓ | 8% | 8% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 4+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 3+ threes | over ↓ | 33% | 33% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 2+ threes | over ↓ | 57% | 57% | +0 | just seen |
+| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 1+ threes | over ↓ | 83% | 83% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 20+ points | over ↓ | 90% | 90% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 14% | 14% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 31% | 31% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 53% | 53% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 74% | 74% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 30% | 30% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 48% | 48% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 70% | 70% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 8% | 8% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 30% | 30% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 73% | 73% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 35% | 35% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 59% | 59% | +0 | just seen |
+| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 85% | 85% | +0 | just seen |
+| 12-29 06:01 | VGK @ CHI | Teuvo Teravainen (CHI, prop): Active → Day-To-Day | Teuvo Teravainen 2+ goals | over ↓ | 2% | 2% | +0 | just seen |
+| 12-29 06:01 | VGK @ CHI | Teuvo Teravainen (CHI, prop): Active → Day-To-Day | Teuvo Teravainen 1+ goals | over ↓ | 14% | 14% | +0 | just seen |
+| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 2+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 1+ points | over ↓ | 42% | 42% | +0 | just seen |
+| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 2+ goals | over ↓ | 1% | 1% | +0 | just seen |
+| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 1+ goals | over ↓ | 10% | 10% | +0 | just seen |
+| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 2+ assists | over ↓ | 9% | 9% | +0 | just seen |
+| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 1+ assists | over ↓ | 35% | 35% | +0 | just seen |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 30+ points | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 5+ points | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 15+ points | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 10+ points | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 25+ points | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 20+ points | over ↑ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 15+ points | over ↑ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 10+ points | over ↑ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 5+ points | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 15+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 10+ points | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 25+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 20+ points | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 15+ points | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 10+ points | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 20+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 15+ points | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 10+ points | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 30+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 25+ points | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 20+ points | over ↓ | 58% | 60% | +2 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 15+ points | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 8+ rebounds | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 6+ rebounds | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 4+ rebounds | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 8+ rebounds | over ↑ | 56% | 56% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 6+ rebounds | over ↑ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ rebounds | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 12+ rebounds | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 10+ rebounds | over ↑ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 8+ rebounds | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 6+ rebounds | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 4+ rebounds | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 2+ rebounds | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 8+ rebounds | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 6+ rebounds | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ rebounds | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 6+ rebounds | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ rebounds | over ↓ | 32% | 31% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ rebounds | over ↓ | 74% | 74% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 8+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 6+ rebounds | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ rebounds | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 8+ assists | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 6+ assists | over ↓ | 34% | 36% | +2 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ assists | over ↓ | 67% | 70% | +3 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ assists | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 6+ assists | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ assists | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 2+ assists | over ↑ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 6+ assists | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ assists | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ assists | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 8+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 6+ assists | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ assists | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ assists | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 3+ threes | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 2+ threes | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 1+ threes | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 5+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ threes | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 3+ threes | over ↑ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 2+ threes | over ↑ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 1+ threes | over ↑ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 5+ threes | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ threes | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 3+ threes | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ threes | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 1+ threes | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 5+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 3+ threes | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ threes | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 1+ threes | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 5+ threes | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ threes | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 3+ threes | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ threes | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 1+ threes | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 20+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 15+ points | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 10+ points | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 25+ points | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 30+ points | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 25+ points | over ↑ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 20+ points | over ↑ | 65% | 66% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 15+ points | over ↑ | 86% | 85% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 25+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 20+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 15+ points | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 10+ points | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 20+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 15+ points | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 10+ points | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 25+ points | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 20+ points | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 15+ points | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 10+ points | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 20+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 15+ points | over ↓ | 47% | 46% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 10+ points | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 8+ rebounds | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 6+ rebounds | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 4+ rebounds | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 6+ rebounds | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ rebounds | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 2+ rebounds | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 14+ rebounds | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 12+ rebounds | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 10+ rebounds | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 8+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 6+ rebounds | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 8+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 6+ rebounds | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 4+ rebounds | over ↓ | 66% | 65% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 2+ rebounds | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 8+ rebounds | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 6+ rebounds | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 4+ rebounds | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 2+ rebounds | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 8+ rebounds | over ↑ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 6+ rebounds | over ↑ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ rebounds | over ↑ | 78% | 79% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ rebounds | over ↑ | 98% | 98% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 12+ assists | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 10+ assists | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 8+ assists | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 6+ assists | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ assists | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 6+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 4+ assists | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 2+ assists | over ↓ | 60% | 61% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 6+ assists | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 4+ assists | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 2+ assists | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 8+ assists | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 6+ assists | over ↑ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ assists | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ assists | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 5+ threes | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ threes | over ↑ | 15% | 16% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 3+ threes | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ threes | over ↑ | 58% | 59% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 1+ threes | over ↑ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 4+ threes | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 3+ threes | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 2+ threes | over ↓ | 51% | 52% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 5+ threes | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 4+ threes | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 3+ threes | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 2+ threes | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 1+ threes | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ threes | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 3+ threes | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 2+ threes | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 20+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 15+ points | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 10+ points | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 25+ points | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 30+ points | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 25+ points | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 20+ points | over ↓ | 65% | 66% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 15+ points | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 25+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 20+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 15+ points | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 10+ points | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 20+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 15+ points | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 10+ points | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 20+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 15+ points | over ↓ | 47% | 46% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 10+ points | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 8+ rebounds | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 6+ rebounds | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 4+ rebounds | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 6+ rebounds | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ rebounds | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 2+ rebounds | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 14+ rebounds | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 12+ rebounds | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 10+ rebounds | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 8+ rebounds | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 6+ rebounds | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 8+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 6+ rebounds | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 4+ rebounds | over ↓ | 66% | 65% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 2+ rebounds | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 8+ rebounds | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 6+ rebounds | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ rebounds | over ↓ | 78% | 79% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ rebounds | over ↓ | 98% | 98% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 12+ assists | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 10+ assists | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 8+ assists | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 6+ assists | over ↓ | 81% | 80% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ assists | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 6+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 4+ assists | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 2+ assists | over ↓ | 60% | 61% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 8+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 6+ assists | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ assists | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ assists | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 5+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ threes | over ↓ | 15% | 16% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 3+ threes | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ threes | over ↓ | 58% | 59% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 1+ threes | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 4+ threes | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 3+ threes | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 2+ threes | over ↓ | 51% | 52% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ threes | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 3+ threes | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 2+ threes | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 20+ points | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 15+ points | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 10+ points | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 25+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 20+ points | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 15+ points | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 10+ points | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 20+ points | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 15+ points | over ↓ | 31% | 30% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 10+ points | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 6+ rebounds | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ rebounds | over ↓ | 20% | 21% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 2+ rebounds | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 8+ rebounds | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 4+ rebounds | over ↓ | 66% | 67% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 2+ rebounds | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 8+ rebounds | over ↓ | 24% | 25% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 6+ rebounds | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ rebounds | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 8+ assists | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 6+ assists | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ assists | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 10+ assists | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 6+ assists | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ assists | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 5+ threes | over ↓ | 2% | 3% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 3+ threes | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ threes | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 1+ threes | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 5+ threes | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ threes | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 3+ threes | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 2+ threes | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 1+ threes | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 2+ threes | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 1+ threes | over ↓ | 82% | 81% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 25+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 20+ points | over ↓ | 43% | 42% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 15+ points | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 10+ points | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 6+ rebounds | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ rebounds | over ↓ | 20% | 21% | +1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 2+ rebounds | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 8+ assists | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 6+ assists | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ assists | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 10+ assists | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 5+ threes | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ threes | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 3+ threes | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 2+ threes | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
+| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 1+ threes | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | DET @ NYR | Michael Brandsegg-Nygård (DET, prop): Active → Day-To-Day | Michael Brandsegg-Nygård 2+ goals | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-29 04:57 | DET @ NYR | Michael Brandsegg-Nygård (DET, prop): Active → Day-To-Day | Michael Brandsegg-Nygård 1+ goals | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
 | 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 2+ points | over ↓ | 9% | 9% | +0 | game started |
 | 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 1+ points | over ↓ | 37% | 37% | +0 | game started |
 | 12-28 11:27 | LA @ VAN | Erik Haula (LA, prop): Active → Day-To-Day | Erik Haula 2+ goals | over ↓ | 3% | 3% | +0 | game started |
@@ -929,20 +1025,3 @@ Updated 2026-12-29 04:57 PT. Status changes in the last 48h for star prop player
 | 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 4+ threes | over ↑ | 39% | 39% | +0 | game started |
 | 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 3+ threes | over ↑ | 60% | 60% | +0 | game started |
 | 12-27 11:17 | CHA @ MIA | Naz Reid (CHA, regular 15%): Active → Out | Brandon Miller 2+ threes | over ↑ | 81% | 81% | +0 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 35+ points | over ↓ | 18% | 20% | +2 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 30+ points | over ↓ | 35% | 38% | +3 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 25+ points | over ↓ | 58% | 60% | +2 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 20+ points | over ↓ | 78% | 79% | +1 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 8+ rebounds | over ↓ | 8% | 7% | -1 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 6+ rebounds | over ↓ | 24% | 22% | -2 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 4+ rebounds | over ↓ | 55% | 54% | -1 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 2+ rebounds | over ↓ | 90% | 90% | +0 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 8+ assists | over ↓ | 7% | 9% | +2 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 6+ assists | over ↓ | 23% | 27% | +4 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 4+ assists | over ↓ | 57% | 61% | +4 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 2+ assists | over ↓ | 89% | 91% | +2 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 7+ threes | over ↓ | 17% | 18% | +1 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 6+ threes | over ↓ | 28% | 29% | +1 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 5+ threes | over ↓ | 43% | 45% | +2 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 4+ threes | over ↓ | 61% | 64% | +3 | game started |
-| 12-27 05:49 | MIN @ GS | Stephen Curry (GS, prop): Active → Day-To-Day | Stephen Curry 3+ threes | over ↓ | 78% | 80% | +2 | game started |
