@@ -1029,6 +1029,7 @@ def main():
             TR.settle(q, now)
             try:
                 TR.fill_actuals(q, now)
+                TR.fill_close(q, now)
             except Exception as e:  # actual stats are a nice-to-have
                 log(f"actual stats failed: {e}")
             try:

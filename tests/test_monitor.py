@@ -338,6 +338,23 @@ class Actuals(unittest.TestCase):
         finally:
             T.M.player_logs = orig
 
+    def test_fill_close(self):
+        import tracker as T
+        row = [""] * 22
+        row[19] = "Kalshi API monitor (SAFEST), 12h before start. YES ask 88¢ (implied 88%); stuff."
+        e = {"ticker": "KXNBAAST-26DEC28CLEBOS-CLEJHARDEN1-4", "side": "YES", "start_pt": "2026-12-28 17:00",
+             "result": "Win", "row": row}
+        orig = T.close_price
+        T.close_price = lambda t, s, st: 91
+        try:
+            q = [e]
+            self.assertEqual(T.fill_close(q, datetime(2026, 12, 29, 12, 0, tzinfo=timezone.utc)), 1)
+            self.assertEqual((q[0]["close_c"], q[0]["clv"]), (91, 3))
+            self.assertIn("Price at game time: 91¢ (+3¢ vs pick).", q[0]["row"][19])
+            self.assertEqual(T.fill_close(q, datetime(2026, 12, 29, 13, 0, tzinfo=timezone.utc)), 0)
+        finally:
+            T.close_price = orig
+
 
 if __name__ == "__main__":
     unittest.main()

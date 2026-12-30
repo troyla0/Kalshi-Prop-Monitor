@@ -304,6 +304,62 @@ def fill_actuals(q, now):
     return n
 
 
+CLOSE_MAX_TRIES = 6
+CLOSE_PER_RUN = 150
+
+
+def close_price(ticker, side, start):
+    """Price to buy our side in the last minutes before start (1-minute candles, hourly as fallback), in cents."""
+    import urllib.parse
+    ts = int(start.timestamp())
+    series = ticker.split("-")[0]
+    for period, back in ((1, 45 * 60), (60, 3 * 3600)):
+        q = urllib.parse.urlencode({"start_ts": ts - back, "end_ts": ts, "period_interval": period})
+        j = M.get_json(f"{M.KALSHI}/series/{series}/markets/{ticker}/candlesticks?{q}")
+        if not j or not j.get("candlesticks"):
+            j = M.get_json(f"{M.KALSHI}/historical/markets/{ticker}/candlesticks?{q}")
+        for c in reversed([c for c in (j or {}).get("candlesticks", []) if c.get("end_period_ts", 0) <= ts]):
+            b = (c.get("yes_bid") or {}).get("close_dollars", (c.get("yes_bid") or {}).get("close"))
+            a = (c.get("yes_ask") or {}).get("close_dollars", (c.get("yes_ask") or {}).get("close"))
+            try:
+                a, b = float(a), float(b)
+            except (TypeError, ValueError):
+                continue
+            if 0 < a <= 1 and 0 <= b < 1 and a > b:
+                return round(100 * (a if side == "YES" else 1 - b))
+    return None
+
+
+def fill_close(q, now):
+    """Closing-line check: the Kalshi price of our side at game time vs the price we picked at.
+    Adds 'Price at game time: 91¢ (+3¢ vs pick).' to the pick's note (column T)."""
+    due = [e for e in q if e.get("ticker") and "close_c" not in e and e.get("close_tries", 0) < CLOSE_MAX_TRIES
+           and now - datetime.strptime(e["start_pt"], "%Y-%m-%d %H:%M").replace(tzinfo=M.PT) >= timedelta(minutes=10)]
+    due = sorted(due, key=lambda e: e["start_pt"], reverse=True)[:CLOSE_PER_RUN]
+    n = 0
+    for e in due:
+        e["close_tries"] = e.get("close_tries", 0) + 1
+        m = re.search(r"(YES|NO) ask (\d+)", e["row"][19])
+        if not m:
+            continue
+        start = datetime.strptime(e["start_pt"], "%Y-%m-%d %H:%M").replace(tzinfo=M.PT)
+        try:
+            c = close_price(e["ticker"], e["side"], start)
+        except Exception as ex:   # never block grading
+            M.log(f"tracker: close price failed for {e['ticker']}: {ex}")
+            continue
+        if c is None:
+            continue
+        move = c - int(m.group(2))
+        e["close_c"], e["clv"] = c, move
+        if "Price at game time" not in e["row"][19]:
+            e["row"][19] += f" Price at game time: {c}¢ ({move:+d}¢ vs pick)."
+        n += 1
+    if n:
+        M.log(f"tracker: recorded {n} game-time prices")
+    return n
+
+
 def preview_md(rows, path, now):
     """Manual preview: the safest pick per game for the upcoming slate, with each candidate's sportsbook check."""
     by_game = {}

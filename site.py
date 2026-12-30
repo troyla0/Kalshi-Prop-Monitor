@@ -35,7 +35,8 @@ def picks():
                     "books": float(bk.group(1)) if bk else None, "nbooks": int(bk.group(2)) if bk else None,
                     "snap": f"{sn.group(1)}h" if sn else "", "role": role.group(1) if role else "",
                     "stake": stake, "result": res, "actual": r[17], "link": r[21],
-                    "profit": win if res == "Win" else (-stake if res == "Loss" else 0.0)})
+                    "profit": win if res == "Win" else (-stake if res == "Loss" else 0.0),
+                    "close": e.get("close_c"), "clv": e.get("clv")})
     return out
 
 
@@ -48,12 +49,22 @@ def pct(v, sign=False):
     return (f"{v:+.1f}%" if sign else f"{v:.1f}%").replace("-", "−")
 
 
+def clv_cell(r):
+    if r.get("close") is None:
+        return f"<td class='n'>{r['ask']}¢</td>" if r.get("ask") else "<td class='n'>—</td>"
+    c = "ok" if r["clv"] > 0 else "bad" if r["clv"] < 0 else "muted"
+    return f"<td class='n'>{r['ask']}¢ → <span class='{c}'>{r['close']}¢</span></td>"
+
+
 def summary(rs):
     w = sum(r["result"] == "Win" for r in rs)
     st = sum(r["stake"] for r in rs)
     pr = sum(r["profit"] for r in rs)
     imp = sum(r["ask"] or 0 for r in rs) / len(rs) if rs else 0
-    return {"w": w, "l": len(rs) - w, "profit": pr, "staked": st, "roi": 100 * pr / st if st else 0,
+    cl = [r["clv"] for r in rs if r.get("clv") is not None]
+    return {"clv": sum(cl) / len(cl) if cl else None, "clv_pos": 100 * sum(c > 0 for c in cl) / len(cl) if cl else None,
+            "clv_n": len(cl), "clv_neg": 100 * sum(c < 0 for c in cl) / len(cl) if cl else None,
+            "w": w, "l": len(rs) - w, "profit": pr, "staked": st, "roi": 100 * pr / st if st else 0,
             "hit": 100 * w / len(rs) if rs else 0, "imp": imp}
 
 
@@ -109,8 +120,9 @@ def breakdown(graded, key, label):
         s = summary(rs)
         cls = "ok" if s["profit"] >= 0 else "bad"
         rows.append([E(k), str(s["w"]), str(s["l"]), f"<td class='n {cls}'>{money(s['profit'], True)}</td>",
-                     f"<td class='n {cls}'>{pct(s['roi'], True)}</td>"])
-    return f"<details><summary>{E(label)}</summary>" + table([label.replace("By ", "").capitalize(), "Won", "Lost", "Profit", "ROI"], rows, (1, 2, 3, 4)) + "</details>"
+                     f"<td class='n {cls}'>{pct(s['roi'], True)}</td>",
+                     "—" if s["clv"] is None else f"{s['clv']:+.1f}¢".replace("-", "−")])
+    return f"<details><summary>{E(label)}</summary>" + table([label.replace("By ", "").capitalize(), "Won", "Lost", "Profit", "ROI", "Avg move"], rows, (1, 2, 3, 4, 5)) + "</details>"
 
 
 def build(out_dir, now=None):
@@ -122,6 +134,11 @@ def build(out_dir, now=None):
     first = min((r["start"][:10] for r in graded), default="")
     first = datetime.strptime(first, "%Y-%m-%d").strftime("%b %-d") if first else ""
     cls = "ok" if s["profit"] >= 0 else "bad"
+    cs = summary([r for r in ps if r.get("clv") is not None])
+    clv_txt = "—" if cs["clv"] is None else f"{cs['clv']:+.1f}¢".replace("-", "−")
+    clv_cls = "" if cs["clv"] is None else ("ok" if cs["clv"] > 0 else "bad" if cs["clv"] < 0 else "")
+    clv_sub = ("not measured yet" if cs["clv"] is None else
+               f"{cs['clv_pos']:.0f}% moved our way, {cs['clv_neg']:.0f}% against ({cs['clv_n']} picks)")
 
     def link(r):
         u = r["link"] if r["link"].startswith("https://") else ""
@@ -136,8 +153,8 @@ def build(out_dir, now=None):
                           f"{r['books']:.1f}%" if r["books"] is not None else "—", money(r["stake"])])
     recent = sorted(graded, key=lambda r: r["start"])[-20:][::-1]
     rec_rows = [[datetime.strptime(r["start"][:10], "%Y-%m-%d").strftime("%b %-d"), E(r["pick"]),
-                 f"{r['ask']}¢" if r["ask"] else "—", f"<td class='{'ok' if r['result'] == 'Win' else 'bad'}'>{r['result']}</td>",
-                 E(r["actual"] or "")] for r in recent]
+                 clv_cell(r), f"<td class='{'ok' if r['result'] == 'Win' else 'bad'}'>{r['result']}"
+                 + (f"<div class='tag'>actual {E(r['actual'])}</div>" if r["actual"] else "") + "</td>"] for r in recent]
     body = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Book-Backed picks</title><style>
@@ -165,14 +182,18 @@ details{{margin-top:8px}}summary{{cursor:pointer;font-weight:600;padding:4px 0}}
 <div class="card"><span class="muted">Record</span><span class="big">{s['w']}–{s['l']}</span></div>
 <div class="card"><span class="muted">Profit</span><span class="big {cls}">{money(s['profit'], True)}</span></div>
 <div class="card"><span class="muted">ROI</span><span class="big {cls}">{pct(s['roi'], True)}</span></div>
+<div class="card"><span class="muted">Price move by tip-off</span><span class="big {clv_cls}">{clv_txt}</span><span class="muted">{clv_sub}</span></div>
 <div class="card"><span class="muted">Hit rate</span><span class="big">{pct(s['hit'])}</span><span class="muted">prices implied {pct(s['imp'])}</span></div>
 </section>
 <section class="card"><h2>Picks waiting on a result</h2>
 {table(['Game', 'Pick', 'Ask', 'Books', 'Stake'], open_rows, (2, 3, 4)) if open_rows else "<p class='muted'>Nothing open right now. New picks appear after the morning check.</p>"}
 <p class="muted">Tap a pick to open its Kalshi market. "Books" is the sportsbooks' no-vig chance.</p></section>
+<section class="card"><h2>Is the market agreeing with us?</h2>
+<p>We compare the Kalshi price of each pick at tip-off with the price when it was picked. If prices keep rising toward our side after we pick, the market is confirming the picks before results come in, which is the best early sign of a real edge. Prices falling on average would point to a lucky streak.</p>
+<p class="muted">Average move: <b class="{clv_cls}">{clv_txt}</b> · {clv_sub}.</p></section>
 <section class="card"><h2>Profit over time</h2>{chart(graded)}</section>
-<section class="card"><h2>Recent results</h2><p class="muted">Last 20 graded picks, newest first.</p>
-{table(['Date', 'Pick', 'Ask', 'Result', 'Actual'], rec_rows, (2, 4))}</section>
+<section class="card"><h2>Recent results</h2><p class="muted">Last 20 graded picks, newest first. Green tip-off price = the market moved our way after we picked.</p>
+{table(['Date', 'Pick', 'Price → tip-off', 'Result'], rec_rows, (2,))}</section>
 <section class="card"><h2>Where the edge holds up</h2>
 {breakdown(graded, lambda r: r['stat'], 'By stat')}
 {breakdown(graded, lambda r: r['sport'], 'By sport')}
