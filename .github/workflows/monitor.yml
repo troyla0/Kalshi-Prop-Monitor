@@ -48,3 +48,27 @@ jobs:
           git add -A EDGES.md MOVES.md NEWS.md PAPER.md
           git commit -q -m "Snapshot $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M') PT"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+      - name: Publish public website
+        # Builds the Book-Backed page and pushes it to the public troyla0/bookbacked repo (GitHub Pages).
+        # Skips quietly until the SITE_TOKEN secret exists; never blocks the monitor.
+        continue-on-error: true
+        env:
+          SITE_TOKEN: ${{ secrets.SITE_TOKEN }}
+        run: |
+          if [ -z "$SITE_TOKEN" ]; then echo "No SITE_TOKEN yet; skipping website"; exit 0; fi
+          python site.py site_out
+          git clone -q "https://x-access-token:${SITE_TOKEN}@github.com/troyla0/bookbacked.git" site_repo
+          cp site_out/index.html site_out/.nojekyll site_repo/
+          cd site_repo
+          git config user.name "prop-monitor-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Website unchanged"; else
+            git commit -q -m "Update $(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M') PT"
+            git branch -M main
+            git push -q origin main
+          fi
+          # turn on GitHub Pages the first time (needs the token's Pages permission; harmless if already on)
+          curl -s -o /dev/null -w "pages: %{http_code}\n" -X POST -H "Authorization: Bearer ${SITE_TOKEN}" \
+            -H "Accept: application/vnd.github+json" https://api.github.com/repos/troyla0/bookbacked/pages \
+            -d '{"source":{"branch":"main","path":"/"}}' || true
