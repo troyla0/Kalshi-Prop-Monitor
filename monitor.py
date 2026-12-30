@@ -433,6 +433,27 @@ def player_logs(L, names):
     return out
 
 
+def role_tag(info):
+    """Dec 30 (tracked, not a filter): NBA role from minutes. 'steady' = 15+ games with minutes and the last 5 games'
+    average within 15% of the earlier games'; else 'minutes rising', 'minutes falling' or 'short record'."""
+    names = (info or {}).get("names") or []
+    if "minutes" not in names:
+        return ""
+    k = names.index("minutes")
+    mins = []
+    for r in info.get("rows") or []:   # newest first; the log only holds games already played
+        try:
+            v = float(str(r["stats"][k]))
+        except (ValueError, IndexError):
+            continue
+        if v > 0:
+            mins.append(v)
+    if len(mins) < 15:
+        return "short record"
+    ch = (sum(mins[:5]) / 5) / (sum(mins[5:]) / len(mins[5:])) - 1
+    return "minutes rising" if ch >= 0.15 else "minutes falling" if ch <= -0.15 else "steady"
+
+
 def stat_values(info, pd, n):
     idx = []
     for s in pd["stats"]:
@@ -697,6 +718,8 @@ def snapshot_game(G, ctx, state, moves):
             inj["status"] or "Active", ", ".join(inj["mates_out"]),
             r1(raw), r1(tp), r1(ey), r1(en), best, flag, move if move is not None else "", pv["s"] if pv else "", m["ticker"],
         ])))
+        if ctx["lg"] == "NBA":
+            rows[-1]["role"] = role_tag(info)
 
     # One flag per player per stat per game: lines on the same stat win or lose together.
     best_by = {}
@@ -727,7 +750,7 @@ def append_csv(path, cols, rows):
         return
     new = not os.path.exists(path)
     with open(path, "a", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=cols)
+        w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
         if new:
             w.writeheader()
         w.writerows(rows)

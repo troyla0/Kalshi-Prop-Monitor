@@ -158,7 +158,8 @@ def _entry(r, side, ask, m, h, kind, rank, book=None):
             f"{side} ask {ask:.0f}¢ (implied {ask:.0f}%); model {m:.1f}%{hits}. Edge {m - ask:+.1f} pts. {why} "
             f"Stake {units:g}u (${units * UNIT:.0f}) sized by edge "
             f"({'no book line' if edge is None else f'books {edge:+.1f} pts vs price'}): {c} contracts, ${stake:.2f} + "
-            f"${fee:.2f} fee, wins ${win:.2f}. Auto-added; not placed.")
+            f"${fee:.2f} fee, wins ${win:.2f}. Auto-added; not placed."
+            + (f" Role: {r['role']} (tracked only)." if r.get("role") else ""))
     weather = r.get("weather") or ""
     weather = "INDOOR" if weather.lower() in ("indoor", "") and r["league"] != "NFL" else weather
     link = f"https://kalshi.com/markets/{r['ticker'].split('-')[0].lower()}#{r['ticker']}-{side}"
