@@ -17724,5 +17724,40 @@
   "settled": "2026-12-30T07:07:53.088740+00:00",
   "actual_tries": 1,
   "actual": 3.0
+ },
+ {
+  "key": "KXNBAPTS-26DEC30NYKUTA-UTAKGEORGE3-10|YES",
+  "ticker": "KXNBAPTS-26DEC30NYKUTA-UTAKGEORGE3-10",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-30 18:00",
+  "added": "2026-12-30T13:37:45.797359+00:00",
+  "result": "Pending",
+  "row": [
+   "12/30/2026",
+   "NBA",
+   "NY @ UTAH",
+   "Points",
+   "Keyonte George 10+ Points",
+   "Over",
+   "-900",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "1",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 12h before start (game Dec 30 6:00 PM PT). YES ask 90\u00a2 (implied 90%); model 90.2%; this side hit in 14 of last 15 games. Edge +0.2 pts. Sportsbooks agree: 90.4% no-vig across 2 books (+0.4 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.4 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only).",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC30NYKUTA-UTAKGEORGE3-10-YES"
+  ],
+  "book_pct": 90.4,
+  "books": 2
  }
 ]

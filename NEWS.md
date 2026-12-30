@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-30 04:17 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-30 05:37 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -773,5 +773,3 @@ Updated 2026-12-30 04:17 PT. Status changes in the last 48h for star prop player
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ goals | over ↓ | 7% | 7% | +0 | game started |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 2+ assists | over ↓ | 6% | 4% | -2 | game started |
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ assists | over ↓ | 27% | 26% | -1 | game started |
-| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 3% | -1 | game started |
-| 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 22% | -2 | game started |
