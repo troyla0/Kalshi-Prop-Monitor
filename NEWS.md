@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-29 17:00 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-29 18:01 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -99,75 +99,75 @@ Updated 2026-12-29 17:00 PT. Status changes in the last 48h for star prop player
 | 12-29 14:39 | CHI @ ATL | CJ McCollum (ATL, prop): Out → Active | Dyson Daniels 3+ threes | over ↓ | 4% | 4% | +0 | game started |
 | 12-29 14:39 | CHI @ ATL | CJ McCollum (ATL, prop): Out → Active | Dyson Daniels 2+ threes | over ↓ | 13% | 13% | +0 | game started |
 | 12-29 14:39 | CHI @ ATL | CJ McCollum (ATL, prop): Out → Active | Dyson Daniels 1+ threes | over ↓ | 44% | 42% | -2 | game started |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 5+ points | over ↓ | 89% | 88% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 20+ points | over ↓ | 14% | 12% | -2 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 15+ points | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 10+ points | over ↓ | 66% | 65% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 20+ points | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 5+ points | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 20+ points | over ↓ | 14% | 11% | -3 | priced in |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 15+ points | over ↓ | 34% | 31% | -3 | priced in |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 10+ points | over ↓ | 66% | 64% | -2 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 20+ points | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 15+ points | over ↓ | 37% | 38% | +1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 10+ points | over ↓ | 70% | 71% | +1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 25+ points | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 20+ points | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 25+ points | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 20+ points | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 15+ points | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 10+ points | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 20+ points | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 15+ points | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 10+ points | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 30+ points | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 25+ points | over ↓ | 39% | 40% | +1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 20+ points | over ↓ | 65% | 67% | +2 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 10+ points | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 30+ points | over ↓ | 19% | 17% | -2 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 25+ points | over ↓ | 39% | 37% | -2 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 20+ points | over ↓ | 65% | 65% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 15+ points | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 8+ rebounds | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 6+ rebounds | over ↓ | 26% | 24% | -2 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 4+ rebounds | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 2+ rebounds | over ↓ | 87% | 88% | +1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 8+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 6+ rebounds | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 4+ rebounds | over ↓ | 71% | 70% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 8+ rebounds | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 6+ rebounds | over ↓ | 26% | 23% | -3 | priced in |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 4+ rebounds | over ↓ | 54% | 52% | -2 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 2+ rebounds | over ↓ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 8+ rebounds | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 6+ rebounds | over ↓ | 39% | 37% | -2 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 4+ rebounds | over ↓ | 71% | 69% | -2 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 2+ rebounds | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 8+ rebounds | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 8+ rebounds | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 6+ rebounds | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 4+ rebounds | over ↓ | 40% | 41% | +1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 2+ rebounds | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 2+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 8+ rebounds | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 6+ rebounds | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 14+ rebounds | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 6+ rebounds | over ↓ | 91% | 90% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 14+ rebounds | over ↓ | 19% | 20% | +1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 12+ rebounds | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 10+ rebounds | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 8+ rebounds | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 6+ rebounds | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 4+ rebounds | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 12+ rebounds | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 10+ rebounds | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 8+ assists | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 6+ assists | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 4+ assists | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 2+ assists | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 10+ rebounds | over ↓ | 56% | 55% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 8+ rebounds | over ↓ | 45% | 44% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 6+ rebounds | over ↓ | 71% | 70% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 4+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 12+ rebounds | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 10+ rebounds | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 8+ assists | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 6+ assists | over ↓ | 28% | 26% | -2 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 4+ assists | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 2+ assists | over ↓ | 91% | 90% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 10+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 4+ assists | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 2+ assists | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 4+ assists | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 2+ assists | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 8+ assists | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 6+ assists | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 4+ assists | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 6+ assists | over ↓ | 56% | 55% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 4+ assists | over ↓ | 83% | 82% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 2+ assists | over ↓ | 98% | 98% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 4+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 2+ assists | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 4+ assists | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 2+ assists | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 8+ assists | over ↓ | 20% | 21% | +1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 6+ assists | over ↓ | 50% | 49% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 4+ assists | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 4+ assists | over ↓ | 79% | 80% | +1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 2+ assists | over ↓ | 97% | 97% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 5+ threes | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 5+ threes | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 4+ threes | over ↓ | 18% | 17% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 3+ threes | over ↓ | 36% | 34% | -2 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 2+ threes | over ↓ | 61% | 60% | -1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Jrue Holiday 1+ threes | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 5+ threes | over ↓ | 16% | 17% | +1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 4+ threes | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 3+ threes | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 2+ threes | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 1+ threes | over ↓ | 92% | 92% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 5+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 4+ threes | over ↓ | 32% | 31% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 3+ threes | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 2+ threes | over ↓ | 76% | 75% | -1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Toumani Camara 1+ threes | over ↓ | 92% | 93% | +1 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 5+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 4+ threes | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Ja Morant 3+ threes | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
@@ -176,7 +176,7 @@ Updated 2026-12-29 17:00 PT. Status changes in the last 48h for star prop player
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 4+ threes | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 3+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 2+ threes | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 1+ threes | over ↓ | 52% | 53% | +1 | **NOT PRICED YET** |
+| 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Donovan Clingan 1+ threes | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 5+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 4+ threes | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 3+ threes | over ↓ | 27% | 28% | +1 | **NOT PRICED YET** |
@@ -184,17 +184,17 @@ Updated 2026-12-29 17:00 PT. Status changes in the last 48h for star prop player
 | 12-29 13:44 | BKN @ POR | Damian Lillard (POR, prop): Out → Active | Deni Avdija 1+ threes | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
 | 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 5+ points | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
 | 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 20+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 15+ points | over ↓ | 20% | 21% | +1 | **NOT PRICED YET** |
-| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 10+ points | over ↓ | 50% | 51% | +1 | **NOT PRICED YET** |
-| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 8+ rebounds | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 6+ rebounds | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
-| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 4+ rebounds | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
-| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 2+ rebounds | over ↓ | 96% | 97% | +1 | **NOT PRICED YET** |
-| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 5+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 4+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 3+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 15+ points | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 10+ points | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 8+ rebounds | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 6+ rebounds | over ↓ | 46% | 45% | -1 | **NOT PRICED YET** |
+| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 4+ rebounds | over ↓ | 76% | 75% | -1 | **NOT PRICED YET** |
+| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 2+ rebounds | over ↓ | 96% | 96% | +0 | **NOT PRICED YET** |
+| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 5+ threes | over ↓ | 3% | 4% | +1 | **NOT PRICED YET** |
+| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 4+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 3+ threes | over ↓ | 16% | 17% | +1 | **NOT PRICED YET** |
 | 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 2+ threes | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
-| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 1+ threes | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-29 12:48 | HOU @ LAL | Tari Eason (HOU, prop): Active → Day-To-Day | Tari Eason 1+ threes | over ↓ | 70% | 71% | +1 | **NOT PRICED YET** |
 | 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 30+ points | over ↓ | 15% | 13% | -2 | **NOT PRICED YET** |
 | 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 25+ points | over ↓ | 32% | 31% | -1 | **NOT PRICED YET** |
 | 12-29 10:55 | PHI @ SAC | Jaylen Brown (PHI, prop): Active → Day-To-Day | Jaylen Brown 20+ points | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
@@ -315,66 +315,66 @@ Updated 2026-12-29 17:00 PT. Status changes in the last 48h for star prop player
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 10+ rebounds | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 8+ rebounds | over ↓ | 29% | 27% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ rebounds | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ rebounds | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ rebounds | over ↓ | 83% | 82% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 2+ rebounds | over ↓ | 98% | 98% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 8+ assists | over ↓ | 44% | 42% | -2 | **NOT PRICED YET** |
+| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 8+ assists | over ↓ | 44% | 41% | -3 | priced in |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ assists | over ↓ | 71% | 69% | -2 | **NOT PRICED YET** |
-| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ assists | over ↓ | 90% | 89% | -1 | **NOT PRICED YET** |
+| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ assists | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 10+ assists | over ↓ | 22% | 19% | -3 | priced in |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 7+ threes | over ↓ | 17% | 15% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 6+ threes | over ↓ | 29% | 27% | -2 | **NOT PRICED YET** |
-| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 5+ threes | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 5+ threes | over ↓ | 42% | 43% | +1 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 4+ threes | over ↓ | 62% | 61% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | HOU @ LAL | Luka Dončić (LAL, prop): Active → Day-To-Day | Luka Dončić 3+ threes | over ↓ | 80% | 79% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 25+ points | over ↓ | 17% | 24% | +7 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 20+ points | over ↓ | 40% | 47% | +7 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 15+ points | over ↓ | 69% | 75% | +6 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 10+ points | over ↓ | 90% | 92% | +2 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 15+ points | over ↓ | 69% | 76% | +7 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 10+ points | over ↓ | 90% | 93% | +3 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 10+ rebounds | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 8+ rebounds | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 8+ rebounds | over ↓ | 35% | 33% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 6+ rebounds | over ↓ | 62% | 60% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 4+ rebounds | over ↓ | 87% | 85% | -2 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 8+ assists | over ↓ | 32% | 37% | +5 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 8+ assists | over ↓ | 32% | 35% | +3 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 6+ assists | over ↓ | 60% | 64% | +4 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 4+ assists | over ↓ | 86% | 88% | +2 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 2+ assists | over ↓ | 99% | 99% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 4+ threes | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 5+ threes | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 4+ threes | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 3+ threes | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 2+ threes | over ↓ | 55% | 56% | +1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | LeBron James (PHI, prop): Active → Day-To-Day | LeBron James 1+ threes | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 30+ points | over ↓ | 14% | 21% | +7 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 25+ points | over ↓ | 34% | 42% | +8 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 30+ points | over ↓ | 14% | 20% | +6 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 25+ points | over ↓ | 34% | 41% | +7 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 20+ points | over ↓ | 59% | 66% | +7 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 15+ points | over ↓ | 83% | 87% | +4 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 12+ rebounds | over ↓ | 19% | 18% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 10+ rebounds | over ↓ | 35% | 34% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 8+ rebounds | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 6+ rebounds | over ↓ | 80% | 81% | +1 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 4+ rebounds | over ↓ | 94% | 95% | +1 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 8+ assists | over ↓ | 6% | 10% | +4 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 6+ assists | over ↓ | 22% | 26% | +4 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 4+ rebounds | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 8+ assists | over ↓ | 6% | 9% | +3 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 6+ assists | over ↓ | 22% | 27% | +5 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 4+ assists | over ↓ | 52% | 59% | +7 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 2+ assists | over ↓ | 88% | 91% | +3 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 4+ threes | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 4+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 3+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 2+ threes | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
+| 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 2+ threes | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | PHI @ SAC | Joel Embiid (PHI, prop): Active → Day-To-Day | Joel Embiid 1+ threes | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 20+ points | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 15+ points | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 10+ points | over ↓ | 58% | 54% | -4 | priced in |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 10+ points | over ↓ | 58% | 55% | -3 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 8+ rebounds | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 6+ rebounds | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 14+ rebounds | over ↓ | 21% | 19% | -2 | **NOT PRICED YET** |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 6+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 14+ rebounds | over ↓ | 21% | 20% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 12+ rebounds | over ↓ | 38% | 35% | -3 | priced in |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 10+ rebounds | over ↓ | 57% | 56% | -1 | **NOT PRICED YET** |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 10+ rebounds | over ↓ | 57% | 55% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 6+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 4+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 2+ assists | over ↓ | 55% | 54% | -1 | **NOT PRICED YET** |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 4+ assists | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 2+ assists | over ↓ | 55% | 53% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 4+ threes | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 3+ threes | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 2+ threes | over ↓ | 23% | 18% | -5 | priced in |
-| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 1+ threes | over ↓ | 55% | 53% | -2 | **NOT PRICED YET** |
+| 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 1+ threes | over ↓ | 55% | 52% | -3 | priced in |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 5+ points | over ↓ | 85% | 85% | +0 | game started |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 20+ points | over ↓ | 5% | 5% | +0 | game started |
 | 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 15+ points | over ↓ | 19% | 19% | +0 | game started |
@@ -775,205 +775,3 @@ Updated 2026-12-29 17:00 PT. Status changes in the last 48h for star prop player
 | 12-28 08:28 | EDM @ WSH | Matt Roy (WSH, prop): Active → Day-To-Day | Matt Roy 1+ assists | over ↓ | 27% | 26% | -1 | game started |
 | 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 2+ goals | over ↑ | 4% | 3% | -1 | game started |
 | 12-28 05:00 | DET @ BUF | Jiri Kulich (BUF, prop): Out → Day-To-Day | Jiri Kulich 1+ goals | over ↑ | 24% | 22% | -2 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 15+ points | over ↓ | 18% | 18% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 10+ points | over ↓ | 41% | 41% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 5+ points | over ↓ | 82% | 82% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dominick Barlow 20+ points | over ↓ | 6% | 6% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dominick Barlow 15+ points | over ↓ | 17% | 17% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dominick Barlow 10+ points | over ↓ | 50% | 50% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dominick Barlow 5+ points | over ↓ | 85% | 85% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 15+ points | over ↓ | 6% | 6% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 10+ points | over ↓ | 21% | 21% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 5+ points | over ↓ | 60% | 60% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 15+ points | over ↓ | 3% | 3% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 10+ points | over ↓ | 11% | 11% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 5+ points | over ↓ | 45% | 45% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 25+ points | over ↓ | 5% | 5% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 10+ points | over ↓ | 95% | 95% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Adem Bona 15+ points | over ↓ | 5% | 5% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Adem Bona 10+ points | over ↓ | 18% | 18% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Adem Bona 5+ points | over ↓ | 45% | 45% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 20+ points | over ↓ | 18% | 18% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 15+ points | over ↓ | 42% | 42% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 10+ points | over ↓ | 76% | 76% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 35+ points | over ↓ | 13% | 13% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 30+ points | over ↓ | 30% | 30% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 25+ points | over ↓ | 53% | 53% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 20+ points | over ↓ | 78% | 78% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 15+ points | over ↓ | 92% | 92% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 30+ points | over ↓ | 14% | 14% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 25+ points | over ↓ | 34% | 34% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 20+ points | over ↓ | 57% | 57% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 15+ points | over ↓ | 84% | 84% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dominick Barlow 8+ rebounds | over ↓ | 24% | 24% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dominick Barlow 6+ rebounds | over ↓ | 44% | 44% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dominick Barlow 4+ rebounds | over ↓ | 73% | 73% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dominick Barlow 2+ rebounds | over ↓ | 97% | 97% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 6+ rebounds | over ↓ | 6% | 6% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 4+ rebounds | over ↓ | 23% | 23% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 2+ rebounds | over ↓ | 66% | 66% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 8+ rebounds | over ↓ | 8% | 8% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 6+ rebounds | over ↓ | 24% | 24% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 4+ rebounds | over ↓ | 56% | 56% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 2+ rebounds | over ↓ | 90% | 90% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Adem Bona 10+ rebounds | over ↓ | 28% | 28% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Adem Bona 8+ rebounds | over ↓ | 42% | 42% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Adem Bona 6+ rebounds | over ↓ | 44% | 44% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Adem Bona 4+ rebounds | over ↓ | 70% | 70% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Adem Bona 2+ rebounds | over ↓ | 98% | 98% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 8+ rebounds | over ↓ | 22% | 22% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 6+ rebounds | over ↓ | 50% | 50% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 4+ rebounds | over ↓ | 80% | 80% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 2+ rebounds | over ↓ | 98% | 98% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 8+ rebounds | over ↓ | 5% | 5% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 6+ rebounds | over ↓ | 15% | 15% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 4+ rebounds | over ↓ | 45% | 45% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 2+ rebounds | over ↓ | 87% | 87% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 8+ rebounds | over ↓ | 19% | 19% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 6+ rebounds | over ↓ | 44% | 44% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 4+ rebounds | over ↓ | 75% | 75% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 2+ rebounds | over ↓ | 97% | 97% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 8+ assists | over ↓ | 12% | 12% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 6+ assists | over ↓ | 34% | 34% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 4+ assists | over ↓ | 67% | 67% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 2+ assists | over ↓ | 93% | 93% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 8+ assists | over ↓ | 19% | 19% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 6+ assists | over ↓ | 47% | 47% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 4+ assists | over ↓ | 79% | 79% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 2+ assists | over ↓ | 99% | 99% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 8+ assists | over ↓ | 6% | 6% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 6+ assists | over ↓ | 23% | 23% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 4+ assists | over ↓ | 57% | 57% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 2+ assists | over ↓ | 89% | 89% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 5+ threes | over ↓ | 8% | 8% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 4+ threes | over ↓ | 16% | 16% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 3+ threes | over ↓ | 31% | 31% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 2+ threes | over ↓ | 56% | 56% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Anfernee Simons 1+ threes | over ↓ | 84% | 84% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 5+ threes | over ↓ | 3% | 3% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 4+ threes | over ↓ | 6% | 6% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 3+ threes | over ↓ | 15% | 15% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 2+ threes | over ↓ | 35% | 35% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Kentavious Caldwell-Pope 1+ threes | over ↓ | 69% | 69% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 5+ threes | over ↓ | 3% | 3% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 4+ threes | over ↓ | 6% | 6% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 3+ threes | over ↓ | 11% | 11% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 2+ threes | over ↓ | 30% | 30% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Dean Wade 1+ threes | over ↓ | 61% | 61% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 5+ threes | over ↓ | 4% | 4% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 4+ threes | over ↓ | 9% | 9% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 3+ threes | over ↓ | 22% | 22% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 2+ threes | over ↓ | 46% | 46% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | VJ Edgecombe 1+ threes | over ↓ | 80% | 80% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 5+ threes | over ↓ | 10% | 10% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 4+ threes | over ↓ | 25% | 25% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 3+ threes | over ↓ | 45% | 45% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 2+ threes | over ↓ | 71% | 71% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Tyrese Maxey 1+ threes | over ↓ | 91% | 91% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 5+ threes | over ↓ | 4% | 4% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 4+ threes | over ↓ | 9% | 9% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 3+ threes | over ↓ | 22% | 22% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 2+ threes | over ↓ | 47% | 47% | +0 | game started |
-| 12-27 17:49 | PHI @ LAC | Joel Embiid (PHI, prop): Out → Active | Jaylen Brown 1+ threes | over ↓ | 81% | 81% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 15+ points | over ↑ | 6% | 6% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 10+ points | over ↑ | 23% | 21% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 5+ points | over ↑ | 64% | 60% | -4 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 15+ points | over ↑ | 5% | 3% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 10+ points | over ↑ | 18% | 11% | -7 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 5+ points | over ↑ | 58% | 45% | -13 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 25+ points | over ↑ | 6% | 5% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 10+ points | over ↑ | 96% | 95% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 15+ points | over ↑ | 3% | 5% | +2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 10+ points | over ↑ | 18% | 18% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 5+ points | over ↑ | 51% | 45% | -6 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 20+ points | over ↑ | 19% | 18% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 15+ points | over ↑ | 44% | 42% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 10+ points | over ↑ | 77% | 76% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 35+ points | over ↑ | 15% | 13% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 30+ points | over ↑ | 32% | 30% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 25+ points | over ↑ | 56% | 53% | -3 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 20+ points | over ↑ | 78% | 78% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 15+ points | over ↑ | 93% | 92% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 30+ points | over ↑ | 20% | 14% | -6 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 25+ points | over ↑ | 41% | 34% | -7 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 20+ points | over ↑ | 67% | 57% | -10 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 15+ points | over ↑ | 86% | 84% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 6+ rebounds | over ↑ | 5% | 6% | +1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 4+ rebounds | over ↑ | 25% | 23% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 2+ rebounds | over ↑ | 72% | 66% | -6 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 8+ rebounds | over ↑ | 10% | 8% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 6+ rebounds | over ↑ | 31% | 24% | -7 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 4+ rebounds | over ↑ | 64% | 56% | -8 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 2+ rebounds | over ↑ | 92% | 90% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 10+ rebounds | over ↑ | 28% | 28% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 8+ rebounds | over ↑ | 30% | 42% | +12 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 6+ rebounds | over ↑ | 44% | 44% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 4+ rebounds | over ↑ | 72% | 70% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Adem Bona 2+ rebounds | over ↑ | 95% | 98% | +3 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 8+ rebounds | over ↑ | 23% | 22% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 6+ rebounds | over ↑ | 49% | 50% | +1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 4+ rebounds | over ↑ | 80% | 80% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 2+ rebounds | over ↑ | 97% | 98% | +1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 8+ rebounds | over ↑ | 5% | 5% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 6+ rebounds | over ↑ | 17% | 15% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 4+ rebounds | over ↑ | 46% | 45% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 2+ rebounds | over ↑ | 87% | 87% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 8+ rebounds | over ↑ | 20% | 19% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 6+ rebounds | over ↑ | 46% | 44% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 4+ rebounds | over ↑ | 76% | 75% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 2+ rebounds | over ↑ | 97% | 97% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 8+ assists | over ↑ | 13% | 12% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 6+ assists | over ↑ | 37% | 34% | -3 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 4+ assists | over ↑ | 70% | 67% | -3 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 2+ assists | over ↑ | 94% | 93% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 8+ assists | over ↑ | 20% | 19% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 6+ assists | over ↑ | 47% | 47% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 4+ assists | over ↑ | 80% | 79% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 2+ assists | over ↑ | 97% | 99% | +2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 8+ assists | over ↑ | 7% | 6% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 6+ assists | over ↑ | 26% | 23% | -3 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 4+ assists | over ↑ | 60% | 57% | -3 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 2+ assists | over ↑ | 91% | 89% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 5+ threes | over ↑ | 4% | 3% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 4+ threes | over ↑ | 7% | 6% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 3+ threes | over ↑ | 16% | 15% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 2+ threes | over ↑ | 37% | 35% | -2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Kentavious Caldwell-Pope 1+ threes | over ↑ | 72% | 69% | -3 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 5+ threes | over ↑ | 3% | 3% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 4+ threes | over ↑ | 6% | 6% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 3+ threes | over ↑ | 14% | 11% | -3 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 2+ threes | over ↑ | 34% | 30% | -4 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Dean Wade 1+ threes | over ↑ | 68% | 61% | -7 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 5+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 4+ threes | over ↑ | 9% | 9% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 3+ threes | over ↑ | 22% | 22% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 2+ threes | over ↑ | 46% | 46% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | VJ Edgecombe 1+ threes | over ↑ | 79% | 80% | +1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 5+ threes | over ↑ | 11% | 10% | -1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 4+ threes | over ↑ | 24% | 25% | +1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 3+ threes | over ↑ | 44% | 45% | +1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 2+ threes | over ↑ | 69% | 71% | +2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Tyrese Maxey 1+ threes | over ↑ | 91% | 91% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 5+ threes | over ↑ | 4% | 4% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 4+ threes | over ↑ | 8% | 9% | +1 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 3+ threes | over ↑ | 22% | 22% | +0 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 2+ threes | over ↑ | 45% | 47% | +2 | game started |
-| 12-27 17:23 | PHI @ LAC | Joel Embiid (PHI, prop): Active → Out | Jaylen Brown 1+ threes | over ↑ | 79% | 81% | +2 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 35+ points | over ↓ | 22% | 20% | -2 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 30+ points | over ↓ | 44% | 45% | +1 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 25+ points | over ↓ | 65% | 66% | +1 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 20+ points | over ↓ | 84% | 86% | +2 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 8+ rebounds | over ↓ | 9% | 9% | +0 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 6+ rebounds | over ↓ | 29% | 27% | -2 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 4+ rebounds | over ↓ | 62% | 61% | -1 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 2+ rebounds | over ↓ | 91% | 91% | +0 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 2+ assists | over ↓ | 99% | 99% | +0 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 10+ assists | over ↓ | 14% | 14% | +0 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 8+ assists | over ↓ | 34% | 32% | -2 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 6+ assists | over ↓ | 61% | 61% | +0 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 4+ assists | over ↓ | 87% | 87% | +0 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 5+ threes | over ↓ | 13% | 13% | +0 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 4+ threes | over ↓ | 27% | 26% | -1 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 3+ threes | over ↓ | 47% | 46% | -1 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 2+ threes | over ↓ | 72% | 73% | +1 | game started |
-| 12-27 17:23 | MEM @ LAL | Austin Reaves (LAL, prop): Active → Day-To-Day | Austin Reaves 1+ threes | over ↓ | 91% | 91% | +0 | game started |

@@ -1,8 +1,19 @@
 # Line moves (last 48h)
-Updated 2026-12-29 17:00 PT.
+Updated 2026-12-29 18:01 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 2+ threes | 3h → 1h | 71.0 → 76.0 | +5.0 | 74.7 | Market moving toward model (edge shrinking) |
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 3+ threes | 3h → 1h | 47.0 → 53.0 | +6.0 | 52.9 | Market moving toward model (edge shrinking) |
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 4+ threes | 3h → 1h | 27.0 → 32.0 | +5.0 | 33.9 | Market moving toward model (edge shrinking) |
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 2+ assists | 3h → 1h | 83.0 → 88.0 | +5.0 | 87.8 | Market moving toward model (edge shrinking) |
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 4+ assists | 3h → 1h | 46.0 → 52.0 | +6.0 | 56.1 | Market moving toward model (edge shrinking) |
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 6+ assists | 3h → 1h | 16.0 → 20.0 | +4.0 | 22.0 | Market moving toward model (edge shrinking) |
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 2+ rebounds | 3h → 1h | 70.0 → 75.0 | +5.0 | 76.3 | Market moving toward model (edge shrinking) |
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 4+ rebounds | 3h → 1h | 27.0 → 33.0 | +6.0 | 31.6 | Market moving toward model (edge shrinking) |
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 10+ points | 3h → 1h | 83.0 → 89.0 | +6.0 | 88.1 | Market moving toward model (edge shrinking) |
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 15+ points | 3h → 1h | 61.0 → 66.0 | +5.0 | 69.9 | Market moving toward model (edge shrinking) |
+| 12-29 18:01 | BKN @ POR | Damian Lillard | 20+ points | 3h → 1h | 34.0 → 41.0 | +7.0 | 46.0 | Market moving toward model (edge shrinking) |
 | 12-29 15:40 | HOU @ LAL | Austin Reaves | 4+ assists | 6h → 3h | 80.0 → 76.0 | -4.0 | 78.6 | Market moving away from model (edge growing) |
 | 12-29 15:40 | HOU @ LAL | Austin Reaves | 6+ assists | 6h → 3h | 51.0 → 44.0 | -7.0 | 47.5 | Market moving toward model (edge shrinking) |
 | 12-29 15:40 | HOU @ LAL | Austin Reaves | 8+ assists | 6h → 3h | 24.0 → 19.0 | -5.0 | 20.9 | Market moving toward model (edge shrinking) |
@@ -64,5 +75,3 @@ Updated 2026-12-29 17:00 PT.
 | 12-28 08:28 | NYG @ DET | Malik Nabers | 7+ receptions | 12h → 6h | 37.0 → 43.0 | +6.0 | 41.8 | Market moving toward model (edge shrinking) |
 | 12-28 08:28 | NYG @ DET | Malik Nabers | 8+ receptions | 12h → 6h | 25.0 → 30.0 | +5.0 | 27.2 | Market moving away from model (edge growing) |
 | 12-28 07:23 | VGK @ MIN | Joel Eriksson Ek | 2+ points | 6h → 3h | 21.0 → 17.0 | -4.0 | 15.9 | Market moving toward model (edge shrinking) |
-| 12-27 17:23 | PHI @ LAC | Tyrese Maxey | 4+ rebounds | 3h → 1h | 51.0 → 46.0 | -5.0 | 46.2 | Market moving toward model (edge shrinking) |
-| 12-27 17:23 | PHI @ LAC | Tyrese Maxey | 25+ points | 3h → 1h | 60.0 → 56.0 | -4.0 | 51.3 | Market moving toward model (edge shrinking) |
