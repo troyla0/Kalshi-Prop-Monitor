@@ -463,6 +463,8 @@ def back_tag(info, start, league):
             gd = datetime.fromisoformat(r["date"].replace("Z", "+00:00"))
         except (KeyError, ValueError):
             continue
+        if gd.tzinfo is None:
+            gd = gd.replace(tzinfo=timezone.utc)
         if gd < start - timedelta(hours=6):
             last = gd
             break
@@ -737,8 +739,14 @@ def snapshot_game(G, ctx, state, moves):
             r1(raw), r1(tp), r1(ey), r1(en), best, flag, move if move is not None else "", pv["s"] if pv else "", m["ticker"],
         ])))
         if ctx["lg"] == "NBA":
-            rows[-1]["role"] = role_tag(info)
-        rows[-1]["back"] = back_tag(info, game["start"], ctx["lg"])
+            try:
+                rows[-1]["role"] = role_tag(info)
+            except Exception:
+                rows[-1]["role"] = ""
+        try:   # tags are informational; never let them stop a snapshot
+            rows[-1]["back"] = back_tag(info, game["start"], ctx["lg"])
+        except Exception:
+            rows[-1]["back"] = ""
 
     # One flag per player per stat per game: lines on the same stat win or lose together.
     best_by = {}
