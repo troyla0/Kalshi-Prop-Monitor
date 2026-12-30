@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2026-12-30 08:50 PT.
+Updated 2026-12-30 09:36 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-30 09:36 | NY @ UTAH | Keyonte George | 3+ threes | 12h → 6h | 40.0 → 45.0 | +5.0 | 43.0 | Market moving toward model (edge shrinking) |
+| 12-30 09:36 | NY @ UTAH | Keyonte George | 10+ assists | 12h → 6h | 35.0 → 39.0 | +4.0 | 35.7 | Market moving away from model (edge growing) |
+| 12-30 09:36 | PHI @ PHX | Tyrese Maxey | 6+ assists | 12h → 6h | 44.0 → 48.0 | +4.0 | 45.0 | Market moving away from model (edge growing) |
+| 12-30 09:36 | PHI @ PHX | Tyrese Maxey | 25+ points | 12h → 6h | 56.0 → 60.0 | +4.0 | 54.8 | Market moving away from model (edge growing) |
+| 12-30 09:36 | PHI @ PHX | Tyrese Maxey | 30+ points | 12h → 6h | 31.0 → 35.0 | +4.0 | 30.5 | Market moving away from model (edge growing) |
+| 12-30 09:36 | PHI @ PHX | Tyrese Maxey | 35+ points | 12h → 6h | 15.0 → 19.0 | +4.0 | 14.9 | Market moving away from model (edge growing) |
 | 12-30 08:50 | BOS @ CHI | Jayson Tatum | 10+ rebounds | 12h → 6h | 28.0 → 24.0 | -4.0 | 25.0 | Market moving toward model (edge shrinking) |
 | 12-30 08:50 | BOS @ CHI | Jayson Tatum | 6+ rebounds | 12h → 6h | 77.0 → 73.0 | -4.0 | 74.7 | Market moving toward model (edge shrinking) |
 | 12-30 08:50 | BOS @ CHI | Jayson Tatum | 8+ rebounds | 12h → 6h | 50.0 → 45.0 | -5.0 | 44.9 | Market moving toward model (edge shrinking) |
