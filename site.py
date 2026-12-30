@@ -159,7 +159,7 @@ svg{{width:100%;height:auto;display:block}}svg text{{fill:var(--muted);font-size
 details{{margin-top:8px}}summary{{cursor:pointer;font-weight:600;padding:4px 0}}li{{margin:4px 0}}
 </style></head><body><main>
 <header><h1>Book-Backed picks</h1>
-<p class="lede">Since {first}, Book-Backed picks are <b>{s['w']}–{s['l']}</b>, {'up' if s['profit'] >= 0 else 'down'} <b>{money(abs(s['profit']))}</b> on {money(s['staked'])} staked. They hit {pct(s['hit'])} of the time against the {pct(s['imp'])} their prices implied.</p>
+<p class="lede">Book-Backed picks are <b>{s['w']}–{s['l']}</b>, {'up' if s['profit'] >= 0 else 'down'} <b>{money(abs(s['profit']))}</b> on {money(s['staked'])} staked. They hit {pct(s['hit'])} of the time against the {pct(s['imp'])} their prices implied.</p>
 <p class="muted">Updated {now.strftime('%a %b %-d, %-I:%M %p')} PT. Refreshes after each hourly check. Kalshi player props priced 87–91¢ where sportsbooks agree. 1 unit = $10. Picks are not placed automatically.</p></header>
 <section class="tiles">
 <div class="card"><span class="muted">Record</span><span class="big">{s['w']}–{s['l']}</span></div>
