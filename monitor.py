@@ -454,6 +454,24 @@ def role_tag(info):
     return "minutes rising" if ch >= 0.15 else "minutes falling" if ch <= -0.15 else "steady"
 
 
+def back_tag(info, start, league):
+    """Dec 30 (tracked, not a filter): 'first game back' when the player's last game with stats is long enough ago
+    that he likely missed his team's last game(s): 6+ days in NBA/NHL, 13+ days in the NFL."""
+    last = None
+    for r in (info or {}).get("rows") or []:   # newest first
+        try:
+            gd = datetime.fromisoformat(r["date"].replace("Z", "+00:00"))
+        except (KeyError, ValueError):
+            continue
+        if gd < start - timedelta(hours=6):
+            last = gd
+            break
+    if last is None:
+        return ""
+    days = (start - last).days
+    return f"first game back ({days} days since his last game)" if days >= (13 if league == "NFL" else 6) else ""
+
+
 def stat_values(info, pd, n):
     idx = []
     for s in pd["stats"]:
@@ -720,6 +738,7 @@ def snapshot_game(G, ctx, state, moves):
         ])))
         if ctx["lg"] == "NBA":
             rows[-1]["role"] = role_tag(info)
+        rows[-1]["back"] = back_tag(info, game["start"], ctx["lg"])
 
     # One flag per player per stat per game: lines on the same stat win or lose together.
     best_by = {}
