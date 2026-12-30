@@ -1,8 +1,12 @@
 # Line moves (last 48h)
-Updated 2026-12-30 11:53 PT.
+Updated 2026-12-30 12:47 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-30 12:47 | WSH @ TOR | Trae Young | 6+ assists | 6h → 3h | 80.0 → 84.0 | +4.0 | 85.6 | Market moving toward model (edge shrinking) |
+| 12-30 12:47 | WSH @ TOR | Trae Young | 8+ assists | 6h → 3h | 59.0 → 63.0 | +4.0 | 64.9 | Market moving toward model (edge shrinking) |
+| 12-30 12:47 | WSH @ TOR | Trae Young | 10+ assists | 6h → 3h | 33.0 → 39.0 | +6.0 | 43.3 | Market moving toward model (edge shrinking) |
+| 12-30 12:47 | WSH @ TOR | Trae Young | 20+ points | 6h → 3h | 46.0 → 50.0 | +4.0 | 43.7 | Market moving away from model (edge growing) |
 | 12-30 11:53 | NO @ DET | Zion Williamson | 4+ rebounds | 6h → 3h | 73.0 → 77.0 | +4.0 | 76.2 | Market moving toward model (edge shrinking) |
 | 12-30 11:53 | NO @ DET | Zion Williamson | 6+ rebounds | 6h → 3h | 42.0 → 47.0 | +5.0 | 44.5 | Market moving away from model (edge growing) |
 | 12-30 11:53 | NO @ DET | Zion Williamson | 8+ rebounds | 6h → 3h | 18.0 → 24.0 | +6.0 | 21.1 | Market moving toward model (edge shrinking) |

@@ -1400,3 +1400,7 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-30 11:53,NBA,NO @ DET,2026-12-30 16:00,Zion Williamson,8+ rebounds,6h,3h,18.0,24.0,6.0,21.1,Market moving toward model (edge shrinking),KXNBAREB-26DEC30NOPDET-NOPZWILLIAMSON1-8
 2026-12-30 11:53,NBA,NO @ DET,2026-12-30 16:00,Zion Williamson,6+ rebounds,6h,3h,42.0,47.0,5.0,44.5,Market moving away from model (edge growing),KXNBAREB-26DEC30NOPDET-NOPZWILLIAMSON1-6
 2026-12-30 11:53,NBA,NO @ DET,2026-12-30 16:00,Zion Williamson,4+ rebounds,6h,3h,73.0,77.0,4.0,76.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC30NOPDET-NOPZWILLIAMSON1-4
+2026-12-30 12:47,NBA,WSH @ TOR,2026-12-30 16:30,Trae Young,20+ points,6h,3h,46.0,50.0,4.0,43.7,Market moving away from model (edge growing),KXNBAPTS-26DEC30WASTOR-WASTYOUNG3-20
+2026-12-30 12:47,NBA,WSH @ TOR,2026-12-30 16:30,Trae Young,10+ assists,6h,3h,33.0,39.0,6.0,43.3,Market moving toward model (edge shrinking),KXNBAAST-26DEC30WASTOR-WASTYOUNG3-10
+2026-12-30 12:47,NBA,WSH @ TOR,2026-12-30 16:30,Trae Young,8+ assists,6h,3h,59.0,63.0,4.0,64.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC30WASTOR-WASTYOUNG3-8
+2026-12-30 12:47,NBA,WSH @ TOR,2026-12-30 16:30,Trae Young,6+ assists,6h,3h,80.0,84.0,4.0,85.6,Market moving toward model (edge shrinking),KXNBAAST-26DEC30WASTOR-WASTYOUNG3-6
