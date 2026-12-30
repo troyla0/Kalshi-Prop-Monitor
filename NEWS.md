@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2026-12-30 09:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-30 09:46 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -8,7 +8,7 @@ Updated 2026-12-30 09:43 PT. Status changes in the last 48h for star prop player
 |---|---|---|---|---|---|---|---|---|
 | 12-30 09:36 | NO @ DET | Michael Porter Jr. (NO, prop): Active → Day-To-Day | Michael Porter Jr. 25+ points | over ↓ | 15% | 15% | +0 | just seen |
 | 12-30 09:36 | NO @ DET | Michael Porter Jr. (NO, prop): Active → Day-To-Day | Michael Porter Jr. 20+ points | over ↓ | 33% | 33% | +0 | just seen |
-| 12-30 09:36 | NO @ DET | Michael Porter Jr. (NO, prop): Active → Day-To-Day | Michael Porter Jr. 15+ points | over ↓ | 60% | 61% | +1 | just seen |
+| 12-30 09:36 | NO @ DET | Michael Porter Jr. (NO, prop): Active → Day-To-Day | Michael Porter Jr. 15+ points | over ↓ | 60% | 60% | +0 | just seen |
 | 12-30 09:36 | NO @ DET | Michael Porter Jr. (NO, prop): Active → Day-To-Day | Michael Porter Jr. 10+ points | over ↓ | 84% | 84% | +0 | just seen |
 | 12-30 09:36 | NO @ DET | Michael Porter Jr. (NO, prop): Active → Day-To-Day | Michael Porter Jr. 2+ rebounds | over ↓ | 98% | 98% | +0 | just seen |
 | 12-30 09:36 | NO @ DET | Michael Porter Jr. (NO, prop): Active → Day-To-Day | Michael Porter Jr. 8+ rebounds | over ↓ | 31% | 30% | -1 | just seen |
