@@ -16,6 +16,7 @@ The sync into Google Sheets is done by a scheduled Claude task that reads this f
 (the Kalshi market link) and fills in column Q (Result).
 """
 import json
+import re
 import os
 from datetime import datetime, timedelta
 
@@ -250,6 +251,55 @@ def settle(q, now):
         n += 1
     if n:
         M.log(f"tracker: graded {n} picks")
+    return n
+
+
+ACTUAL_MAX_TRIES = 6     # monitor runs to keep looking for a box-score line before giving up
+ACTUAL_PER_RUN = 150     # cap ESPN lookups per run (the first run backfills older picks)
+
+
+def _player(sel):
+    m = re.match(r"^(.*?) (?:Under |Over )?\d", sel or "")
+    return m.group(1) if m else None
+
+
+def fill_actuals(q, now):
+    """Write the player's real stat (from his ESPN game log) into column R of graded Kalshi picks.
+    Kalshi's settlement only says win/loss; this adds the number, e.g. '4' rebounds against a 2+ line."""
+    due = [e for e in q if e.get("ticker") and e["result"] in ("Win", "Loss") and not e["row"][17]
+           and e.get("actual_tries", 0) < ACTUAL_MAX_TRIES][:ACTUAL_PER_RUN]
+    n = 0
+    for lg in sorted({e["row"][1] for e in due}):
+        L = M.LEAGUES.get(lg)
+        es = [e for e in due if e["row"][1] == lg and _player(e["row"][4])]
+        if not L or not es:
+            continue
+        try:
+            logs = M.player_logs(L, sorted({_player(e["row"][4]) for e in es}))
+        except Exception as ex:   # box scores are a nice-to-have; never block grading
+            M.log(f"tracker: actual-stat lookup failed for {lg}: {ex}")
+            continue
+        for e in es:
+            e["actual_tries"] = e.get("actual_tries", 0) + 1
+            info = logs.get(M.norm(_player(e["row"][4]))) or {}
+            pd = M.prop_def(L, e["row"][3])
+            if not pd or not info.get("rows"):
+                continue
+            start = datetime.strptime(e["start_pt"], "%Y-%m-%d %H:%M").replace(tzinfo=M.PT)
+            for k, r in enumerate(info["rows"]):
+                try:
+                    gd = datetime.fromisoformat(r["date"].replace("Z", "+00:00"))
+                except (KeyError, ValueError):
+                    continue
+                if abs(gd - start) <= timedelta(hours=14):
+                    vals = M.stat_values({"names": info["names"], "rows": [r]}, pd, 1)
+                    if vals:
+                        e["row"][17] = f"{vals[0]:g}"
+                        e["actual"] = vals[0]
+                        n += 1
+                    break
+    if n:
+        M.log(f"tracker: filled {n} actual stats")
     return n
 
 

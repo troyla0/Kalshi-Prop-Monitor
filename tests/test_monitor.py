@@ -318,6 +318,27 @@ class ShotsOnGoal(unittest.TestCase):
             S.M.player_logs = orig
         self.assertEqual((q[0]["result"], q[0]["row"][16], q[0]["row"][17]), ("Win", "Win", "4"))
 
+class Actuals(unittest.TestCase):
+    def test_fill_actuals_from_game_log(self):
+        import tracker as T
+        row = ["12/28/2026", "NBA", "MIN @ DEN", "Rebounds", "Jamal Murray 2+ Rebounds", "Over", "-1011", "Kalshi API",
+               "Book-Backed", "", "15", "Not Placed", "Kalshi", "", "", "", "Win", "", "", "note", "INDOOR", "link"]
+        e = {"key": "K|YES", "ticker": "KXNBAREB-26DEC28MINDEN-DENJMURRAY27-2", "side": "YES", "kind": "SAFEST",
+             "start_pt": "2026-12-28 19:30", "result": "Win", "row": row}
+        info = {"names": ["minutes", "totalRebounds", "assists"],
+                "rows": [{"date": "2026-12-29T03:30:00Z", "stats": ["37", "4", "9"]},
+                         {"date": "2026-12-27T03:00:00Z", "stats": ["30", "7", "5"]}]}
+        orig = T.M.player_logs
+        T.M.player_logs = lambda L, names: {"jamalmurray": info}
+        try:
+            q = [e]
+            self.assertEqual(T.fill_actuals(q, datetime(2026, 12, 29, 12, 0, tzinfo=timezone.utc)), 1)
+            self.assertEqual(q[0]["row"][17], "4")
+            self.assertEqual(T.fill_actuals(q, datetime(2026, 12, 29, 13, 0, tzinfo=timezone.utc)), 0)
+        finally:
+            T.M.player_logs = orig
+
+
 if __name__ == "__main__":
     unittest.main()
 

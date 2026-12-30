@@ -1028,6 +1028,10 @@ def main():
             TR.queue(q, all_rows, now)
             TR.settle(q, now)
             try:
+                TR.fill_actuals(q, now)
+            except Exception as e:  # actual stats are a nice-to-have
+                log(f"actual stats failed: {e}")
+            try:
                 import sog as SOG
                 SOG.queue(q, all_rows, now, TR.PICK_SNAPSHOTS)
                 SOG.settle(q, now)
