@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2026-12-30 10:53 PT.
+Updated 2026-12-30 11:53 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-30 11:53 | NO @ DET | Zion Williamson | 4+ rebounds | 6h → 3h | 73.0 → 77.0 | +4.0 | 76.2 | Market moving toward model (edge shrinking) |
+| 12-30 11:53 | NO @ DET | Zion Williamson | 6+ rebounds | 6h → 3h | 42.0 → 47.0 | +5.0 | 44.5 | Market moving away from model (edge growing) |
+| 12-30 11:53 | NO @ DET | Zion Williamson | 8+ rebounds | 6h → 3h | 18.0 → 24.0 | +6.0 | 21.1 | Market moving toward model (edge shrinking) |
+| 12-30 11:53 | NO @ DET | Zion Williamson | 20+ points | 6h → 3h | 61.0 → 66.0 | +5.0 | 65.4 | Market moving toward model (edge shrinking) |
+| 12-30 11:53 | NO @ DET | Zion Williamson | 25+ points | 6h → 3h | 34.0 → 40.0 | +6.0 | 38.5 | Market moving toward model (edge shrinking) |
+| 12-30 11:53 | NO @ DET | Zion Williamson | 30+ points | 6h → 3h | 15.0 → 19.0 | +4.0 | 17.8 | Market moving toward model (edge shrinking) |
 | 12-30 09:36 | NY @ UTAH | Keyonte George | 3+ threes | 12h → 6h | 40.0 → 45.0 | +5.0 | 43.0 | Market moving toward model (edge shrinking) |
 | 12-30 09:36 | NY @ UTAH | Keyonte George | 10+ assists | 12h → 6h | 35.0 → 39.0 | +4.0 | 35.7 | Market moving away from model (edge growing) |
 | 12-30 09:36 | PHI @ PHX | Tyrese Maxey | 6+ assists | 12h → 6h | 44.0 → 48.0 | +4.0 | 45.0 | Market moving away from model (edge growing) |
