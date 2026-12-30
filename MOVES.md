@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-30 10:09 PT.
+Updated 2026-12-30 10:53 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -78,5 +78,3 @@ Updated 2026-12-30 10:09 PT.
 | 12-28 15:20 | MIN @ DEN | Rudy Gobert | 15+ points | 6h → 3h | 27.0 → 31.0 | +4.0 | 29.1 | Market moving toward model (edge shrinking) |
 | 12-28 13:15 | CLE @ BOS | Donovan Mitchell | 20+ points | 6h → 3h | 68.0 → 64.0 | -4.0 | 68.3 | Market moving away from model (edge growing) |
 | 12-28 13:15 | CLE @ BOS | Donovan Mitchell | 25+ points | 6h → 3h | 43.0 → 38.0 | -5.0 | 43.2 | Market moving away from model (edge growing) |
-| 12-28 10:19 | VGK @ MIN | Joel Eriksson Ek | 2+ points | 3h → 1h | 17.0 → 21.0 | +4.0 | 17.9 | Market moving away from model (edge growing) |
-| 12-28 10:19 | VGK @ MIN | Matt Boldy | 2+ points | 3h → 1h | 30.0 → 34.0 | +4.0 | 31.5 | Market moving away from model (edge growing) |
