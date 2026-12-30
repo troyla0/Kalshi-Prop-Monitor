@@ -1,5 +1,5 @@
 # Current edges
-Updated 2026-12-30 07:53 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2026-12-30 08:50 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -11,16 +11,17 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-30 18:00 | 12h | NY @ UTAH | Jalen Brunson | 3+ threes | NO (under) | 59.0% | -144 | 67.6% | **+8.6** | 93.3% of 15 | 1.71 | UTAH allows 129% of avg to G | Indoor | Active |
 | 12-30 18:00 | 12h | NY @ UTAH | Keyonte George | 6+ assists | NO (under) | 18.0% | +456 | 25.2% | **+7.2** | 46.7% of 15 | 7.15 | NY allows 93% of avg to G | Indoor | Active |
 | 12-30 16:00 | 6h | BUF @ FLA | Zach Benson | 2+ points | YES (over) | 20.0% | +400 | 27.1% | **+7.1** | 40.0% of 15 |  | 0.928 | Indoor | Active |
-| 12-30 13:00 | 6h | WSH @ NYI | Cole Hutson | 1+ goals | YES (over) | 23.0% | +335 | 29.9% | **+6.9** | 46.7% of 15 |  | 0.928 | Indoor | Active |
+| 12-30 13:00 | 3h | WSH @ NYI | Cole Hutson | 1+ goals | YES (over) | 23.0% | +335 | 29.9% | **+6.9** | 46.7% of 15 |  | 0.928 | Indoor | Active |
 | 12-30 18:00 | 12h | PHI @ PHX | Tyrese Maxey | 1+ threes | NO (under) | 10.0% | +900 | 16.5% | **+6.5** | 33.3% of 15 | 1.57 | PHX allows 75% of avg to G | Indoor | Active |
 | 12-30 16:00 | 6h | BUF @ FLA | Zach Benson | 1+ assists | YES (over) | 40.0% | +150 | 46.3% | **+6.3** | 66.7% of 15 |  | 0.928 | Indoor | Active |
 | 12-30 16:30 | 6h | WSH @ TOR | Trae Young | 10+ assists | YES (over) | 33.0% | +203 | 39.0% | **+6.0** | 60.0% of 15 | 9.19 | TOR allows 92% of avg to G | Indoor | Active |
 | 12-30 18:00 | 12h | PHI @ PHX | Tyrese Maxey | 20+ points | NO (under) | 23.0% | +335 | 29.0% | **+6.0** | 53.3% of 15 | 21.67 | PHX allows 88% of avg to G | Indoor | Active |
 | 12-30 19:00 | 12h | HOU @ GS | Alperen Sengun | 25+ points | YES (over) | 33.0% | +203 | 39.0% | **+6.0** | 53.3% of 15 | 23.37 | GS allows 84% of avg to C | Indoor | Active |
-| 12-30 13:00 | 6h | WSH @ NYI | Cole Hutson | 1+ points | YES (over) | 55.0% | -122 | 60.5% | **+5.5** | 80.0% of 15 |  | 0.928 | Indoor | Active |
 | 12-30 18:30 | 12h | SEA @ VAN | Matthew Wood | 1+ goals | YES (over) | 21.0% | +376 | 26.3% | **+5.3** | 40.0% of 15 |  | 1.15 | Indoor | Active |
+| 12-30 17:00 | 6h | BOS @ CHI | Josh Giddey | 10+ assists | YES (over) | 27.0% | +270 | 32.1% | **+5.1** | 46.7% of 15 | 8.77 | BOS allows 87% of avg to G | Indoor | Active |
 | 12-30 18:30 | 12h | SEA @ VAN | Brandon Montour | 1+ goals | YES (over) | 18.0% | +456 | 23.0% | **+5.0** | 33.3% of 15 |  | 1.15 | Indoor | Active |
 | 12-30 19:00 | 12h | TOR @ LA | Alex Laferriere | 2+ points | YES (over) | 27.0% | +270 | 32.0% | **+5.0** | 46.7% of 15 |  | 1.045 | Indoor | Active |
+| 12-30 13:00 | 3h | WSH @ NYI | Cole Hutson | 1+ points | YES (over) | 56.0% | -127 | 60.9% | **+4.9** | 80.0% of 15 |  | 0.928 | Indoor | Active |
 | 12-30 18:30 | 12h | SEA @ VAN | Jordan Eberle | 1+ goals | YES (over) | 32.0% | +212 | 36.8% | **+4.8** | 46.7% of 15 |  | 1.15 | Indoor | Active |
 | 12-30 19:00 | 12h | HOU @ GS | Kevin Durant | 2+ rebounds | NO (under) | 9.0% | +1011 | 13.7% | **+4.7** | 26.7% of 15 | 4.73 | GS allows 127% of avg to F | Indoor | Active |
 | 12-30 19:00 | 12h | TOR @ LA | Adrian Kempe | 1+ points | YES (over) | 65.0% | -186 | 69.7% | **+4.7** | 86.7% of 15 |  | 1.045 | Indoor | Active |
@@ -29,14 +30,14 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 12-30 19:00 | 12h | TOR @ LA | Artemi Panarin | 1+ assists | YES (over) | 56.0% | -127 | 60.6% | **+4.6** | 73.3% of 15 |  | 1.045 | Indoor | Active |
 | 12-30 18:30 | 12h | SEA @ VAN | Jordan Eberle | 1+ points | YES (over) | 55.0% | -122 | 59.5% | **+4.5** | 73.3% of 15 |  | 1.15 | Indoor | Active |
 | 12-30 19:00 | 12h | TOR @ LA | Adrian Kempe | 1+ assists | YES (over) | 43.0% | +133 | 47.5% | **+4.5** | 60.0% of 15 |  | 1.045 | Indoor | Active |
+| 12-30 17:00 | 6h | BOS @ CHI | Josh Giddey | 8+ rebounds | YES (over) | 36.0% | +178 | 40.4% | **+4.4** | 53.3% of 15 | 7.11 | BOS allows 84% of avg to G | Indoor | Active |
 | 12-30 16:00 | 6h | BUF @ FLA | Rasmus Dahlin | 2+ points | YES (over) | 22.0% | +355 | 26.3% | **+4.3** | 40.0% of 15 |  | 0.928 | Indoor | Active |
 | 12-30 18:00 | 12h | NY @ UTAH | Jalen Brunson | 30+ points | NO (under) | 62.0% | -163 | 66.0% | **+4.0** | 86.7% of 15 | 28.19 | UTAH allows 125% of avg to G | Indoor | Active |
+| 12-30 13:00 | 3h | WSH @ NYI | Ryan Leonard | 1+ assists | YES (over) | 34.0% | +194 | 37.9% | **+3.9** | 53.3% of 15 |  | 0.928 | Indoor | Active |
 | 12-30 19:00 | 12h | TOR @ LA | Kevin Fiala | 1+ assists | NO (under) | 69.0% | -223 | 72.9% | **+3.9** | 86.7% of 15 |  | 1.045 | Indoor | Active |
+| 12-30 17:00 | 6h | BOS @ CHI | Jayson Tatum | 5+ threes | YES (over) | 22.0% | +355 | 25.8% | **+3.8** | 33.3% of 15 | 3.54 | CHI allows 119% of avg to F | Indoor | Active |
 | 12-30 19:00 | 12h | HOU @ GS | Kevin Durant | 1+ threes | NO (under) | 18.0% | +456 | 21.8% | **+3.8** | 33.3% of 15 | 1.45 | GS allows 91% of avg to F | Indoor | Active |
 | 12-30 19:00 | 12h | TOR @ LA | Alex Laferriere | 1+ goals | YES (over) | 35.0% | +186 | 38.8% | **+3.8** | 46.7% of 15 |  | 1.045 | Indoor | Active |
-| 12-30 17:00 | 12h | BOS @ CHI | Josh Giddey | 8+ rebounds | YES (over) | 37.0% | +170 | 40.7% | **+3.7** | 53.3% of 15 | 7.11 | BOS allows 84% of avg to G | Indoor | Active |
-| 12-30 17:00 | 12h | BOS @ CHI | Josh Giddey | 10+ assists | YES (over) | 29.0% | +245 | 32.7% | **+3.7** | 46.7% of 15 | 8.77 | BOS allows 87% of avg to G | Indoor | Active |
-| 12-30 17:00 | 12h | BOS @ CHI | Jayson Tatum | 4+ threes | YES (over) | 38.0% | +163 | 41.7% | **+3.7** | 53.3% of 15 | 3.54 | CHI allows 119% of avg to F | Indoor | Active |
 | 12-30 16:00 | 6h | BUF @ FLA | Rasmus Dahlin | 1+ goals | YES (over) | 19.0% | +426 | 22.6% | **+3.6** | 33.3% of 15 |  | 0.928 | Indoor | Active |
 | 12-30 18:00 | 12h | NY @ UTAH | Jalen Brunson | 4+ rebounds | NO (under) | 62.0% | -163 | 65.6% | **+3.6** | 86.7% of 15 | 3.02 | UTAH allows 112% of avg to G | Indoor | Active |
 | 12-30 16:30 | 6h | WSH @ TOR | Trae Young | 5+ threes | YES (over) | 10.0% | +900 | 13.5% | **+3.5** | 26.7% of 15 | 2.48 | TOR allows 83% of avg to G | Indoor | Active |

@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-30 07:53 PT.
+Updated 2026-12-30 08:50 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-30 08:50 | BOS @ CHI | Jayson Tatum | 10+ rebounds | 12h → 6h | 28.0 → 24.0 | -4.0 | 25.0 | Market moving toward model (edge shrinking) |
+| 12-30 08:50 | BOS @ CHI | Jayson Tatum | 6+ rebounds | 12h → 6h | 77.0 → 73.0 | -4.0 | 74.7 | Market moving toward model (edge shrinking) |
+| 12-30 08:50 | BOS @ CHI | Jayson Tatum | 8+ rebounds | 12h → 6h | 50.0 → 45.0 | -5.0 | 44.9 | Market moving toward model (edge shrinking) |
 | 12-30 07:53 | BUF @ FLA | Josh Doan | 2+ points | 12h → 6h | 21.0 → 17.0 | -4.0 | 18.1 | Market moving toward model (edge shrinking) |
 | 12-30 07:53 | EDM @ BOS | Morgan Geekie | 2+ points | 12h → 6h | 22.0 → 18.0 | -4.0 | 19.6 | Market moving toward model (edge shrinking) |
 | 12-30 07:53 | EDM @ BOS | Connor McDavid | 4+ points | 12h → 6h | 13.0 → 9.0 | -4.0 | 8.4 | Market moving toward model (edge shrinking) |
@@ -71,9 +74,3 @@ Updated 2026-12-30 07:53 PT.
 | 12-28 13:15 | CLE @ BOS | Donovan Mitchell | 25+ points | 6h → 3h | 43.0 → 38.0 | -5.0 | 43.2 | Market moving away from model (edge growing) |
 | 12-28 10:19 | VGK @ MIN | Joel Eriksson Ek | 2+ points | 3h → 1h | 17.0 → 21.0 | +4.0 | 17.9 | Market moving away from model (edge growing) |
 | 12-28 10:19 | VGK @ MIN | Matt Boldy | 2+ points | 3h → 1h | 30.0 → 34.0 | +4.0 | 31.5 | Market moving away from model (edge growing) |
-| 12-28 08:28 | NO @ TOR | Zion Williamson | 20+ points | 12h → 6h | 61.0 → 65.0 | +4.0 | 67.4 | Market moving toward model (edge shrinking) |
-| 12-28 08:28 | NYG @ DET | Malik Nabers | 4+ receptions | 12h → 6h | 80.0 → 85.0 | +5.0 | 82.6 | Market moving toward model (edge shrinking) |
-| 12-28 08:28 | NYG @ DET | Malik Nabers | 5+ receptions | 12h → 6h | 68.0 → 73.0 | +5.0 | 72.1 | Market moving toward model (edge shrinking) |
-| 12-28 08:28 | NYG @ DET | Malik Nabers | 6+ receptions | 12h → 6h | 53.0 → 60.0 | +7.0 | 58.5 | Market moving toward model (edge shrinking) |
-| 12-28 08:28 | NYG @ DET | Malik Nabers | 7+ receptions | 12h → 6h | 37.0 → 43.0 | +6.0 | 41.8 | Market moving toward model (edge shrinking) |
-| 12-28 08:28 | NYG @ DET | Malik Nabers | 8+ receptions | 12h → 6h | 25.0 → 30.0 | +5.0 | 27.2 | Market moving away from model (edge growing) |

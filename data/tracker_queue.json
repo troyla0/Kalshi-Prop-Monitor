@@ -17759,5 +17759,40 @@
   ],
   "book_pct": 90.4,
   "books": 2
+ },
+ {
+  "key": "KXNBAAST-26DEC30BOSCHI-BOSJTATUM0-4|YES",
+  "ticker": "KXNBAAST-26DEC30BOSCHI-BOSJTATUM0-4",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-30 17:00",
+  "added": "2026-12-30T16:50:32.121348+00:00",
+  "result": "Pending",
+  "row": [
+   "12/30/2026",
+   "NBA",
+   "BOS @ CHI",
+   "Assists",
+   "Jayson Tatum 4+ Assists",
+   "Over",
+   "-809",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "2",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 6h before start (game Dec 30 5:00 PM PT). YES ask 89\u00a2 (implied 89%); model 89.2%; this side hit in 14 of last 15 games. Edge +0.2 pts. Sportsbooks agree: 89.7% no-vig across 4 books (+0.7 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.7 pts vs price): 11 contracts, $9.79 + $0.08 fee, wins $1.13. Auto-added; not placed. Role: steady (tracked only).",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC30BOSCHI-BOSJTATUM0-4-YES"
+  ],
+  "book_pct": 89.7,
+  "books": 4
  }
 ]
