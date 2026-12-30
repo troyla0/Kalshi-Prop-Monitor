@@ -1,8 +1,11 @@
 # Line moves (last 48h)
-Updated 2026-12-30 06:55 PT.
+Updated 2026-12-30 07:53 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-30 07:53 | BUF @ FLA | Josh Doan | 2+ points | 12h → 6h | 21.0 → 17.0 | -4.0 | 18.1 | Market moving toward model (edge shrinking) |
+| 12-30 07:53 | EDM @ BOS | Morgan Geekie | 2+ points | 12h → 6h | 22.0 → 18.0 | -4.0 | 19.6 | Market moving toward model (edge shrinking) |
+| 12-30 07:53 | EDM @ BOS | Connor McDavid | 4+ points | 12h → 6h | 13.0 → 9.0 | -4.0 | 8.4 | Market moving toward model (edge shrinking) |
 | 12-29 18:01 | BKN @ POR | Damian Lillard | 2+ threes | 3h → 1h | 71.0 → 76.0 | +5.0 | 74.7 | Market moving toward model (edge shrinking) |
 | 12-29 18:01 | BKN @ POR | Damian Lillard | 3+ threes | 3h → 1h | 47.0 → 53.0 | +6.0 | 52.9 | Market moving toward model (edge shrinking) |
 | 12-29 18:01 | BKN @ POR | Damian Lillard | 4+ threes | 3h → 1h | 27.0 → 32.0 | +5.0 | 33.9 | Market moving toward model (edge shrinking) |
@@ -74,4 +77,3 @@ Updated 2026-12-30 06:55 PT.
 | 12-28 08:28 | NYG @ DET | Malik Nabers | 6+ receptions | 12h → 6h | 53.0 → 60.0 | +7.0 | 58.5 | Market moving toward model (edge shrinking) |
 | 12-28 08:28 | NYG @ DET | Malik Nabers | 7+ receptions | 12h → 6h | 37.0 → 43.0 | +6.0 | 41.8 | Market moving toward model (edge shrinking) |
 | 12-28 08:28 | NYG @ DET | Malik Nabers | 8+ receptions | 12h → 6h | 25.0 → 30.0 | +5.0 | 27.2 | Market moving away from model (edge growing) |
-| 12-28 07:23 | VGK @ MIN | Joel Eriksson Ek | 2+ points | 6h → 3h | 21.0 → 17.0 | -4.0 | 15.9 | Market moving toward model (edge shrinking) |
