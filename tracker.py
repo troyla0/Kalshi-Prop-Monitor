@@ -255,7 +255,7 @@ def settle(q, now):
 
 
 ACTUAL_MAX_TRIES = 6     # monitor runs to keep looking for a box-score line before giving up
-ACTUAL_PER_RUN = 150     # cap ESPN lookups per run (the first run backfills older picks)
+ACTUAL_PER_RUN = 400     # cap ESPN lookups per run (the first run backfills older picks)
 
 
 def _player(sel):
@@ -267,7 +267,8 @@ def fill_actuals(q, now):
     """Write the player's real stat (from his ESPN game log) into column R of graded Kalshi picks.
     Kalshi's settlement only says win/loss; this adds the number, e.g. '4' rebounds against a 2+ line."""
     due = [e for e in q if e.get("ticker") and e["result"] in ("Win", "Loss") and not e["row"][17]
-           and e.get("actual_tries", 0) < ACTUAL_MAX_TRIES][:ACTUAL_PER_RUN]
+           and e.get("actual_tries", 0) < ACTUAL_MAX_TRIES]
+    due = sorted(due, key=lambda e: e["start_pt"], reverse=True)[:ACTUAL_PER_RUN]   # newest picks first
     n = 0
     for lg in sorted({e["row"][1] for e in due}):
         L = M.LEAGUES.get(lg)
