@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-30 14:43 PT.
+Updated 2026-12-30 15:40 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -91,6 +91,3 @@ Updated 2026-12-30 14:43 PT.
 | 12-28 16:23 | SJ @ WPG | Kyle Connor | 3+ points | 3h → 1h | 14.0 → 20.0 | +6.0 | 13.2 | Market moving away from model (edge growing) |
 | 12-28 16:23 | NYG @ DET | Jameson Williams | 6+ receptions | 3h → 1h | 32.0 → 28.0 | -4.0 | 27.0 | Market moving toward model (edge shrinking) |
 | 12-28 16:23 | NYG @ DET | Jameson Williams | 7+ receptions | 3h → 1h | 20.0 → 16.0 | -4.0 | 12.5 | Market moving toward model (edge shrinking) |
-| 12-28 15:20 | MIN @ DEN | Rudy Gobert | 10+ rebounds | 6h → 3h | 62.0 → 66.0 | +4.0 | 63.2 | Market moving away from model (edge growing) |
-| 12-28 15:20 | MIN @ DEN | Rudy Gobert | 12+ rebounds | 6h → 3h | 43.0 → 47.0 | +4.0 | 45.2 | Market moving toward model (edge shrinking) |
-| 12-28 15:20 | MIN @ DEN | Rudy Gobert | 15+ points | 6h → 3h | 27.0 → 31.0 | +4.0 | 29.1 | Market moving toward model (edge shrinking) |
