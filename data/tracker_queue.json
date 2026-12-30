@@ -9822,7 +9822,7 @@
   "book_pct": 91.6,
   "books": 5,
   "settled": "2026-12-20T05:39:46.240354+00:00",
-  "close_tries": 4
+  "close_tries": 5
  },
  {
   "key": "KXNBAAST-26DEC19LALDEN-LALLDONCIC77-4|YES",
@@ -12574,7 +12574,7 @@
   "book_pct": 89.5,
   "books": 4,
   "settled": "2026-12-22T04:54:24.484703+00:00",
-  "close_tries": 5
+  "close_tries": 6
  },
  {
   "key": "KXNBA3PT-26DEC21PHXMIN-PHXDBOOKER15-1|YES",
@@ -12734,7 +12734,7 @@
   "book_pct": 90.2,
   "books": 6,
   "settled": "2026-12-22T07:04:56.510476+00:00",
-  "close_tries": 5
+  "close_tries": 6
  },
  {
   "key": "KXNBAAST-26DEC21DENLAC-LACDGARLAND10-4|YES",
@@ -12771,7 +12771,7 @@
   "book_pct": 89.7,
   "books": 4,
   "settled": "2026-12-22T07:04:56.510476+00:00",
-  "close_tries": 5
+  "close_tries": 6
  },
  {
   "key": "KXNBA3PT-26DEC21DENLAC-LACDGARLAND10-1|YES",
@@ -12808,7 +12808,7 @@
   "book_pct": 88.2,
   "books": 5,
   "settled": "2026-12-22T07:04:56.510476+00:00",
-  "close_tries": 5
+  "close_tries": 6
  },
  {
   "key": "KXNBAREB-26DEC21PHICHA-CHAMDIABATE14-6|YES",
@@ -13466,7 +13466,7 @@
   "book_pct": 86.2,
   "books": 5,
   "settled": "2026-12-22T04:54:24.484703+00:00",
-  "close_tries": 5
+  "close_tries": 6
  },
  {
   "key": "KXNBAPTS-26DEC21SACORL-SACDACUFF5-15|YES",
@@ -14051,7 +14051,7 @@
   "book_pct": 90.7,
   "books": 5,
   "settled": "2026-12-23T07:04:41.289401+00:00",
-  "close_tries": 5
+  "close_tries": 6
  },
  {
   "key": "sog|VGK @ ANA|2026-12-22 18:30|cuttergauthier|1.5|over",
@@ -19184,5 +19184,40 @@
   ],
   "book_pct": 89.1,
   "books": 4
+ },
+ {
+  "key": "KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-15|YES",
+  "ticker": "KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-15",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-30 19:00",
+  "added": "2026-12-30T22:43:56.575046+00:00",
+  "result": "Pending",
+  "row": [
+   "12/30/2026",
+   "NBA",
+   "HOU @ GS",
+   "Points",
+   "Alperen Sengun 15+ Points",
+   "Over",
+   "-669",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "9",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 3h before start (game Dec 30 7:00 PM PT). YES ask 87\u00a2 (implied 87%); model 88.2%; this side hit in 15 of last 15 games. Edge +1.2 pts. Sportsbooks agree: 88.2% no-vig across 5 books (+1.2 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.2 pts vs price): 17 contracts, $14.79 + $0.14 fee, wins $2.07. Auto-added; not placed. Role: steady (tracked only).",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC30HOUGSW-HOUASENGUN28-15-YES"
+  ],
+  "book_pct": 88.2,
+  "books": 5
  }
 ]

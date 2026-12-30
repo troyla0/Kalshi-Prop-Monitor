@@ -1,112 +1,258 @@
 # Injury news vs line moves
 
-Updated 2026-12-30 13:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-30 14:43 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 30+ points | over ↓ | 23% | 23% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 25+ points | over ↓ | 45% | 45% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 20+ points | over ↓ | 69% | 69% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 15+ points | over ↓ | 88% | 88% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 14+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 12+ rebounds | over ↓ | 28% | 28% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 10+ rebounds | over ↓ | 49% | 49% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 8+ rebounds | over ↓ | 72% | 72% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 6+ rebounds | over ↓ | 89% | 89% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 12+ assists | over ↓ | 9% | 9% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 10+ assists | over ↓ | 21% | 21% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 8+ assists | over ↓ | 44% | 44% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 6+ assists | over ↓ | 73% | 73% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 4+ assists | over ↓ | 91% | 91% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 4+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 3+ threes | over ↓ | 9% | 9% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 2+ threes | over ↓ | 26% | 26% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 1+ threes | over ↓ | 61% | 61% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 5+ points | over ↑ | 87% | 87% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 30+ points | over ↑ | 23% | 23% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 25+ points | over ↑ | 45% | 45% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 20+ points | over ↑ | 69% | 69% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 15+ points | over ↑ | 88% | 88% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 25+ points | over ↑ | 18% | 18% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 20+ points | over ↑ | 39% | 39% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 15+ points | over ↑ | 69% | 69% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 10+ points | over ↑ | 90% | 90% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 20+ points | over ↑ | 11% | 11% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 15+ points | over ↑ | 27% | 27% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 10+ points | over ↑ | 54% | 54% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 25+ points | over ↑ | 13% | 13% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 20+ points | over ↑ | 30% | 30% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 15+ points | over ↑ | 58% | 58% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 10+ points | over ↑ | 84% | 84% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 20+ points | over ↑ | 15% | 15% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 15+ points | over ↑ | 33% | 33% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 10+ points | over ↑ | 61% | 61% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 5+ points | over ↑ | 88% | 88% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 10+ rebounds | over ↑ | 29% | 29% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 8+ rebounds | over ↑ | 51% | 51% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 6+ rebounds | over ↑ | 73% | 73% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 4+ rebounds | over ↑ | 91% | 91% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 6+ rebounds | over ↑ | 10% | 10% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 4+ rebounds | over ↑ | 33% | 33% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 2+ rebounds | over ↑ | 75% | 75% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 10+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 8+ rebounds | over ↑ | 37% | 37% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 6+ rebounds | over ↑ | 65% | 65% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 4+ rebounds | over ↑ | 87% | 87% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 14+ rebounds | over ↑ | 12% | 12% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 12+ rebounds | over ↑ | 28% | 28% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 10+ rebounds | over ↑ | 49% | 49% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 8+ rebounds | over ↑ | 72% | 72% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 6+ rebounds | over ↑ | 89% | 89% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 6+ rebounds | over ↑ | 11% | 11% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 4+ rebounds | over ↑ | 31% | 31% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 2+ rebounds | over ↑ | 73% | 73% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 4+ assists | over ↑ | 22% | 22% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 2+ assists | over ↑ | 61% | 61% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 8+ assists | over ↑ | 14% | 14% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 6+ assists | over ↑ | 37% | 37% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 4+ assists | over ↑ | 69% | 69% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 2+ assists | over ↑ | 94% | 94% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 8+ assists | over ↑ | 10% | 10% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 6+ assists | over ↑ | 28% | 28% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 4+ assists | over ↑ | 59% | 59% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 2+ assists | over ↑ | 90% | 90% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 12+ assists | over ↑ | 9% | 9% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 10+ assists | over ↑ | 21% | 21% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 8+ assists | over ↑ | 44% | 44% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 6+ assists | over ↑ | 73% | 73% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 4+ assists | over ↑ | 91% | 91% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 6+ assists | over ↑ | 17% | 17% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 4+ assists | over ↑ | 42% | 42% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 2+ assists | over ↑ | 82% | 82% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 4+ threes | over ↑ | 3% | 3% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 3+ threes | over ↑ | 5% | 5% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 2+ threes | over ↑ | 18% | 18% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 1+ threes | over ↑ | 48% | 48% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 4+ threes | over ↑ | 4% | 4% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 3+ threes | over ↑ | 9% | 9% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 2+ threes | over ↑ | 26% | 26% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 1+ threes | over ↑ | 61% | 61% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 5+ threes | over ↑ | 7% | 7% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 4+ threes | over ↑ | 16% | 16% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 3+ threes | over ↑ | 32% | 32% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 2+ threes | over ↑ | 55% | 55% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 1+ threes | over ↑ | 84% | 84% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 5+ threes | over ↑ | 9% | 9% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 4+ threes | over ↑ | 21% | 21% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 3+ threes | over ↑ | 40% | 40% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 2+ threes | over ↑ | 65% | 65% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 1+ threes | over ↑ | 88% | 88% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 5+ threes | over ↑ | 13% | 13% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 4+ threes | over ↑ | 25% | 25% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 3+ threes | over ↑ | 44% | 44% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 2+ threes | over ↑ | 66% | 66% | +0 | just seen |
-| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 1+ threes | over ↑ | 92% | 92% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 25+ points | over ↑ | 12% | 12% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 20+ points | over ↑ | 6% | 6% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 25+ points | over ↑ | 15% | 15% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 30+ points | over ↑ | 19% | 19% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 25+ points | over ↑ | 40% | 40% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 20+ points | over ↑ | 66% | 66% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 15+ points | over ↑ | 86% | 86% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 20+ points | over ↑ | 33% | 33% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 15+ points | over ↑ | 61% | 61% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 10+ points | over ↑ | 85% | 85% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 20+ points | over ↑ | 28% | 28% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 15+ points | over ↑ | 55% | 55% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 10+ points | over ↑ | 81% | 81% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 5+ points | over ↑ | 84% | 84% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 15+ points | over ↑ | 20% | 20% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 10+ points | over ↑ | 50% | 50% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 8+ rebounds | over ↑ | 5% | 5% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 10+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 8+ rebounds | over ↑ | 26% | 26% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 6+ rebounds | over ↑ | 52% | 52% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 4+ rebounds | over ↑ | 79% | 79% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 2+ rebounds | over ↑ | 95% | 95% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 6+ rebounds | over ↑ | 16% | 16% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 4+ rebounds | over ↑ | 44% | 44% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 2+ rebounds | over ↑ | 82% | 82% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 8+ rebounds | over ↑ | 8% | 8% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 6+ rebounds | over ↑ | 26% | 26% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 4+ rebounds | over ↑ | 58% | 58% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 2+ rebounds | over ↑ | 89% | 89% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 8+ rebounds | over ↑ | 33% | 33% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 6+ rebounds | over ↑ | 59% | 59% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 4+ rebounds | over ↑ | 83% | 83% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 2+ rebounds | over ↑ | 95% | 95% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 8+ assists | over ↑ | 13% | 13% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 6+ assists | over ↑ | 34% | 34% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 4+ assists | over ↑ | 66% | 66% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 2+ assists | over ↑ | 93% | 93% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 6+ assists | over ↑ | 9% | 9% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 4+ assists | over ↑ | 32% | 32% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 2+ assists | over ↑ | 74% | 74% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 6+ assists | over ↑ | 10% | 10% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 4+ assists | over ↑ | 33% | 33% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Zion Williamson 2+ assists | over ↑ | 77% | 77% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 6+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 4+ assists | over ↑ | 22% | 22% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Derik Queen 2+ assists | over ↑ | 65% | 65% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 4+ threes | over ↑ | 13% | 13% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 3+ threes | over ↑ | 28% | 28% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 2+ threes | over ↑ | 53% | 53% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jalen Green 1+ threes | over ↑ | 81% | 81% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 4+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 3+ threes | over ↑ | 16% | 16% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 2+ threes | over ↑ | 35% | 35% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Michael Porter Jr. (NO, regular 12%): Day-To-Day → Out | Jeremiah Fears 1+ threes | over ↑ | 68% | 68% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 25+ points | over ↓ | 11% | 11% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 20+ points | over ↓ | 29% | 29% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 15+ points | over ↓ | 56% | 56% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 10+ points | over ↓ | 83% | 83% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 20+ points | over ↓ | 10% | 10% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 15+ points | over ↓ | 31% | 31% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 10+ points | over ↓ | 63% | 63% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 25+ points | over ↓ | 8% | 8% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 20+ points | over ↓ | 22% | 22% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 15+ points | over ↓ | 50% | 50% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 10+ points | over ↓ | 80% | 80% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 25+ points | over ↓ | 7% | 7% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 20+ points | over ↓ | 22% | 22% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 15+ points | over ↓ | 49% | 49% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 10+ points | over ↓ | 80% | 80% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 20+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 15+ points | over ↓ | 30% | 30% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 10+ points | over ↓ | 67% | 67% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 20+ points | over ↓ | 8% | 8% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 15+ points | over ↓ | 25% | 25% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 10+ points | over ↓ | 57% | 57% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 8+ rebounds | over ↓ | 3% | 3% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 8+ rebounds | over ↓ | 44% | 44% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 6+ rebounds | over ↓ | 65% | 65% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 4+ rebounds | over ↓ | 87% | 87% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 12+ rebounds | over ↓ | 10% | 10% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 10+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 8+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 6+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 4+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 2+ rebounds | over ↓ | 82% | 82% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 6+ rebounds | over ↓ | 10% | 10% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 4+ rebounds | over ↓ | 35% | 35% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 2+ rebounds | over ↓ | 78% | 78% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 6+ rebounds | over ↓ | 7% | 7% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 4+ rebounds | over ↓ | 27% | 27% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 2+ rebounds | over ↓ | 70% | 70% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 8+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 6+ rebounds | over ↓ | 14% | 14% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 4+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 2+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 8+ rebounds | over ↓ | 54% | 54% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 6+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 4+ rebounds | over ↓ | 92% | 92% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 12+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 10+ rebounds | over ↓ | 32% | 32% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 8+ assists | over ↓ | 4% | 4% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 8+ assists | over ↓ | 6% | 6% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 6+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 4+ assists | over ↓ | 21% | 21% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Paul Reed 2+ assists | over ↓ | 62% | 62% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 6+ assists | over ↓ | 20% | 20% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 4+ assists | over ↓ | 51% | 51% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 2+ assists | over ↓ | 87% | 87% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 6+ assists | over ↓ | 14% | 14% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 4+ assists | over ↓ | 41% | 41% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 2+ assists | over ↓ | 81% | 81% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 6+ assists | over ↓ | 6% | 6% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 4+ assists | over ↓ | 26% | 26% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 2+ assists | over ↓ | 72% | 72% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 8+ assists | over ↓ | 19% | 19% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 6+ assists | over ↓ | 44% | 44% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 4+ assists | over ↓ | 75% | 75% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 2+ assists | over ↓ | 96% | 96% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 8+ assists | over ↓ | 24% | 24% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 6+ assists | over ↓ | 52% | 52% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 4+ assists | over ↓ | 80% | 80% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Ausar Thompson 2+ assists | over ↓ | 97% | 97% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 6+ threes | over ↓ | 13% | 13% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 6+ threes | over ↓ | 13% | 13% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 5+ threes | over ↓ | 24% | 24% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 4+ threes | over ↓ | 43% | 43% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 3+ threes | over ↓ | 63% | 63% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 2+ threes | over ↓ | 82% | 82% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Isaiah Joe 1+ threes | over ↓ | 95% | 95% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 5+ threes | over ↓ | 24% | 24% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 4+ threes | over ↓ | 42% | 42% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 3+ threes | over ↓ | 62% | 62% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 2+ threes | over ↓ | 82% | 82% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Duncan Robinson 1+ threes | over ↓ | 95% | 95% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 5+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 4+ threes | over ↓ | 21% | 21% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 3+ threes | over ↓ | 41% | 41% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 2+ threes | over ↓ | 65% | 65% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Daniss Jenkins 1+ threes | over ↓ | 89% | 89% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 5+ threes | over ↓ | 5% | 5% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 4+ threes | over ↓ | 11% | 11% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 3+ threes | over ↓ | 25% | 25% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 2+ threes | over ↓ | 49% | 49% | +0 | just seen |
+| 12-30 14:43 | NO @ DET | Jalen Duren (DET, prop): Out → Active | Kevin Huerter 1+ threes | over ↓ | 79% | 79% | +0 | just seen |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 30+ points | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 25+ points | over ↓ | 45% | 43% | -2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 20+ points | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 15+ points | over ↓ | 88% | 87% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 14+ rebounds | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 12+ rebounds | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 10+ rebounds | over ↓ | 49% | 46% | -3 | priced in |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 8+ rebounds | over ↓ | 72% | 69% | -3 | priced in |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 6+ rebounds | over ↓ | 89% | 87% | -2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 12+ assists | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 10+ assists | over ↓ | 21% | 22% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 8+ assists | over ↓ | 44% | 43% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 6+ assists | over ↓ | 73% | 72% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 4+ assists | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 4+ threes | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 3+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 2+ threes | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Alperen Sengun (HOU, prop): Active → Day-To-Day | Alperen Sengun 1+ threes | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 5+ points | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 30+ points | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 25+ points | over ↑ | 45% | 43% | -2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 20+ points | over ↑ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 15+ points | over ↑ | 88% | 87% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 25+ points | over ↑ | 18% | 20% | +2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 20+ points | over ↑ | 39% | 41% | +2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 15+ points | over ↑ | 69% | 70% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 10+ points | over ↑ | 90% | 91% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 20+ points | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 15+ points | over ↑ | 27% | 25% | -2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 10+ points | over ↑ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 25+ points | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 20+ points | over ↑ | 30% | 32% | +2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 15+ points | over ↑ | 58% | 59% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 10+ points | over ↑ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 20+ points | over ↑ | 15% | 17% | +2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 15+ points | over ↑ | 33% | 36% | +3 | priced in |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 10+ points | over ↑ | 61% | 64% | +3 | priced in |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 5+ points | over ↑ | 88% | 89% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 10+ rebounds | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 8+ rebounds | over ↑ | 51% | 49% | -2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 6+ rebounds | over ↑ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 4+ rebounds | over ↑ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 6+ rebounds | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 4+ rebounds | over ↑ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 2+ rebounds | over ↑ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 10+ rebounds | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 8+ rebounds | over ↑ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 6+ rebounds | over ↑ | 65% | 63% | -2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 4+ rebounds | over ↑ | 87% | 86% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 14+ rebounds | over ↑ | 12% | 13% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 12+ rebounds | over ↑ | 28% | 27% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 10+ rebounds | over ↑ | 49% | 46% | -3 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 8+ rebounds | over ↑ | 72% | 69% | -3 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 6+ rebounds | over ↑ | 89% | 87% | -2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 6+ rebounds | over ↑ | 11% | 8% | -3 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 4+ rebounds | over ↑ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 2+ rebounds | over ↑ | 73% | 72% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 6+ assists | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 4+ assists | over ↑ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 2+ assists | over ↑ | 61% | 62% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 8+ assists | over ↑ | 14% | 15% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 6+ assists | over ↑ | 37% | 38% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 4+ assists | over ↑ | 69% | 70% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 2+ assists | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 8+ assists | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 6+ assists | over ↑ | 28% | 28% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 4+ assists | over ↑ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 2+ assists | over ↑ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 12+ assists | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 10+ assists | over ↑ | 21% | 22% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 8+ assists | over ↑ | 44% | 43% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 6+ assists | over ↑ | 73% | 72% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 4+ assists | over ↑ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 6+ assists | over ↑ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 4+ assists | over ↑ | 42% | 43% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 2+ assists | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 4+ threes | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 3+ threes | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 2+ threes | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Amen Thompson 1+ threes | over ↑ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 4+ threes | over ↑ | 4% | 3% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 3+ threes | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 2+ threes | over ↑ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Alperen Sengun 1+ threes | over ↑ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 5+ threes | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 4+ threes | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 3+ threes | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 2+ threes | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Marcus Smart 1+ threes | over ↑ | 84% | 83% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 5+ threes | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 4+ threes | over ↑ | 21% | 20% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 3+ threes | over ↑ | 40% | 39% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 2+ threes | over ↑ | 65% | 63% | -2 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Jabari Smith Jr. 1+ threes | over ↑ | 88% | 87% | -1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 5+ threes | over ↑ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 4+ threes | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 3+ threes | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 2+ threes | over ↑ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-30 13:43 | HOU @ GS | Kevin Durant (HOU, regular 13%): Active → Out | Reed Sheppard 1+ threes | over ↑ | 92% | 89% | -3 | **NOT PRICED YET** |
 | 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 20+ points | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 15+ points | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 15+ points | over ↓ | 17% | 15% | -2 | **NOT PRICED YET** |
 | 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 10+ points | over ↓ | 47% | 45% | -2 | **NOT PRICED YET** |
 | 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 5+ points | over ↓ | 84% | 83% | -1 | **NOT PRICED YET** |
 | 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 8+ rebounds | over ↓ | 42% | 37% | -5 | priced in |
@@ -116,8 +262,8 @@ Updated 2026-12-30 13:43 PT. Status changes in the last 48h for star prop player
 | 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 10+ rebounds | over ↓ | 22% | 19% | -3 | priced in |
 | 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 6+ assists | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 4+ assists | over ↓ | 21% | 19% | -2 | **NOT PRICED YET** |
-| 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 2+ assists | over ↓ | 62% | 60% | -2 | **NOT PRICED YET** |
-| 12-30 10:53 | NY @ UTAH | Jaxson Hayes (UTAH, prop): Active → Day-To-Day | Jaxson Hayes 20+ points | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-30 10:53 | BOS @ CHI | Nic Claxton (CHI, prop): Active → Day-To-Day | Nic Claxton 2+ assists | over ↓ | 62% | 59% | -3 | priced in |
+| 12-30 10:53 | NY @ UTAH | Jaxson Hayes (UTAH, prop): Active → Day-To-Day | Jaxson Hayes 20+ points | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-30 10:53 | NY @ UTAH | Jaxson Hayes (UTAH, prop): Active → Day-To-Day | Jaxson Hayes 15+ points | over ↓ | 16% | 14% | -2 | **NOT PRICED YET** |
 | 12-30 10:53 | NY @ UTAH | Jaxson Hayes (UTAH, prop): Active → Day-To-Day | Jaxson Hayes 10+ points | over ↓ | 46% | 43% | -3 | priced in |
 | 12-30 10:53 | NY @ UTAH | Jaxson Hayes (UTAH, prop): Active → Day-To-Day | Jaxson Hayes 5+ points | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
