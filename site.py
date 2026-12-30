@@ -205,7 +205,7 @@ details{{margin-top:8px}}summary{{cursor:pointer;font-weight:600;padding:4px 0}}
 <li>Every hour a job reads Kalshi's star-player prop markets for NBA and NFL games and checks them 12, 6, 3 and 1 hours before each game.</li>
 <li>A side qualifies when its price is 87–91¢ and the player cleared the line in nearly all recent games.</li>
 <li>Sportsbooks must back it: their no-vig chance, averaged across books, has to be at or above the Kalshi price.</li>
-<li>Stake is 1 unit ($10), or 1.5 units when books sit 1+ point above the price. Kalshi's fee is included in profit.</li>
+<li>Stake is 1 unit ($10) when books sit 0–1 point above the price, 1.5 units at 1–2 points and 2 units at 2+ points. Kalshi's fee is included in profit.</li>
 <li>Results come from Kalshi's settlement; the actual stat from the box score. Voided markets are left out.</li>
 </ol></details>
 </main></body></html>"""
