@@ -283,7 +283,11 @@ def preview_md(rows, path, now):
         f"- {lg} {game} {start[11:]} PT: {s[0]['player']} {s[0]['prop'] if s[1] == 'YES' else f"under {s[0]['line']} ({s[0]['prop']} NO)"}"
         f" at {s[2]:.0f}c, model {s[3]:.1f}%, " + (f"books {s[5][0]:.1f}% ({s[5][1]} books)" if s[5] else "no book line (model only)")
         for lg, game, start, s in picks] + [""]
-    try:   # NHL shots on goal: sportsbook-only picks (Kalshi has no such markets)
+    try:   # NHL shots on goal: sportsbook-only picks (Kalshi has no such markets); off since Dec 30
+        import sog as S
+        if not S.ENABLED:
+            open(path, "w").write("\n".join(out))
+            return picks
         import odds as O
         import sog as S
         games = {}

@@ -162,7 +162,13 @@ def _entry(c, lg, game, start, snapshot, rank):
             "grade": {"league": lg, "player": c["player"], "line": c["line"], "side": c["side"], "stat": "shotsTotal"}}
 
 
+ENABLED = False   # Dec 30: user stopped shots-on-goal picks (66-8 but -0.4%: book margin eats the hit rate).
+                  # Already-logged picks are still graded by settle().
+
+
 def queue(q, rows, now, pick_snapshots):
+    if not ENABLED:
+        return 0
     have = {e["key"] for e in q}
     taken = {(e["row"][2], e["start_pt"], M.norm(e["grade"]["player"])) for e in q if e.get("source") == "book"}
     games = {}
