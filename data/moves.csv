@@ -1436,3 +1436,7 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-31 03:23,NBA,LAC @ CLE,2026-12-31 12:00,Donovan Mitchell,2+ threes,12h,6h,81.0,76.0,-5.0,77.3,Market moving toward model (edge shrinking),KXNBA3PT-26DEC31LACCLE-CLEDMITCHELL45-2
 2026-12-31 03:23,NBA,LAC @ CLE,2026-12-31 12:00,Donovan Mitchell,1+ threes,12h,6h,97.0,93.0,-4.0,92.8,Market moving toward model (edge shrinking),KXNBA3PT-26DEC31LACCLE-CLEDMITCHELL45-1
 2026-12-31 03:23,NHL,STL @ VGK,2026-12-31 12:00,Mitch Marner,1+ assists,12h,6h,61.0,57.0,-4.0,59.2,Market moving away from model (edge growing),KXNHLAST-26DEC31STLVGK-VGKMMARNER93-1
+2026-12-31 04:21,NBA,DEN @ MIN,2026-12-31 13:00,Jamal Murray,20+ points,12h,6h,84.0,78.0,-6.0,73.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-20
+2026-12-31 04:21,NBA,DEN @ MIN,2026-12-31 13:00,Rudy Gobert,10+ points,12h,6h,79.0,70.0,-9.0,70.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31DENMIN-MINRGOBERT27-10
+2026-12-31 04:21,NBA,DEN @ MIN,2026-12-31 13:00,Nikola Jokić,3+ threes,12h,6h,29.0,25.0,-4.0,20.4,Market moving toward model (edge shrinking),KXNBA3PT-26DEC31DENMIN-DENNJOKIC15-3
+2026-12-31 04:21,NBA,DEN @ MIN,2026-12-31 13:00,Jamal Murray,4+ threes,12h,6h,38.0,34.0,-4.0,35.9,Market moving toward model (edge shrinking),KXNBA3PT-26DEC31DENMIN-DENJMURRAY27-4

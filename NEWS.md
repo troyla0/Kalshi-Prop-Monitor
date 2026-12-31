@@ -1,19 +1,19 @@
 # Injury news vs line moves
 
-Updated 2026-12-31 03:23 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-31 04:21 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ points | over ↑ | 90% | 85% | -5 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ points | over ↑ | 90% | 86% | -4 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 20+ points | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 15+ points | over ↑ | 25% | 23% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 15+ points | over ↑ | 25% | 22% | -3 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 10+ points | over ↑ | 67% | 52% | -15 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 5+ points | over ↑ | 82% | 79% | -3 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 15+ points | over ↑ | 17% | 13% | -4 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 10+ points | over ↑ | 43% | 38% | -5 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 20+ points | over ↑ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 20+ points | over ↑ | 11% | 9% | -2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 15+ points | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 10+ points | over ↑ | 62% | 57% | -5 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 25+ points | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
@@ -23,34 +23,34 @@ Updated 2026-12-31 03:23 PT. Status changes in the last 48h for star prop player
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 20+ points | over ↑ | 22% | 20% | -2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 15+ points | over ↑ | 48% | 46% | -2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 10+ points | over ↑ | 84% | 76% | -8 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 4+ threes | over ↑ | 27% | 20% | -7 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 3+ threes | over ↑ | 41% | 39% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ threes | over ↑ | 11% | 9% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 4+ threes | over ↑ | 27% | 19% | -8 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 3+ threes | over ↑ | 41% | 37% | -4 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 2+ threes | over ↑ | 66% | 63% | -3 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 1+ threes | over ↑ | 89% | 86% | -3 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 4+ threes | over ↑ | 12% | 10% | -2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 3+ threes | over ↑ | 27% | 24% | -3 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 2+ threes | over ↑ | 52% | 48% | -4 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 1+ threes | over ↑ | 82% | 79% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 1+ threes | over ↑ | 82% | 78% | -4 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 5+ threes | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 4+ threes | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 4+ threes | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 3+ threes | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 2+ threes | over ↑ | 55% | 57% | +2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 2+ threes | over ↑ | 55% | 56% | +1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 1+ threes | over ↑ | 84% | 82% | -2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 4+ threes | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 3+ threes | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 2+ threes | over ↑ | 50% | 50% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 2+ threes | over ↑ | 50% | 49% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 1+ threes | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 5+ threes | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 5+ threes | over ↑ | 5% | 3% | -2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 4+ threes | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 3+ threes | over ↑ | 21% | 18% | -3 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 2+ threes | over ↑ | 44% | 42% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 3+ threes | over ↑ | 21% | 20% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 2+ threes | over ↑ | 44% | 41% | -3 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 1+ threes | over ↑ | 76% | 73% | -3 | **NOT PRICED YET** |
 | 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 3+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 2+ goals | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 1+ goals | over ↓ | 41% | 36% | -5 | priced in |
+| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 1+ goals | over ↓ | 41% | 35% | -6 | priced in |
 | 12-30 15:40 | WSH @ TOR | Immanuel Quickley (TOR, regular 13%): Day-To-Day → Out | RJ Barrett 35+ points | over ↑ | 11% | 11% | +0 | game started |
 | 12-30 15:40 | WSH @ TOR | Immanuel Quickley (TOR, regular 13%): Day-To-Day → Out | Jamal Shead 20+ points | over ↑ | 9% | 9% | +0 | game started |
 | 12-30 15:40 | WSH @ TOR | Immanuel Quickley (TOR, regular 13%): Day-To-Day → Out | Alijah Martin 15+ points | over ↑ | 18% | 18% | +0 | game started |
