@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2026-12-31 08:52 PT.
+Updated 2026-12-31 09:48 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-31 09:48 | WSH @ CBJ | Zach Werenski | 2+ assists | 3h → 1h | 21.0 → 17.0 | -4.0 | 15.7 | Market moving toward model (edge shrinking) |
+| 12-31 09:48 | CAR @ DET | Sebastian Aho | 2+ assists | 3h → 1h | 18.0 → 14.0 | -4.0 | 16.0 | Market moving away from model (edge growing) |
+| 12-31 09:48 | PIT @ OTT | Tim Stutzle | 4+ points | 3h → 1h | 12.0 → 6.0 | -6.0 | 3.6 | Market moving toward model (edge shrinking) |
+| 12-31 09:48 | NY @ PHX | Karl-Anthony Towns | 3+ threes | 12h → 6h | 26.0 → 22.0 | -4.0 | 17.8 | Market moving toward model (edge shrinking) |
+| 12-31 09:48 | NY @ PHX | Devin Booker | 6+ assists | 12h → 6h | 41.0 → 37.0 | -4.0 | 34.2 | Market moving toward model (edge shrinking) |
+| 12-31 09:48 | NY @ PHX | Jalen Brunson | 2+ rebounds | 12h → 6h | 81.0 → 76.0 | -5.0 | 76.7 | Market moving toward model (edge shrinking) |
 | 12-31 08:52 | DEN @ MIN | Nikola Jokić | 12+ rebounds | 6h → 3h | 39.0 → 35.0 | -4.0 | 31.8 | Market moving toward model (edge shrinking) |
 | 12-31 08:52 | MIA @ OKC | Davion Mitchell | 6+ assists | 12h → 6h | 81.0 → 77.0 | -4.0 | 78.8 | Market moving toward model (edge shrinking) |
 | 12-31 08:52 | MIA @ OKC | Giannis Antetokounmpo | 4+ assists | 12h → 6h | 78.0 → 74.0 | -4.0 | 71.5 | Market moving toward model (edge shrinking) |
@@ -136,5 +142,3 @@ Updated 2026-12-31 08:52 PT.
 | 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 25+ points | 12h → 6h | 50.0 → 57.0 | +7.0 | 53.7 | Market moving toward model (edge shrinking) |
 | 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 30+ points | 12h → 6h | 29.0 → 33.0 | +4.0 | 32.8 | Market moving toward model (edge shrinking) |
 | 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 35+ points | 12h → 6h | 12.0 → 17.0 | +5.0 | 14.3 | Market moving away from model (edge growing) |
-| 12-29 08:53 | MIL @ OKC | Shai Gilgeous-Alexander | 6+ assists | 12h → 6h | 50.0 → 54.0 | +4.0 | 54.8 | Market moving toward model (edge shrinking) |
-| 12-29 08:53 | MIL @ OKC | Shai Gilgeous-Alexander | 8+ assists | 12h → 6h | 21.0 → 25.0 | +4.0 | 26.5 | Market moving toward model (edge shrinking) |
