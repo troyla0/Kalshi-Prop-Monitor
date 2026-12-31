@@ -1494,3 +1494,5 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-31 13:40,NBA,NY @ PHX,2026-12-31 18:00,Jalen Brunson,6+ assists,6h,3h,59.0,55.0,-4.0,55.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC31NYKPHX-NYKJBRUNSON11-6
 2026-12-31 13:40,NHL,NYR @ DAL,2026-12-31 18:00,Pavel Dorofeyev,1+ goals,6h,3h,25.0,29.0,4.0,32.5,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31NYRDAL-NYRPDOROFEYEV16-1
 2026-12-31 13:40,NHL,NYR @ DAL,2026-12-31 18:00,Alexis Lafreniere,1+ goals,6h,3h,26.0,30.0,4.0,32.9,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31NYRDAL-NYRALAFRENIERE13-1
+2026-12-31 15:39,NBA,LAL @ NO,2026-12-31 17:00,Luka Dončić,8+ rebounds,3h,1h,34.0,40.0,6.0,34.9,Market moving away from model (edge growing),KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8
+2026-12-31 15:39,NBA,LAL @ NO,2026-12-31 17:00,Luka Dončić,6+ rebounds,3h,1h,61.0,68.0,7.0,61.6,Market moving away from model (edge growing),KXNBAREB-26DEC31LALNOP-LALLDONCIC77-6

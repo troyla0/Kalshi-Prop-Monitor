@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2026-12-31 14:41 PT.
+Updated 2026-12-31 15:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-31 15:39 | LAL @ NO | Luka Dončić | 6+ rebounds | 3h → 1h | 61.0 → 68.0 | +7.0 | 61.6 | Market moving away from model (edge growing) |
+| 12-31 15:39 | LAL @ NO | Luka Dončić | 8+ rebounds | 3h → 1h | 34.0 → 40.0 | +6.0 | 34.9 | Market moving away from model (edge growing) |
 | 12-31 13:40 | NYR @ DAL | Alexis Lafreniere | 1+ goals | 6h → 3h | 26.0 → 30.0 | +4.0 | 32.9 | Market moving toward model (edge shrinking) |
 | 12-31 13:40 | NYR @ DAL | Pavel Dorofeyev | 1+ goals | 6h → 3h | 25.0 → 29.0 | +4.0 | 32.5 | Market moving toward model (edge shrinking) |
 | 12-31 13:40 | NY @ PHX | Jalen Brunson | 6+ assists | 6h → 3h | 59.0 → 55.0 | -4.0 | 55.9 | Market moving toward model (edge shrinking) |
