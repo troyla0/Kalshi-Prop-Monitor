@@ -1424,3 +1424,9 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-31 01:26,NBA,SA @ CHA,2026-12-31 10:00,Stephon Castle,4+ rebounds,12h,6h,65.0,80.0,15.0,70.1,Market moving away from model (edge growing),KXNBAREB-26DEC31SASCHA-SASSCASTLE5-4
 2026-12-31 01:26,NBA,SA @ CHA,2026-12-31 10:00,Stephon Castle,2+ rebounds,12h,6h,92.0,99.0,7.0,92.3,Market moving away from model (edge growing),KXNBAREB-26DEC31SASCHA-SASSCASTLE5-2
 2026-12-31 01:26,NBA,SA @ CHA,2026-12-31 10:00,Stephon Castle,1+ threes,12h,6h,83.0,87.0,4.0,86.4,Market moving toward model (edge shrinking),KXNBA3PT-26DEC31SASCHA-SASSCASTLE5-1
+2026-12-31 02:26,NHL,WSH @ CBJ,2026-12-31 11:00,Luca Del Bel Belluz,1+ goals,12h,6h,25.0,20.0,-5.0,23.7,Market moving away from model (edge growing),KXNHLGOAL-26DEC31WSHCBJ-CBJLDELBELBELLUZ93-1
+2026-12-31 02:26,NHL,PIT @ OTT,2026-12-31 11:00,Tim Stutzle,1+ goals,12h,6h,43.0,39.0,-4.0,40.0,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31PITOTT-OTTTSTUTZLE18-1
+2026-12-31 02:26,NHL,CAR @ DET,2026-12-31 11:00,Lucas Raymond,1+ goals,12h,6h,34.0,28.0,-6.0,28.7,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31CARDET-DETLRAYMOND23-1
+2026-12-31 02:26,NHL,CAR @ DET,2026-12-31 11:00,Alex DeBrincat,1+ goals,12h,6h,37.0,32.0,-5.0,32.3,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31CARDET-DETADEBRINCAT93-1
+2026-12-31 02:26,NHL,CAR @ DET,2026-12-31 11:00,Nikolaj Ehlers,1+ goals,12h,6h,29.0,25.0,-4.0,23.8,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31CARDET-CARNEHLERS27-1
+2026-12-31 02:26,NHL,CAR @ DET,2026-12-31 11:00,Andrei Svechnikov,1+ goals,12h,6h,37.0,33.0,-4.0,32.7,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31CARDET-CARASVECHNIKOV37-1
