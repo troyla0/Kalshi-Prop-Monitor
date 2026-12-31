@@ -19588,5 +19588,40 @@
   ],
   "book_pct": 91.2,
   "books": 2
+ },
+ {
+  "key": "KXNBAREB-26DEC31LALNOP-LALAREAVES15-2|YES",
+  "ticker": "KXNBAREB-26DEC31LALNOP-LALAREAVES15-2",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-31 17:00",
+  "added": "2026-12-31T16:52:08.951117+00:00",
+  "result": "Pending",
+  "row": [
+   "12/31/2026",
+   "NBA",
+   "LAL @ NO",
+   "Rebounds",
+   "Austin Reaves 2+ Rebounds",
+   "Over",
+   "-733",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "10",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 6h before start (game Dec 31 5:00 PM PT). YES ask 88\u00a2 (implied 88%); model 87.5%; this side hit in 14 of last 15 games. Edge -0.5 pts. Sportsbooks agree: 89.1% no-vig across 1 book (+1.1 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.1 pts vs price): 16 contracts, $14.08 + $0.12 fee, wins $1.80. Auto-added; not placed. Role: steady (tracked only).",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC31LALNOP-LALAREAVES15-2-YES"
+  ],
+  "book_pct": 89.1,
+  "books": 1
  }
 ]

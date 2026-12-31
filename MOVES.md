@@ -1,8 +1,16 @@
 # Line moves (last 48h)
-Updated 2026-12-31 07:51 PT.
+Updated 2026-12-31 08:52 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-31 08:52 | DEN @ MIN | Nikola Jokić | 12+ rebounds | 6h → 3h | 39.0 → 35.0 | -4.0 | 31.8 | Market moving toward model (edge shrinking) |
+| 12-31 08:52 | MIA @ OKC | Davion Mitchell | 6+ assists | 12h → 6h | 81.0 → 77.0 | -4.0 | 78.8 | Market moving toward model (edge shrinking) |
+| 12-31 08:52 | MIA @ OKC | Giannis Antetokounmpo | 4+ assists | 12h → 6h | 78.0 → 74.0 | -4.0 | 71.5 | Market moving toward model (edge shrinking) |
+| 12-31 08:52 | MIA @ OKC | Shai Gilgeous-Alexander | 35+ points | 12h → 6h | 39.0 → 34.0 | -5.0 | 33.0 | Market moving toward model (edge shrinking) |
+| 12-31 08:52 | LAL @ NO | Luka Dončić | 4+ rebounds | 12h → 6h | 89.0 → 84.0 | -5.0 | 80.1 | Market moving toward model (edge shrinking) |
+| 12-31 08:52 | LAL @ NO | Luka Dončić | 6+ rebounds | 12h → 6h | 64.0 → 60.0 | -4.0 | 55.9 | Market moving toward model (edge shrinking) |
+| 12-31 08:52 | LAL @ NO | Walker Kessler | 10+ rebounds | 12h → 6h | 73.0 → 69.0 | -4.0 | 72.5 | Market moving away from model (edge growing) |
+| 12-31 08:52 | SA @ CHA | Moussa Diabaté | 4+ assists | 3h → 1h | 20.0 → 24.0 | +4.0 | 23.2 | Market moving toward model (edge shrinking) |
 | 12-31 07:51 | ORL @ IND | Ivica Zubac | 15+ points | 6h → 3h | 38.0 → 34.0 | -4.0 | 32.7 | Market moving toward model (edge shrinking) |
 | 12-31 06:55 | MTL @ TB | Nick Suzuki | 2+ assists | 6h → 3h | 18.0 → 14.0 | -4.0 | 15.7 | Market moving toward model (edge shrinking) |
 | 12-31 06:55 | MTL @ TB | Lane Hutson | 2+ points | 6h → 3h | 25.0 → 21.0 | -4.0 | 23.0 | Market moving toward model (edge shrinking) |
@@ -130,6 +138,3 @@ Updated 2026-12-31 07:51 PT.
 | 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 35+ points | 12h → 6h | 12.0 → 17.0 | +5.0 | 14.3 | Market moving away from model (edge growing) |
 | 12-29 08:53 | MIL @ OKC | Shai Gilgeous-Alexander | 6+ assists | 12h → 6h | 50.0 → 54.0 | +4.0 | 54.8 | Market moving toward model (edge shrinking) |
 | 12-29 08:53 | MIL @ OKC | Shai Gilgeous-Alexander | 8+ assists | 12h → 6h | 21.0 → 25.0 | +4.0 | 26.5 | Market moving toward model (edge shrinking) |
-| 12-29 07:52 | CBJ @ MTL | Luca Del Bel Belluz | 1+ assists | 12h → 6h | 37.0 → 29.0 | -8.0 | 29.4 | Market moving toward model (edge shrinking) |
-| 12-29 07:52 | CBJ @ MTL | Luca Del Bel Belluz | 1+ points | 12h → 6h | 48.0 → 43.0 | -5.0 | 46.2 | Market moving away from model (edge growing) |
-| 12-29 07:52 | CHI @ ATL | Josh Giddey | 8+ rebounds | 12h → 6h | 49.0 → 45.0 | -4.0 | 44.9 | Market moving toward model (edge shrinking) |
