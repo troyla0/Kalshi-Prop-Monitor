@@ -1483,3 +1483,14 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-31 12:43,NBA,LAL @ NO,2026-12-31 17:00,Walker Kessler,14+ rebounds,6h,3h,31.0,26.0,-5.0,28.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC31LALNOP-LALWKESSLER14-14
 2026-12-31 12:43,NBA,LAL @ NO,2026-12-31 17:00,Walker Kessler,12+ rebounds,6h,3h,50.0,45.0,-5.0,48.9,Market moving away from model (edge growing),KXNBAREB-26DEC31LALNOP-LALWKESSLER14-12
 2026-12-31 12:43,NBA,LAL @ NO,2026-12-31 17:00,Walker Kessler,10+ rebounds,6h,3h,69.0,65.0,-4.0,69.0,Market moving away from model (edge growing),KXNBAREB-26DEC31LALNOP-LALWKESSLER14-10
+2026-12-31 13:40,NFL,BAL @ CIN,2026-12-31 17:15,Jacoby Brissett,15+ rushing yards,6h,3h,29.0,34.0,5.0,28.9,Market moving away from model (edge growing),KXNFLRSHYDS-26DEC31BALCIN-BALJBRISSETT7-15
+2026-12-31 13:40,NFL,BAL @ CIN,2026-12-31 17:15,Jacoby Brissett,10+ rushing yards,6h,3h,45.0,50.0,5.0,46.2,Market moving away from model (edge growing),KXNFLRSHYDS-26DEC31BALCIN-BALJBRISSETT7-10
+2026-12-31 13:40,NFL,BAL @ CIN,2026-12-31 17:15,Derrick Henry,3+ receptions,6h,3h,25.0,20.0,-5.0,22.6,Market moving away from model (edge growing),KXNFLREC-26DEC31BALCIN-BALDHENRY22-3
+2026-12-31 13:40,NBA,BKN @ SAC,2026-12-31 15:00,Domantas Sabonis,6+ assists,3h,1h,20.0,24.0,4.0,23.5,Market moving toward model (edge shrinking),KXNBAAST-26DEC31BKNSAC-SACDSABONIS11-6
+2026-12-31 13:40,NBA,NY @ PHX,2026-12-31 18:00,Karl-Anthony Towns,25+ points,6h,3h,26.0,32.0,6.0,28.0,Market moving away from model (edge growing),KXNBAPTS-26DEC31NYKPHX-NYKKTOWNS32-25
+2026-12-31 13:40,NBA,NY @ PHX,2026-12-31 18:00,Karl-Anthony Towns,20+ points,6h,3h,51.0,57.0,6.0,57.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31NYKPHX-NYKKTOWNS32-20
+2026-12-31 13:40,NBA,NY @ PHX,2026-12-31 18:00,Karl-Anthony Towns,15+ points,6h,3h,78.0,82.0,4.0,83.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31NYKPHX-NYKKTOWNS32-15
+2026-12-31 13:40,NBA,NY @ PHX,2026-12-31 18:00,Jalen Brunson,8+ assists,6h,3h,30.0,26.0,-4.0,25.6,Market moving toward model (edge shrinking),KXNBAAST-26DEC31NYKPHX-NYKJBRUNSON11-8
+2026-12-31 13:40,NBA,NY @ PHX,2026-12-31 18:00,Jalen Brunson,6+ assists,6h,3h,59.0,55.0,-4.0,55.9,Market moving toward model (edge shrinking),KXNBAAST-26DEC31NYKPHX-NYKJBRUNSON11-6
+2026-12-31 13:40,NHL,NYR @ DAL,2026-12-31 18:00,Pavel Dorofeyev,1+ goals,6h,3h,25.0,29.0,4.0,32.5,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31NYRDAL-NYRPDOROFEYEV16-1
+2026-12-31 13:40,NHL,NYR @ DAL,2026-12-31 18:00,Alexis Lafreniere,1+ goals,6h,3h,26.0,30.0,4.0,32.9,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31NYRDAL-NYRALAFRENIERE13-1

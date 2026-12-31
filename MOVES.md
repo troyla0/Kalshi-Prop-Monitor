@@ -1,8 +1,19 @@
 # Line moves (last 48h)
-Updated 2026-12-31 12:43 PT.
+Updated 2026-12-31 13:40 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-31 13:40 | NYR @ DAL | Alexis Lafreniere | 1+ goals | 6h → 3h | 26.0 → 30.0 | +4.0 | 32.9 | Market moving toward model (edge shrinking) |
+| 12-31 13:40 | NYR @ DAL | Pavel Dorofeyev | 1+ goals | 6h → 3h | 25.0 → 29.0 | +4.0 | 32.5 | Market moving toward model (edge shrinking) |
+| 12-31 13:40 | NY @ PHX | Jalen Brunson | 6+ assists | 6h → 3h | 59.0 → 55.0 | -4.0 | 55.9 | Market moving toward model (edge shrinking) |
+| 12-31 13:40 | NY @ PHX | Jalen Brunson | 8+ assists | 6h → 3h | 30.0 → 26.0 | -4.0 | 25.6 | Market moving toward model (edge shrinking) |
+| 12-31 13:40 | NY @ PHX | Karl-Anthony Towns | 15+ points | 6h → 3h | 78.0 → 82.0 | +4.0 | 83.6 | Market moving toward model (edge shrinking) |
+| 12-31 13:40 | NY @ PHX | Karl-Anthony Towns | 20+ points | 6h → 3h | 51.0 → 57.0 | +6.0 | 57.3 | Market moving toward model (edge shrinking) |
+| 12-31 13:40 | NY @ PHX | Karl-Anthony Towns | 25+ points | 6h → 3h | 26.0 → 32.0 | +6.0 | 28.0 | Market moving away from model (edge growing) |
+| 12-31 13:40 | BKN @ SAC | Domantas Sabonis | 6+ assists | 3h → 1h | 20.0 → 24.0 | +4.0 | 23.5 | Market moving toward model (edge shrinking) |
+| 12-31 13:40 | BAL @ CIN | Derrick Henry | 3+ receptions | 6h → 3h | 25.0 → 20.0 | -5.0 | 22.6 | Market moving away from model (edge growing) |
+| 12-31 13:40 | BAL @ CIN | Jacoby Brissett | 10+ rushing yards | 6h → 3h | 45.0 → 50.0 | +5.0 | 46.2 | Market moving away from model (edge growing) |
+| 12-31 13:40 | BAL @ CIN | Jacoby Brissett | 15+ rushing yards | 6h → 3h | 29.0 → 34.0 | +5.0 | 28.9 | Market moving away from model (edge growing) |
 | 12-31 12:43 | LAL @ NO | Walker Kessler | 10+ rebounds | 6h → 3h | 69.0 → 65.0 | -4.0 | 69.0 | Market moving away from model (edge growing) |
 | 12-31 12:43 | LAL @ NO | Walker Kessler | 12+ rebounds | 6h → 3h | 50.0 → 45.0 | -5.0 | 48.9 | Market moving away from model (edge growing) |
 | 12-31 12:43 | LAL @ NO | Walker Kessler | 14+ rebounds | 6h → 3h | 31.0 → 26.0 | -5.0 | 28.2 | Market moving toward model (edge shrinking) |
@@ -138,5 +149,3 @@ Updated 2026-12-31 12:43 PT.
 | 12-29 14:39 | PHI @ SAC | Tyrese Maxey | 30+ points | 6h → 3h | 33.0 → 41.0 | +8.0 | 38.2 | Market moving toward model (edge shrinking) |
 | 12-29 14:39 | PHI @ SAC | Tyrese Maxey | 35+ points | 6h → 3h | 17.0 → 23.0 | +6.0 | 18.3 | Market moving away from model (edge growing) |
 | 12-29 13:44 | NJ @ UTA | Connor Brown | 1+ points | 6h → 3h | 42.0 → 48.0 | +6.0 | 50.5 | Market moving toward model (edge shrinking) |
-| 12-29 12:48 | MIL @ OKC | Kel'el Ware | 15+ points | 6h → 3h | 49.0 → 54.0 | +5.0 | 52.5 | Market moving toward model (edge shrinking) |
-| 12-29 12:48 | MIL @ OKC | Kel'el Ware | 20+ points | 6h → 3h | 22.0 → 28.0 | +6.0 | 27.3 | Market moving toward model (edge shrinking) |
