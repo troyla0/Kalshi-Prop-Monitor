@@ -1430,3 +1430,9 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-31 02:26,NHL,CAR @ DET,2026-12-31 11:00,Alex DeBrincat,1+ goals,12h,6h,37.0,32.0,-5.0,32.3,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31CARDET-DETADEBRINCAT93-1
 2026-12-31 02:26,NHL,CAR @ DET,2026-12-31 11:00,Nikolaj Ehlers,1+ goals,12h,6h,29.0,25.0,-4.0,23.8,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31CARDET-CARNEHLERS27-1
 2026-12-31 02:26,NHL,CAR @ DET,2026-12-31 11:00,Andrei Svechnikov,1+ goals,12h,6h,37.0,33.0,-4.0,32.7,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31CARDET-CARASVECHNIKOV37-1
+2026-12-31 03:23,NBA,ORL @ IND,2026-12-31 12:00,Ivica Zubac,2+ assists,12h,6h,63.0,59.0,-4.0,58.2,Market moving toward model (edge shrinking),KXNBAAST-26DEC31ORLIND-INDIZUBAC40-2
+2026-12-31 03:23,NBA,LAC @ CLE,2026-12-31 12:00,James Harden,2+ threes,12h,6h,79.0,75.0,-4.0,79.7,Market moving away from model (edge growing),KXNBA3PT-26DEC31LACCLE-CLEJHARDEN1-2
+2026-12-31 03:23,NBA,LAC @ CLE,2026-12-31 12:00,James Harden,1+ threes,12h,6h,97.0,93.0,-4.0,93.9,Market moving toward model (edge shrinking),KXNBA3PT-26DEC31LACCLE-CLEJHARDEN1-1
+2026-12-31 03:23,NBA,LAC @ CLE,2026-12-31 12:00,Donovan Mitchell,2+ threes,12h,6h,81.0,76.0,-5.0,77.3,Market moving toward model (edge shrinking),KXNBA3PT-26DEC31LACCLE-CLEDMITCHELL45-2
+2026-12-31 03:23,NBA,LAC @ CLE,2026-12-31 12:00,Donovan Mitchell,1+ threes,12h,6h,97.0,93.0,-4.0,92.8,Market moving toward model (edge shrinking),KXNBA3PT-26DEC31LACCLE-CLEDMITCHELL45-1
+2026-12-31 03:23,NHL,STL @ VGK,2026-12-31 12:00,Mitch Marner,1+ assists,12h,6h,61.0,57.0,-4.0,59.2,Market moving away from model (edge growing),KXNHLAST-26DEC31STLVGK-VGKMMARNER93-1
