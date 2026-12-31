@@ -1475,3 +1475,4 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-31 09:48,NHL,PIT @ OTT,2026-12-31 11:00,Tim Stutzle,4+ points,3h,1h,12.0,6.0,-6.0,3.6,Market moving toward model (edge shrinking),KXNHLPTS-26DEC31PITOTT-OTTTSTUTZLE18-4
 2026-12-31 09:48,NHL,CAR @ DET,2026-12-31 11:00,Sebastian Aho,2+ assists,3h,1h,18.0,14.0,-4.0,16.0,Market moving away from model (edge growing),KXNHLAST-26DEC31CARDET-CARSAHO20-2
 2026-12-31 09:48,NHL,WSH @ CBJ,2026-12-31 11:00,Zach Werenski,2+ assists,3h,1h,21.0,17.0,-4.0,15.7,Market moving toward model (edge shrinking),KXNHLAST-26DEC31WSHCBJ-CBJZWERENSKI8-2
+2026-12-31 10:49,NBA,BKN @ SAC,2026-12-31 15:00,Darius Acuff Jr.,25+ points,6h,3h,43.0,47.0,4.0,46.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31BKNSAC-SACDACUFF5-25

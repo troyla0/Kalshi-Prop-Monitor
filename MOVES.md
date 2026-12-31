@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-31 09:48 PT.
+Updated 2026-12-31 10:49 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-31 10:49 | BKN @ SAC | Darius Acuff Jr. | 25+ points | 6h → 3h | 43.0 → 47.0 | +4.0 | 46.6 | Market moving toward model (edge shrinking) |
 | 12-31 09:48 | WSH @ CBJ | Zach Werenski | 2+ assists | 3h → 1h | 21.0 → 17.0 | -4.0 | 15.7 | Market moving toward model (edge shrinking) |
 | 12-31 09:48 | CAR @ DET | Sebastian Aho | 2+ assists | 3h → 1h | 18.0 → 14.0 | -4.0 | 16.0 | Market moving away from model (edge growing) |
 | 12-31 09:48 | PIT @ OTT | Tim Stutzle | 4+ points | 3h → 1h | 12.0 → 6.0 | -6.0 | 3.6 | Market moving toward model (edge shrinking) |
