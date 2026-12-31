@@ -223,7 +223,7 @@ def build(out_dir, now=None):
         st = datetime.strptime(r["start"], "%Y-%m-%d %H:%M")
         price = f"{'No ' if r['side'] == 'NO' else ''}{r['ask']}¢" if r["ask"] else "—"
         books = f"{r['books']:.1f}%" if r["books"] is not None else "—"
-        open_rows.append(f"<div class='pick'><div class='ph'>{link(r)}<span class='n'>{money(r['stake'])}</span></div>"
+        open_rows.append(f"<div class='pick'><div class='ph'>{link(r)}<span class='n'>Stake {money(r['stake'])}</span></div>"
                          f"<div class='tag'>{st.strftime('%a %-I:%M %p')} · {E(r['game'])} · Ask {price} · Books {books}"
                          f"{' · Minutes: ' + E(r['role']) if r['role'] else ''}</div>{why(r)}</div>")
     recent = sorted(graded, key=lambda r: r["start"])[-20:][::-1]
@@ -262,7 +262,7 @@ details{{margin-top:8px}}.pick{{border-top:1px solid var(--line);padding:10px 0}
 </section>
 <section class="card"><h2>Picks waiting on a result</h2>
 {''.join(open_rows) if open_rows else "<p class='muted'>Nothing open right now. New picks appear after the morning check.</p>"}
-<p class="muted">Tap a pick to open its Kalshi market. "Books" is the sportsbooks' no-vig chance.</p></section>
+<p class="muted">Tap a pick to open its Kalshi market. "Books" is the sportsbooks' no-vig chance. "Stake" is what the pick would cost, fee included (not placed).</p></section>
 <section class="card"><h2>Is the market agreeing with us?</h2>
 <p>We compare the Kalshi price of each pick at tip-off with the price when it was picked. If prices keep rising toward our side after we pick, the market is confirming the picks before results come in, which is the best early sign of a real edge. Prices falling on average would point to a lucky streak.</p>
 <p class="muted">Average move: <b class="{clv_cls}">{clv_txt}</b> · {clv_sub}.</p></section>
