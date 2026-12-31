@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-31 10:49 PT.
+Updated 2026-12-31 11:46 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-31 11:46 | DEN @ MIN | Nikola Jokić | 25+ points | 3h → 1h | 57.0 → 63.0 | +6.0 | 52.8 | Market moving away from model (edge growing) |
 | 12-31 10:49 | BKN @ SAC | Darius Acuff Jr. | 25+ points | 6h → 3h | 43.0 → 47.0 | +4.0 | 46.6 | Market moving toward model (edge shrinking) |
 | 12-31 09:48 | WSH @ CBJ | Zach Werenski | 2+ assists | 3h → 1h | 21.0 → 17.0 | -4.0 | 15.7 | Market moving toward model (edge shrinking) |
 | 12-31 09:48 | CAR @ DET | Sebastian Aho | 2+ assists | 3h → 1h | 18.0 → 14.0 | -4.0 | 16.0 | Market moving away from model (edge growing) |
@@ -133,13 +134,3 @@ Updated 2026-12-31 10:49 PT.
 | 12-29 13:44 | NJ @ UTA | Connor Brown | 1+ points | 6h → 3h | 42.0 → 48.0 | +6.0 | 50.5 | Market moving toward model (edge shrinking) |
 | 12-29 12:48 | MIL @ OKC | Kel'el Ware | 15+ points | 6h → 3h | 49.0 → 54.0 | +5.0 | 52.5 | Market moving toward model (edge shrinking) |
 | 12-29 12:48 | MIL @ OKC | Kel'el Ware | 20+ points | 6h → 3h | 22.0 → 28.0 | +6.0 | 27.3 | Market moving toward model (edge shrinking) |
-| 12-29 10:55 | BKN @ POR | Deni Avdija | 10+ rebounds | 12h → 6h | 28.0 → 24.0 | -4.0 | 31.9 | Market moving away from model (edge growing) |
-| 12-29 10:55 | BKN @ POR | Deni Avdija | 8+ rebounds | 12h → 6h | 49.0 → 45.0 | -4.0 | 52.4 | Market moving away from model (edge growing) |
-| 12-29 10:55 | BKN @ POR | Deni Avdija | 25+ points | 12h → 6h | 43.0 → 39.0 | -4.0 | 39.5 | Market moving toward model (edge shrinking) |
-| 12-29 10:55 | HOU @ LAL | Kevin Durant | 4+ rebounds | 12h → 6h | 64.0 → 60.0 | -4.0 | 58.5 | Market moving toward model (edge shrinking) |
-| 12-29 10:55 | PHI @ SAC | Darius Acuff Jr. | 8+ assists | 12h → 6h | 43.0 → 47.0 | +4.0 | 44.1 | Market moving away from model (edge growing) |
-| 12-29 10:55 | PHI @ SAC | Domantas Sabonis | 4+ assists | 12h → 6h | 57.0 → 53.0 | -4.0 | 51.7 | Market moving toward model (edge shrinking) |
-| 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 20+ points | 12h → 6h | 74.0 → 79.0 | +5.0 | 74.3 | Market moving away from model (edge growing) |
-| 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 25+ points | 12h → 6h | 50.0 → 57.0 | +7.0 | 53.7 | Market moving toward model (edge shrinking) |
-| 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 30+ points | 12h → 6h | 29.0 → 33.0 | +4.0 | 32.8 | Market moving toward model (edge shrinking) |
-| 12-29 10:55 | PHI @ SAC | Tyrese Maxey | 35+ points | 12h → 6h | 12.0 → 17.0 | +5.0 | 14.3 | Market moving away from model (edge growing) |
