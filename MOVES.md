@@ -1,8 +1,9 @@
 # Line moves (last 48h)
-Updated 2026-12-31 06:55 PT.
+Updated 2026-12-31 07:51 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-31 07:51 | ORL @ IND | Ivica Zubac | 15+ points | 6h → 3h | 38.0 → 34.0 | -4.0 | 32.7 | Market moving toward model (edge shrinking) |
 | 12-31 06:55 | MTL @ TB | Nick Suzuki | 2+ assists | 6h → 3h | 18.0 → 14.0 | -4.0 | 15.7 | Market moving toward model (edge shrinking) |
 | 12-31 06:55 | MTL @ TB | Lane Hutson | 2+ points | 6h → 3h | 25.0 → 21.0 | -4.0 | 23.0 | Market moving toward model (edge shrinking) |
 | 12-31 06:55 | MTL @ TB | Nick Suzuki | 2+ points | 6h → 3h | 31.0 → 27.0 | -4.0 | 30.7 | Market moving away from model (edge growing) |

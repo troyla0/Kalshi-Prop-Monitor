@@ -19553,5 +19553,40 @@
   ],
   "book_pct": 91.3,
   "books": 2
+ },
+ {
+  "key": "KXNBAREB-26DEC31ORLIND-INDIZUBAC40-6|YES",
+  "ticker": "KXNBAREB-26DEC31ORLIND-INDIZUBAC40-6",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2026-12-31 12:00",
+  "added": "2026-12-31T15:51:35.192781+00:00",
+  "result": "Pending",
+  "row": [
+   "12/31/2026",
+   "NBA",
+   "ORL @ IND",
+   "Rebounds",
+   "Ivica Zubac 6+ Rebounds",
+   "Over",
+   "-1011",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "9",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 3h before start (game Dec 31 12:00 PM PT). YES ask 91\u00a2 (implied 91%); model 91.0%; this side hit in 14 of last 15 games. Edge +0.0 pts. Sportsbooks agree: 91.2% no-vig across 2 books (+0.2 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.2 pts vs price): 10 contracts, $9.10 + $0.06 fee, wins $0.84. Auto-added; not placed. Role: steady (tracked only).",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC31ORLIND-INDIZUBAC40-6-YES"
+  ],
+  "book_pct": 91.2,
+  "books": 2
  }
 ]
