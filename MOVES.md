@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-31 13:40 PT.
+Updated 2026-12-31 14:41 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -133,19 +133,3 @@ Updated 2026-12-31 13:40 PT.
 | 12-29 15:40 | HOU @ LAL | Kevin Durant | 6+ rebounds | 6h → 3h | 27.0 → 32.0 | +5.0 | 32.6 | Market moving toward model (edge shrinking) |
 | 12-29 15:40 | HOU @ LAL | Kevin Durant | 20+ points | 6h → 3h | 55.0 → 60.0 | +5.0 | 60.1 | Market moving toward model (edge shrinking) |
 | 12-29 15:40 | HOU @ LAL | Kevin Durant | 25+ points | 6h → 3h | 28.0 → 33.0 | +5.0 | 32.8 | Market moving toward model (edge shrinking) |
-| 12-29 14:39 | LAC @ IND | Ivica Zubac | 8+ rebounds | 3h → 1h | 84.0 → 79.0 | -5.0 | 81.9 | Market moving away from model (edge growing) |
-| 12-29 14:39 | LAC @ IND | Ivica Zubac | 10+ rebounds | 3h → 1h | 65.0 → 60.0 | -5.0 | 64.0 | Market moving away from model (edge growing) |
-| 12-29 14:39 | LAC @ IND | Ivica Zubac | 12+ rebounds | 3h → 1h | 45.0 → 41.0 | -4.0 | 44.7 | Market moving away from model (edge growing) |
-| 12-29 14:39 | LAC @ IND | Ivica Zubac | 14+ rebounds | 3h → 1h | 27.0 → 23.0 | -4.0 | 26.5 | Market moving away from model (edge growing) |
-| 12-29 14:39 | LAC @ IND | Ivica Zubac | 16+ rebounds | 3h → 1h | 15.0 → 11.0 | -4.0 | 13.7 | Market moving away from model (edge growing) |
-| 12-29 14:39 | LAC @ IND | Andrew Nembhard | 10+ points | 3h → 1h | 77.0 → 73.0 | -4.0 | 65.6 | Market moving toward model (edge shrinking) |
-| 12-29 14:39 | LAC @ IND | Ivica Zubac | 15+ points | 3h → 1h | 43.0 → 39.0 | -4.0 | 37.6 | Market moving toward model (edge shrinking) |
-| 12-29 14:39 | PHI @ SAC | Joel Embiid | 4+ assists | 6h → 3h | 54.0 → 58.0 | +4.0 | 56.9 | Market moving toward model (edge shrinking) |
-| 12-29 14:39 | PHI @ SAC | Joel Embiid | 15+ points | 6h → 3h | 83.0 → 88.0 | +5.0 | 84.9 | Market moving away from model (edge growing) |
-| 12-29 14:39 | PHI @ SAC | Joel Embiid | 20+ points | 6h → 3h | 60.0 → 67.0 | +7.0 | 61.2 | Market moving away from model (edge growing) |
-| 12-29 14:39 | PHI @ SAC | Joel Embiid | 25+ points | 6h → 3h | 37.0 → 43.0 | +6.0 | 40.4 | Market moving toward model (edge shrinking) |
-| 12-29 14:39 | PHI @ SAC | Joel Embiid | 30+ points | 6h → 3h | 16.0 → 20.0 | +4.0 | 18.3 | Market moving toward model (edge shrinking) |
-| 12-29 14:39 | PHI @ SAC | Tyrese Maxey | 25+ points | 6h → 3h | 57.0 → 61.0 | +4.0 | 56.4 | Market moving away from model (edge growing) |
-| 12-29 14:39 | PHI @ SAC | Tyrese Maxey | 30+ points | 6h → 3h | 33.0 → 41.0 | +8.0 | 38.2 | Market moving toward model (edge shrinking) |
-| 12-29 14:39 | PHI @ SAC | Tyrese Maxey | 35+ points | 6h → 3h | 17.0 → 23.0 | +6.0 | 18.3 | Market moving away from model (edge growing) |
-| 12-29 13:44 | NJ @ UTA | Connor Brown | 1+ points | 6h → 3h | 42.0 → 48.0 | +6.0 | 50.5 | Market moving toward model (edge shrinking) |
