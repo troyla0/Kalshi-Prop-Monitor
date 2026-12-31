@@ -1440,3 +1440,15 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-31 04:21,NBA,DEN @ MIN,2026-12-31 13:00,Rudy Gobert,10+ points,12h,6h,79.0,70.0,-9.0,70.9,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31DENMIN-MINRGOBERT27-10
 2026-12-31 04:21,NBA,DEN @ MIN,2026-12-31 13:00,Nikola Jokić,3+ threes,12h,6h,29.0,25.0,-4.0,20.4,Market moving toward model (edge shrinking),KXNBA3PT-26DEC31DENMIN-DENNJOKIC15-3
 2026-12-31 04:21,NBA,DEN @ MIN,2026-12-31 13:00,Jamal Murray,4+ threes,12h,6h,38.0,34.0,-4.0,35.9,Market moving toward model (edge shrinking),KXNBA3PT-26DEC31DENMIN-DENJMURRAY27-4
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Victor Wembanyama,30+ points,6h,3h,68.0,45.0,-23.0,49.0,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31SASCHA-SASVWEMBANYAMA1-30
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Victor Wembanyama,25+ points,6h,3h,82.0,70.0,-12.0,73.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31SASCHA-SASVWEMBANYAMA1-25
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Victor Wembanyama,20+ points,6h,3h,99.0,86.0,-13.0,88.4,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31SASCHA-SASVWEMBANYAMA1-20
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Stephon Castle,20+ points,6h,3h,59.0,32.0,-27.0,32.2,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31SASCHA-SASSCASTLE5-20
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Stephon Castle,15+ points,6h,3h,78.0,62.0,-16.0,64.8,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31SASCHA-SASSCASTLE5-15
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Stephon Castle,10+ points,6h,3h,92.0,86.0,-6.0,87.1,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31SASCHA-SASSCASTLE5-10
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Victor Wembanyama,12+ rebounds,6h,3h,50.0,46.0,-4.0,52.2,Market moving away from model (edge growing),KXNBAREB-26DEC31SASCHA-SASVWEMBANYAMA1-12
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Victor Wembanyama,10+ rebounds,6h,3h,81.0,68.0,-13.0,72.3,Market moving toward model (edge shrinking),KXNBAREB-26DEC31SASCHA-SASVWEMBANYAMA1-10
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Stephon Castle,4+ rebounds,6h,3h,80.0,66.0,-14.0,65.7,Market moving toward model (edge shrinking),KXNBAREB-26DEC31SASCHA-SASSCASTLE5-4
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Stephon Castle,2+ rebounds,6h,3h,99.0,92.0,-7.0,90.3,Market moving toward model (edge shrinking),KXNBAREB-26DEC31SASCHA-SASSCASTLE5-2
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Victor Wembanyama,2+ assists,6h,3h,75.0,71.0,-4.0,68.0,Market moving toward model (edge shrinking),KXNBAAST-26DEC31SASCHA-SASVWEMBANYAMA1-2
+2026-12-31 05:39,NBA,SA @ CHA,2026-12-31 10:00,Victor Wembanyama,1+ threes,6h,3h,88.0,84.0,-4.0,86.2,Market moving away from model (edge growing),KXNBA3PT-26DEC31SASCHA-SASVWEMBANYAMA1-1

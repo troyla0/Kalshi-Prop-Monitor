@@ -1,56 +1,196 @@
 # Injury news vs line moves
 
-Updated 2026-12-31 04:21 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-31 05:39 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ points | over ↑ | 90% | 86% | -4 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 20+ points | over ↑ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 15+ points | over ↑ | 25% | 22% | -3 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 10+ points | over ↑ | 67% | 52% | -15 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 5+ points | over ↑ | 82% | 79% | -3 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 425+ passing yards | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 400+ passing yards | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 375+ passing yards | over ↓ | 10% | 10% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 350+ passing yards | over ↓ | 16% | 16% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 325+ passing yards | over ↓ | 26% | 26% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 300+ passing yards | over ↓ | 38% | 38% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 275+ passing yards | over ↓ | 52% | 52% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 250+ passing yards | over ↓ | 68% | 68% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 225+ passing yards | over ↓ | 77% | 77% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 200+ passing yards | over ↓ | 85% | 85% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 6+ passing touchdowns | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 5+ passing touchdowns | over ↓ | 10% | 10% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 4+ passing touchdowns | over ↓ | 26% | 26% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 3+ passing touchdowns | over ↓ | 51% | 51% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 2+ passing touchdowns | over ↓ | 79% | 79% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 1+ passing touchdowns | over ↓ | 94% | 94% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 90+ rushing yards | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 80+ rushing yards | over ↓ | 8% | 8% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 70+ rushing yards | over ↓ | 13% | 13% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 60+ rushing yards | over ↓ | 19% | 19% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 50+ rushing yards | over ↓ | 29% | 29% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 40+ rushing yards | over ↓ | 43% | 43% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 30+ rushing yards | over ↓ | 58% | 58% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 25+ rushing yards | over ↓ | 66% | 66% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 20+ rushing yards | over ↓ | 73% | 73% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 15+ rushing yards | over ↓ | 81% | 81% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 120+ rushing yards | over ↓ | 4% | 4% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 110+ rushing yards | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 100+ rushing yards | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 30+ rushing yards | over ↓ | 8% | 8% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 25+ rushing yards | over ↓ | 12% | 12% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 20+ rushing yards | over ↓ | 19% | 19% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 15+ rushing yards | over ↓ | 29% | 29% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 10+ rushing yards | over ↓ | 43% | 43% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 50+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 40+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 30+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 25+ receiving yards | over ↓ | 14% | 14% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 20+ receiving yards | over ↓ | 21% | 21% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 15+ receiving yards | over ↓ | 31% | 31% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 10+ receiving yards | over ↓ | 44% | 44% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 60+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 50+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 40+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 30+ receiving yards | over ↓ | 20% | 20% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 25+ receiving yards | over ↓ | 25% | 25% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 20+ receiving yards | over ↓ | 33% | 33% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 15+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 10+ receiving yards | over ↓ | 54% | 54% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 50+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 40+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 30+ receiving yards | over ↓ | 16% | 16% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 25+ receiving yards | over ↓ | 22% | 22% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 20+ receiving yards | over ↓ | 29% | 29% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 15+ receiving yards | over ↓ | 38% | 38% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 10+ receiving yards | over ↓ | 51% | 51% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 50+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 40+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 30+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 25+ receiving yards | over ↓ | 18% | 18% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 20+ receiving yards | over ↓ | 23% | 23% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 15+ receiving yards | over ↓ | 34% | 34% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 10+ receiving yards | over ↓ | 46% | 46% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 90+ receiving yards | over ↓ | 33% | 33% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 80+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 70+ receiving yards | over ↓ | 52% | 52% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 60+ receiving yards | over ↓ | 61% | 61% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 50+ receiving yards | over ↓ | 70% | 70% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 40+ receiving yards | over ↓ | 79% | 79% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 30+ receiving yards | over ↓ | 86% | 86% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 150+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 140+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 130+ receiving yards | over ↓ | 11% | 11% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 120+ receiving yards | over ↓ | 15% | 15% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 110+ receiving yards | over ↓ | 20% | 20% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 100+ receiving yards | over ↓ | 27% | 27% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 80+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 70+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 60+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 50+ receiving yards | over ↓ | 11% | 11% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 40+ receiving yards | over ↓ | 18% | 18% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 30+ receiving yards | over ↓ | 30% | 30% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 25+ receiving yards | over ↓ | 38% | 38% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 20+ receiving yards | over ↓ | 47% | 47% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 15+ receiving yards | over ↓ | 56% | 56% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 10+ receiving yards | over ↓ | 68% | 68% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 90+ receiving yards | over ↓ | 49% | 49% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 80+ receiving yards | over ↓ | 58% | 58% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 70+ receiving yards | over ↓ | 67% | 67% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 60+ receiving yards | over ↓ | 75% | 75% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 50+ receiving yards | over ↓ | 83% | 83% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 180+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 170+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 160+ receiving yards | over ↓ | 11% | 11% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 150+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 140+ receiving yards | over ↓ | 17% | 17% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 130+ receiving yards | over ↓ | 22% | 22% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 120+ receiving yards | over ↓ | 27% | 27% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 110+ receiving yards | over ↓ | 31% | 31% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 100+ receiving yards | over ↓ | 40% | 40% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 5+ receptions | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 4+ receptions | over ↓ | 9% | 9% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 3+ receptions | over ↓ | 22% | 22% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 2+ receptions | over ↓ | 45% | 45% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 4+ receptions | over ↓ | 7% | 7% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 3+ receptions | over ↓ | 14% | 14% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 2+ receptions | over ↓ | 36% | 36% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 5+ receptions | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 4+ receptions | over ↓ | 9% | 9% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 3+ receptions | over ↓ | 23% | 23% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 2+ receptions | over ↓ | 45% | 45% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 5+ receptions | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 4+ receptions | over ↓ | 9% | 9% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 3+ receptions | over ↓ | 22% | 22% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 2+ receptions | over ↓ | 44% | 44% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 9+ receptions | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 8+ receptions | over ↓ | 12% | 12% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 7+ receptions | over ↓ | 22% | 22% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 6+ receptions | over ↓ | 35% | 35% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 5+ receptions | over ↓ | 52% | 52% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 4+ receptions | over ↓ | 69% | 69% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 3+ receptions | over ↓ | 84% | 84% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 2+ receptions | over ↓ | 93% | 93% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 10+ receptions | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 6+ receptions | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 5+ receptions | over ↓ | 8% | 8% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 4+ receptions | over ↓ | 17% | 17% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 3+ receptions | over ↓ | 33% | 33% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 2+ receptions | over ↓ | 60% | 60% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 9+ receptions | over ↓ | 31% | 31% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 8+ receptions | over ↓ | 44% | 44% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 7+ receptions | over ↓ | 58% | 58% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 6+ receptions | over ↓ | 71% | 71% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 5+ receptions | over ↓ | 82% | 82% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 4+ receptions | over ↓ | 91% | 91% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 14+ receptions | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 13+ receptions | over ↓ | 5% | 5% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 12+ receptions | over ↓ | 8% | 8% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 11+ receptions | over ↓ | 13% | 13% | +0 | just seen |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 10+ receptions | over ↓ | 21% | 21% | +0 | just seen |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ points | over ↑ | 90% | 87% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 20+ points | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 15+ points | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 10+ points | over ↑ | 67% | 53% | -14 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 5+ points | over ↑ | 82% | 77% | -5 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 15+ points | over ↑ | 17% | 13% | -4 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 10+ points | over ↑ | 43% | 38% | -5 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 20+ points | over ↑ | 11% | 9% | -2 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 15+ points | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 10+ points | over ↑ | 43% | 40% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 20+ points | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 15+ points | over ↑ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 10+ points | over ↑ | 62% | 57% | -5 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 25+ points | over ↑ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 25+ points | over ↑ | 21% | 23% | +2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 20+ points | over ↑ | 45% | 45% | +0 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 15+ points | over ↑ | 73% | 72% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 10+ points | over ↑ | 92% | 90% | -2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 20+ points | over ↑ | 22% | 20% | -2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 15+ points | over ↑ | 48% | 46% | -2 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 10+ points | over ↑ | 84% | 76% | -8 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ threes | over ↑ | 11% | 9% | -2 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 4+ threes | over ↑ | 27% | 19% | -8 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 3+ threes | over ↑ | 41% | 37% | -4 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 2+ threes | over ↑ | 66% | 63% | -3 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 1+ threes | over ↑ | 89% | 86% | -3 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 4+ threes | over ↑ | 12% | 10% | -2 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 3+ threes | over ↑ | 27% | 24% | -3 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 2+ threes | over ↑ | 52% | 48% | -4 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 1+ threes | over ↑ | 82% | 78% | -4 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 5+ threes | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 4+ threes | over ↑ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 10+ points | over ↑ | 84% | 75% | -9 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 4+ threes | over ↑ | 27% | 21% | -6 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 3+ threes | over ↑ | 41% | 40% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 2+ threes | over ↑ | 66% | 64% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 1+ threes | over ↑ | 89% | 88% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 5+ threes | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 4+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 3+ threes | over ↑ | 27% | 25% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 2+ threes | over ↑ | 52% | 49% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 1+ threes | over ↑ | 82% | 80% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 5+ threes | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 4+ threes | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 3+ threes | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 2+ threes | over ↑ | 55% | 56% | +1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 1+ threes | over ↑ | 84% | 82% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 1+ threes | over ↑ | 84% | 81% | -3 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 4+ threes | over ↑ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 3+ threes | over ↑ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 4+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 3+ threes | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 2+ threes | over ↑ | 50% | 49% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 1+ threes | over ↑ | 80% | 79% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 5+ threes | over ↑ | 5% | 3% | -2 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 4+ threes | over ↑ | 10% | 8% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 1+ threes | over ↑ | 80% | 81% | +1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 5+ threes | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 4+ threes | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 3+ threes | over ↑ | 21% | 20% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 2+ threes | over ↑ | 44% | 41% | -3 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 1+ threes | over ↑ | 76% | 73% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 2+ threes | over ↑ | 44% | 43% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 1+ threes | over ↑ | 76% | 74% | -2 | **NOT PRICED YET** |
 | 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 3+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
-| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 2+ goals | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 1+ goals | over ↓ | 41% | 35% | -6 | priced in |
+| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 2+ goals | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 1+ goals | over ↓ | 41% | 36% | -5 | priced in |
 | 12-30 15:40 | WSH @ TOR | Immanuel Quickley (TOR, regular 13%): Day-To-Day → Out | RJ Barrett 35+ points | over ↑ | 11% | 11% | +0 | game started |
 | 12-30 15:40 | WSH @ TOR | Immanuel Quickley (TOR, regular 13%): Day-To-Day → Out | Jamal Shead 20+ points | over ↑ | 9% | 9% | +0 | game started |
 | 12-30 15:40 | WSH @ TOR | Immanuel Quickley (TOR, regular 13%): Day-To-Day → Out | Alijah Martin 15+ points | over ↑ | 18% | 18% | +0 | game started |
@@ -917,295 +1057,3 @@ Updated 2026-12-31 04:21 PT. Status changes in the last 48h for star prop player
 | 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 1+ goals | over ↓ | 10% | 12% | +2 | game started |
 | 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 2+ assists | over ↓ | 9% | 7% | -2 | game started |
 | 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 1+ assists | over ↓ | 35% | 34% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 30+ points | over ↑ | 10% | 6% | -4 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 5+ points | over ↓ | 50% | 48% | -2 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 15+ points | over ↓ | 3% | 2% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 10+ points | over ↓ | 14% | 12% | -2 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 25+ points | over ↑ | 21% | 16% | -5 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 20+ points | over ↑ | 45% | 37% | -8 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 15+ points | over ↑ | 72% | 66% | -6 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 10+ points | over ↑ | 90% | 89% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 5+ points | over ↓ | 70% | 71% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 15+ points | over ↓ | 11% | 10% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 10+ points | over ↓ | 32% | 31% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 25+ points | over ↓ | 9% | 8% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 20+ points | over ↓ | 24% | 22% | -2 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 15+ points | over ↓ | 49% | 49% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 10+ points | over ↓ | 78% | 78% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 20+ points | over ↓ | 9% | 10% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 15+ points | over ↓ | 25% | 28% | +3 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 10+ points | over ↓ | 57% | 59% | +2 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 30+ points | over ↓ | 16% | 17% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 25+ points | over ↓ | 34% | 33% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 20+ points | over ↓ | 58% | 59% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 15+ points | over ↓ | 81% | 82% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 8+ rebounds | over ↓ | 22% | 15% | -7 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 6+ rebounds | over ↓ | 43% | 34% | -9 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 4+ rebounds | over ↓ | 70% | 61% | -9 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Ryan Kalkbrenner 2+ rebounds | over ↓ | 90% | 89% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 8+ rebounds | over ↑ | 56% | 52% | -4 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 6+ rebounds | over ↑ | 79% | 76% | -3 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ rebounds | over ↑ | 94% | 92% | -2 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 12+ rebounds | over ↑ | 17% | 14% | -3 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 10+ rebounds | over ↑ | 33% | 28% | -5 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 8+ rebounds | over ↓ | 4% | 4% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 6+ rebounds | over ↓ | 14% | 14% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 4+ rebounds | over ↓ | 40% | 38% | -2 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 2+ rebounds | over ↓ | 77% | 77% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 8+ rebounds | over ↓ | 5% | 5% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 6+ rebounds | over ↓ | 16% | 16% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ rebounds | over ↓ | 43% | 42% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ rebounds | over ↓ | 82% | 83% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 6+ rebounds | over ↓ | 9% | 9% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ rebounds | over ↓ | 32% | 33% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ rebounds | over ↓ | 74% | 75% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 8+ rebounds | over ↓ | 15% | 14% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 6+ rebounds | over ↓ | 38% | 33% | -5 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ rebounds | over ↓ | 70% | 66% | -4 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ rebounds | over ↓ | 93% | 93% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 8+ assists | over ↓ | 13% | 17% | +4 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 6+ assists | over ↓ | 34% | 41% | +7 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ assists | over ↓ | 67% | 72% | +5 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ assists | over ↓ | 92% | 93% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 6+ assists | over ↑ | 7% | 7% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ assists | over ↑ | 29% | 28% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 2+ assists | over ↑ | 73% | 72% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 6+ assists | over ↓ | 11% | 12% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ assists | over ↓ | 39% | 39% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ assists | over ↓ | 80% | 80% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 8+ assists | over ↓ | 4% | 5% | +1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 6+ assists | over ↓ | 14% | 14% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ assists | over ↓ | 42% | 44% | +2 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ assists | over ↓ | 82% | 84% | +2 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 5+ threes | over ↓ | 4% | 4% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 4+ threes | over ↓ | 10% | 10% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 3+ threes | over ↓ | 23% | 22% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 2+ threes | over ↓ | 46% | 45% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grant Williams 1+ threes | over ↓ | 76% | 76% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 5+ threes | over ↑ | 12% | 12% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 4+ threes | over ↑ | 25% | 24% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 3+ threes | over ↑ | 45% | 44% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 2+ threes | over ↑ | 69% | 69% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Naz Reid 1+ threes | over ↑ | 90% | 89% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 5+ threes | over ↓ | 18% | 16% | -2 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 4+ threes | over ↓ | 34% | 31% | -3 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 3+ threes | over ↓ | 53% | 53% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 2+ threes | over ↓ | 76% | 76% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Grayson Allen 1+ threes | over ↓ | 92% | 92% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 5+ threes | over ↓ | 3% | 3% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 4+ threes | over ↓ | 6% | 6% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 3+ threes | over ↓ | 17% | 16% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 2+ threes | over ↓ | 38% | 38% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Dennis Schröder 1+ threes | over ↓ | 71% | 71% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 5+ threes | over ↓ | 20% | 20% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 4+ threes | over ↓ | 36% | 36% | +0 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 3+ threes | over ↓ | 58% | 57% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 2+ threes | over ↓ | 79% | 78% | -1 | game started |
-| 12-29 04:57 | ORL @ CHA | Naz Reid (CHA, prop): Out → Day-To-Day | Brandon Miller 1+ threes | over ↓ | 94% | 93% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 20+ points | over ↓ | 16% | 10% | -6 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 15+ points | over ↓ | 37% | 25% | -12 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 10+ points | over ↓ | 66% | 55% | -11 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 25+ points | over ↓ | 8% | 5% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 30+ points | over ↑ | 19% | 16% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 25+ points | over ↑ | 39% | 36% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 20+ points | over ↑ | 65% | 60% | -5 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 15+ points | over ↑ | 86% | 85% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 25+ points | over ↓ | 7% | 6% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 20+ points | over ↓ | 20% | 19% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 15+ points | over ↓ | 46% | 45% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 10+ points | over ↓ | 76% | 74% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 20+ points | over ↓ | 18% | 15% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 15+ points | over ↓ | 45% | 39% | -6 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 10+ points | over ↓ | 78% | 74% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 25+ points | over ↓ | 13% | 9% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 20+ points | over ↓ | 31% | 22% | -9 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 15+ points | over ↓ | 59% | 48% | -11 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 10+ points | over ↓ | 84% | 78% | -6 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 20+ points | over ↓ | 20% | 17% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 15+ points | over ↓ | 47% | 40% | -7 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 10+ points | over ↓ | 76% | 75% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 8+ rebounds | over ↓ | 13% | 10% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 6+ rebounds | over ↓ | 33% | 28% | -5 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 4+ rebounds | over ↓ | 61% | 57% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Obi Toppin 2+ rebounds | over ↓ | 90% | 89% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 6+ rebounds | over ↓ | 10% | 10% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ rebounds | over ↓ | 35% | 34% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 2+ rebounds | over ↓ | 77% | 77% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 14+ rebounds | over ↓ | 28% | 22% | -6 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 12+ rebounds | over ↓ | 45% | 40% | -5 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 10+ rebounds | over ↓ | 65% | 60% | -5 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 8+ rebounds | over ↓ | 82% | 78% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 6+ rebounds | over ↓ | 94% | 92% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 8+ rebounds | over ↓ | 12% | 10% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 6+ rebounds | over ↓ | 33% | 29% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 4+ rebounds | over ↓ | 66% | 61% | -5 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 2+ rebounds | over ↓ | 91% | 91% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 8+ rebounds | over ↓ | 7% | 6% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 6+ rebounds | over ↓ | 22% | 20% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 4+ rebounds | over ↓ | 55% | 53% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 2+ rebounds | over ↓ | 87% | 88% | +1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 8+ rebounds | over ↑ | 24% | 22% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 6+ rebounds | over ↑ | 48% | 47% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ rebounds | over ↑ | 78% | 78% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ rebounds | over ↑ | 98% | 97% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 12+ assists | over ↓ | 15% | 14% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 10+ assists | over ↓ | 34% | 32% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 8+ assists | over ↓ | 58% | 56% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 6+ assists | over ↓ | 81% | 80% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ assists | over ↓ | 94% | 94% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 6+ assists | over ↓ | 4% | 4% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 4+ assists | over ↓ | 19% | 17% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Ivica Zubac 2+ assists | over ↓ | 60% | 62% | +2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 6+ assists | over ↓ | 6% | 6% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 4+ assists | over ↓ | 25% | 23% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 2+ assists | over ↓ | 69% | 68% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 8+ assists | over ↑ | 5% | 5% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 6+ assists | over ↑ | 15% | 15% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ assists | over ↑ | 44% | 45% | +1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ assists | over ↑ | 86% | 84% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 5+ threes | over ↑ | 7% | 6% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 4+ threes | over ↑ | 15% | 14% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 3+ threes | over ↑ | 32% | 30% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 2+ threes | over ↑ | 58% | 55% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Pascal Siakam 1+ threes | over ↑ | 85% | 85% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 5+ threes | over ↓ | 6% | 5% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 4+ threes | over ↓ | 12% | 10% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 3+ threes | over ↓ | 27% | 24% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 2+ threes | over ↓ | 51% | 53% | +2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Kelly Oubre Jr. 1+ threes | over ↓ | 81% | 79% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 5+ threes | over ↓ | 13% | 11% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 4+ threes | over ↓ | 25% | 23% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 3+ threes | over ↓ | 44% | 43% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 2+ threes | over ↓ | 69% | 68% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Aaron Nesmith 1+ threes | over ↓ | 89% | 89% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 5+ threes | over ↓ | 6% | 5% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 4+ threes | over ↓ | 13% | 11% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 3+ threes | over ↓ | 29% | 26% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 2+ threes | over ↓ | 53% | 52% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Pascal Siakam (IND, prop): Out → Day-To-Day | Andrew Nembhard 1+ threes | over ↓ | 81% | 82% | +1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 20+ points | over ↓ | 16% | 10% | -6 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 15+ points | over ↓ | 37% | 25% | -12 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 10+ points | over ↓ | 66% | 55% | -11 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 25+ points | over ↓ | 8% | 5% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 30+ points | over ↓ | 19% | 16% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 25+ points | over ↓ | 39% | 36% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 20+ points | over ↓ | 65% | 60% | -5 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 15+ points | over ↓ | 86% | 85% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 25+ points | over ↓ | 7% | 6% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 20+ points | over ↓ | 20% | 19% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 15+ points | over ↓ | 46% | 45% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 10+ points | over ↓ | 76% | 74% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 20+ points | over ↓ | 18% | 15% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 15+ points | over ↓ | 45% | 39% | -6 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 10+ points | over ↓ | 78% | 74% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 20+ points | over ↓ | 20% | 17% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 15+ points | over ↓ | 47% | 40% | -7 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 10+ points | over ↓ | 76% | 75% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 8+ rebounds | over ↓ | 13% | 10% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 6+ rebounds | over ↓ | 33% | 28% | -5 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 4+ rebounds | over ↓ | 61% | 57% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Obi Toppin 2+ rebounds | over ↓ | 90% | 89% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 6+ rebounds | over ↓ | 10% | 10% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ rebounds | over ↓ | 35% | 34% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 2+ rebounds | over ↓ | 77% | 77% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 14+ rebounds | over ↓ | 28% | 22% | -6 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 12+ rebounds | over ↓ | 45% | 40% | -5 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 10+ rebounds | over ↓ | 65% | 60% | -5 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 8+ rebounds | over ↓ | 82% | 78% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 6+ rebounds | over ↓ | 94% | 92% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 8+ rebounds | over ↓ | 12% | 10% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 6+ rebounds | over ↓ | 33% | 29% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 4+ rebounds | over ↓ | 66% | 61% | -5 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 2+ rebounds | over ↓ | 91% | 91% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 8+ rebounds | over ↓ | 24% | 22% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 6+ rebounds | over ↓ | 48% | 47% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ rebounds | over ↓ | 78% | 78% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ rebounds | over ↓ | 98% | 97% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 12+ assists | over ↓ | 15% | 14% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 10+ assists | over ↓ | 34% | 32% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 8+ assists | over ↓ | 58% | 56% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 6+ assists | over ↓ | 81% | 80% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ assists | over ↓ | 94% | 94% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 6+ assists | over ↓ | 4% | 4% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 4+ assists | over ↓ | 19% | 17% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Ivica Zubac 2+ assists | over ↓ | 60% | 62% | +2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 8+ assists | over ↓ | 5% | 5% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 6+ assists | over ↓ | 15% | 15% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ assists | over ↓ | 44% | 45% | +1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ assists | over ↓ | 86% | 84% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 5+ threes | over ↓ | 7% | 6% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 4+ threes | over ↓ | 15% | 14% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 3+ threes | over ↓ | 32% | 30% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 2+ threes | over ↓ | 58% | 55% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Pascal Siakam 1+ threes | over ↓ | 85% | 85% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 5+ threes | over ↓ | 6% | 5% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 4+ threes | over ↓ | 12% | 10% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 3+ threes | over ↓ | 27% | 24% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 2+ threes | over ↓ | 51% | 53% | +2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Kelly Oubre Jr. 1+ threes | over ↓ | 81% | 79% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 5+ threes | over ↓ | 6% | 5% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 4+ threes | over ↓ | 13% | 11% | -2 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 3+ threes | over ↓ | 29% | 26% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 2+ threes | over ↓ | 53% | 52% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Aaron Nesmith (IND, prop): Out → Active | Andrew Nembhard 1+ threes | over ↓ | 81% | 82% | +1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 20+ points | over ↓ | 17% | 20% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 15+ points | over ↓ | 40% | 47% | +7 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 10+ points | over ↓ | 72% | 76% | +4 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 25+ points | over ↓ | 20% | 28% | +8 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 20+ points | over ↓ | 43% | 50% | +7 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 15+ points | over ↓ | 69% | 73% | +4 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 10+ points | over ↓ | 88% | 91% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 20+ points | over ↓ | 12% | 11% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 15+ points | over ↓ | 31% | 30% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 10+ points | over ↓ | 61% | 58% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 6+ rebounds | over ↓ | 5% | 15% | +10 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ rebounds | over ↓ | 20% | 49% | +29 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 2+ rebounds | over ↓ | 62% | 67% | +5 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 8+ rebounds | over ↓ | 16% | 12% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 36% | 32% | -4 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 4+ rebounds | over ↓ | 66% | 63% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 2+ rebounds | over ↓ | 91% | 90% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 8+ rebounds | over ↓ | 24% | 24% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 6+ rebounds | over ↓ | 47% | 50% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ rebounds | over ↓ | 77% | 79% | +2 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ rebounds | over ↓ | 95% | 96% | +1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 8+ assists | over ↓ | 36% | 42% | +6 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 6+ assists | over ↓ | 64% | 68% | +4 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ assists | over ↓ | 87% | 90% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 10+ assists | over ↓ | 16% | 20% | +4 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 6+ assists | over ↓ | 12% | 19% | +7 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 37% | 51% | +14 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ assists | over ↓ | 78% | 86% | +8 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 5+ threes | over ↓ | 2% | 3% | +1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 4+ threes | over ↓ | 6% | 6% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 3+ threes | over ↓ | 15% | 15% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 2+ threes | over ↓ | 37% | 36% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Aaron Gordon 1+ threes | over ↓ | 70% | 69% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 5+ threes | over ↓ | 11% | 14% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 4+ threes | over ↓ | 20% | 27% | +7 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 3+ threes | over ↓ | 39% | 42% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 2+ threes | over ↓ | 64% | 67% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Darius Garland 1+ threes | over ↓ | 88% | 89% | +1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 5+ threes | over ↓ | 6% | 5% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 14% | 13% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 28% | 28% | +0 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 2+ threes | over ↓ | 53% | 52% | -1 | game started |
-| 12-29 04:57 | LAC @ IND | Brandon Ingram (LAC, prop): Out → Active | Brook Lopez 1+ threes | over ↓ | 82% | 79% | -3 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 25+ points | over ↓ | 20% | 28% | +8 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 20+ points | over ↓ | 43% | 50% | +7 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 15+ points | over ↓ | 69% | 73% | +4 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 10+ points | over ↓ | 88% | 91% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 6+ rebounds | over ↓ | 5% | 15% | +10 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ rebounds | over ↓ | 20% | 49% | +29 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 2+ rebounds | over ↓ | 62% | 67% | +5 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 8+ assists | over ↓ | 36% | 42% | +6 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 6+ assists | over ↓ | 64% | 68% | +4 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ assists | over ↓ | 87% | 90% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 10+ assists | over ↓ | 16% | 20% | +4 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 5+ threes | over ↓ | 11% | 14% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 4+ threes | over ↓ | 20% | 27% | +7 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 3+ threes | over ↓ | 39% | 42% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 2+ threes | over ↓ | 64% | 67% | +3 | game started |
-| 12-29 04:57 | LAC @ IND | Darius Garland (LAC, prop): Active → Day-To-Day | Darius Garland 1+ threes | over ↓ | 88% | 89% | +1 | game started |
-| 12-29 04:57 | DET @ NYR | Michael Brandsegg-Nygård (DET, prop): Active → Day-To-Day | Michael Brandsegg-Nygård 2+ goals | over ↓ | 3% | 2% | -1 | game started |
-| 12-29 04:57 | DET @ NYR | Michael Brandsegg-Nygård (DET, prop): Active → Day-To-Day | Michael Brandsegg-Nygård 1+ goals | over ↓ | 18% | 16% | -2 | game started |

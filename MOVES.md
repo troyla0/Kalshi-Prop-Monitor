@@ -1,8 +1,20 @@
 # Line moves (last 48h)
-Updated 2026-12-31 04:21 PT.
+Updated 2026-12-31 05:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-31 05:39 | SA @ CHA | Victor Wembanyama | 1+ threes | 6h → 3h | 88.0 → 84.0 | -4.0 | 86.2 | Market moving away from model (edge growing) |
+| 12-31 05:39 | SA @ CHA | Victor Wembanyama | 2+ assists | 6h → 3h | 75.0 → 71.0 | -4.0 | 68.0 | Market moving toward model (edge shrinking) |
+| 12-31 05:39 | SA @ CHA | Stephon Castle | 2+ rebounds | 6h → 3h | 99.0 → 92.0 | -7.0 | 90.3 | Market moving toward model (edge shrinking) |
+| 12-31 05:39 | SA @ CHA | Stephon Castle | 4+ rebounds | 6h → 3h | 80.0 → 66.0 | -14.0 | 65.7 | Market moving toward model (edge shrinking) |
+| 12-31 05:39 | SA @ CHA | Victor Wembanyama | 10+ rebounds | 6h → 3h | 81.0 → 68.0 | -13.0 | 72.3 | Market moving toward model (edge shrinking) |
+| 12-31 05:39 | SA @ CHA | Victor Wembanyama | 12+ rebounds | 6h → 3h | 50.0 → 46.0 | -4.0 | 52.2 | Market moving away from model (edge growing) |
+| 12-31 05:39 | SA @ CHA | Stephon Castle | 10+ points | 6h → 3h | 92.0 → 86.0 | -6.0 | 87.1 | Market moving toward model (edge shrinking) |
+| 12-31 05:39 | SA @ CHA | Stephon Castle | 15+ points | 6h → 3h | 78.0 → 62.0 | -16.0 | 64.8 | Market moving toward model (edge shrinking) |
+| 12-31 05:39 | SA @ CHA | Stephon Castle | 20+ points | 6h → 3h | 59.0 → 32.0 | -27.0 | 32.2 | Market moving toward model (edge shrinking) |
+| 12-31 05:39 | SA @ CHA | Victor Wembanyama | 20+ points | 6h → 3h | 99.0 → 86.0 | -13.0 | 88.4 | Market moving toward model (edge shrinking) |
+| 12-31 05:39 | SA @ CHA | Victor Wembanyama | 25+ points | 6h → 3h | 82.0 → 70.0 | -12.0 | 73.1 | Market moving toward model (edge shrinking) |
+| 12-31 05:39 | SA @ CHA | Victor Wembanyama | 30+ points | 6h → 3h | 68.0 → 45.0 | -23.0 | 49.0 | Market moving toward model (edge shrinking) |
 | 12-31 04:21 | DEN @ MIN | Jamal Murray | 4+ threes | 12h → 6h | 38.0 → 34.0 | -4.0 | 35.9 | Market moving toward model (edge shrinking) |
 | 12-31 04:21 | DEN @ MIN | Nikola Jokić | 3+ threes | 12h → 6h | 29.0 → 25.0 | -4.0 | 20.4 | Market moving toward model (edge shrinking) |
 | 12-31 04:21 | DEN @ MIN | Rudy Gobert | 10+ points | 12h → 6h | 79.0 → 70.0 | -9.0 | 70.9 | Market moving toward model (edge shrinking) |
