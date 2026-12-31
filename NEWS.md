@@ -1,11 +1,14 @@
 # Injury news vs line moves
 
-Updated 2026-12-30 21:56 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-30 23:10 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 3+ goals | over ↓ | 2% | 2% | +0 | just seen |
+| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 2+ goals | over ↓ | 9% | 9% | +0 | just seen |
+| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 1+ goals | over ↓ | 41% | 41% | +0 | just seen |
 | 12-30 15:40 | WSH @ TOR | Immanuel Quickley (TOR, regular 13%): Day-To-Day → Out | RJ Barrett 35+ points | over ↑ | 11% | 11% | +0 | game started |
 | 12-30 15:40 | WSH @ TOR | Immanuel Quickley (TOR, regular 13%): Day-To-Day → Out | Jamal Shead 20+ points | over ↑ | 9% | 9% | +0 | game started |
 | 12-30 15:40 | WSH @ TOR | Immanuel Quickley (TOR, regular 13%): Day-To-Day → Out | Alijah Martin 15+ points | over ↑ | 18% | 18% | +0 | game started |
