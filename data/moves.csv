@@ -1477,3 +1477,9 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-31 09:48,NHL,WSH @ CBJ,2026-12-31 11:00,Zach Werenski,2+ assists,3h,1h,21.0,17.0,-4.0,15.7,Market moving toward model (edge shrinking),KXNHLAST-26DEC31WSHCBJ-CBJZWERENSKI8-2
 2026-12-31 10:49,NBA,BKN @ SAC,2026-12-31 15:00,Darius Acuff Jr.,25+ points,6h,3h,43.0,47.0,4.0,46.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31BKNSAC-SACDACUFF5-25
 2026-12-31 11:46,NBA,DEN @ MIN,2026-12-31 13:00,Nikola Jokić,25+ points,3h,1h,57.0,63.0,6.0,52.8,Market moving away from model (edge growing),KXNBAPTS-26DEC31DENMIN-DENNJOKIC15-25
+2026-12-31 12:43,NBA,LAL @ NO,2026-12-31 17:00,Walker Kessler,10+ points,6h,3h,67.0,60.0,-7.0,59.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31LALNOP-LALWKESSLER14-10
+2026-12-31 12:43,NBA,LAL @ NO,2026-12-31 17:00,Walker Kessler,8+ rebounds,6h,3h,85.0,81.0,-4.0,82.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC31LALNOP-LALWKESSLER14-8
+2026-12-31 12:43,NBA,LAL @ NO,2026-12-31 17:00,Walker Kessler,16+ rebounds,6h,3h,17.0,12.0,-5.0,14.6,Market moving away from model (edge growing),KXNBAREB-26DEC31LALNOP-LALWKESSLER14-16
+2026-12-31 12:43,NBA,LAL @ NO,2026-12-31 17:00,Walker Kessler,14+ rebounds,6h,3h,31.0,26.0,-5.0,28.2,Market moving toward model (edge shrinking),KXNBAREB-26DEC31LALNOP-LALWKESSLER14-14
+2026-12-31 12:43,NBA,LAL @ NO,2026-12-31 17:00,Walker Kessler,12+ rebounds,6h,3h,50.0,45.0,-5.0,48.9,Market moving away from model (edge growing),KXNBAREB-26DEC31LALNOP-LALWKESSLER14-12
+2026-12-31 12:43,NBA,LAL @ NO,2026-12-31 17:00,Walker Kessler,10+ rebounds,6h,3h,69.0,65.0,-4.0,69.0,Market moving away from model (edge growing),KXNBAREB-26DEC31LALNOP-LALWKESSLER14-10

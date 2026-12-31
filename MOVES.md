@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2026-12-31 11:46 PT.
+Updated 2026-12-31 12:43 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-31 12:43 | LAL @ NO | Walker Kessler | 10+ rebounds | 6h → 3h | 69.0 → 65.0 | -4.0 | 69.0 | Market moving away from model (edge growing) |
+| 12-31 12:43 | LAL @ NO | Walker Kessler | 12+ rebounds | 6h → 3h | 50.0 → 45.0 | -5.0 | 48.9 | Market moving away from model (edge growing) |
+| 12-31 12:43 | LAL @ NO | Walker Kessler | 14+ rebounds | 6h → 3h | 31.0 → 26.0 | -5.0 | 28.2 | Market moving toward model (edge shrinking) |
+| 12-31 12:43 | LAL @ NO | Walker Kessler | 16+ rebounds | 6h → 3h | 17.0 → 12.0 | -5.0 | 14.6 | Market moving away from model (edge growing) |
+| 12-31 12:43 | LAL @ NO | Walker Kessler | 8+ rebounds | 6h → 3h | 85.0 → 81.0 | -4.0 | 82.6 | Market moving toward model (edge shrinking) |
+| 12-31 12:43 | LAL @ NO | Walker Kessler | 10+ points | 6h → 3h | 67.0 → 60.0 | -7.0 | 59.6 | Market moving toward model (edge shrinking) |
 | 12-31 11:46 | DEN @ MIN | Nikola Jokić | 25+ points | 3h → 1h | 57.0 → 63.0 | +6.0 | 52.8 | Market moving away from model (edge growing) |
 | 12-31 10:49 | BKN @ SAC | Darius Acuff Jr. | 25+ points | 6h → 3h | 43.0 → 47.0 | +4.0 | 46.6 | Market moving toward model (edge shrinking) |
 | 12-31 09:48 | WSH @ CBJ | Zach Werenski | 2+ assists | 3h → 1h | 21.0 → 17.0 | -4.0 | 15.7 | Market moving toward model (edge shrinking) |
