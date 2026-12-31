@@ -1,8 +1,16 @@
 # Line moves (last 48h)
-Updated 2026-12-31 05:39 PT.
+Updated 2026-12-31 06:55 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 12-31 06:55 | MTL @ TB | Nick Suzuki | 2+ assists | 6h → 3h | 18.0 → 14.0 | -4.0 | 15.7 | Market moving toward model (edge shrinking) |
+| 12-31 06:55 | MTL @ TB | Lane Hutson | 2+ points | 6h → 3h | 25.0 → 21.0 | -4.0 | 23.0 | Market moving toward model (edge shrinking) |
+| 12-31 06:55 | MTL @ TB | Nick Suzuki | 2+ points | 6h → 3h | 31.0 → 27.0 | -4.0 | 30.7 | Market moving away from model (edge growing) |
+| 12-31 06:55 | WSH @ CBJ | Luca Del Bel Belluz | 1+ points | 6h → 3h | 42.0 → 38.0 | -4.0 | 43.5 | Market moving away from model (edge growing) |
+| 12-31 06:55 | COL @ UTA | Logan Cooley | 1+ goals | 12h → 6h | 35.0 → 31.0 | -4.0 | 32.7 | Market moving toward model (edge shrinking) |
+| 12-31 06:55 | PIT @ OTT | Sidney Crosby | 2+ points | 6h → 3h | 21.0 → 17.0 | -4.0 | 17.2 | Market moving toward model (edge shrinking) |
+| 12-31 06:55 | BKN @ SAC | Darius Acuff Jr. | 6+ assists | 12h → 6h | 75.0 → 71.0 | -4.0 | 67.6 | Market moving toward model (edge shrinking) |
+| 12-31 06:55 | BKN @ SAC | Darius Acuff Jr. | 25+ points | 12h → 6h | 49.0 → 43.0 | -6.0 | 44.3 | Market moving toward model (edge shrinking) |
 | 12-31 05:39 | SA @ CHA | Victor Wembanyama | 1+ threes | 6h → 3h | 88.0 → 84.0 | -4.0 | 86.2 | Market moving away from model (edge growing) |
 | 12-31 05:39 | SA @ CHA | Victor Wembanyama | 2+ assists | 6h → 3h | 75.0 → 71.0 | -4.0 | 68.0 | Market moving toward model (edge shrinking) |
 | 12-31 05:39 | SA @ CHA | Stephon Castle | 2+ rebounds | 6h → 3h | 99.0 → 92.0 | -7.0 | 90.3 | Market moving toward model (edge shrinking) |

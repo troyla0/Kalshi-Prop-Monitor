@@ -1,193 +1,193 @@
 # Injury news vs line moves
 
-Updated 2026-12-31 05:39 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-31 06:55 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 425+ passing yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 400+ passing yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 375+ passing yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 350+ passing yards | over ↓ | 16% | 16% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 325+ passing yards | over ↓ | 26% | 26% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 300+ passing yards | over ↓ | 38% | 38% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 275+ passing yards | over ↓ | 52% | 52% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 250+ passing yards | over ↓ | 68% | 68% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 225+ passing yards | over ↓ | 77% | 77% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 200+ passing yards | over ↓ | 85% | 85% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 6+ passing touchdowns | over ↓ | 6% | 6% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 5+ passing touchdowns | over ↓ | 10% | 10% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 4+ passing touchdowns | over ↓ | 26% | 26% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 3+ passing touchdowns | over ↓ | 51% | 51% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 2+ passing touchdowns | over ↓ | 79% | 79% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 1+ passing touchdowns | over ↓ | 94% | 94% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 90+ rushing yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 80+ rushing yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 70+ rushing yards | over ↓ | 13% | 13% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 60+ rushing yards | over ↓ | 19% | 19% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 50+ rushing yards | over ↓ | 29% | 29% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 40+ rushing yards | over ↓ | 43% | 43% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 30+ rushing yards | over ↓ | 58% | 58% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 25+ rushing yards | over ↓ | 66% | 66% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 20+ rushing yards | over ↓ | 73% | 73% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 15+ rushing yards | over ↓ | 81% | 81% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 120+ rushing yards | over ↓ | 4% | 4% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 110+ rushing yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 100+ rushing yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 30+ rushing yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 25+ rushing yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 20+ rushing yards | over ↓ | 19% | 19% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 15+ rushing yards | over ↓ | 29% | 29% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 10+ rushing yards | over ↓ | 43% | 43% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 50+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 40+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 30+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 25+ receiving yards | over ↓ | 14% | 14% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 20+ receiving yards | over ↓ | 21% | 21% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 15+ receiving yards | over ↓ | 31% | 31% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 10+ receiving yards | over ↓ | 44% | 44% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 60+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 50+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 40+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 30+ receiving yards | over ↓ | 20% | 20% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 25+ receiving yards | over ↓ | 25% | 25% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 20+ receiving yards | over ↓ | 33% | 33% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 15+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 10+ receiving yards | over ↓ | 54% | 54% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 50+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 40+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 30+ receiving yards | over ↓ | 16% | 16% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 25+ receiving yards | over ↓ | 22% | 22% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 20+ receiving yards | over ↓ | 29% | 29% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 15+ receiving yards | over ↓ | 38% | 38% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 10+ receiving yards | over ↓ | 51% | 51% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 50+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 40+ receiving yards | over ↓ | 8% | 8% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 30+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 25+ receiving yards | over ↓ | 18% | 18% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 20+ receiving yards | over ↓ | 23% | 23% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 15+ receiving yards | over ↓ | 34% | 34% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 10+ receiving yards | over ↓ | 46% | 46% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 90+ receiving yards | over ↓ | 33% | 33% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 80+ receiving yards | over ↓ | 42% | 42% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 70+ receiving yards | over ↓ | 52% | 52% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 60+ receiving yards | over ↓ | 61% | 61% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 50+ receiving yards | over ↓ | 70% | 70% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 40+ receiving yards | over ↓ | 79% | 79% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 30+ receiving yards | over ↓ | 86% | 86% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 150+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 140+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 130+ receiving yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 120+ receiving yards | over ↓ | 15% | 15% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 110+ receiving yards | over ↓ | 20% | 20% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 100+ receiving yards | over ↓ | 27% | 27% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 80+ receiving yards | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 70+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 60+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 50+ receiving yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 40+ receiving yards | over ↓ | 18% | 18% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 30+ receiving yards | over ↓ | 30% | 30% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 25+ receiving yards | over ↓ | 38% | 38% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 20+ receiving yards | over ↓ | 47% | 47% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 15+ receiving yards | over ↓ | 56% | 56% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 10+ receiving yards | over ↓ | 68% | 68% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 90+ receiving yards | over ↓ | 49% | 49% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 80+ receiving yards | over ↓ | 58% | 58% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 70+ receiving yards | over ↓ | 67% | 67% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 60+ receiving yards | over ↓ | 75% | 75% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 50+ receiving yards | over ↓ | 83% | 83% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 180+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 170+ receiving yards | over ↓ | 9% | 9% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 160+ receiving yards | over ↓ | 11% | 11% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 150+ receiving yards | over ↓ | 12% | 12% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 140+ receiving yards | over ↓ | 17% | 17% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 130+ receiving yards | over ↓ | 22% | 22% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 120+ receiving yards | over ↓ | 27% | 27% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 110+ receiving yards | over ↓ | 31% | 31% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 100+ receiving yards | over ↓ | 40% | 40% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 5+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 4+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 3+ receptions | over ↓ | 22% | 22% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 2+ receptions | over ↓ | 45% | 45% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 4+ receptions | over ↓ | 7% | 7% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 3+ receptions | over ↓ | 14% | 14% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 2+ receptions | over ↓ | 36% | 36% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 5+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 4+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 3+ receptions | over ↓ | 23% | 23% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 2+ receptions | over ↓ | 45% | 45% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 5+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 4+ receptions | over ↓ | 9% | 9% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 3+ receptions | over ↓ | 22% | 22% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 2+ receptions | over ↓ | 44% | 44% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 9+ receptions | over ↓ | 6% | 6% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 8+ receptions | over ↓ | 12% | 12% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 7+ receptions | over ↓ | 22% | 22% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 6+ receptions | over ↓ | 35% | 35% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 5+ receptions | over ↓ | 52% | 52% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 4+ receptions | over ↓ | 69% | 69% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 3+ receptions | over ↓ | 84% | 84% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 2+ receptions | over ↓ | 93% | 93% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 10+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 6+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 5+ receptions | over ↓ | 8% | 8% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 4+ receptions | over ↓ | 17% | 17% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 3+ receptions | over ↓ | 33% | 33% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 2+ receptions | over ↓ | 60% | 60% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 9+ receptions | over ↓ | 31% | 31% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 8+ receptions | over ↓ | 44% | 44% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 7+ receptions | over ↓ | 58% | 58% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 6+ receptions | over ↓ | 71% | 71% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 5+ receptions | over ↓ | 82% | 82% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 4+ receptions | over ↓ | 91% | 91% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 14+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 13+ receptions | over ↓ | 5% | 5% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 12+ receptions | over ↓ | 8% | 8% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 11+ receptions | over ↓ | 13% | 13% | +0 | just seen |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 10+ receptions | over ↓ | 21% | 21% | +0 | just seen |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ points | over ↑ | 90% | 87% | -3 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 20+ points | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 15+ points | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 10+ points | over ↑ | 67% | 53% | -14 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 425+ passing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 400+ passing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 375+ passing yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 350+ passing yards | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 325+ passing yards | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 300+ passing yards | over ↓ | 38% | 39% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 275+ passing yards | over ↓ | 52% | 53% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 250+ passing yards | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 225+ passing yards | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 200+ passing yards | over ↓ | 85% | 87% | +2 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 6+ passing touchdowns | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 5+ passing touchdowns | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 4+ passing touchdowns | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 3+ passing touchdowns | over ↓ | 51% | 52% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 2+ passing touchdowns | over ↓ | 79% | 78% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 1+ passing touchdowns | over ↓ | 94% | 95% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 90+ rushing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 80+ rushing yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 70+ rushing yards | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 60+ rushing yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 50+ rushing yards | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 40+ rushing yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 30+ rushing yards | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 25+ rushing yards | over ↓ | 66% | 66% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 20+ rushing yards | over ↓ | 73% | 73% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 15+ rushing yards | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 120+ rushing yards | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 110+ rushing yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 100+ rushing yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 30+ rushing yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 25+ rushing yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 20+ rushing yards | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 15+ rushing yards | over ↓ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 10+ rushing yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 50+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 40+ receiving yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 30+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 25+ receiving yards | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 20+ receiving yards | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 15+ receiving yards | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 10+ receiving yards | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 60+ receiving yards | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 50+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 40+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 30+ receiving yards | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 25+ receiving yards | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 20+ receiving yards | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 15+ receiving yards | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 10+ receiving yards | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 50+ receiving yards | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 40+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 30+ receiving yards | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 25+ receiving yards | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 20+ receiving yards | over ↓ | 29% | 28% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 15+ receiving yards | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 10+ receiving yards | over ↓ | 51% | 50% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 50+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 40+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 30+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 25+ receiving yards | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 20+ receiving yards | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 15+ receiving yards | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 10+ receiving yards | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 90+ receiving yards | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 80+ receiving yards | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 70+ receiving yards | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 60+ receiving yards | over ↓ | 61% | 61% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 50+ receiving yards | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 40+ receiving yards | over ↓ | 79% | 78% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 30+ receiving yards | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 150+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 140+ receiving yards | over ↓ | 10% | 12% | +2 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 130+ receiving yards | over ↓ | 11% | 12% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 120+ receiving yards | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 110+ receiving yards | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 100+ receiving yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 80+ receiving yards | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 70+ receiving yards | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 60+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 50+ receiving yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 40+ receiving yards | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 30+ receiving yards | over ↓ | 30% | 29% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 25+ receiving yards | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 20+ receiving yards | over ↓ | 47% | 47% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 15+ receiving yards | over ↓ | 56% | 57% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 10+ receiving yards | over ↓ | 68% | 68% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 90+ receiving yards | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 80+ receiving yards | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 70+ receiving yards | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 60+ receiving yards | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 50+ receiving yards | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 180+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 170+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 160+ receiving yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 150+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 140+ receiving yards | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 130+ receiving yards | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 120+ receiving yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 110+ receiving yards | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 100+ receiving yards | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 5+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 4+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 3+ receptions | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 2+ receptions | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 4+ receptions | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 3+ receptions | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 2+ receptions | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 5+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 4+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 3+ receptions | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 2+ receptions | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 5+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 4+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 3+ receptions | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 2+ receptions | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 9+ receptions | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 8+ receptions | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 7+ receptions | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 6+ receptions | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 5+ receptions | over ↓ | 52% | 53% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 4+ receptions | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 3+ receptions | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 2+ receptions | over ↓ | 93% | 93% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 10+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 6+ receptions | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 5+ receptions | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 4+ receptions | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 3+ receptions | over ↓ | 33% | 34% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 2+ receptions | over ↓ | 60% | 61% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 9+ receptions | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 8+ receptions | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 7+ receptions | over ↓ | 58% | 59% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 6+ receptions | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 5+ receptions | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 4+ receptions | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 14+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 13+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 12+ receptions | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 11+ receptions | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 10+ receptions | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ points | over ↑ | 90% | 84% | -6 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 20+ points | over ↑ | 9% | 7% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 15+ points | over ↑ | 25% | 22% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 10+ points | over ↑ | 67% | 51% | -16 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 5+ points | over ↑ | 82% | 77% | -5 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 15+ points | over ↑ | 17% | 13% | -4 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 10+ points | over ↑ | 43% | 40% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 10+ points | over ↑ | 43% | 39% | -4 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 20+ points | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 15+ points | over ↑ | 29% | 28% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 10+ points | over ↑ | 62% | 57% | -5 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 25+ points | over ↑ | 21% | 23% | +2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 20+ points | over ↑ | 45% | 45% | +0 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 15+ points | over ↑ | 73% | 72% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 10+ points | over ↑ | 92% | 90% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 10+ points | over ↑ | 92% | 89% | -3 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 20+ points | over ↑ | 22% | 20% | -2 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 15+ points | over ↑ | 48% | 46% | -2 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 10+ points | over ↑ | 84% | 75% | -9 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 4+ threes | over ↑ | 27% | 21% | -6 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 3+ threes | over ↑ | 41% | 40% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 2+ threes | over ↑ | 66% | 64% | -2 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 1+ threes | over ↑ | 89% | 88% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 5+ threes | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 4+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 3+ threes | over ↑ | 27% | 25% | -2 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 2+ threes | over ↑ | 52% | 49% | -3 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 1+ threes | over ↑ | 82% | 80% | -2 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 5+ threes | over ↑ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 10+ points | over ↑ | 84% | 74% | -10 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 5+ threes | over ↑ | 11% | 9% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 4+ threes | over ↑ | 27% | 20% | -7 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 3+ threes | over ↑ | 41% | 38% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 2+ threes | over ↑ | 66% | 62% | -4 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Max Strus 1+ threes | over ↑ | 89% | 86% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 4+ threes | over ↑ | 12% | 10% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 3+ threes | over ↑ | 27% | 22% | -5 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 2+ threes | over ↑ | 52% | 48% | -4 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Kobe Sanders 1+ threes | over ↑ | 82% | 79% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 5+ threes | over ↑ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 4+ threes | over ↑ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 3+ threes | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 2+ threes | over ↑ | 55% | 56% | +1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 1+ threes | over ↑ | 84% | 81% | -3 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 5+ threes | over ↑ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 4+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 3+ threes | over ↑ | 25% | 26% | +1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 2+ threes | over ↑ | 50% | 49% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 1+ threes | over ↑ | 80% | 81% | +1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 5+ threes | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 4+ threes | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 3+ threes | over ↑ | 21% | 20% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 2+ threes | over ↑ | 44% | 43% | -1 | **NOT PRICED YET** |
-| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 1+ threes | over ↑ | 76% | 74% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 2+ threes | over ↑ | 55% | 55% | +0 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brook Lopez 1+ threes | over ↑ | 84% | 82% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 5+ threes | over ↑ | 6% | 4% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 4+ threes | over ↑ | 12% | 10% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 3+ threes | over ↑ | 25% | 24% | -1 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 2+ threes | over ↑ | 50% | 48% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Brandon Ingram 1+ threes | over ↑ | 80% | 78% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 5+ threes | over ↑ | 5% | 3% | -2 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 4+ threes | over ↑ | 10% | 7% | -3 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 3+ threes | over ↑ | 21% | 17% | -4 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 2+ threes | over ↑ | 44% | 40% | -4 | **NOT PRICED YET** |
+| 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 1+ threes | over ↑ | 76% | 73% | -3 | **NOT PRICED YET** |
 | 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 3+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
 | 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 2+ goals | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 1+ goals | over ↓ | 41% | 36% | -5 | priced in |
@@ -961,99 +961,3 @@ Updated 2026-12-31 05:39 PT. Status changes in the last 48h for star prop player
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 3+ threes | over ↓ | 8% | 6% | -2 | game started |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 2+ threes | over ↓ | 23% | 17% | -6 | game started |
 | 12-29 07:52 | BKN @ POR | Donovan Clingan (POR, prop): Active → Day-To-Day | Donovan Clingan 1+ threes | over ↓ | 55% | 47% | -8 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 5+ points | over ↓ | 85% | 85% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 20+ points | over ↓ | 5% | 5% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 15+ points | over ↓ | 19% | 19% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 10+ points | over ↓ | 49% | 49% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 25+ points | over ↓ | 19% | 21% | +2 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 20+ points | over ↓ | 41% | 44% | +3 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 15+ points | over ↓ | 68% | 71% | +3 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 10+ points | over ↓ | 90% | 91% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 5+ points | over ↓ | 85% | 86% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 20+ points | over ↓ | 4% | 4% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 15+ points | over ↓ | 16% | 16% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 10+ points | over ↓ | 49% | 49% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 5+ points | over ↓ | 80% | 81% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 15+ points | over ↓ | 17% | 17% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 10+ points | over ↓ | 46% | 45% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 20+ points | over ↓ | 15% | 15% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 15+ points | over ↓ | 40% | 39% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 10+ points | over ↓ | 72% | 72% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 6+ rebounds | over ↓ | 4% | 4% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 4+ rebounds | over ↓ | 20% | 19% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 2+ rebounds | over ↓ | 62% | 63% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 8+ rebounds | over ↓ | 11% | 13% | +2 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 6+ rebounds | over ↓ | 32% | 33% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 4+ rebounds | over ↓ | 63% | 65% | +2 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 2+ rebounds | over ↓ | 91% | 92% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 8+ rebounds | over ↓ | 3% | 3% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 6+ rebounds | over ↓ | 13% | 11% | -2 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 4+ rebounds | over ↓ | 42% | 40% | -2 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 2+ rebounds | over ↓ | 81% | 81% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 8+ rebounds | over ↓ | 84% | 84% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 16+ rebounds | over ↓ | 15% | 14% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 14+ rebounds | over ↓ | 29% | 27% | -2 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 12+ rebounds | over ↓ | 46% | 46% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 10+ rebounds | over ↓ | 67% | 67% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 8+ rebounds | over ↓ | 56% | 55% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 6+ rebounds | over ↓ | 77% | 77% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 4+ rebounds | over ↓ | 92% | 93% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 12+ rebounds | over ↓ | 18% | 18% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 10+ rebounds | over ↓ | 34% | 34% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 6+ assists | over ↓ | 4% | 3% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 4+ assists | over ↓ | 20% | 20% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 2+ assists | over ↓ | 62% | 61% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 6+ assists | over ↓ | 3% | 4% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 4+ assists | over ↓ | 17% | 20% | +3 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 2+ assists | over ↓ | 59% | 64% | +5 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 8+ assists | over ↓ | 5% | 5% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 6+ assists | over ↓ | 17% | 18% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 4+ assists | over ↓ | 48% | 50% | +2 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Isaiah Hartenstein 2+ assists | over ↓ | 84% | 86% | +2 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 6+ assists | over ↓ | 6% | 6% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 4+ assists | over ↓ | 25% | 24% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 2+ assists | over ↓ | 66% | 65% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 6+ assists | over ↓ | 7% | 6% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 4+ assists | over ↓ | 26% | 23% | -3 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Aday Mara 2+ assists | over ↓ | 69% | 66% | -3 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 5+ threes | over ↓ | 4% | 4% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 4+ threes | over ↓ | 10% | 11% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 3+ threes | over ↓ | 23% | 23% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 2+ threes | over ↓ | 47% | 48% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Kenrich Williams 1+ threes | over ↓ | 77% | 79% | +2 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 5+ threes | over ↓ | 21% | 22% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 4+ threes | over ↓ | 39% | 39% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 3+ threes | over ↓ | 57% | 59% | +2 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 2+ threes | over ↓ | 79% | 80% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Jared McCain 1+ threes | over ↓ | 94% | 94% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 5+ threes | over ↓ | 8% | 7% | -1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 4+ threes | over ↓ | 16% | 16% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 3+ threes | over ↓ | 33% | 33% | +0 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 2+ threes | over ↓ | 57% | 58% | +1 | game started |
-| 12-29 06:01 | MIL @ OKC | Shai Gilgeous-Alexander (OKC, prop): Out → Active | Bennett Stirtz 1+ threes | over ↓ | 83% | 83% | +0 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 20+ points | over ↓ | 90% | 88% | -2 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 40+ points | over ↓ | 14% | 14% | +0 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 35+ points | over ↓ | 31% | 29% | -2 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 30+ points | over ↓ | 53% | 49% | -4 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 25+ points | over ↓ | 74% | 72% | -2 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 8+ rebounds | over ↓ | 86% | 85% | -1 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 16+ rebounds | over ↓ | 16% | 15% | -1 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 14+ rebounds | over ↓ | 30% | 28% | -2 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 12+ rebounds | over ↓ | 48% | 47% | -1 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 10+ rebounds | over ↓ | 70% | 68% | -2 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 6+ assists | over ↓ | 8% | 7% | -1 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ assists | over ↓ | 30% | 29% | -1 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ assists | over ↓ | 73% | 74% | +1 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 5+ threes | over ↓ | 7% | 7% | +0 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 4+ threes | over ↓ | 16% | 17% | +1 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 3+ threes | over ↓ | 35% | 34% | -1 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 2+ threes | over ↓ | 59% | 60% | +1 | game started |
-| 12-29 06:01 | SA @ MEM | Victor Wembanyama (SA, prop): Active → Day-To-Day | Victor Wembanyama 1+ threes | over ↓ | 85% | 86% | +1 | game started |
-| 12-29 06:01 | VGK @ CHI | Teuvo Teravainen (CHI, prop): Active → Day-To-Day | Teuvo Teravainen 2+ goals | over ↓ | 2% | 2% | +0 | game started |
-| 12-29 06:01 | VGK @ CHI | Teuvo Teravainen (CHI, prop): Active → Day-To-Day | Teuvo Teravainen 1+ goals | over ↓ | 14% | 15% | +1 | game started |
-| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 2+ points | over ↓ | 12% | 10% | -2 | game started |
-| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 1+ points | over ↓ | 42% | 41% | -1 | game started |
-| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 2+ goals | over ↓ | 1% | 1% | +0 | game started |
-| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 1+ goals | over ↓ | 10% | 12% | +2 | game started |
-| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 2+ assists | over ↓ | 9% | 7% | -2 | game started |
-| 12-29 06:01 | SJ @ CGY | Zayne Parekh (CGY, prop): Active → Day-To-Day | Zayne Parekh 1+ assists | over ↓ | 35% | 34% | -1 | game started |
