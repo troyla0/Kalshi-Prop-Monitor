@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-30 15:40 PT.
+Updated 2026-12-30 16:58 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -84,10 +84,3 @@ Updated 2026-12-30 15:40 PT.
 | 12-29 07:52 | CBJ @ MTL | Luca Del Bel Belluz | 1+ assists | 12h → 6h | 37.0 → 29.0 | -8.0 | 29.4 | Market moving toward model (edge shrinking) |
 | 12-29 07:52 | CBJ @ MTL | Luca Del Bel Belluz | 1+ points | 12h → 6h | 48.0 → 43.0 | -5.0 | 46.2 | Market moving away from model (edge growing) |
 | 12-29 07:52 | CHI @ ATL | Josh Giddey | 8+ rebounds | 12h → 6h | 49.0 → 45.0 | -4.0 | 44.9 | Market moving toward model (edge shrinking) |
-| 12-28 16:23 | SJ @ WPG | Macklin Celebrini | 2+ assists | 3h → 1h | 21.0 → 28.0 | +7.0 | 21.4 | Market moving away from model (edge growing) |
-| 12-28 16:23 | SJ @ WPG | Kyle Connor | 1+ assists | 3h → 1h | 52.0 → 57.0 | +5.0 | 39.3 | Market moving away from model (edge growing) |
-| 12-28 16:23 | SJ @ WPG | Kyle Connor | 2+ assists | 3h → 1h | 14.0 → 18.0 | +4.0 | 10.6 | Market moving away from model (edge growing) |
-| 12-28 16:23 | SJ @ WPG | Macklin Celebrini | 3+ points | 3h → 1h | 16.0 → 22.0 | +6.0 | 14.5 | Market moving away from model (edge growing) |
-| 12-28 16:23 | SJ @ WPG | Kyle Connor | 3+ points | 3h → 1h | 14.0 → 20.0 | +6.0 | 13.2 | Market moving away from model (edge growing) |
-| 12-28 16:23 | NYG @ DET | Jameson Williams | 6+ receptions | 3h → 1h | 32.0 → 28.0 | -4.0 | 27.0 | Market moving toward model (edge shrinking) |
-| 12-28 16:23 | NYG @ DET | Jameson Williams | 7+ receptions | 3h → 1h | 20.0 → 16.0 | -4.0 | 12.5 | Market moving toward model (edge shrinking) |
