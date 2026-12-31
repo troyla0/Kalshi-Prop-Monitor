@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python "research/${{ inputs.script }}"
+        env:
+          SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
       - name: Commit report
         run: |
           git config user.name "prop-monitor-bot"
