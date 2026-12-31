@@ -18968,12 +18968,15 @@
    "Pending",
    "",
    "",
-   "Kalshi API monitor (SAFEST), 6h before start (game Dec 30 5:00 PM PT). YES ask 89\u00a2 (implied 89%); model 89.2%; this side hit in 14 of last 15 games. Edge +0.2 pts. Sportsbooks agree: 89.7% no-vig across 4 books (+0.7 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.7 pts vs price): 11 contracts, $9.79 + $0.08 fee, wins $1.13. Auto-added; not placed. Role: steady (tracked only).",
+   "Kalshi API monitor (SAFEST), 6h before start (game Dec 30 5:00 PM PT). YES ask 89\u00a2 (implied 89%); model 89.2%; this side hit in 14 of last 15 games. Edge +0.2 pts. Sportsbooks agree: 89.7% no-vig across 4 books (+0.7 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.7 pts vs price): 11 contracts, $9.79 + $0.08 fee, wins $1.13. Auto-added; not placed. Role: steady (tracked only). Price at game time: 89\u00a2 (+0\u00a2 vs pick).",
    "INDOOR",
    "https://kalshi.com/markets/kxnbaast#KXNBAAST-26DEC30BOSCHI-BOSJTATUM0-4-YES"
   ],
   "book_pct": 89.7,
-  "books": 4
+  "books": 4,
+  "close_tries": 1,
+  "close_c": 89,
+  "clv": 0
  },
  {
   "key": "KXNBAPTS-26DEC30PHIPHX-PHXDBOOKER15-20|YES",
@@ -19108,12 +19111,15 @@
    "Pending",
    "",
    "",
-   "Kalshi API monitor (SAFEST), 3h before start (game Dec 30 5:00 PM PT). YES ask 90\u00a2 (implied 90%); model 90.3%; this side hit in 15 of last 15 games. Edge +0.3 pts. Sportsbooks agree: 90.7% no-vig across 3 books (+0.7 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.7 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only).",
+   "Kalshi API monitor (SAFEST), 3h before start (game Dec 30 5:00 PM PT). YES ask 90\u00a2 (implied 90%); model 90.3%; this side hit in 15 of last 15 games. Edge +0.3 pts. Sportsbooks agree: 90.7% no-vig across 3 books (+0.7 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.7 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only). Price at game time: 92\u00a2 (+2\u00a2 vs pick).",
    "INDOOR",
    "https://kalshi.com/markets/kxnbareb#KXNBAREB-26DEC30BOSCHI-BOSJTATUM0-4-YES"
   ],
   "book_pct": 90.7,
-  "books": 3
+  "books": 3,
+  "close_tries": 1,
+  "close_c": 92,
+  "clv": 2
  },
  {
   "key": "KXNBAPTS-26DEC30BOSCHI-CHIJGIDDEY3-5|YES",
@@ -19143,12 +19149,15 @@
    "Pending",
    "",
    "",
-   "Kalshi API monitor (SAFEST), 3h before start (game Dec 30 5:00 PM PT). YES ask 87\u00a2 (implied 87%); model 86.0%; this side hit in 13 of last 15 games. Edge -1.0 pts. Sportsbooks agree: 88.9% no-vig across 3 books (+1.9 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.9 pts vs price): 17 contracts, $14.79 + $0.14 fee, wins $2.07. Auto-added; not placed. Role: steady (tracked only).",
+   "Kalshi API monitor (SAFEST), 3h before start (game Dec 30 5:00 PM PT). YES ask 87\u00a2 (implied 87%); model 86.0%; this side hit in 13 of last 15 games. Edge -1.0 pts. Sportsbooks agree: 88.9% no-vig across 3 books (+1.9 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.9 pts vs price): 17 contracts, $14.79 + $0.14 fee, wins $2.07. Auto-added; not placed. Role: steady (tracked only). Price at game time: 90\u00a2 (+3\u00a2 vs pick).",
    "INDOOR",
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-26DEC30BOSCHI-CHIJGIDDEY3-5-YES"
   ],
   "book_pct": 88.9,
-  "books": 3
+  "books": 3,
+  "close_tries": 1,
+  "close_c": 90,
+  "clv": 3
  },
  {
   "key": "KXNBAAST-26DEC30NYKUTA-NYKJBRUNSON11-4|YES",
