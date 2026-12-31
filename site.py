@@ -15,7 +15,20 @@ E = html.escape
 NUM = r"(\d+(?:\.\d+)?)"
 
 
+def snapshots():
+    import csv
+    out = {}
+    try:
+        with open(os.path.join(ROOT, "data", "snapshots.csv"), newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                out[(r.get("ticker"), r.get("snapshot"))] = r
+    except OSError:
+        pass
+    return out
+
+
 def picks():
+    snaps = snapshots()
     q = json.load(open(os.path.join(ROOT, "data", "tracker_queue.json"), encoding="utf-8"))
     out = []
     for e in q:
@@ -27,6 +40,9 @@ def picks():
         ct = g(rf"(\d+) contracts, \${NUM} \+ \${NUM} fee, wins \${NUM}")
         ask, bk, sn = g(r"(YES|NO) ask (\d+)¢"), g(rf"{NUM}% no-vig across (\d+) book"), g(r"(\d+)h before start")
         role = g(r"Role: ([a-z ]+?) \(tracked only\)")
+        model, hits = g(rf"model {NUM}%"), g(r"hit in (\d+) of last (\d+) games")
+        units, back = g(rf"Stake {NUM}u"), g(r"Note: (first game back[^.]*?) \(tracked only\)")
+        snap_row = snaps.get((e["ticker"], f"{sn.group(1)}h" if sn else ""), {})
         stake = float(ct.group(2)) + float(ct.group(3)) if ct else 0.0
         win = float(ct.group(4)) if ct else 0.0
         res = e["result"]
@@ -36,8 +52,66 @@ def picks():
                     "snap": f"{sn.group(1)}h" if sn else "", "role": role.group(1) if role else "",
                     "stake": stake, "result": res, "actual": r[17], "link": r[21],
                     "profit": win if res == "Win" else (-stake if res == "Loss" else 0.0),
-                    "close": e.get("close_c"), "clv": e.get("clv")})
+                    "close": e.get("close_c"), "clv": e.get("clv"),
+                    "model": float(model.group(1)) if model else None,
+                    "hits": (int(hits.group(1)), int(hits.group(2))) if hits else None,
+                    "units": float(units.group(1)) if units else None, "back": back.group(1) if back else "",
+                    "snaprow": snap_row})
     return out
+
+
+def why(r):
+    """The 'Why this pick' dropdown for one pick."""
+    s, items = r.get("snaprow") or {}, []
+    side = "No" if r["side"] == "NO" else "Yes"
+    if r["ask"]:
+        items.append(f"<b>Price:</b> {side} at {r['ask']}¢ on Kalshi, found {E(r['snap'])} before the game "
+                     f"(the market's implied chance is {r['ask']}%).")
+    if r["books"] is not None:
+        gap = r["books"] - (r["ask"] or 0)
+        items.append(f"<b>Sportsbooks agree:</b> after removing their margin, {r['nbooks']} sportsbook"
+                     f"{'s' if r['nbooks'] != 1 else ''} put it at {r['books']:.1f}%, {gap:+.1f} points above the Kalshi price. "
+                     "This is the main reason it qualifies.")
+    if r["hits"]:
+        items.append(f"<b>Track record:</b> this side hit in {r['hits'][0]} of the player's last {r['hits'][1]} games.")
+    try:
+        avg, proj = float(s.get("avg") or ""), float(s.get("proj_avg") or "")
+        items.append(f"<b>Form:</b> averaging {avg:g} recently; projected {proj:g} for this game after the adjustments below.")
+    except ValueError:
+        pass
+    m = []
+    if s.get("def_vs_pos"):
+        m.append(E(s["def_vs_pos"]))
+    try:
+        df = float(s.get("defense_factor") or "")
+        m.append(f"overall the opponent allows {df * 100:.0f}% of normal")
+    except ValueError:
+        pass
+    if m:
+        items.append("<b>Matchup:</b> " + "; ".join(m) + ".")
+    inj = []
+    if s.get("injury_status"):
+        inj.append(f"player status: {E(s['injury_status'])}")
+    if s.get("star_teammates_out"):
+        inj.append(f"teammates out: {E(s['star_teammates_out'])}")
+    if inj:
+        items.append("<b>Lineup:</b> " + "; ".join(inj) + ".")
+    if s.get("weather") and s.get("weather") != "Indoor":
+        items.append(f"<b>Weather:</b> {E(s['weather'])}.")
+    if r["model"] is not None and r["ask"]:
+        items.append(f"<b>Our model:</b> {r['model']:.1f}% chance vs the {r['ask']}% price.")
+    if r["units"]:
+        items.append(f"<b>Stake:</b> {r['units']:g} unit{'s' if r['units'] != 1 else ''} ({money(r['stake'])} including fee), "
+                     "sized by how far the sportsbooks sit above the price.")
+    tags = [t for t in (f"minutes {r['role']}" if r["role"] else "", r["back"]) if t]
+    if tags:
+        items.append("<b>Tracked notes:</b> " + E("; ".join(tags)) + " (for review only, not used to pick).")
+    if r["close"] is not None:
+        items.append(f"<b>At tip-off:</b> {r['close']}¢ ({r['clv']:+d}¢ vs our price).".replace("(-", "(−"))
+    if r["result"] in ("Win", "Loss"):
+        items.append(f"<b>Result:</b> {r['result']}" + (f", actual {E(r['actual'])}" if r["actual"] else "") + ".")
+    return ("<details class='why'><summary>Why this pick</summary><ul>" + "".join(f"<li>{i}</li>" for i in items)
+            + "</ul></details>")
 
 
 def money(v, sign=False):
@@ -104,7 +178,7 @@ def chart(graded):
 
 def table(head, rows, num_cols=()):
     h = "".join(f"<th{' class=n' if i in num_cols else ''}>{E(c)}</th>" for i, c in enumerate(head))
-    b = "".join("<tr>" + "".join(c if c.startswith("<td") else f"<td{' class=n' if i in num_cols else ''}>{c}</td>"
+    b = "".join(row if isinstance(row, str) else "<tr>" + "".join(c if c.startswith("<td") else f"<td{' class=n' if i in num_cols else ''}>{c}</td>"
                                  for i, c in enumerate(row)) + "</tr>" for row in rows)
     return f"<div class='tw'><table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>"
 
@@ -147,10 +221,11 @@ def build(out_dir, now=None):
     open_rows = []
     for r in open_:
         st = datetime.strptime(r["start"], "%Y-%m-%d %H:%M")
-        tag = f"<div class='tag'>Minutes: {E(r['role'])}</div>" if r["role"] else ""
-        open_rows.append([f"{st.strftime('%a %-I:%M %p')}<div class='tag'>{E(r['game'])}</div>", link(r) + tag,
-                          f"{'No ' if r['side'] == 'NO' else ''}{r['ask']}¢" if r["ask"] else "—",
-                          f"{r['books']:.1f}%" if r["books"] is not None else "—", money(r["stake"])])
+        price = f"{'No ' if r['side'] == 'NO' else ''}{r['ask']}¢" if r["ask"] else "—"
+        books = f"{r['books']:.1f}%" if r["books"] is not None else "—"
+        open_rows.append(f"<div class='pick'><div class='ph'>{link(r)}<span class='n'>{money(r['stake'])}</span></div>"
+                         f"<div class='tag'>{st.strftime('%a %-I:%M %p')} · {E(r['game'])} · Ask {price} · Books {books}"
+                         f"{' · Minutes: ' + E(r['role']) if r['role'] else ''}</div>{why(r)}</div>")
     recent = sorted(graded, key=lambda r: r["start"])[-20:][::-1]
     rec_rows = [[datetime.strptime(r["start"][:10], "%Y-%m-%d").strftime("%b %-d"), E(r["pick"]),
                  clv_cell(r), f"<td class='{'ok' if r['result'] == 'Win' else 'bad'}'>{r['result']}"
@@ -173,7 +248,7 @@ th{{text-align:left;color:var(--muted);font-size:12px;font-weight:600;padding:6p
 td:first-child{{white-space:nowrap}}td{{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}}.n{{text-align:right;white-space:nowrap}}
 svg{{width:100%;height:auto;display:block}}svg text{{fill:var(--muted);font-size:12px}}.grid{{stroke:var(--line)}}.zero{{stroke:var(--muted)}}
 .line{{fill:none;stroke:var(--accent);stroke-width:2.5}}circle{{fill:var(--accent)}}
-details{{margin-top:8px}}summary{{cursor:pointer;font-weight:600;padding:4px 0}}li{{margin:4px 0}}
+details{{margin-top:8px}}.pick{{border-top:1px solid var(--line);padding:10px 0}}.pick:first-of-type{{border-top:0}}.ph{{display:flex;justify-content:space-between;gap:10px;font-weight:500}}.why li{{overflow-wrap:anywhere}}.why{{font-size:14px}}.why summary{{font-weight:500;color:var(--accent);font-size:13px}}.why ul{{margin:6px 0 2px;padding-left:18px}}.why li{{margin:3px 0;color:var(--fg)}}summary{{cursor:pointer;font-weight:600;padding:4px 0}}li{{margin:4px 0}}
 </style></head><body><main>
 <header><h1>Book-Backed picks</h1>
 <p class="lede">Book-Backed picks are <b>{s['w']}–{s['l']}</b>, {'up' if s['profit'] >= 0 else 'down'} <b>{money(abs(s['profit']))}</b> on {money(s['staked'])} staked. They hit {pct(s['hit'])} of the time against the {pct(s['imp'])} their prices implied.</p>
@@ -186,7 +261,7 @@ details{{margin-top:8px}}summary{{cursor:pointer;font-weight:600;padding:4px 0}}
 <div class="card"><span class="muted">Hit rate</span><span class="big">{pct(s['hit'])}</span><span class="muted">prices implied {pct(s['imp'])}</span></div>
 </section>
 <section class="card"><h2>Picks waiting on a result</h2>
-{table(['Game', 'Pick', 'Ask', 'Books', 'Stake'], open_rows, (2, 3, 4)) if open_rows else "<p class='muted'>Nothing open right now. New picks appear after the morning check.</p>"}
+{''.join(open_rows) if open_rows else "<p class='muted'>Nothing open right now. New picks appear after the morning check.</p>"}
 <p class="muted">Tap a pick to open its Kalshi market. "Books" is the sportsbooks' no-vig chance.</p></section>
 <section class="card"><h2>Is the market agreeing with us?</h2>
 <p>We compare the Kalshi price of each pick at tip-off with the price when it was picked. If prices keep rising toward our side after we pick, the market is confirming the picks before results come in, which is the best early sign of a real edge. Prices falling on average would point to a lucky streak.</p>
