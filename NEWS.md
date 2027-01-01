@@ -1,95 +1,223 @@
 # Injury news vs line moves
 
-Updated 2027-01-01 05:58 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2027-01-01 06:52 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 20+ points | over ↓ | 14% | 14% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 15+ points | over ↓ | 36% | 36% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 10+ points | over ↓ | 70% | 70% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 8+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 6+ rebounds | over ↓ | 46% | 46% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 4+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 8+ assists | over ↓ | 7% | 7% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 6+ assists | over ↓ | 21% | 21% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 4+ assists | over ↓ | 53% | 53% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 2+ assists | over ↓ | 89% | 89% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 4+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 3+ threes | over ↓ | 23% | 23% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 2+ threes | over ↓ | 47% | 47% | +0 | just seen |
-| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 1+ threes | over ↓ | 79% | 79% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 20+ points | over ↓ | 18% | 18% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 15+ points | over ↓ | 46% | 46% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 10+ points | over ↓ | 76% | 76% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 20+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 15+ points | over ↓ | 26% | 26% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 10+ points | over ↓ | 57% | 57% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 25+ points | over ↓ | 9% | 9% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 20+ points | over ↓ | 27% | 27% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 15+ points | over ↓ | 57% | 57% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 10+ points | over ↓ | 85% | 85% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 30+ points | over ↓ | 16% | 16% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 25+ points | over ↓ | 38% | 38% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 20+ points | over ↓ | 64% | 64% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 15+ points | over ↓ | 86% | 86% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 4+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 8+ rebounds | over ↓ | 27% | 27% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 6+ rebounds | over ↓ | 53% | 53% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 4+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 10+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 6+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 4+ rebounds | over ↓ | 26% | 26% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 2+ rebounds | over ↓ | 69% | 69% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 8+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 6+ rebounds | over ↓ | 69% | 69% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 4+ rebounds | over ↓ | 89% | 89% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 12+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 10+ rebounds | over ↓ | 21% | 21% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 8+ rebounds | over ↓ | 65% | 65% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 6+ rebounds | over ↓ | 84% | 84% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 14+ rebounds | over ↓ | 10% | 10% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 12+ rebounds | over ↓ | 21% | 21% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 10+ rebounds | over ↓ | 41% | 41% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 4+ assists | over ↓ | 10% | 10% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 2+ assists | over ↓ | 49% | 49% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 8+ assists | over ↓ | 13% | 13% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 6+ assists | over ↓ | 35% | 35% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 4+ assists | over ↓ | 67% | 67% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 2+ assists | over ↓ | 94% | 94% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 8+ assists | over ↓ | 6% | 6% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 6+ assists | over ↓ | 20% | 20% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 4+ assists | over ↓ | 52% | 52% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 2+ assists | over ↓ | 88% | 88% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 8+ assists | over ↓ | 38% | 38% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 6+ assists | over ↓ | 65% | 65% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 4+ assists | over ↓ | 88% | 88% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 10+ assists | over ↓ | 17% | 17% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 4+ threes | over ↓ | 2% | 2% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 3+ threes | over ↓ | 2% | 2% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 2+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 1+ threes | over ↓ | 37% | 37% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 4+ threes | over ↓ | 2% | 2% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 3+ threes | over ↓ | 5% | 5% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 2+ threes | over ↓ | 16% | 16% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 1+ threes | over ↓ | 49% | 49% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 4+ threes | over ↓ | 16% | 16% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 3+ threes | over ↓ | 33% | 33% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 2+ threes | over ↓ | 59% | 59% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 1+ threes | over ↓ | 85% | 85% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 5+ threes | over ↓ | 11% | 11% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 4+ threes | over ↓ | 22% | 22% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 3+ threes | over ↓ | 42% | 42% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 2+ threes | over ↓ | 67% | 67% | +0 | just seen |
-| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 1+ threes | over ↓ | 89% | 89% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 20+ points | over ↑ | 5% | 5% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 5+ points | over ↑ | 80% | 80% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 15+ points | over ↑ | 16% | 16% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 10+ points | over ↑ | 42% | 42% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 30+ points | over ↑ | 10% | 10% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 25+ points | over ↑ | 26% | 26% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 20+ points | over ↑ | 49% | 49% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 15+ points | over ↑ | 74% | 74% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 10+ points | over ↑ | 91% | 91% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 25+ points | over ↑ | 19% | 19% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 20+ points | over ↑ | 42% | 42% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 15+ points | over ↑ | 69% | 69% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 10+ points | over ↑ | 90% | 90% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 5+ points | over ↑ | 60% | 60% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 15+ points | over ↑ | 6% | 6% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 10+ points | over ↑ | 21% | 21% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 20+ points | over ↑ | 13% | 13% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 15+ points | over ↑ | 36% | 36% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 10+ points | over ↑ | 67% | 67% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 20+ points | over ↑ | 17% | 17% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 15+ points | over ↑ | 38% | 38% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 10+ points | over ↑ | 69% | 69% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 20+ points | over ↑ | 16% | 16% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 15+ points | over ↑ | 39% | 39% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 10+ points | over ↑ | 69% | 69% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 6+ rebounds | over ↑ | 11% | 11% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 4+ rebounds | over ↑ | 34% | 34% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 2+ rebounds | over ↑ | 78% | 78% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 8+ rebounds | over ↑ | 38% | 38% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 6+ rebounds | over ↑ | 64% | 64% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 4+ rebounds | over ↑ | 87% | 87% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 10+ rebounds | over ↑ | 17% | 17% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 8+ rebounds | over ↑ | 6% | 6% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 6+ rebounds | over ↑ | 22% | 22% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 4+ rebounds | over ↑ | 52% | 52% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 2+ rebounds | over ↑ | 87% | 87% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 8+ rebounds | over ↑ | 8% | 8% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 6+ rebounds | over ↑ | 22% | 22% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 4+ rebounds | over ↑ | 50% | 50% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 2+ rebounds | over ↑ | 84% | 84% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 8+ rebounds | over ↑ | 12% | 12% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 6+ rebounds | over ↑ | 32% | 32% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 4+ rebounds | over ↑ | 63% | 63% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 2+ rebounds | over ↑ | 90% | 90% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 6+ rebounds | over ↑ | 8% | 8% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 4+ rebounds | over ↑ | 26% | 26% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 2+ rebounds | over ↑ | 69% | 69% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 8+ rebounds | over ↑ | 11% | 11% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 6+ rebounds | over ↑ | 29% | 29% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 4+ rebounds | over ↑ | 60% | 60% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 2+ rebounds | over ↑ | 90% | 90% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 4+ assists | over ↑ | 20% | 20% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 2+ assists | over ↑ | 63% | 63% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 4+ assists | over ↑ | 13% | 13% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 2+ assists | over ↑ | 53% | 53% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 8+ assists | over ↑ | 50% | 50% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 6+ assists | over ↑ | 76% | 76% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 4+ assists | over ↑ | 93% | 93% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 12+ assists | over ↑ | 12% | 12% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 10+ assists | over ↑ | 27% | 27% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 4+ assists | over ↑ | 10% | 10% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 2+ assists | over ↑ | 46% | 46% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 4+ assists | over ↑ | 12% | 12% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 2+ assists | over ↑ | 49% | 49% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 6+ assists | over ↑ | 11% | 11% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 4+ assists | over ↑ | 36% | 36% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 2+ assists | over ↑ | 77% | 77% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 4+ assists | over ↑ | 21% | 21% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 2+ assists | over ↑ | 62% | 62% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 5+ threes | over ↑ | 10% | 10% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 4+ threes | over ↑ | 20% | 20% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 3+ threes | over ↑ | 39% | 39% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 2+ threes | over ↑ | 64% | 64% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Svi Mykhailiuk 1+ threes | over ↑ | 87% | 87% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 6+ threes | over ↑ | 15% | 15% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 5+ threes | over ↑ | 30% | 30% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 4+ threes | over ↑ | 47% | 47% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 3+ threes | over ↑ | 69% | 69% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Lauri Markkanen 2+ threes | over ↑ | 85% | 85% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 5+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 4+ threes | over ↑ | 21% | 21% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 3+ threes | over ↑ | 40% | 40% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 2+ threes | over ↑ | 63% | 63% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Keyonte George 1+ threes | over ↑ | 87% | 87% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 4+ threes | over ↑ | 5% | 5% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 3+ threes | over ↑ | 15% | 15% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 2+ threes | over ↑ | 34% | 34% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Josh Okogie 1+ threes | over ↑ | 67% | 67% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 4+ threes | over ↑ | 5% | 5% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 3+ threes | over ↑ | 13% | 13% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 2+ threes | over ↑ | 32% | 32% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Jaren Jackson Jr. 1+ threes | over ↑ | 65% | 65% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 4+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 3+ threes | over ↑ | 22% | 22% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 2+ threes | over ↑ | 45% | 45% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Cam Thomas 1+ threes | over ↑ | 76% | 76% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 5+ threes | over ↑ | 9% | 9% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 4+ threes | over ↑ | 21% | 21% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 3+ threes | over ↑ | 39% | 39% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 2+ threes | over ↑ | 64% | 64% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Ace Bailey (UTAH, regular 13%): Active → Out | Brice Sensabaugh 1+ threes | over ↑ | 87% | 87% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 35+ points | over ↓ | 19% | 19% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 30+ points | over ↓ | 40% | 40% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 25+ points | over ↓ | 65% | 65% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 20+ points | over ↓ | 84% | 84% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 8+ rebounds | over ↓ | 48% | 48% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 6+ rebounds | over ↓ | 76% | 76% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 4+ rebounds | over ↓ | 92% | 92% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 12+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 10+ rebounds | over ↓ | 25% | 25% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 12+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 8+ assists | over ↓ | 43% | 43% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 6+ assists | over ↓ | 71% | 71% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 4+ assists | over ↓ | 91% | 91% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 10+ assists | over ↓ | 20% | 20% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 6+ threes | over ↓ | 14% | 14% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 5+ threes | over ↓ | 26% | 26% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 4+ threes | over ↓ | 44% | 44% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 3+ threes | over ↓ | 66% | 66% | +0 | just seen |
+| 01-01 06:52 | BOS @ UTAH | Jayson Tatum (BOS, prop): Active → Day-To-Day | Jayson Tatum 2+ threes | over ↓ | 85% | 85% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 20+ points | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 15+ points | over ↓ | 36% | 37% | +1 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 10+ points | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 8+ rebounds | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 6+ rebounds | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 4+ rebounds | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 8+ assists | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 6+ assists | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 4+ assists | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 2+ assists | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 5+ threes | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 3+ threes | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 2+ threes | over ↓ | 47% | 48% | +1 | **NOT PRICED YET** |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 1+ threes | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 20+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 15+ points | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 10+ points | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 20+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 15+ points | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 10+ points | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 25+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 20+ points | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 15+ points | over ↓ | 57% | 57% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 10+ points | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 30+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 25+ points | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 20+ points | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 15+ points | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 4+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 8+ rebounds | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 6+ rebounds | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 4+ rebounds | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 10+ rebounds | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 6+ rebounds | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 4+ rebounds | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 2+ rebounds | over ↓ | 69% | 68% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 8+ rebounds | over ↓ | 42% | 43% | +1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 6+ rebounds | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 4+ rebounds | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 12+ rebounds | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 10+ rebounds | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 8+ rebounds | over ↓ | 65% | 64% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 6+ rebounds | over ↓ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 14+ rebounds | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 12+ rebounds | over ↓ | 21% | 21% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 10+ rebounds | over ↓ | 41% | 40% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 6+ assists | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 4+ assists | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 2+ assists | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 8+ assists | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 6+ assists | over ↓ | 35% | 36% | +1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 4+ assists | over ↓ | 67% | 68% | +1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 2+ assists | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 8+ assists | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 6+ assists | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 4+ assists | over ↓ | 52% | 51% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 2+ assists | over ↓ | 88% | 87% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 8+ assists | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 6+ assists | over ↓ | 65% | 67% | +2 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 4+ assists | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 10+ assists | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 4+ threes | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 3+ threes | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 2+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 1+ threes | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 4+ threes | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 3+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 2+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 1+ threes | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 5+ threes | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 4+ threes | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 3+ threes | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 2+ threes | over ↓ | 59% | 59% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 1+ threes | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 5+ threes | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 4+ threes | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 3+ threes | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 2+ threes | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 1+ threes | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 5+ points | over ↓ | 78% | 80% | +2 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 20+ points | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 15+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 15+ points | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 10+ points | over ↓ | 44% | 42% | -2 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 20+ points | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 15+ points | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
@@ -103,13 +231,13 @@ Updated 2027-01-01 05:58 PT. Status changes in the last 48h for star prop player
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 10+ points | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 8+ rebounds | over ↓ | 5% | 3% | -2 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 6+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ rebounds | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ rebounds | over ↓ | 37% | 35% | -2 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ rebounds | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 8+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 8+ rebounds | over ↓ | 15% | 14% | -1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 34% | 33% | -1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ rebounds | over ↓ | 65% | 63% | -2 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ rebounds | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ rebounds | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ rebounds | over ↓ | 30% | 31% | +1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ rebounds | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
@@ -125,25 +253,25 @@ Updated 2027-01-01 05:58 PT. Status changes in the last 48h for star prop player
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ assists | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ assists | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ assists | over ↓ | 41% | 42% | +1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ assists | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 6+ assists | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ assists | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ assists | over ↓ | 77% | 76% | -1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 3+ threes | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ threes | over ↓ | 48% | 46% | -2 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 1+ threes | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 1+ threes | over ↓ | 76% | 77% | +1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ threes | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 1+ threes | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 5+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 3+ threes | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ threes | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ threes | over ↓ | 39% | 40% | +1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 1+ threes | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 5+ threes | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
 | 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
@@ -154,9 +282,9 @@ Updated 2027-01-01 05:58 PT. Status changes in the last 48h for star prop player
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ points | over ↓ | 20% | 18% | -2 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ points | over ↓ | 54% | 55% | +1 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ goals | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ goals | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ assists | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ assists | over ↓ | 41% | 39% | -2 | **NOT PRICED YET** |
+| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ goals | over ↓ | 19% | 20% | +1 | **NOT PRICED YET** |
+| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ assists | over ↓ | 9% | 10% | +1 | **NOT PRICED YET** |
+| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ assists | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
 | 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 20+ points | over ↓ | 12% | 12% | +0 | game started |
 | 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 15+ points | over ↓ | 35% | 35% | +0 | game started |
 | 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 10+ points | over ↓ | 66% | 66% | +0 | game started |
