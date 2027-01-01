@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2027-01-01 12:42 PT.
+Updated 2027-01-01 13:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -133,7 +133,3 @@ Updated 2027-01-01 12:42 PT.
 | 12-30 13:43 | PHI @ PHX | Tyrese Maxey | 20+ points | 6h → 3h | 79.0 → 83.0 | +4.0 | 74.3 | Market moving away from model (edge growing) |
 | 12-30 13:43 | PHI @ PHX | Tyrese Maxey | 25+ points | 6h → 3h | 60.0 → 64.0 | +4.0 | 57.5 | Market moving away from model (edge growing) |
 | 12-30 13:43 | PHI @ PHX | Tyrese Maxey | 30+ points | 6h → 3h | 35.0 → 41.0 | +6.0 | 34.5 | Market moving away from model (edge growing) |
-| 12-30 12:47 | WSH @ TOR | Trae Young | 6+ assists | 6h → 3h | 80.0 → 84.0 | +4.0 | 85.6 | Market moving toward model (edge shrinking) |
-| 12-30 12:47 | WSH @ TOR | Trae Young | 8+ assists | 6h → 3h | 59.0 → 63.0 | +4.0 | 64.9 | Market moving toward model (edge shrinking) |
-| 12-30 12:47 | WSH @ TOR | Trae Young | 10+ assists | 6h → 3h | 33.0 → 39.0 | +6.0 | 43.3 | Market moving toward model (edge shrinking) |
-| 12-30 12:47 | WSH @ TOR | Trae Young | 20+ points | 6h → 3h | 46.0 → 50.0 | +4.0 | 43.7 | Market moving away from model (edge growing) |
