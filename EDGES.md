@@ -1,5 +1,5 @@
 # Current edges
-Updated 2027-01-01 01:52 PT. Games that have not started yet. Monitoring only, no orders are placed.
+Updated 2027-01-01 02:50 PT. Games that have not started yet. Monitoring only, no orders are placed.
 Kalshi = price of the side shown (its implied %). Model = true % for that side. Edge = model minus Kalshi, in points. Hit rate = how often that side won in the player's recent games.
 
 > **Unproven.** In backtests these flags have not shown a reliable profit yet. See BACKTEST.md before betting.
@@ -7,6 +7,7 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | Start (PT) | Snap | Game | Player | Prop | Side | Kalshi | Odds | Model | Edge | Hit rate | Proj avg | Defense vs position | Weather | Injury |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 01-01 13:00 | 12h | PHI @ SJ | Will Smith | 1+ goals | YES (over) | 31.0% | +223 | 38.6% | **+7.6** | 66.7% of 15 |  | 0.993 | Indoor | Active |
+| 01-01 11:00 | 6h | FLA @ NSH | Jonathan Marchessault | 1+ assists | NO (under) | 67.0% | -203 | 74.3% | **+7.3** | 93.3% of 15 |  | 0.929 | Indoor | Active |
 | 01-01 14:00 | 12h | SA @ WSH | Stephon Castle | 3+ threes | YES (over) | 32.0% | +212 | 38.5% | **+6.5** | 53.3% of 15 | 2.55 | WSH allows 107% of avg to G | Indoor | Active |
 | 01-01 14:00 | 12h | SA @ WSH | Victor Wembanyama | 2+ threes | YES (over) | 56.0% | -127 | 62.4% | **+6.4** | 80.0% of 15 | 1.92 | WSH allows 80% of avg to F | Indoor | Active |
 | 01-01 13:00 | 12h | NJ @ ANA | Arseny Gritsyuk | 1+ points | YES (over) | 56.0% | -127 | 61.2% | **+5.2** | 80.0% of 15 |  | 1.108 | Indoor | Active |
@@ -19,8 +20,10 @@ Kalshi = price of the side shown (its implied %). Model = true % for that side. 
 | 01-01 13:00 | 12h | NJ @ ANA | Arseny Gritsyuk | 1+ assists | YES (over) | 39.0% | +156 | 43.4% | **+4.4** | 53.3% of 15 |  | 1.108 | Indoor | Active |
 | 01-01 14:00 | 12h | SA @ WSH | Trae Young | 2+ threes | YES (over) | 62.0% | -163 | 66.3% | **+4.3** | 80.0% of 15 | 2.36 | SA allows 72% of avg to G | Indoor | Active |
 | 01-01 13:00 | 12h | NJ @ ANA | Timo Meier | 1+ goals | YES (over) | 29.0% | +245 | 33.3% | **+4.3** | 40.0% of 15 |  | 1.108 | Indoor | Active |
+| 01-01 11:00 | 6h | FLA @ NSH | Jonathan Marchessault | 1+ points | NO (under) | 49.0% | +104 | 52.9% | **+3.9** | 60.0% of 15 |  | 0.929 | Indoor | Active |
 | 01-01 13:00 | 12h | NJ @ ANA | Timo Meier | 1+ points | YES (over) | 48.0% | +108 | 51.8% | **+3.8** | 60.0% of 15 |  | 1.108 | Indoor | Active |
 | 01-01 14:00 | 12h | SA @ WSH | Trae Young | 8+ assists | YES (over) | 54.0% | -117 | 57.5% | **+3.5** | 66.7% of 15 | 8.1 | SA allows 75% of avg to G | Indoor | Active |
 | 01-01 13:00 | 12h | NJ @ ANA | Timo Meier | 1+ assists | YES (over) | 24.0% | +317 | 27.5% | **+3.5** | 33.3% of 15 |  | 1.108 | Indoor | Active |
+| 01-01 11:00 | 6h | FLA @ NSH | Roman Josi | 1+ goals | YES (over) | 18.0% | +456 | 21.4% | **+3.4** | 26.7% of 15 |  | 0.929 | Indoor | Active |
 | 01-01 13:00 | 12h | NJ @ ANA | Luke Evangelista | 1+ points | YES (over) | 51.0% | -104 | 54.3% | **+3.3** | 60.0% of 15 |  | 1.108 | Indoor | Active |
-| 01-01 11:00 | 12h | FLA @ NSH | Roman Josi | 1+ goals | YES (over) | 18.0% | +456 | 21.0% | **+3.0** | 26.7% of 15 |  | 0.929 | Indoor | Active |
+| 01-01 11:00 | 6h | FLA @ NSH | Aleksander Barkov | 1+ assists | YES (over) | 47.0% | +113 | 50.1% | **+3.1** | 66.7% of 15 |  | 0.952 | Indoor | Active |
