@@ -20133,5 +20133,40 @@
   ],
   "book_pct": 89.0,
   "books": 4
+ },
+ {
+  "key": "KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-10|YES",
+  "ticker": "KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-10",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2027-01-01 18:30",
+  "added": "2027-01-01T13:58:03.509678+00:00",
+  "result": "Pending",
+  "row": [
+   "01/01/2027",
+   "NBA",
+   "BOS @ UTAH",
+   "Points",
+   "Keyonte George 10+ Points",
+   "Over",
+   "-900",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "8",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 12h before start (game Jan 1 6:30 PM PT). YES ask 90\u00a2 (implied 90%); model 90.0%; this side hit in 14 of last 15 games. Edge +0.0 pts. Sportsbooks agree: 90.2% no-vig across 6 books (+0.2 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.2 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only).",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbapts#KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-10-YES"
+  ],
+  "book_pct": 90.2,
+  "books": 6
  }
 ]

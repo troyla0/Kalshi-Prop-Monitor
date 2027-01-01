@@ -1,8 +1,13 @@
 # Line moves (last 48h)
-Updated 2027-01-01 04:55 PT.
+Updated 2027-01-01 05:58 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 01-01 05:58 | SA @ WSH | Stephon Castle | 10+ assists | 12h → 6h | 29.0 → 24.0 | -5.0 | 24.5 | Market moving toward model (edge shrinking) |
+| 01-01 05:58 | SA @ WSH | Trae Young | 10+ assists | 12h → 6h | 33.0 → 29.0 | -4.0 | 30.8 | Market moving toward model (edge shrinking) |
+| 01-01 05:58 | SA @ WSH | Stephon Castle | 15+ points | 12h → 6h | 68.0 → 73.0 | +5.0 | 73.2 | Market moving toward model (edge shrinking) |
+| 01-01 05:58 | SA @ WSH | Stephon Castle | 20+ points | 12h → 6h | 40.0 → 45.0 | +5.0 | 45.5 | Market moving toward model (edge shrinking) |
+| 01-01 05:58 | SA @ WSH | Stephon Castle | 25+ points | 12h → 6h | 19.0 → 23.0 | +4.0 | 21.9 | Market moving toward model (edge shrinking) |
 | 01-01 04:55 | NJ @ ANA | Beckett Sennecke | 1+ assists | 12h → 6h | 64.0 → 41.0 | -23.0 | 42.7 | Market moving toward model (edge shrinking) |
 | 01-01 04:55 | NJ @ ANA | Beckett Sennecke | 2+ assists | 12h → 6h | 32.0 → 10.0 | -22.0 | 8.8 | Market moving toward model (edge shrinking) |
 | 01-01 04:55 | NJ @ ANA | Cutter Gauthier | 1+ assists | 12h → 6h | 61.0 → 37.0 | -24.0 | 35.5 | Market moving toward model (edge shrinking) |

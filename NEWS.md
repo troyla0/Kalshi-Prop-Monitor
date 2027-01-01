@@ -1,81 +1,162 @@
 # Injury news vs line moves
 
-Updated 2027-01-01 04:55 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2027-01-01 05:58 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 5+ points | over ↓ | 78% | 78% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 20+ points | over ↓ | 5% | 5% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 15+ points | over ↓ | 16% | 16% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 10+ points | over ↓ | 44% | 44% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 20+ points | over ↓ | 10% | 10% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 15+ points | over ↓ | 26% | 26% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 10+ points | over ↓ | 56% | 56% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 25+ points | over ↓ | 14% | 14% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 20+ points | over ↓ | 33% | 33% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 15+ points | over ↓ | 60% | 60% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 10+ points | over ↓ | 85% | 85% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 20+ points | over ↓ | 18% | 18% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 15+ points | over ↓ | 40% | 40% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 10+ points | over ↓ | 71% | 71% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 8+ rebounds | over ↓ | 5% | 5% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 6+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ rebounds | over ↓ | 37% | 37% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ rebounds | over ↓ | 76% | 76% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 8+ rebounds | over ↓ | 15% | 15% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 34% | 34% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ rebounds | over ↓ | 65% | 65% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ rebounds | over ↓ | 30% | 30% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ rebounds | over ↓ | 62% | 62% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 8+ rebounds | over ↓ | 26% | 26% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 6+ rebounds | over ↓ | 48% | 48% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ rebounds | over ↓ | 78% | 78% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 6+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ assists | over ↓ | 16% | 16% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ assists | over ↓ | 58% | 58% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ assists | over ↓ | 3% | 3% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ assists | over ↓ | 10% | 10% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ assists | over ↓ | 43% | 43% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ assists | over ↓ | 4% | 4% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ assists | over ↓ | 14% | 14% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ assists | over ↓ | 41% | 41% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ assists | over ↓ | 81% | 81% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 6+ assists | over ↓ | 12% | 12% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 36% | 36% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ assists | over ↓ | 77% | 77% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 3+ threes | over ↓ | 24% | 24% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ threes | over ↓ | 48% | 48% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 1+ threes | over ↓ | 76% | 76% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 10% | 10% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 22% | 22% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ threes | over ↓ | 45% | 45% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 1+ threes | over ↓ | 76% | 76% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ threes | over ↓ | 7% | 7% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 3+ threes | over ↓ | 17% | 17% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ threes | over ↓ | 39% | 39% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 1+ threes | over ↓ | 72% | 72% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ threes | over ↓ | 5% | 5% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 3+ threes | over ↓ | 14% | 14% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ threes | over ↓ | 33% | 33% | +0 | just seen |
-| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 1+ threes | over ↓ | 67% | 67% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 20+ points | over ↓ | 14% | 14% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 15+ points | over ↓ | 36% | 36% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 10+ points | over ↓ | 70% | 70% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 8+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 6+ rebounds | over ↓ | 46% | 46% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 4+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 8+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 6+ assists | over ↓ | 21% | 21% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 4+ assists | over ↓ | 53% | 53% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 2+ assists | over ↓ | 89% | 89% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 4+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 3+ threes | over ↓ | 23% | 23% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 2+ threes | over ↓ | 47% | 47% | +0 | just seen |
+| 01-01 05:58 | PHI @ MIL | VJ Edgecombe (PHI, prop): Active → Day-To-Day | VJ Edgecombe 1+ threes | over ↓ | 79% | 79% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 20+ points | over ↓ | 18% | 18% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 15+ points | over ↓ | 46% | 46% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 10+ points | over ↓ | 76% | 76% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 20+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 15+ points | over ↓ | 26% | 26% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 10+ points | over ↓ | 57% | 57% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 25+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 20+ points | over ↓ | 27% | 27% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 15+ points | over ↓ | 57% | 57% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 10+ points | over ↓ | 85% | 85% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 30+ points | over ↓ | 16% | 16% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 25+ points | over ↓ | 38% | 38% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 20+ points | over ↓ | 64% | 64% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 15+ points | over ↓ | 86% | 86% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 4+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 8+ rebounds | over ↓ | 27% | 27% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 6+ rebounds | over ↓ | 53% | 53% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 4+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 10+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 6+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 4+ rebounds | over ↓ | 26% | 26% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 2+ rebounds | over ↓ | 69% | 69% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 8+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 6+ rebounds | over ↓ | 69% | 69% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 4+ rebounds | over ↓ | 89% | 89% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 12+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 10+ rebounds | over ↓ | 21% | 21% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 8+ rebounds | over ↓ | 65% | 65% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 6+ rebounds | over ↓ | 84% | 84% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 14+ rebounds | over ↓ | 10% | 10% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 12+ rebounds | over ↓ | 21% | 21% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 10+ rebounds | over ↓ | 41% | 41% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 4+ assists | over ↓ | 10% | 10% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 2+ assists | over ↓ | 49% | 49% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 8+ assists | over ↓ | 13% | 13% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 6+ assists | over ↓ | 35% | 35% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 4+ assists | over ↓ | 67% | 67% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 2+ assists | over ↓ | 94% | 94% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 8+ assists | over ↓ | 6% | 6% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 6+ assists | over ↓ | 20% | 20% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 4+ assists | over ↓ | 52% | 52% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 2+ assists | over ↓ | 88% | 88% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 8+ assists | over ↓ | 38% | 38% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 6+ assists | over ↓ | 65% | 65% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 4+ assists | over ↓ | 88% | 88% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 10+ assists | over ↓ | 17% | 17% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 4+ threes | over ↓ | 2% | 2% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 3+ threes | over ↓ | 2% | 2% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 2+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Amen Thompson 1+ threes | over ↓ | 37% | 37% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 4+ threes | over ↓ | 2% | 2% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 3+ threes | over ↓ | 5% | 5% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 2+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Alperen Sengun 1+ threes | over ↓ | 49% | 49% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 5+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 4+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 3+ threes | over ↓ | 33% | 33% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 2+ threes | over ↓ | 59% | 59% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Jabari Smith Jr. 1+ threes | over ↓ | 85% | 85% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 5+ threes | over ↓ | 11% | 11% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 4+ threes | over ↓ | 22% | 22% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 3+ threes | over ↓ | 42% | 42% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 2+ threes | over ↓ | 67% | 67% | +0 | just seen |
+| 01-01 05:58 | DAL @ HOU | Kevin Durant (HOU, prop): Out → Active | Fred VanVleet 1+ threes | over ↓ | 89% | 89% | +0 | just seen |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 5+ points | over ↓ | 78% | 80% | +2 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 20+ points | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 15+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 10+ points | over ↓ | 44% | 42% | -2 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 20+ points | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 15+ points | over ↓ | 26% | 27% | +1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 10+ points | over ↓ | 56% | 57% | +1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 25+ points | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 20+ points | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 15+ points | over ↓ | 60% | 61% | +1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 10+ points | over ↓ | 85% | 85% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 20+ points | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 15+ points | over ↓ | 40% | 40% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 10+ points | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 8+ rebounds | over ↓ | 5% | 3% | -2 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 6+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ rebounds | over ↓ | 37% | 36% | -1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ rebounds | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 8+ rebounds | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ rebounds | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ rebounds | over ↓ | 65% | 63% | -2 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ rebounds | over ↓ | 90% | 91% | +1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ rebounds | over ↓ | 30% | 31% | +1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ rebounds | over ↓ | 62% | 62% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ rebounds | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 8+ rebounds | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 6+ rebounds | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ rebounds | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 6+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ assists | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ assists | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 6+ assists | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ assists | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ assists | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 8+ assists | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 6+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ assists | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ assists | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 6+ assists | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ assists | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ assists | over ↓ | 77% | 77% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 3+ threes | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 2+ threes | over ↓ | 48% | 46% | -2 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Kobe Sanders 1+ threes | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 3+ threes | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 2+ threes | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brook Lopez 1+ threes | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 5+ threes | over ↓ | 3% | 3% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 4+ threes | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 3+ threes | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 2+ threes | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Brandon Ingram 1+ threes | over ↓ | 72% | 72% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 5+ threes | over ↓ | 3% | 2% | -1 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 4+ threes | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 3+ threes | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 2+ threes | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
+| 01-01 04:55 | LAC @ TOR | Darius Garland (LAC, prop): Out → Active | Aaron Gordon 1+ threes | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 3+ points | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ points | over ↓ | 20% | 18% | -2 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ points | over ↓ | 54% | 55% | +1 | **NOT PRICED YET** |
-| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ goals | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ goals | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ goals | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ assists | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ assists | over ↓ | 41% | 41% | +0 | **NOT PRICED YET** |
+| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ assists | over ↓ | 41% | 39% | -2 | **NOT PRICED YET** |
 | 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 20+ points | over ↓ | 12% | 12% | +0 | game started |
 | 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 15+ points | over ↓ | 35% | 35% | +0 | game started |
 | 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 10+ points | over ↓ | 66% | 66% | +0 | game started |
