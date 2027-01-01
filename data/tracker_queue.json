@@ -19993,5 +19993,40 @@
   ],
   "book_pct": 89.1,
   "books": 5
+ },
+ {
+  "key": "KXNBAPTS-27JAN01ORLDET-ORLDBANE3-10|YES",
+  "ticker": "KXNBAPTS-27JAN01ORLDET-ORLDBANE3-10",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2027-01-01 16:30",
+  "added": "2027-01-01T11:45:29.983059+00:00",
+  "result": "Pending",
+  "row": [
+   "01/01/2027",
+   "NBA",
+   "ORL @ DET",
+   "Points",
+   "Desmond Bane 10+ Points",
+   "Over",
+   "-900",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "4",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 12h before start (game Jan 1 4:30 PM PT). YES ask 90\u00a2 (implied 90%); model 90.1%; this side hit in 14 of last 15 games. Edge +0.1 pts. Sportsbooks agree: 90.7% no-vig across 5 books (+0.7 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.7 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only).",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbapts#KXNBAPTS-27JAN01ORLDET-ORLDBANE3-10-YES"
+  ],
+  "book_pct": 90.7,
+  "books": 5
  }
 ]

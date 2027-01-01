@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2027-01-01 02:50 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2027-01-01 03:45 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -8,7 +8,7 @@ Updated 2027-01-01 02:50 PT. Status changes in the last 48h for star prop player
 |---|---|---|---|---|---|---|---|---|
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 3+ points | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ points | over ↓ | 20% | 18% | -2 | **NOT PRICED YET** |
-| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ points | over ↓ | 54% | 54% | +0 | **NOT PRICED YET** |
+| 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ points | over ↓ | 54% | 55% | +1 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ goals | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 1+ goals | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
 | 01-01 01:52 | NJ @ ANA | Luke Hughes (NJ, prop): Active → Day-To-Day | Luke Hughes 2+ assists | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
