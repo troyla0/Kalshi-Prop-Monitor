@@ -1,8 +1,20 @@
 # Line moves (last 48h)
-Updated 2027-01-01 08:48 PT.
+Updated 2027-01-01 09:38 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 01-01 09:38 | BOS @ UTAH | Keyonte George | 6+ assists | 12h → 6h | 78.0 → 73.0 | -5.0 | 69.5 | Market moving toward model (edge shrinking) |
+| 01-01 09:38 | BOS @ UTAH | Keyonte George | 8+ assists | 12h → 6h | 54.0 → 49.0 | -5.0 | 49.8 | Market moving toward model (edge shrinking) |
+| 01-01 09:38 | BOS @ UTAH | Keyonte George | 15+ points | 12h → 6h | 69.0 → 73.0 | +4.0 | 75.3 | Market moving toward model (edge shrinking) |
+| 01-01 09:38 | SA @ WSH | Stephon Castle | 1+ threes | 6h → 3h | 84.0 → 89.0 | +5.0 | 89.4 | Market moving toward model (edge shrinking) |
+| 01-01 09:38 | SA @ WSH | Stephon Castle | 2+ threes | 6h → 3h | 58.0 → 63.0 | +5.0 | 67.2 | Market moving toward model (edge shrinking) |
+| 01-01 09:38 | SA @ WSH | Stephon Castle | 3+ threes | 6h → 3h | 33.0 → 39.0 | +6.0 | 42.5 | Market moving toward model (edge shrinking) |
+| 01-01 09:38 | SA @ WSH | Stephon Castle | 4+ threes | 6h → 3h | 15.0 → 19.0 | +4.0 | 20.3 | Market moving toward model (edge shrinking) |
+| 01-01 09:38 | SA @ WSH | Stephon Castle | 10+ assists | 6h → 3h | 24.0 → 28.0 | +4.0 | 26.8 | Market moving toward model (edge shrinking) |
+| 01-01 09:38 | SA @ WSH | Victor Wembanyama | 2+ assists | 6h → 3h | 75.0 → 81.0 | +6.0 | 74.2 | Market moving away from model (edge growing) |
+| 01-01 09:38 | SA @ WSH | Victor Wembanyama | 4+ assists | 6h → 3h | 30.0 → 38.0 | +8.0 | 34.0 | Market moving away from model (edge growing) |
+| 01-01 09:38 | SA @ WSH | Stephon Castle | 2+ rebounds | 6h → 3h | 94.0 → 98.0 | +4.0 | 93.8 | Market moving away from model (edge growing) |
+| 01-01 09:38 | SA @ WSH | Stephon Castle | 6+ rebounds | 6h → 3h | 42.0 → 46.0 | +4.0 | 42.8 | Market moving away from model (edge growing) |
 | 01-01 08:48 | PHI @ MIL | Joel Embiid | 4+ assists | 12h → 6h | 48.0 → 44.0 | -4.0 | 48.1 | Market moving away from model (edge growing) |
 | 01-01 08:48 | PHI @ MIL | Kel'el Ware | 10+ rebounds | 12h → 6h | 53.0 → 57.0 | +4.0 | 58.0 | Market moving toward model (edge shrinking) |
 | 01-01 07:50 | LAC @ TOR | RJ Barrett | 6+ rebounds | 12h → 6h | 59.0 → 52.0 | -7.0 | 49.2 | Market moving toward model (edge shrinking) |
@@ -127,12 +139,3 @@ Updated 2027-01-01 08:48 PT.
 | 12-30 11:53 | NO @ DET | Zion Williamson | 20+ points | 6h → 3h | 61.0 → 66.0 | +5.0 | 65.4 | Market moving toward model (edge shrinking) |
 | 12-30 11:53 | NO @ DET | Zion Williamson | 25+ points | 6h → 3h | 34.0 → 40.0 | +6.0 | 38.5 | Market moving toward model (edge shrinking) |
 | 12-30 11:53 | NO @ DET | Zion Williamson | 30+ points | 6h → 3h | 15.0 → 19.0 | +4.0 | 17.8 | Market moving toward model (edge shrinking) |
-| 12-30 09:36 | NY @ UTAH | Keyonte George | 3+ threes | 12h → 6h | 40.0 → 45.0 | +5.0 | 43.0 | Market moving toward model (edge shrinking) |
-| 12-30 09:36 | NY @ UTAH | Keyonte George | 10+ assists | 12h → 6h | 35.0 → 39.0 | +4.0 | 35.7 | Market moving away from model (edge growing) |
-| 12-30 09:36 | PHI @ PHX | Tyrese Maxey | 6+ assists | 12h → 6h | 44.0 → 48.0 | +4.0 | 45.0 | Market moving away from model (edge growing) |
-| 12-30 09:36 | PHI @ PHX | Tyrese Maxey | 25+ points | 12h → 6h | 56.0 → 60.0 | +4.0 | 54.8 | Market moving away from model (edge growing) |
-| 12-30 09:36 | PHI @ PHX | Tyrese Maxey | 30+ points | 12h → 6h | 31.0 → 35.0 | +4.0 | 30.5 | Market moving away from model (edge growing) |
-| 12-30 09:36 | PHI @ PHX | Tyrese Maxey | 35+ points | 12h → 6h | 15.0 → 19.0 | +4.0 | 14.9 | Market moving away from model (edge growing) |
-| 12-30 08:50 | BOS @ CHI | Jayson Tatum | 10+ rebounds | 12h → 6h | 28.0 → 24.0 | -4.0 | 25.0 | Market moving toward model (edge shrinking) |
-| 12-30 08:50 | BOS @ CHI | Jayson Tatum | 6+ rebounds | 12h → 6h | 77.0 → 73.0 | -4.0 | 74.7 | Market moving toward model (edge shrinking) |
-| 12-30 08:50 | BOS @ CHI | Jayson Tatum | 8+ rebounds | 12h → 6h | 50.0 → 45.0 | -5.0 | 44.9 | Market moving toward model (edge shrinking) |
