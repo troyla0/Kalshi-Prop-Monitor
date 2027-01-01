@@ -1516,3 +1516,5 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2027-01-01 05:58,NBA,SA @ WSH,2027-01-01 14:00,Stephon Castle,10+ assists,12h,6h,29.0,24.0,-5.0,24.5,Market moving toward model (edge shrinking),KXNBAAST-27JAN01SASWAS-SASSCASTLE5-10
 2027-01-01 07:50,NBA,ORL @ DET,2027-01-01 16:30,Desmond Bane,4+ rebounds,12h,6h,46.0,41.0,-5.0,36.0,Market moving toward model (edge shrinking),KXNBAREB-27JAN01ORLDET-ORLDBANE3-4
 2027-01-01 07:50,NBA,LAC @ TOR,2027-01-01 16:30,RJ Barrett,6+ rebounds,12h,6h,59.0,52.0,-7.0,49.2,Market moving toward model (edge shrinking),KXNBAREB-27JAN01LACTOR-TORRBARRETT9-6
+2027-01-01 08:48,NBA,PHI @ MIL,2027-01-01 17:00,Kel'el Ware,10+ rebounds,12h,6h,53.0,57.0,4.0,58.0,Market moving toward model (edge shrinking),KXNBAREB-27JAN01PHIMIL-MILKWARE9-10
+2027-01-01 08:48,NBA,PHI @ MIL,2027-01-01 17:00,Joel Embiid,4+ assists,12h,6h,48.0,44.0,-4.0,48.1,Market moving away from model (edge growing),KXNBAAST-27JAN01PHIMIL-PHIJEMBIID21-4

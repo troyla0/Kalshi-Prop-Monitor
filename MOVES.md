@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2027-01-01 07:50 PT.
+Updated 2027-01-01 08:48 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 01-01 08:48 | PHI @ MIL | Joel Embiid | 4+ assists | 12h → 6h | 48.0 → 44.0 | -4.0 | 48.1 | Market moving away from model (edge growing) |
+| 01-01 08:48 | PHI @ MIL | Kel'el Ware | 10+ rebounds | 12h → 6h | 53.0 → 57.0 | +4.0 | 58.0 | Market moving toward model (edge shrinking) |
 | 01-01 07:50 | LAC @ TOR | RJ Barrett | 6+ rebounds | 12h → 6h | 59.0 → 52.0 | -7.0 | 49.2 | Market moving toward model (edge shrinking) |
 | 01-01 07:50 | ORL @ DET | Desmond Bane | 4+ rebounds | 12h → 6h | 46.0 → 41.0 | -5.0 | 36.0 | Market moving toward model (edge shrinking) |
 | 01-01 05:58 | SA @ WSH | Stephon Castle | 10+ assists | 12h → 6h | 29.0 → 24.0 | -5.0 | 24.5 | Market moving toward model (edge shrinking) |
@@ -134,6 +136,3 @@ Updated 2027-01-01 07:50 PT.
 | 12-30 08:50 | BOS @ CHI | Jayson Tatum | 10+ rebounds | 12h → 6h | 28.0 → 24.0 | -4.0 | 25.0 | Market moving toward model (edge shrinking) |
 | 12-30 08:50 | BOS @ CHI | Jayson Tatum | 6+ rebounds | 12h → 6h | 77.0 → 73.0 | -4.0 | 74.7 | Market moving toward model (edge shrinking) |
 | 12-30 08:50 | BOS @ CHI | Jayson Tatum | 8+ rebounds | 12h → 6h | 50.0 → 45.0 | -5.0 | 44.9 | Market moving toward model (edge shrinking) |
-| 12-30 07:53 | BUF @ FLA | Josh Doan | 2+ points | 12h → 6h | 21.0 → 17.0 | -4.0 | 18.1 | Market moving toward model (edge shrinking) |
-| 12-30 07:53 | EDM @ BOS | Morgan Geekie | 2+ points | 12h → 6h | 22.0 → 18.0 | -4.0 | 19.6 | Market moving toward model (edge shrinking) |
-| 12-30 07:53 | EDM @ BOS | Connor McDavid | 4+ points | 12h → 6h | 13.0 → 9.0 | -4.0 | 8.4 | Market moving toward model (edge shrinking) |
