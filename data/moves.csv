@@ -1503,3 +1503,9 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-31 17:06,NBA,NY @ PHX,2026-12-31 18:00,Karl-Anthony Towns,16+ rebounds,3h,1h,25.0,29.0,4.0,24.2,Market moving away from model (edge growing),KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-16
 2026-12-31 17:06,NBA,NY @ PHX,2026-12-31 18:00,Karl-Anthony Towns,10+ rebounds,3h,1h,80.0,84.0,4.0,85.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-10
 2026-12-31 17:06,NBA,NY @ PHX,2026-12-31 18:00,Devin Booker,6+ assists,3h,1h,38.0,43.0,5.0,37.9,Market moving away from model (edge growing),KXNBAAST-26DEC31NYKPHX-PHXDBOOKER15-6
+2027-01-01 04:55,NHL,NJ @ ANA,2027-01-01 13:00,Leo Carlsson,2+ assists,12h,6h,35.0,14.0,-21.0,11.5,Market moving toward model (edge shrinking),KXNHLAST-27JAN01NJANA-ANALCARLSSON91-2
+2027-01-01 04:55,NHL,NJ @ ANA,2027-01-01 13:00,Leo Carlsson,1+ assists,12h,6h,71.0,47.0,-24.0,45.4,Market moving toward model (edge shrinking),KXNHLAST-27JAN01NJANA-ANALCARLSSON91-1
+2027-01-01 04:55,NHL,NJ @ ANA,2027-01-01 13:00,Cutter Gauthier,2+ assists,12h,6h,31.0,10.0,-21.0,7.9,Market moving toward model (edge shrinking),KXNHLAST-27JAN01NJANA-ANACGAUTHIER61-2
+2027-01-01 04:55,NHL,NJ @ ANA,2027-01-01 13:00,Cutter Gauthier,1+ assists,12h,6h,61.0,37.0,-24.0,35.5,Market moving toward model (edge shrinking),KXNHLAST-27JAN01NJANA-ANACGAUTHIER61-1
+2027-01-01 04:55,NHL,NJ @ ANA,2027-01-01 13:00,Beckett Sennecke,2+ assists,12h,6h,32.0,10.0,-22.0,8.8,Market moving toward model (edge shrinking),KXNHLAST-27JAN01NJANA-ANABSENNECKE45-2
+2027-01-01 04:55,NHL,NJ @ ANA,2027-01-01 13:00,Beckett Sennecke,1+ assists,12h,6h,64.0,41.0,-23.0,42.7,Market moving toward model (edge shrinking),KXNHLAST-27JAN01NJANA-ANABSENNECKE45-1
