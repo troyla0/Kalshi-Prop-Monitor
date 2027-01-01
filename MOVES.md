@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2027-01-01 06:52 PT.
+Updated 2027-01-01 07:50 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 01-01 07:50 | LAC @ TOR | RJ Barrett | 6+ rebounds | 12h → 6h | 59.0 → 52.0 | -7.0 | 49.2 | Market moving toward model (edge shrinking) |
+| 01-01 07:50 | ORL @ DET | Desmond Bane | 4+ rebounds | 12h → 6h | 46.0 → 41.0 | -5.0 | 36.0 | Market moving toward model (edge shrinking) |
 | 01-01 05:58 | SA @ WSH | Stephon Castle | 10+ assists | 12h → 6h | 29.0 → 24.0 | -5.0 | 24.5 | Market moving toward model (edge shrinking) |
 | 01-01 05:58 | SA @ WSH | Trae Young | 10+ assists | 12h → 6h | 33.0 → 29.0 | -4.0 | 30.8 | Market moving toward model (edge shrinking) |
 | 01-01 05:58 | SA @ WSH | Stephon Castle | 15+ points | 12h → 6h | 68.0 → 73.0 | +5.0 | 73.2 | Market moving toward model (edge shrinking) |
