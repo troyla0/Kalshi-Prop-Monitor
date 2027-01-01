@@ -19527,7 +19527,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-31 17:00",
   "added": "2026-12-31T12:21:08.844557+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/31/2026",
    "NBA",
@@ -19545,8 +19545,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "33",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Dec 31 5:00 PM PT). YES ask 89\u00a2 (implied 89%); model 89.7%; this side hit in 15 of last 15 games. Edge +0.7 pts. Sportsbooks agree: 90.2% no-vig across 4 books (+1.2 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.2 pts vs price): 16 contracts, $14.24 + $0.11 fee, wins $1.65. Auto-added; not placed. Role: steady (tracked only). Price at game time: 90\u00a2 (+1\u00a2 vs pick).",
    "INDOOR",
@@ -19556,7 +19556,10 @@
   "books": 4,
   "close_tries": 1,
   "close_c": 90,
-  "clv": 1
+  "clv": 1,
+  "settled": "2027-01-01T04:35:04.794970+00:00",
+  "actual_tries": 1,
+  "actual": 33.0
  },
  {
   "key": "KXNBAAST-26DEC31SASCHA-SASSCASTLE5-4|YES",
@@ -19647,7 +19650,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-31 17:00",
   "added": "2026-12-31T16:52:08.951117+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/31/2026",
    "NBA",
@@ -19665,8 +19668,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "3",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 31 5:00 PM PT). YES ask 88\u00a2 (implied 88%); model 87.5%; this side hit in 14 of last 15 games. Edge -0.5 pts. Sportsbooks agree: 89.1% no-vig across 1 book (+1.1 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.1 pts vs price): 16 contracts, $14.08 + $0.12 fee, wins $1.80. Auto-added; not placed. Role: steady (tracked only). Price at game time: 90\u00a2 (+2\u00a2 vs pick).",
    "INDOOR",
@@ -19676,7 +19679,10 @@
   "books": 1,
   "close_tries": 1,
   "close_c": 90,
-  "clv": 2
+  "clv": 2,
+  "settled": "2027-01-01T04:35:04.794970+00:00",
+  "actual_tries": 1,
+  "actual": 3.0
  },
  {
   "key": "KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-8|YES",
