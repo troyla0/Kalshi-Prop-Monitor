@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2027-01-01 13:39 PT.
+Updated 2027-01-01 14:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -130,6 +130,3 @@ Updated 2027-01-01 13:39 PT.
 | 12-30 14:43 | HOU @ GS | Alperen Sengun | 20+ points | 6h → 3h | 59.0 → 69.0 | +10.0 | 71.0 | Market moving toward model (edge shrinking) |
 | 12-30 14:43 | HOU @ GS | Alperen Sengun | 25+ points | 6h → 3h | 34.0 → 43.0 | +9.0 | 45.2 | Market moving toward model (edge shrinking) |
 | 12-30 14:43 | HOU @ GS | Alperen Sengun | 30+ points | 6h → 3h | 15.0 → 23.0 | +8.0 | 21.4 | Market moving toward model (edge shrinking) |
-| 12-30 13:43 | PHI @ PHX | Tyrese Maxey | 20+ points | 6h → 3h | 79.0 → 83.0 | +4.0 | 74.3 | Market moving away from model (edge growing) |
-| 12-30 13:43 | PHI @ PHX | Tyrese Maxey | 25+ points | 6h → 3h | 60.0 → 64.0 | +4.0 | 57.5 | Market moving away from model (edge growing) |
-| 12-30 13:43 | PHI @ PHX | Tyrese Maxey | 30+ points | 6h → 3h | 35.0 → 41.0 | +6.0 | 34.5 | Market moving away from model (edge growing) |
