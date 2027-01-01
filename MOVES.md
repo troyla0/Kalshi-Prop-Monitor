@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2026-12-31 17:06 PT.
+Updated 2026-12-31 18:13 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -124,14 +124,3 @@ Updated 2026-12-31 17:06 PT.
 | 12-30 07:53 | BUF @ FLA | Josh Doan | 2+ points | 12h → 6h | 21.0 → 17.0 | -4.0 | 18.1 | Market moving toward model (edge shrinking) |
 | 12-30 07:53 | EDM @ BOS | Morgan Geekie | 2+ points | 12h → 6h | 22.0 → 18.0 | -4.0 | 19.6 | Market moving toward model (edge shrinking) |
 | 12-30 07:53 | EDM @ BOS | Connor McDavid | 4+ points | 12h → 6h | 13.0 → 9.0 | -4.0 | 8.4 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 2+ threes | 3h → 1h | 71.0 → 76.0 | +5.0 | 74.7 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 3+ threes | 3h → 1h | 47.0 → 53.0 | +6.0 | 52.9 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 4+ threes | 3h → 1h | 27.0 → 32.0 | +5.0 | 33.9 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 2+ assists | 3h → 1h | 83.0 → 88.0 | +5.0 | 87.8 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 4+ assists | 3h → 1h | 46.0 → 52.0 | +6.0 | 56.1 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 6+ assists | 3h → 1h | 16.0 → 20.0 | +4.0 | 22.0 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 2+ rebounds | 3h → 1h | 70.0 → 75.0 | +5.0 | 76.3 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 4+ rebounds | 3h → 1h | 27.0 → 33.0 | +6.0 | 31.6 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 10+ points | 3h → 1h | 83.0 → 89.0 | +6.0 | 88.1 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 15+ points | 3h → 1h | 61.0 → 66.0 | +5.0 | 69.9 | Market moving toward model (edge shrinking) |
-| 12-29 18:01 | BKN @ POR | Damian Lillard | 20+ points | 3h → 1h | 34.0 → 41.0 | +7.0 | 46.0 | Market moving toward model (edge shrinking) |
