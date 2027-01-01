@@ -1,8 +1,12 @@
 # Line moves (last 48h)
-Updated 2027-01-01 11:46 PT.
+Updated 2027-01-01 12:42 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 01-01 12:42 | ORL @ DET | Desmond Bane | 4+ rebounds | 6h → 3h | 41.0 → 45.0 | +4.0 | 38.7 | Market moving away from model (edge growing) |
+| 01-01 12:42 | SA @ WSH | Victor Wembanyama | 4+ assists | 3h → 1h | 38.0 → 42.0 | +4.0 | 37.0 | Market moving away from model (edge growing) |
+| 01-01 12:42 | LAC @ TOR | RJ Barrett | 2+ threes | 6h → 3h | 57.0 → 53.0 | -4.0 | 50.5 | Market moving toward model (edge shrinking) |
+| 01-01 12:42 | LAC @ TOR | RJ Barrett | 3+ threes | 6h → 3h | 31.0 → 27.0 | -4.0 | 22.4 | Market moving toward model (edge shrinking) |
 | 01-01 09:38 | BOS @ UTAH | Keyonte George | 6+ assists | 12h → 6h | 78.0 → 73.0 | -5.0 | 69.5 | Market moving toward model (edge shrinking) |
 | 01-01 09:38 | BOS @ UTAH | Keyonte George | 8+ assists | 12h → 6h | 54.0 → 49.0 | -5.0 | 49.8 | Market moving toward model (edge shrinking) |
 | 01-01 09:38 | BOS @ UTAH | Keyonte George | 15+ points | 12h → 6h | 69.0 → 73.0 | +4.0 | 75.3 | Market moving toward model (edge shrinking) |
@@ -133,9 +137,3 @@ Updated 2027-01-01 11:46 PT.
 | 12-30 12:47 | WSH @ TOR | Trae Young | 8+ assists | 6h → 3h | 59.0 → 63.0 | +4.0 | 64.9 | Market moving toward model (edge shrinking) |
 | 12-30 12:47 | WSH @ TOR | Trae Young | 10+ assists | 6h → 3h | 33.0 → 39.0 | +6.0 | 43.3 | Market moving toward model (edge shrinking) |
 | 12-30 12:47 | WSH @ TOR | Trae Young | 20+ points | 6h → 3h | 46.0 → 50.0 | +4.0 | 43.7 | Market moving away from model (edge growing) |
-| 12-30 11:53 | NO @ DET | Zion Williamson | 4+ rebounds | 6h → 3h | 73.0 → 77.0 | +4.0 | 76.2 | Market moving toward model (edge shrinking) |
-| 12-30 11:53 | NO @ DET | Zion Williamson | 6+ rebounds | 6h → 3h | 42.0 → 47.0 | +5.0 | 44.5 | Market moving away from model (edge growing) |
-| 12-30 11:53 | NO @ DET | Zion Williamson | 8+ rebounds | 6h → 3h | 18.0 → 24.0 | +6.0 | 21.1 | Market moving toward model (edge shrinking) |
-| 12-30 11:53 | NO @ DET | Zion Williamson | 20+ points | 6h → 3h | 61.0 → 66.0 | +5.0 | 65.4 | Market moving toward model (edge shrinking) |
-| 12-30 11:53 | NO @ DET | Zion Williamson | 25+ points | 6h → 3h | 34.0 → 40.0 | +6.0 | 38.5 | Market moving toward model (edge shrinking) |
-| 12-30 11:53 | NO @ DET | Zion Williamson | 30+ points | 6h → 3h | 15.0 → 19.0 | +4.0 | 17.8 | Market moving toward model (edge shrinking) |
