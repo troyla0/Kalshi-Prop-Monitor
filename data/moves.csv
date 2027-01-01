@@ -1496,3 +1496,10 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2026-12-31 13:40,NHL,NYR @ DAL,2026-12-31 18:00,Alexis Lafreniere,1+ goals,6h,3h,26.0,30.0,4.0,32.9,Market moving toward model (edge shrinking),KXNHLGOAL-26DEC31NYRDAL-NYRALAFRENIERE13-1
 2026-12-31 15:39,NBA,LAL @ NO,2026-12-31 17:00,Luka Dončić,8+ rebounds,3h,1h,34.0,40.0,6.0,34.9,Market moving away from model (edge growing),KXNBAREB-26DEC31LALNOP-LALLDONCIC77-8
 2026-12-31 15:39,NBA,LAL @ NO,2026-12-31 17:00,Luka Dončić,6+ rebounds,3h,1h,61.0,68.0,7.0,61.6,Market moving away from model (edge growing),KXNBAREB-26DEC31LALNOP-LALLDONCIC77-6
+2026-12-31 17:06,NFL,BAL @ CIN,2026-12-31 17:15,Derrick Henry,40+ rushing yards,3h,1h,56.0,51.0,-5.0,59.0,Market moving away from model (edge growing),KXNFLRSHYDS-26DEC31BALCIN-BALDHENRY22-40
+2026-12-31 17:06,NBA,NY @ PHX,2026-12-31 18:00,Devin Booker,35+ points,3h,1h,22.0,27.0,5.0,24.8,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31NYKPHX-PHXDBOOKER15-35
+2026-12-31 17:06,NBA,NY @ PHX,2026-12-31 18:00,Devin Booker,30+ points,3h,1h,44.0,48.0,4.0,49.6,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31NYKPHX-PHXDBOOKER15-30
+2026-12-31 17:06,NBA,NY @ PHX,2026-12-31 18:00,Devin Booker,25+ points,3h,1h,67.0,71.0,4.0,70.3,Market moving toward model (edge shrinking),KXNBAPTS-26DEC31NYKPHX-PHXDBOOKER15-25
+2026-12-31 17:06,NBA,NY @ PHX,2026-12-31 18:00,Karl-Anthony Towns,16+ rebounds,3h,1h,25.0,29.0,4.0,24.2,Market moving away from model (edge growing),KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-16
+2026-12-31 17:06,NBA,NY @ PHX,2026-12-31 18:00,Karl-Anthony Towns,10+ rebounds,3h,1h,80.0,84.0,4.0,85.6,Market moving toward model (edge shrinking),KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-10
+2026-12-31 17:06,NBA,NY @ PHX,2026-12-31 18:00,Devin Booker,6+ assists,3h,1h,38.0,43.0,5.0,37.9,Market moving away from model (edge growing),KXNBAAST-26DEC31NYKPHX-PHXDBOOKER15-6

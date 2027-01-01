@@ -1,239 +1,255 @@
 # Injury news vs line moves
 
-Updated 2026-12-31 15:39 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2026-12-31 17:06 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 35+ points | over ↑ | 9% | 9% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 20+ points | over ↑ | 9% | 9% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 20+ points | over ↑ | 7% | 7% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 15+ points | over ↑ | 18% | 18% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 10+ points | over ↑ | 43% | 43% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 5+ points | over ↑ | 81% | 81% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 15+ points | over ↑ | 5% | 5% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 10+ points | over ↑ | 19% | 19% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 5+ points | over ↑ | 57% | 57% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 15+ points | over ↑ | 8% | 8% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 10+ points | over ↑ | 28% | 28% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 5+ points | over ↑ | 69% | 69% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 15+ points | over ↑ | 7% | 7% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 10+ points | over ↑ | 25% | 25% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 5+ points | over ↑ | 64% | 64% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 20+ points | over ↑ | 11% | 11% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 15+ points | over ↑ | 29% | 29% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 10+ points | over ↑ | 62% | 62% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 15+ points | over ↑ | 23% | 23% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 10+ points | over ↑ | 53% | 53% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 5+ points | over ↑ | 86% | 86% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 30+ points | over ↑ | 24% | 24% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 25+ points | over ↑ | 47% | 47% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 20+ points | over ↑ | 72% | 72% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 15+ points | over ↑ | 90% | 90% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 40+ points | over ↑ | 27% | 27% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 35+ points | over ↑ | 47% | 47% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 30+ points | over ↑ | 71% | 71% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 25+ points | over ↑ | 87% | 87% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 6+ rebounds | over ↑ | 4% | 4% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 4+ rebounds | over ↑ | 14% | 14% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 2+ rebounds | over ↑ | 51% | 51% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 6+ rebounds | over ↑ | 10% | 10% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 4+ rebounds | over ↑ | 29% | 29% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 2+ rebounds | over ↑ | 72% | 72% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 8+ rebounds | over ↑ | 27% | 27% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 6+ rebounds | over ↑ | 50% | 50% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 4+ rebounds | over ↑ | 79% | 79% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 2+ rebounds | over ↑ | 91% | 91% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 6+ rebounds | over ↑ | 10% | 10% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 4+ rebounds | over ↑ | 33% | 33% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 2+ rebounds | over ↑ | 77% | 77% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 6+ rebounds | over ↑ | 8% | 8% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 4+ rebounds | over ↑ | 29% | 29% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 2+ rebounds | over ↑ | 71% | 71% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 8+ rebounds | over ↑ | 40% | 40% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 6+ rebounds | over ↑ | 68% | 68% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 4+ rebounds | over ↑ | 89% | 89% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 10+ rebounds | over ↑ | 18% | 18% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 8+ rebounds | over ↑ | 12% | 12% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 6+ rebounds | over ↑ | 30% | 30% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 4+ rebounds | over ↑ | 61% | 61% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 2+ rebounds | over ↑ | 91% | 91% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 8+ rebounds | over ↑ | 10% | 10% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 6+ rebounds | over ↑ | 27% | 27% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 4+ rebounds | over ↑ | 60% | 60% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 2+ rebounds | over ↑ | 90% | 90% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 6+ assists | over ↑ | 5% | 5% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 4+ assists | over ↑ | 18% | 18% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 2+ assists | over ↑ | 59% | 59% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 8+ assists | over ↑ | 4% | 4% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 4+ assists | over ↑ | 6% | 6% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 2+ assists | over ↑ | 32% | 32% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 8+ assists | over ↑ | 3% | 3% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 4+ assists | over ↑ | 12% | 12% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 2+ assists | over ↑ | 51% | 51% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 8+ assists | over ↑ | 4% | 4% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 4+ assists | over ↑ | 6% | 6% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 2+ assists | over ↑ | 30% | 30% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 8+ assists | over ↑ | 4% | 4% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 6+ assists | over ↑ | 4% | 4% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 4+ assists | over ↑ | 17% | 17% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 2+ assists | over ↑ | 58% | 58% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 6+ assists | over ↑ | 6% | 6% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 4+ assists | over ↑ | 27% | 27% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 2+ assists | over ↑ | 70% | 70% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 8+ assists | over ↑ | 50% | 50% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 6+ assists | over ↑ | 77% | 77% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 4+ assists | over ↑ | 93% | 93% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 12+ assists | over ↑ | 11% | 11% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 10+ assists | over ↑ | 26% | 26% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 8+ assists | over ↑ | 21% | 21% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 6+ assists | over ↑ | 50% | 50% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 4+ assists | over ↑ | 81% | 81% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 2+ assists | over ↑ | 97% | 97% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 5+ threes | over ↑ | 4% | 4% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 4+ threes | over ↑ | 6% | 6% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 3+ threes | over ↑ | 13% | 13% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 2+ threes | over ↑ | 31% | 31% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 1+ threes | over ↑ | 63% | 63% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 4+ threes | over ↑ | 7% | 7% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 3+ threes | over ↑ | 17% | 17% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 2+ threes | over ↑ | 37% | 37% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 1+ threes | over ↑ | 70% | 70% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 5+ threes | over ↑ | 3% | 3% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 4+ threes | over ↑ | 6% | 6% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 3+ threes | over ↑ | 15% | 15% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 2+ threes | over ↑ | 36% | 36% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 1+ threes | over ↑ | 69% | 69% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 4+ threes | over ↑ | 9% | 9% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 3+ threes | over ↑ | 21% | 21% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 2+ threes | over ↑ | 43% | 43% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 1+ threes | over ↑ | 75% | 75% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 5+ threes | over ↑ | 5% | 5% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 4+ threes | over ↑ | 13% | 13% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 3+ threes | over ↑ | 27% | 27% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 2+ threes | over ↑ | 52% | 52% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 1+ threes | over ↑ | 80% | 80% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 7+ threes | over ↑ | 21% | 21% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 6+ threes | over ↑ | 34% | 34% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 5+ threes | over ↑ | 52% | 52% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 4+ threes | over ↑ | 70% | 70% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 3+ threes | over ↑ | 85% | 85% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 4+ threes | over ↑ | 4% | 4% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 3+ threes | over ↑ | 9% | 9% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 2+ threes | over ↑ | 27% | 27% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 1+ threes | over ↑ | 61% | 61% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 5+ threes | over ↑ | 9% | 9% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 4+ threes | over ↑ | 21% | 21% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 3+ threes | over ↑ | 43% | 43% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 2+ threes | over ↑ | 66% | 66% | +0 | just seen |
-| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 1+ threes | over ↑ | 90% | 90% | +0 | just seen |
-| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 35+ points | over ↓ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 30+ points | over ↓ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 20+ points | over ↓ | 12% | 12% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 15+ points | over ↓ | 35% | 35% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 10+ points | over ↓ | 66% | 66% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 8+ rebounds | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 6+ rebounds | over ↓ | 20% | 20% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 4+ rebounds | over ↓ | 49% | 49% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 2+ rebounds | over ↓ | 87% | 87% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 8+ assists | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 6+ assists | over ↓ | 20% | 20% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 4+ assists | over ↓ | 52% | 52% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 2+ assists | over ↓ | 93% | 93% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 4+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 3+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 2+ threes | over ↓ | 35% | 35% | +0 | just seen |
+| 12-31 17:06 | NY @ PHX | Dejounte Murray (PHX, prop): Active → Day-To-Day | Dejounte Murray 1+ threes | over ↓ | 73% | 73% | +0 | just seen |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 35+ points | over ↑ | 9% | 9% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 20+ points | over ↑ | 9% | 9% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 20+ points | over ↑ | 7% | 7% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 15+ points | over ↑ | 18% | 18% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 10+ points | over ↑ | 43% | 43% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 5+ points | over ↑ | 81% | 81% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 15+ points | over ↑ | 5% | 5% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 10+ points | over ↑ | 19% | 19% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 5+ points | over ↑ | 57% | 57% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 15+ points | over ↑ | 8% | 8% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 10+ points | over ↑ | 28% | 28% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 5+ points | over ↑ | 69% | 69% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 15+ points | over ↑ | 7% | 7% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 10+ points | over ↑ | 25% | 25% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 5+ points | over ↑ | 64% | 64% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 20+ points | over ↑ | 11% | 11% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 15+ points | over ↑ | 29% | 29% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 10+ points | over ↑ | 62% | 62% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 15+ points | over ↑ | 23% | 23% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 10+ points | over ↑ | 53% | 53% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 5+ points | over ↑ | 86% | 86% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 30+ points | over ↑ | 24% | 24% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 25+ points | over ↑ | 47% | 47% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 20+ points | over ↑ | 72% | 72% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 15+ points | over ↑ | 90% | 90% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 40+ points | over ↑ | 27% | 27% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 35+ points | over ↑ | 47% | 47% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 30+ points | over ↑ | 71% | 71% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 25+ points | over ↑ | 87% | 87% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 6+ rebounds | over ↑ | 4% | 4% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 4+ rebounds | over ↑ | 14% | 14% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 2+ rebounds | over ↑ | 51% | 51% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 6+ rebounds | over ↑ | 10% | 10% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 4+ rebounds | over ↑ | 29% | 29% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 2+ rebounds | over ↑ | 72% | 72% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 8+ rebounds | over ↑ | 27% | 27% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 6+ rebounds | over ↑ | 50% | 50% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 4+ rebounds | over ↑ | 79% | 79% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 2+ rebounds | over ↑ | 91% | 91% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 6+ rebounds | over ↑ | 10% | 10% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 4+ rebounds | over ↑ | 33% | 33% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 2+ rebounds | over ↑ | 77% | 77% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 6+ rebounds | over ↑ | 8% | 8% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 4+ rebounds | over ↑ | 29% | 29% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 2+ rebounds | over ↑ | 71% | 71% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 8+ rebounds | over ↑ | 40% | 40% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 6+ rebounds | over ↑ | 68% | 68% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 4+ rebounds | over ↑ | 89% | 89% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 10+ rebounds | over ↑ | 18% | 18% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 8+ rebounds | over ↑ | 12% | 12% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 6+ rebounds | over ↑ | 30% | 30% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 4+ rebounds | over ↑ | 61% | 61% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 2+ rebounds | over ↑ | 91% | 91% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 8+ rebounds | over ↑ | 10% | 10% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 6+ rebounds | over ↑ | 27% | 27% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 4+ rebounds | over ↑ | 60% | 60% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 2+ rebounds | over ↑ | 90% | 90% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 6+ assists | over ↑ | 5% | 5% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 4+ assists | over ↑ | 18% | 18% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 2+ assists | over ↑ | 59% | 59% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 8+ assists | over ↑ | 4% | 4% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 6+ assists | over ↑ | 4% | 4% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 4+ assists | over ↑ | 6% | 6% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 2+ assists | over ↑ | 32% | 32% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 8+ assists | over ↑ | 3% | 3% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 6+ assists | over ↑ | 3% | 3% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 4+ assists | over ↑ | 12% | 12% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 2+ assists | over ↑ | 51% | 51% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 8+ assists | over ↑ | 4% | 4% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 6+ assists | over ↑ | 3% | 3% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 4+ assists | over ↑ | 6% | 6% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 2+ assists | over ↑ | 30% | 30% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 8+ assists | over ↑ | 4% | 4% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 6+ assists | over ↑ | 4% | 4% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 4+ assists | over ↑ | 17% | 17% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 2+ assists | over ↑ | 58% | 58% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 6+ assists | over ↑ | 6% | 6% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 4+ assists | over ↑ | 27% | 27% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 2+ assists | over ↑ | 70% | 70% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 8+ assists | over ↑ | 50% | 50% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 6+ assists | over ↑ | 77% | 77% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 4+ assists | over ↑ | 93% | 93% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 12+ assists | over ↑ | 11% | 11% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 10+ assists | over ↑ | 26% | 26% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 8+ assists | over ↑ | 21% | 21% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 6+ assists | over ↑ | 50% | 50% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 4+ assists | over ↑ | 81% | 81% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 2+ assists | over ↑ | 97% | 97% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 5+ threes | over ↑ | 4% | 4% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 5+ threes | over ↑ | 3% | 3% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 4+ threes | over ↑ | 6% | 6% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 3+ threes | over ↑ | 13% | 13% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 2+ threes | over ↑ | 31% | 31% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Collin Sexton 1+ threes | over ↑ | 63% | 63% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 5+ threes | over ↑ | 3% | 3% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 4+ threes | over ↑ | 7% | 7% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 3+ threes | over ↑ | 17% | 17% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 2+ threes | over ↑ | 37% | 37% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Matisse Thybulle 1+ threes | over ↑ | 70% | 70% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 5+ threes | over ↑ | 3% | 3% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 4+ threes | over ↑ | 6% | 6% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 3+ threes | over ↑ | 15% | 15% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 2+ threes | over ↑ | 36% | 36% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Ziaire Williams 1+ threes | over ↑ | 69% | 69% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 4+ threes | over ↑ | 9% | 9% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 3+ threes | over ↑ | 21% | 21% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 2+ threes | over ↑ | 43% | 43% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Sandro Mamukelashvili 1+ threes | over ↑ | 75% | 75% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 5+ threes | over ↑ | 5% | 5% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 4+ threes | over ↑ | 13% | 13% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 3+ threes | over ↑ | 27% | 27% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 2+ threes | over ↑ | 52% | 52% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Quentin Grimes 1+ threes | over ↑ | 80% | 80% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 7+ threes | over ↑ | 21% | 21% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 6+ threes | over ↑ | 34% | 34% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 5+ threes | over ↑ | 52% | 52% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 4+ threes | over ↑ | 70% | 70% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Luka Dončić 3+ threes | over ↑ | 85% | 85% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 4+ threes | over ↑ | 4% | 4% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 3+ threes | over ↑ | 9% | 9% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 2+ threes | over ↑ | 27% | 27% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Jake LaRavia 1+ threes | over ↑ | 61% | 61% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 5+ threes | over ↑ | 9% | 9% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 4+ threes | over ↑ | 21% | 21% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 3+ threes | over ↑ | 43% | 43% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 2+ threes | over ↑ | 66% | 66% | +0 | game started |
+| 12-31 15:39 | LAL @ NO | Walker Kessler (LAL, regular 13%): Day-To-Day → Out | Austin Reaves 1+ threes | over ↑ | 90% | 90% | +0 | game started |
+| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 35+ points | over ↓ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 30+ points | over ↓ | 34% | 35% | +1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 25+ points | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 20+ points | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 20+ points | over ↓ | 80% | 81% | +1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 6+ rebounds | over ↓ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ rebounds | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 2+ rebounds | over ↓ | 76% | 75% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ rebounds | over ↓ | 33% | 34% | +1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 2+ rebounds | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 8+ assists | over ↓ | 29% | 26% | -3 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 6+ assists | over ↓ | 55% | 53% | -2 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ assists | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ assists | over ↓ | 83% | 82% | -1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 10+ assists | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 5+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ threes | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 4+ threes | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 3+ threes | over ↓ | 37% | 37% | +0 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 2+ threes | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | Jalen Brunson (NY, prop): Active → Day-To-Day | Jalen Brunson 1+ threes | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jose Alvarado 15+ points | over ↑ | 20% | 14% | -6 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jose Alvarado 10+ points | over ↑ | 52% | 47% | -5 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jose Alvarado 5+ points | over ↑ | 72% | 70% | -2 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 25+ points | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 20+ points | over ↑ | 30% | 30% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 15+ points | over ↑ | 57% | 57% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 10+ points | over ↑ | 84% | 83% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 30+ points | over ↑ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 25+ points | over ↑ | 32% | 32% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 20+ points | over ↑ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jose Alvarado 15+ points | over ↑ | 20% | 13% | -7 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jose Alvarado 10+ points | over ↑ | 52% | 39% | -13 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jose Alvarado 5+ points | over ↑ | 72% | 74% | +2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 25+ points | over ↑ | 13% | 10% | -3 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 20+ points | over ↑ | 30% | 27% | -3 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 15+ points | over ↑ | 57% | 52% | -5 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 10+ points | over ↑ | 84% | 81% | -3 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 30+ points | over ↑ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 25+ points | over ↑ | 32% | 30% | -2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 20+ points | over ↑ | 58% | 56% | -2 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 15+ points | over ↑ | 82% | 82% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 10+ points | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 10+ points | over ↑ | 94% | 95% | +1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 5+ points | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 15+ points | over ↑ | 24% | 25% | +1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 10+ points | over ↑ | 56% | 56% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 35+ points | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 30+ points | over ↑ | 34% | 34% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 15+ points | over ↑ | 24% | 22% | -2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 10+ points | over ↑ | 56% | 52% | -4 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 35+ points | over ↑ | 16% | 16% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 30+ points | over ↑ | 34% | 35% | +1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 25+ points | over ↑ | 58% | 58% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 20+ points | over ↑ | 80% | 80% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 18+ rebounds | over ↑ | 16% | 14% | -2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 20+ points | over ↑ | 80% | 81% | +1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 18+ rebounds | over ↑ | 16% | 15% | -1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 8+ rebounds | over ↑ | 5% | 5% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 6+ rebounds | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 4+ rebounds | over ↑ | 45% | 45% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 2+ rebounds | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 8+ rebounds | over ↑ | 91% | 92% | +1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 16+ rebounds | over ↑ | 29% | 25% | -4 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 14+ rebounds | over ↑ | 43% | 43% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 12+ rebounds | over ↑ | 64% | 63% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 10+ rebounds | over ↑ | 82% | 81% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 8+ rebounds | over ↑ | 44% | 45% | +1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 6+ rebounds | over ↑ | 69% | 69% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 4+ rebounds | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 6+ rebounds | over ↑ | 17% | 18% | +1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 4+ rebounds | over ↑ | 45% | 51% | +6 | priced in |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 2+ rebounds | over ↑ | 83% | 85% | +2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 8+ rebounds | over ↑ | 91% | 93% | +2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 16+ rebounds | over ↑ | 29% | 29% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 14+ rebounds | over ↑ | 43% | 45% | +2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 12+ rebounds | over ↑ | 64% | 65% | +1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 10+ rebounds | over ↑ | 82% | 84% | +2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 8+ rebounds | over ↑ | 44% | 46% | +2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 6+ rebounds | over ↑ | 69% | 73% | +4 | priced in |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 4+ rebounds | over ↑ | 89% | 90% | +1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 12+ rebounds | over ↑ | 9% | 11% | +2 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 10+ rebounds | over ↑ | 23% | 24% | +1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 10+ rebounds | over ↑ | 23% | 26% | +3 | priced in |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 6+ rebounds | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 4+ rebounds | over ↑ | 33% | 33% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 2+ rebounds | over ↑ | 76% | 75% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 8+ assists | over ↑ | 4% | 5% | +1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 6+ assists | over ↑ | 17% | 17% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 4+ assists | over ↑ | 48% | 46% | -2 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 2+ assists | over ↑ | 84% | 84% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 4+ rebounds | over ↑ | 33% | 34% | +1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 2+ rebounds | over ↑ | 76% | 76% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 8+ assists | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 6+ assists | over ↑ | 17% | 14% | -3 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 4+ assists | over ↑ | 48% | 41% | -7 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 2+ assists | over ↑ | 84% | 82% | -2 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 8+ assists | over ↑ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 6+ assists | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 4+ assists | over ↑ | 54% | 53% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 2+ assists | over ↑ | 87% | 86% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 8+ assists | over ↑ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 6+ assists | over ↑ | 42% | 42% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 4+ assists | over ↑ | 72% | 73% | +1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 6+ assists | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 4+ assists | over ↑ | 54% | 51% | -3 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 2+ assists | over ↑ | 87% | 87% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 8+ assists | over ↑ | 18% | 17% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 6+ assists | over ↑ | 42% | 39% | -3 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 4+ assists | over ↑ | 72% | 71% | -1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 2+ assists | over ↑ | 94% | 94% | +0 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 8+ assists | over ↑ | 29% | 26% | -3 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 6+ assists | over ↑ | 55% | 53% | -2 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 4+ assists | over ↑ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 4+ assists | over ↑ | 83% | 82% | -1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 10+ assists | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 5+ threes | over ↑ | 3% | 3% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 4+ threes | over ↑ | 8% | 9% | +1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 4+ threes | over ↑ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 3+ threes | over ↑ | 21% | 23% | +2 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 2+ threes | over ↑ | 45% | 46% | +1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Josh Hart 1+ threes | over ↑ | 76% | 77% | +1 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 5+ threes | over ↑ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 4+ threes | over ↑ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 4+ threes | over ↑ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 3+ threes | over ↑ | 37% | 37% | +0 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 2+ threes | over ↑ | 64% | 64% | +0 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Jalen Brunson 1+ threes | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 5+ threes | over ↑ | 11% | 12% | +1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 4+ threes | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 3+ threes | over ↑ | 43% | 42% | -1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 2+ threes | over ↑ | 68% | 67% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 5+ threes | over ↑ | 11% | 10% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 4+ threes | over ↑ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 3+ threes | over ↑ | 43% | 41% | -2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 2+ threes | over ↑ | 68% | 66% | -2 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Mikal Bridges 1+ threes | over ↑ | 89% | 89% | +0 | **NOT PRICED YET** |
 | 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 5+ threes | over ↑ | 4% | 4% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 4+ threes | over ↑ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 3+ threes | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 2+ threes | over ↑ | 46% | 47% | +1 | **NOT PRICED YET** |
-| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 1+ threes | over ↑ | 80% | 78% | -2 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 20+ points | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 15+ points | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 10+ points | over ↓ | 60% | 60% | +0 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 6+ rebounds | over ↓ | 94% | 93% | -1 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 8+ rebounds | over ↓ | 83% | 82% | -1 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 16+ rebounds | over ↓ | 14% | 12% | -2 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 14+ rebounds | over ↓ | 26% | 25% | -1 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 12+ rebounds | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 10+ rebounds | over ↓ | 65% | 66% | +1 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 6+ assists | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 4+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 2+ assists | over ↓ | 51% | 51% | +0 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 4+ threes | over ↑ | 10% | 9% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 3+ threes | over ↑ | 23% | 21% | -2 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 2+ threes | over ↑ | 46% | 45% | -1 | **NOT PRICED YET** |
+| 12-31 12:43 | NY @ PHX | OG Anunoby (NY, regular 14%): Active → Out | Karl-Anthony Towns 1+ threes | over ↑ | 80% | 77% | -3 | **NOT PRICED YET** |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 20+ points | over ↓ | 8% | 7% | -1 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 15+ points | over ↓ | 25% | 25% | +0 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 10+ points | over ↓ | 60% | 60% | +0 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 6+ rebounds | over ↓ | 94% | 93% | -1 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 8+ rebounds | over ↓ | 83% | 82% | -1 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 16+ rebounds | over ↓ | 14% | 12% | -2 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 14+ rebounds | over ↓ | 26% | 25% | -1 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 12+ rebounds | over ↓ | 45% | 45% | +0 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 10+ rebounds | over ↓ | 65% | 66% | +1 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 6+ assists | over ↓ | 4% | 3% | -1 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 4+ assists | over ↓ | 14% | 14% | +0 | game started |
+| 12-31 11:46 | LAL @ NO | Walker Kessler (LAL, prop): Active → Day-To-Day | Walker Kessler 2+ assists | over ↓ | 51% | 51% | +0 | game started |
 | 12-31 10:49 | BKN @ SAC | De'Andre Hunter (SAC, regular 13%): Day-To-Day → Out | Zach LaVine 25+ points | over ↑ | 19% | 19% | +0 | game started |
 | 12-31 10:49 | BKN @ SAC | De'Andre Hunter (SAC, regular 13%): Day-To-Day → Out | Zach LaVine 20+ points | over ↑ | 40% | 42% | +2 | game started |
 | 12-31 10:49 | BKN @ SAC | De'Andre Hunter (SAC, regular 13%): Day-To-Day → Out | Zach LaVine 15+ points | over ↑ | 66% | 67% | +1 | game started |
@@ -283,7 +299,7 @@ Updated 2026-12-31 15:39 PT. Status changes in the last 48h for star prop player
 | 12-31 10:49 | BKN @ SAC | De'Andre Hunter (SAC, regular 13%): Day-To-Day → Out | Darius Acuff Jr. 1+ threes | over ↑ | 92% | 91% | -1 | game started |
 | 12-31 10:49 | NYR @ DAL | Arttu Hyry (DAL, prop): Active → Day-To-Day | Arttu Hyry 2+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-31 10:49 | NYR @ DAL | Arttu Hyry (DAL, prop): Active → Day-To-Day | Arttu Hyry 1+ points | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
-| 12-31 10:49 | NYR @ DAL | Arttu Hyry (DAL, prop): Active → Day-To-Day | Arttu Hyry 2+ goals | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
+| 12-31 10:49 | NYR @ DAL | Arttu Hyry (DAL, prop): Active → Day-To-Day | Arttu Hyry 2+ goals | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 12-31 10:49 | NYR @ DAL | Arttu Hyry (DAL, prop): Active → Day-To-Day | Arttu Hyry 1+ goals | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-31 10:49 | NYR @ DAL | Arttu Hyry (DAL, prop): Active → Day-To-Day | Arttu Hyry 2+ assists | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
 | 12-31 10:49 | NYR @ DAL | Arttu Hyry (DAL, prop): Active → Day-To-Day | Arttu Hyry 1+ assists | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
@@ -299,30 +315,30 @@ Updated 2026-12-31 15:39 PT. Status changes in the last 48h for star prop player
 | 12-31 07:51 | ORL @ IND | T.J. McConnell (IND, prop): Active → Day-To-Day | T.J. McConnell 2+ assists | over ↓ | 89% | 90% | +1 | game started |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 425+ passing yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 400+ passing yards | over ↓ | 6% | 8% | +2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 375+ passing yards | over ↓ | 10% | 12% | +2 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 375+ passing yards | over ↓ | 10% | 13% | +3 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 350+ passing yards | over ↓ | 16% | 20% | +4 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 325+ passing yards | over ↓ | 26% | 29% | +3 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 300+ passing yards | over ↓ | 38% | 42% | +4 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 275+ passing yards | over ↓ | 52% | 57% | +5 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 250+ passing yards | over ↓ | 68% | 71% | +3 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 225+ passing yards | over ↓ | 77% | 80% | +3 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 200+ passing yards | over ↓ | 85% | 88% | +3 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 300+ passing yards | over ↓ | 38% | 43% | +5 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 275+ passing yards | over ↓ | 52% | 56% | +4 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 250+ passing yards | over ↓ | 68% | 69% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 225+ passing yards | over ↓ | 77% | 79% | +2 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 200+ passing yards | over ↓ | 85% | 87% | +2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 6+ passing touchdowns | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 5+ passing touchdowns | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 4+ passing touchdowns | over ↓ | 26% | 26% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 3+ passing touchdowns | over ↓ | 51% | 52% | +1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 2+ passing touchdowns | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 1+ passing touchdowns | over ↓ | 94% | 95% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 2+ passing touchdowns | over ↓ | 79% | 78% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 1+ passing touchdowns | over ↓ | 94% | 94% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 90+ rushing yards | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 80+ rushing yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 70+ rushing yards | over ↓ | 13% | 11% | -2 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 70+ rushing yards | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 60+ rushing yards | over ↓ | 19% | 16% | -3 | priced in |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 50+ rushing yards | over ↓ | 29% | 24% | -5 | priced in |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 40+ rushing yards | over ↓ | 43% | 36% | -7 | priced in |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 30+ rushing yards | over ↓ | 58% | 50% | -8 | priced in |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 25+ rushing yards | over ↓ | 66% | 62% | -4 | priced in |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 20+ rushing yards | over ↓ | 73% | 71% | -2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 15+ rushing yards | over ↓ | 81% | 77% | -4 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 30+ rushing yards | over ↓ | 58% | 49% | -9 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 25+ rushing yards | over ↓ | 66% | 59% | -7 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 20+ rushing yards | over ↓ | 73% | 68% | -5 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 15+ rushing yards | over ↓ | 81% | 76% | -5 | priced in |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 120+ rushing yards | over ↓ | 4% | 3% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 110+ rushing yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 100+ rushing yards | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
@@ -330,89 +346,89 @@ Updated 2026-12-31 15:39 PT. Status changes in the last 48h for star prop player
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 25+ rushing yards | over ↓ | 12% | 14% | +2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 20+ rushing yards | over ↓ | 19% | 21% | +2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 15+ rushing yards | over ↓ | 29% | 31% | +2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 10+ rushing yards | over ↓ | 43% | 45% | +2 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Joe Burrow 10+ rushing yards | over ↓ | 43% | 44% | +1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 50+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 40+ receiving yards | over ↓ | 5% | 8% | +3 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 30+ receiving yards | over ↓ | 9% | 14% | +5 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 25+ receiving yards | over ↓ | 14% | 19% | +5 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 20+ receiving yards | over ↓ | 21% | 26% | +5 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 15+ receiving yards | over ↓ | 31% | 36% | +5 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 10+ receiving yards | over ↓ | 44% | 49% | +5 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 60+ receiving yards | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 50+ receiving yards | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 25+ receiving yards | over ↓ | 14% | 20% | +6 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 20+ receiving yards | over ↓ | 21% | 27% | +6 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 15+ receiving yards | over ↓ | 31% | 37% | +6 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 10+ receiving yards | over ↓ | 44% | 50% | +6 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 60+ receiving yards | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 50+ receiving yards | over ↓ | 8% | 8% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 40+ receiving yards | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 30+ receiving yards | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 30+ receiving yards | over ↓ | 20% | 21% | +1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 25+ receiving yards | over ↓ | 25% | 25% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 20+ receiving yards | over ↓ | 33% | 32% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 15+ receiving yards | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 10+ receiving yards | over ↓ | 54% | 53% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 15+ receiving yards | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 10+ receiving yards | over ↓ | 54% | 50% | -4 | priced in |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 50+ receiving yards | over ↓ | 6% | 4% | -2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 40+ receiving yards | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 40+ receiving yards | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 30+ receiving yards | over ↓ | 16% | 13% | -3 | priced in |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 25+ receiving yards | over ↓ | 22% | 18% | -4 | priced in |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 20+ receiving yards | over ↓ | 29% | 26% | -3 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 15+ receiving yards | over ↓ | 38% | 35% | -3 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 20+ receiving yards | over ↓ | 29% | 25% | -4 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 15+ receiving yards | over ↓ | 38% | 34% | -4 | priced in |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 10+ receiving yards | over ↓ | 51% | 49% | -2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 50+ receiving yards | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 40+ receiving yards | over ↓ | 8% | 6% | -2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 30+ receiving yards | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 25+ receiving yards | over ↓ | 18% | 14% | -4 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 40+ receiving yards | over ↓ | 8% | 5% | -3 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 30+ receiving yards | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 25+ receiving yards | over ↓ | 18% | 15% | -3 | priced in |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 20+ receiving yards | over ↓ | 23% | 21% | -2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 15+ receiving yards | over ↓ | 34% | 30% | -4 | priced in |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 10+ receiving yards | over ↓ | 46% | 45% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 15+ receiving yards | over ↓ | 34% | 31% | -3 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 10+ receiving yards | over ↓ | 46% | 43% | -3 | priced in |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 90+ receiving yards | over ↓ | 33% | 33% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 80+ receiving yards | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 80+ receiving yards | over ↓ | 42% | 41% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 70+ receiving yards | over ↓ | 52% | 51% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 60+ receiving yards | over ↓ | 61% | 60% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 50+ receiving yards | over ↓ | 70% | 69% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 50+ receiving yards | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 40+ receiving yards | over ↓ | 79% | 78% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 30+ receiving yards | over ↓ | 86% | 85% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 150+ receiving yards | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 140+ receiving yards | over ↓ | 10% | 8% | -2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 130+ receiving yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 120+ receiving yards | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 110+ receiving yards | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 110+ receiving yards | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 100+ receiving yards | over ↓ | 27% | 26% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 80+ receiving yards | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 70+ receiving yards | over ↓ | 7% | 5% | -2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 60+ receiving yards | over ↓ | 6% | 8% | +2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 50+ receiving yards | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 40+ receiving yards | over ↓ | 18% | 18% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 30+ receiving yards | over ↓ | 30% | 30% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 25+ receiving yards | over ↓ | 38% | 37% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 70+ receiving yards | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 60+ receiving yards | over ↓ | 6% | 9% | +3 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 50+ receiving yards | over ↓ | 11% | 13% | +2 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 40+ receiving yards | over ↓ | 18% | 19% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 30+ receiving yards | over ↓ | 30% | 31% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 25+ receiving yards | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 20+ receiving yards | over ↓ | 47% | 48% | +1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 15+ receiving yards | over ↓ | 56% | 56% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 10+ receiving yards | over ↓ | 68% | 66% | -2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 90+ receiving yards | over ↓ | 49% | 49% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 80+ receiving yards | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 90+ receiving yards | over ↓ | 49% | 50% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 80+ receiving yards | over ↓ | 58% | 59% | +1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 70+ receiving yards | over ↓ | 67% | 67% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 60+ receiving yards | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 50+ receiving yards | over ↓ | 83% | 82% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 50+ receiving yards | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 180+ receiving yards | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 170+ receiving yards | over ↓ | 9% | 7% | -2 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 170+ receiving yards | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 160+ receiving yards | over ↓ | 11% | 10% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 150+ receiving yards | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 140+ receiving yards | over ↓ | 17% | 17% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 140+ receiving yards | over ↓ | 17% | 18% | +1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 130+ receiving yards | over ↓ | 22% | 21% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 120+ receiving yards | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 110+ receiving yards | over ↓ | 31% | 32% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 110+ receiving yards | over ↓ | 31% | 33% | +2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 100+ receiving yards | over ↓ | 40% | 41% | +1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 5+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 4+ receptions | over ↓ | 9% | 11% | +2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 3+ receptions | over ↓ | 22% | 24% | +2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 2+ receptions | over ↓ | 45% | 45% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Samaje Perine 2+ receptions | over ↓ | 45% | 47% | +2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 4+ receptions | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 3+ receptions | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 2+ receptions | over ↓ | 36% | 35% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Andrei Iosivas 2+ receptions | over ↓ | 36% | 33% | -3 | priced in |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 5+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 4+ receptions | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 3+ receptions | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Jack Endries 2+ receptions | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 5+ receptions | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 4+ receptions | over ↓ | 9% | 8% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 3+ receptions | over ↓ | 22% | 19% | -3 | priced in |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 2+ receptions | over ↓ | 44% | 42% | -2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 9+ receptions | over ↓ | 6% | 7% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 3+ receptions | over ↓ | 22% | 18% | -4 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Drew Sample 2+ receptions | over ↓ | 44% | 41% | -3 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 9+ receptions | over ↓ | 6% | 8% | +2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 8+ receptions | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 7+ receptions | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 6+ receptions | over ↓ | 35% | 35% | +0 | **NOT PRICED YET** |
@@ -423,16 +439,16 @@ Updated 2026-12-31 15:39 PT. Status changes in the last 48h for star prop player
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Tee Higgins 10+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 6+ receptions | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 5+ receptions | over ↓ | 8% | 7% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 4+ receptions | over ↓ | 17% | 16% | -1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 4+ receptions | over ↓ | 17% | 15% | -2 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 3+ receptions | over ↓ | 33% | 31% | -2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 2+ receptions | over ↓ | 60% | 58% | -2 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 9+ receptions | over ↓ | 31% | 31% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 8+ receptions | over ↓ | 44% | 44% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 7+ receptions | over ↓ | 58% | 57% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 6+ receptions | over ↓ | 71% | 70% | -1 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 5+ receptions | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 4+ receptions | over ↓ | 91% | 91% | +0 | **NOT PRICED YET** |
-| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 14+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Mike Gesicki 2+ receptions | over ↓ | 60% | 56% | -4 | priced in |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 9+ receptions | over ↓ | 31% | 32% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 8+ receptions | over ↓ | 44% | 45% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 7+ receptions | over ↓ | 58% | 58% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 6+ receptions | over ↓ | 71% | 71% | +0 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 5+ receptions | over ↓ | 82% | 84% | +2 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 4+ receptions | over ↓ | 91% | 92% | +1 | **NOT PRICED YET** |
+| 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 14+ receptions | over ↓ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 13+ receptions | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 12+ receptions | over ↓ | 8% | 9% | +1 | **NOT PRICED YET** |
 | 12-31 05:39 | BAL @ CIN | Chase Brown (CIN, prop): Out → Active | Ja'Marr Chase 11+ receptions | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
