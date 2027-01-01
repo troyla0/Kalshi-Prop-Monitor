@@ -1534,3 +1534,9 @@ run_time_pt,league,game,start_pt,player,prop,from,to,implied_before,implied_now,
 2027-01-01 12:42,NBA,LAC @ TOR,2027-01-01 16:30,RJ Barrett,2+ threes,6h,3h,57.0,53.0,-4.0,50.5,Market moving toward model (edge shrinking),KXNBA3PT-27JAN01LACTOR-TORRBARRETT9-2
 2027-01-01 12:42,NBA,SA @ WSH,2027-01-01 14:00,Victor Wembanyama,4+ assists,3h,1h,38.0,42.0,4.0,37.0,Market moving away from model (edge growing),KXNBAAST-27JAN01SASWAS-SASVWEMBANYAMA1-4
 2027-01-01 12:42,NBA,ORL @ DET,2027-01-01 16:30,Desmond Bane,4+ rebounds,6h,3h,41.0,45.0,4.0,38.7,Market moving away from model (edge growing),KXNBAREB-27JAN01ORLDET-ORLDBANE3-4
+2027-01-01 15:38,NBA,LAC @ TOR,2027-01-01 16:30,RJ Barrett,6+ assists,3h,1h,38.0,31.0,-7.0,30.0,Market moving toward model (edge shrinking),KXNBAAST-27JAN01LACTOR-TORRBARRETT9-6
+2027-01-01 15:38,NBA,LAC @ TOR,2027-01-01 16:30,RJ Barrett,4+ assists,3h,1h,69.0,65.0,-4.0,66.3,Market moving toward model (edge shrinking),KXNBAAST-27JAN01LACTOR-TORRBARRETT9-4
+2027-01-01 15:38,NBA,PHI @ MIL,2027-01-01 17:00,Tyrese Maxey,4+ rebounds,3h,1h,41.0,46.0,5.0,46.7,Market moving toward model (edge shrinking),KXNBAREB-27JAN01PHIMIL-PHITMAXEY0-4
+2027-01-01 15:38,NBA,PHI @ MIL,2027-01-01 17:00,Tyrese Maxey,6+ assists,3h,1h,39.0,44.0,5.0,43.0,Market moving toward model (edge shrinking),KXNBAAST-27JAN01PHIMIL-PHITMAXEY0-6
+2027-01-01 15:38,NBA,PHI @ MIL,2027-01-01 17:00,Joel Embiid,6+ assists,3h,1h,17.0,21.0,4.0,24.7,Market moving toward model (edge shrinking),KXNBAAST-27JAN01PHIMIL-PHIJEMBIID21-6
+2027-01-01 15:38,NBA,PHI @ MIL,2027-01-01 17:00,Joel Embiid,4+ assists,3h,1h,45.0,52.0,7.0,53.5,Market moving toward model (edge shrinking),KXNBAAST-27JAN01PHIMIL-PHIJEMBIID21-4

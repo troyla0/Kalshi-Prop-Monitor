@@ -1,8 +1,14 @@
 # Line moves (last 48h)
-Updated 2027-01-01 14:39 PT.
+Updated 2027-01-01 15:38 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 01-01 15:38 | PHI @ MIL | Joel Embiid | 4+ assists | 3h → 1h | 45.0 → 52.0 | +7.0 | 53.5 | Market moving toward model (edge shrinking) |
+| 01-01 15:38 | PHI @ MIL | Joel Embiid | 6+ assists | 3h → 1h | 17.0 → 21.0 | +4.0 | 24.7 | Market moving toward model (edge shrinking) |
+| 01-01 15:38 | PHI @ MIL | Tyrese Maxey | 6+ assists | 3h → 1h | 39.0 → 44.0 | +5.0 | 43.0 | Market moving toward model (edge shrinking) |
+| 01-01 15:38 | PHI @ MIL | Tyrese Maxey | 4+ rebounds | 3h → 1h | 41.0 → 46.0 | +5.0 | 46.7 | Market moving toward model (edge shrinking) |
+| 01-01 15:38 | LAC @ TOR | RJ Barrett | 4+ assists | 3h → 1h | 69.0 → 65.0 | -4.0 | 66.3 | Market moving toward model (edge shrinking) |
+| 01-01 15:38 | LAC @ TOR | RJ Barrett | 6+ assists | 3h → 1h | 38.0 → 31.0 | -7.0 | 30.0 | Market moving toward model (edge shrinking) |
 | 01-01 12:42 | ORL @ DET | Desmond Bane | 4+ rebounds | 6h → 3h | 41.0 → 45.0 | +4.0 | 38.7 | Market moving away from model (edge growing) |
 | 01-01 12:42 | SA @ WSH | Victor Wembanyama | 4+ assists | 3h → 1h | 38.0 → 42.0 | +4.0 | 37.0 | Market moving away from model (edge growing) |
 | 01-01 12:42 | LAC @ TOR | RJ Barrett | 2+ threes | 6h → 3h | 57.0 → 53.0 | -4.0 | 50.5 | Market moving toward model (edge shrinking) |
@@ -125,8 +131,3 @@ Updated 2027-01-01 14:39 PT.
 | 12-31 01:26 | SA @ CHA | Victor Wembanyama | 20+ points | 12h → 6h | 88.0 → 99.0 | +11.0 | 92.8 | Market moving away from model (edge growing) |
 | 12-31 01:26 | SA @ CHA | Victor Wembanyama | 25+ points | 12h → 6h | 71.0 → 82.0 | +11.0 | 77.1 | Market moving toward model (edge shrinking) |
 | 12-31 01:26 | SA @ CHA | Victor Wembanyama | 30+ points | 12h → 6h | 47.0 → 68.0 | +21.0 | 45.0 | Market moving away from model (edge growing) |
-| 12-30 14:43 | NO @ DET | Zion Williamson | 6+ rebounds | 3h → 1h | 47.0 → 52.0 | +5.0 | 47.8 | Market moving away from model (edge growing) |
-| 12-30 14:43 | HOU @ GS | Alperen Sengun | 15+ points | 6h → 3h | 83.0 → 87.0 | +4.0 | 88.2 | Market moving toward model (edge shrinking) |
-| 12-30 14:43 | HOU @ GS | Alperen Sengun | 20+ points | 6h → 3h | 59.0 → 69.0 | +10.0 | 71.0 | Market moving toward model (edge shrinking) |
-| 12-30 14:43 | HOU @ GS | Alperen Sengun | 25+ points | 6h → 3h | 34.0 → 43.0 | +9.0 | 45.2 | Market moving toward model (edge shrinking) |
-| 12-30 14:43 | HOU @ GS | Alperen Sengun | 30+ points | 6h → 3h | 15.0 → 23.0 | +8.0 | 21.4 | Market moving toward model (edge shrinking) |
