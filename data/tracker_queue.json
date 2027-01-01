@@ -19691,7 +19691,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-31 18:00",
   "added": "2026-12-31T17:48:06.443667+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/31/2026",
    "NBA",
@@ -19709,8 +19709,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "20",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 31 6:00 PM PT). YES ask 90\u00a2 (implied 90%); model 91.2%; this side hit in 15 of last 15 games. Edge +1.2 pts. Sportsbooks agree: 90.7% no-vig across 3 books (+0.7 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.7 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only). Price at game time: 91\u00a2 (+1\u00a2 vs pick).",
    "INDOOR",
@@ -19720,7 +19720,10 @@
   "books": 3,
   "close_tries": 1,
   "close_c": 91,
-  "clv": 1
+  "clv": 1,
+  "settled": "2027-01-01T05:37:15.419110+00:00",
+  "actual_tries": 1,
+  "actual": 20.0
  },
  {
   "key": "KXNBA3PT-26DEC31NYKPHX-PHXDBOOKER15-1|YES",
@@ -19729,7 +19732,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-31 18:00",
   "added": "2026-12-31T17:48:06.443667+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/31/2026",
    "NBA",
@@ -19747,8 +19750,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "2",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 31 6:00 PM PT). YES ask 90\u00a2 (implied 90%); model 90.6%; this side hit in 15 of last 15 games. Edge +0.6 pts. Sportsbooks agree: 90.5% no-vig across 4 books (+0.5 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.5 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only). Price at game time: 91\u00a2 (+1\u00a2 vs pick).",
    "INDOOR",
@@ -19758,7 +19761,10 @@
   "books": 4,
   "close_tries": 1,
   "close_c": 91,
-  "clv": 1
+  "clv": 1,
+  "settled": "2027-01-01T05:37:15.419110+00:00",
+  "actual_tries": 1,
+  "actual": 2.0
  },
  {
   "key": "KXNBA3PT-26DEC31NYKPHX-NYKJBRUNSON11-1|YES",
@@ -19767,7 +19773,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-31 18:00",
   "added": "2026-12-31T17:48:06.443667+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/31/2026",
    "NBA",
@@ -19785,8 +19791,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "1",
    "",
    "Kalshi API monitor (SAFEST), 6h before start (game Dec 31 6:00 PM PT). YES ask 87\u00a2 (implied 87%); model 87.3%; this side hit in 15 of last 15 games. Edge +0.3 pts. Sportsbooks agree: 87.6% no-vig across 5 books (+0.6 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.6 pts vs price): 11 contracts, $9.57 + $0.09 fee, wins $1.34. Auto-added; not placed. Role: steady (tracked only). Price at game time: 89\u00a2 (+2\u00a2 vs pick).",
    "INDOOR",
@@ -19796,7 +19802,10 @@
   "books": 5,
   "close_tries": 1,
   "close_c": 89,
-  "clv": 2
+  "clv": 2,
+  "settled": "2027-01-01T05:37:15.419110+00:00",
+  "actual_tries": 1,
+  "actual": 1.0
  },
  {
   "key": "KXNBAPTS-26DEC31BKNSAC-BKNJRANDLE30-15|YES",
@@ -19846,7 +19855,7 @@
   "kind": "SAFEST",
   "start_pt": "2026-12-31 18:00",
   "added": "2027-01-01T01:06:30.177134+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "12/31/2026",
    "NBA",
@@ -19864,8 +19873,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "3",
    "",
    "Kalshi API monitor (SAFEST), 1h before start (game Dec 31 6:00 PM PT). YES ask 87\u00a2 (implied 87%); model 87.4%; this side hit in 14 of last 15 games. Edge +0.4 pts. Sportsbooks agree: 87.3% no-vig across 3 books (+0.3 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.3 pts vs price): 11 contracts, $9.57 + $0.09 fee, wins $1.34. Auto-added; not placed. Role: steady (tracked only). Price at game time: 87\u00a2 (+0\u00a2 vs pick).",
    "INDOOR",
@@ -19875,6 +19884,9 @@
   "books": 3,
   "close_tries": 1,
   "close_c": 87,
-  "clv": 0
+  "clv": 0,
+  "settled": "2027-01-01T05:37:15.419110+00:00",
+  "actual_tries": 1,
+  "actual": 3.0
  }
 ]
