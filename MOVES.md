@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2027-01-02 00:47 PT.
+Updated 2027-01-02 01:41 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -119,15 +119,3 @@ Updated 2027-01-02 00:47 PT.
 | 12-31 02:26 | CAR @ DET | Lucas Raymond | 1+ goals | 12h → 6h | 34.0 → 28.0 | -6.0 | 28.7 | Market moving toward model (edge shrinking) |
 | 12-31 02:26 | PIT @ OTT | Tim Stutzle | 1+ goals | 12h → 6h | 43.0 → 39.0 | -4.0 | 40.0 | Market moving toward model (edge shrinking) |
 | 12-31 02:26 | WSH @ CBJ | Luca Del Bel Belluz | 1+ goals | 12h → 6h | 25.0 → 20.0 | -5.0 | 23.7 | Market moving away from model (edge growing) |
-| 12-31 01:26 | SA @ CHA | Stephon Castle | 1+ threes | 12h → 6h | 83.0 → 87.0 | +4.0 | 86.4 | Market moving toward model (edge shrinking) |
-| 12-31 01:26 | SA @ CHA | Stephon Castle | 2+ rebounds | 12h → 6h | 92.0 → 99.0 | +7.0 | 92.3 | Market moving away from model (edge growing) |
-| 12-31 01:26 | SA @ CHA | Stephon Castle | 4+ rebounds | 12h → 6h | 65.0 → 80.0 | +15.0 | 70.1 | Market moving away from model (edge growing) |
-| 12-31 01:26 | SA @ CHA | Victor Wembanyama | 10+ rebounds | 12h → 6h | 67.0 → 81.0 | +14.0 | 76.3 | Market moving toward model (edge shrinking) |
-| 12-31 01:26 | SA @ CHA | Victor Wembanyama | 12+ rebounds | 12h → 6h | 45.0 → 50.0 | +5.0 | 47.5 | Market moving toward model (edge shrinking) |
-| 12-31 01:26 | SA @ CHA | Victor Wembanyama | 8+ rebounds | 12h → 6h | 85.0 → 89.0 | +4.0 | 87.8 | Market moving toward model (edge shrinking) |
-| 12-31 01:26 | SA @ CHA | Stephon Castle | 10+ points | 12h → 6h | 87.0 → 92.0 | +5.0 | 61.0 | Market moving away from model (edge growing) |
-| 12-31 01:26 | SA @ CHA | Stephon Castle | 15+ points | 12h → 6h | 62.0 → 78.0 | +16.0 | 50.8 | Market moving away from model (edge growing) |
-| 12-31 01:26 | SA @ CHA | Stephon Castle | 20+ points | 12h → 6h | 33.0 → 59.0 | +26.0 | 36.9 | Market moving away from model (edge growing) |
-| 12-31 01:26 | SA @ CHA | Victor Wembanyama | 20+ points | 12h → 6h | 88.0 → 99.0 | +11.0 | 92.8 | Market moving away from model (edge growing) |
-| 12-31 01:26 | SA @ CHA | Victor Wembanyama | 25+ points | 12h → 6h | 71.0 → 82.0 | +11.0 | 77.1 | Market moving toward model (edge shrinking) |
-| 12-31 01:26 | SA @ CHA | Victor Wembanyama | 30+ points | 12h → 6h | 47.0 → 68.0 | +21.0 | 45.0 | Market moving away from model (edge growing) |

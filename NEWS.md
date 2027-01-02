@@ -1,11 +1,23 @@
 # Injury news vs line moves
 
-Updated 2027-01-02 00:47 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2027-01-02 01:41 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 110+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 100+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 90+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 80+ receiving yards | over ↓ | 15% | 15% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 70+ receiving yards | over ↓ | 22% | 22% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 60+ receiving yards | over ↓ | 32% | 32% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 50+ receiving yards | over ↓ | 43% | 43% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 40+ receiving yards | over ↓ | 52% | 52% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 30+ receiving yards | over ↓ | 69% | 69% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 25+ receiving yards | over ↓ | 75% | 75% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 20+ receiving yards | over ↓ | 82% | 82% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 15+ receiving yards | over ↓ | 89% | 89% | +0 | just seen |
 | 01-01 16:58 | DAL @ HOU | Daniel Gafford (DAL, regular 13%): Day-To-Day → Out | Zaccharie Risacher 20+ points | over ↑ | 13% | 13% | +0 | game started |
 | 01-01 16:58 | DAL @ HOU | Daniel Gafford (DAL, regular 13%): Day-To-Day → Out | Zaccharie Risacher 15+ points | over ↑ | 36% | 36% | +0 | game started |
 | 01-01 16:58 | DAL @ HOU | Daniel Gafford (DAL, regular 13%): Day-To-Day → Out | Zaccharie Risacher 10+ points | over ↑ | 67% | 67% | +0 | game started |
