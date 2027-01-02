@@ -338631,7 +338631,10 @@
 "contracts":24,
 "stake":13.2,
 "fee":0.42,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-13.62,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338647,7 +338650,10 @@
 "contracts":14,
 "stake":3.78,
 "fee":0.2,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.98,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338663,7 +338669,10 @@
 "contracts":17,
 "stake":6.63,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.92,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338679,7 +338688,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.62,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338695,7 +338707,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338711,7 +338726,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338727,7 +338745,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338743,7 +338764,10 @@
 "contracts":17,
 "stake":6.63,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.92,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338759,7 +338783,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338775,7 +338802,10 @@
 "contracts":21,
 "stake":10.29,
 "fee":0.37,
-"status":"open"
+"status":"won",
+"payout":21.0,
+"pnl":10.34,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338791,7 +338821,10 @@
 "contracts":14,
 "stake":3.22,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.4,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338807,7 +338840,10 @@
 "contracts":23,
 "stake":12.19,
 "fee":0.41,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-12.6,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338823,7 +338859,10 @@
 "contracts":15,
 "stake":4.65,
 "fee":0.23,
-"status":"open"
+"status":"won",
+"payout":15.0,
+"pnl":10.12,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338839,7 +338878,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338855,7 +338897,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.62,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338871,7 +338916,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338887,7 +338935,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338903,7 +338954,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338919,7 +338973,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338935,7 +338992,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338951,7 +339011,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338967,7 +339030,10 @@
 "contracts":14,
 "stake":3.78,
 "fee":0.2,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.98,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338983,7 +339049,10 @@
 "contracts":14,
 "stake":3.78,
 "fee":0.2,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.98,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -338999,7 +339068,10 @@
 "contracts":27,
 "stake":16.2,
 "fee":0.46,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-16.66,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339015,7 +339087,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.69,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339031,7 +339106,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339047,7 +339125,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339063,7 +339144,10 @@
 "contracts":32,
 "stake":21.44,
 "fee":0.5,
-"status":"open"
+"status":"won",
+"payout":32.0,
+"pnl":10.06,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339079,7 +339163,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339095,7 +339182,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339111,7 +339201,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339127,7 +339220,10 @@
 "contracts":15,
 "stake":4.35,
 "fee":0.22,
-"status":"open"
+"status":"won",
+"payout":15.0,
+"pnl":10.43,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339143,7 +339239,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339159,7 +339258,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339175,7 +339277,10 @@
 "contracts":20,
 "stake":9.6,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.95,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339191,7 +339296,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339207,7 +339315,10 @@
 "contracts":14,
 "stake":3.36,
 "fee":0.18,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.54,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339223,7 +339334,10 @@
 "contracts":27,
 "stake":16.2,
 "fee":0.46,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-16.66,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339239,7 +339353,10 @@
 "contracts":17,
 "stake":6.46,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.75,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339255,7 +339372,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339271,7 +339391,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339287,7 +339410,10 @@
 "contracts":13,
 "stake":2.34,
 "fee":0.14,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.48,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339303,7 +339429,10 @@
 "contracts":14,
 "stake":3.5,
 "fee":0.19,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.69,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339319,7 +339448,10 @@
 "contracts":22,
 "stake":11.44,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.83,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339335,7 +339467,10 @@
 "contracts":15,
 "stake":4.65,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.88,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339351,7 +339486,10 @@
 "contracts":20,
 "stake":9.2,
 "fee":0.35,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-9.55,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339367,7 +339505,10 @@
 "contracts":17,
 "stake":6.46,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.75,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339383,7 +339524,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339399,7 +339543,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339415,7 +339562,10 @@
 "contracts":17,
 "stake":6.46,
 "fee":0.29,
-"status":"open"
+"status":"won",
+"payout":17.0,
+"pnl":10.25,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339431,7 +339581,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339447,7 +339600,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339463,7 +339619,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"won",
+"payout":18.0,
+"pnl":10.13,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339479,7 +339638,10 @@
 "contracts":17,
 "stake":6.12,
 "fee":0.28,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.4,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339495,7 +339657,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339511,7 +339676,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339527,7 +339695,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.73,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339543,7 +339714,10 @@
 "contracts":24,
 "stake":13.2,
 "fee":0.42,
-"status":"open"
+"status":"won",
+"payout":24.0,
+"pnl":10.38,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339559,7 +339733,10 @@
 "contracts":40,
 "stake":29.2,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":40.0,
+"pnl":10.24,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339575,7 +339752,10 @@
 "contracts":11,
 "stake":0.33,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.36,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339591,7 +339771,10 @@
 "contracts":28,
 "stake":17.36,
 "fee":0.47,
-"status":"open"
+"status":"won",
+"payout":28.0,
+"pnl":10.17,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339607,7 +339790,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339623,7 +339809,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339639,7 +339828,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339655,7 +339847,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339671,7 +339866,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339687,7 +339885,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339703,7 +339904,10 @@
 "contracts":12,
 "stake":1.44,
 "fee":0.09,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.53,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339719,7 +339923,10 @@
 "contracts":24,
 "stake":13.2,
 "fee":0.42,
-"status":"open"
+"status":"won",
+"payout":24.0,
+"pnl":10.38,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339735,7 +339942,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339751,7 +339961,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339767,7 +339980,10 @@
 "contracts":25,
 "stake":14.5,
 "fee":0.43,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-14.93,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339783,7 +339999,10 @@
 "contracts":27,
 "stake":16.2,
 "fee":0.46,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-16.66,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339799,7 +340018,10 @@
 "contracts":26,
 "stake":15.34,
 "fee":0.45,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-15.79,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339815,7 +340037,10 @@
 "contracts":18,
 "stake":7.2,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.51,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339831,7 +340056,10 @@
 "contracts":43,
 "stake":32.25,
 "fee":0.57,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-32.82,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339847,7 +340075,10 @@
 "contracts":15,
 "stake":4.5,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.73,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339863,7 +340094,10 @@
 "contracts":18,
 "stake":7.2,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.51,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339879,7 +340113,10 @@
 "contracts":13,
 "stake":2.73,
 "fee":0.16,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.89,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339895,7 +340132,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.25,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339911,7 +340151,10 @@
 "contracts":11,
 "stake":0.66,
 "fee":0.05,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.71,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339927,7 +340170,10 @@
 "contracts":14,
 "stake":3.08,
 "fee":0.17,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-3.25,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339943,7 +340189,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339959,7 +340208,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339975,7 +340227,10 @@
 "contracts":13,
 "stake":2.08,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.21,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -339991,7 +340246,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -340007,7 +340265,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.69,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -340023,7 +340284,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -340039,7 +340303,10 @@
 "contracts":18,
 "stake":7.2,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.51,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -340055,7 +340322,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -340071,7 +340341,10 @@
 "contracts":11,
 "stake":0.55,
 "fee":0.04,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.59,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -340087,7 +340360,10 @@
 "contracts":12,
 "stake":1.2,
 "fee":0.08,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.28,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -340103,7 +340379,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2027-01-02T00:58:19.637498+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -343623,6 +343902,550 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01DALHOU-HOUKDURANT7-2",
+"price":0.91,
+"contracts":119,
+"stake":108.29,
+"fee":0.69,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01DALHOU-HOUASENGUN28-6",
+"price":0.67,
+"contracts":32,
+"stake":21.44,
+"fee":0.5,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01DALHOU-HOUASENGUN28-1",
+"price":0.5,
+"contracts":21,
+"stake":10.5,
+"fee":0.37,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01DALHOU-HOUKDURANT7-8",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01DALHOU-HOUKDURANT7-1",
+"price":0.8,
+"contracts":54,
+"stake":43.2,
+"fee":0.61,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01DALHOU-HOUASENGUN28-25",
+"price":0.37,
+"contracts":17,
+"stake":6.29,
+"fee":0.28,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01DALHOU-HOUASENGUN28-8",
+"price":0.39,
+"contracts":17,
+"stake":6.63,
+"fee":0.29,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01DALHOU-HOUKDURANT7-15",
+"price":0.83,
+"contracts":63,
+"stake":52.29,
+"fee":0.63,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"10+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01DALHOU-HOUASENGUN28-10",
+"price":0.41,
+"contracts":18,
+"stake":7.38,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01DALHOU-HOUASENGUN28-20",
+"price":0.65,
+"contracts":30,
+"stake":19.5,
+"fee":0.48,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01DALHOU-HOUKDURANT7-4",
+"price":0.61,
+"contracts":27,
+"stake":16.47,
+"fee":0.45,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01DALHOU-HOUASENGUN28-4",
+"price":0.89,
+"contracts":98,
+"stake":87.22,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01DALHOU-HOUASENGUN28-15",
+"price":0.87,
+"contracts":82,
+"stake":71.34,
+"fee":0.65,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01DALHOU-HOUKDURANT7-8",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01DALHOU-HOUKDURANT7-6",
+"price":0.28,
+"contracts":15,
+"stake":4.2,
+"fee":0.22,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01DALHOU-HOUASENGUN28-2",
+"price":0.16,
+"contracts":13,
+"stake":2.08,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01DALHOU-HOUKDURANT7-20",
+"price":0.57,
+"contracts":25,
+"stake":14.25,
+"fee":0.43,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01DALHOU-HOUKDURANT7-2",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01DALHOU-HOUKDURANT7-6",
+"price":0.19,
+"contracts":13,
+"stake":2.47,
+"fee":0.15,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01DALHOU-HOUKDURANT7-25",
+"price":0.3,
+"contracts":15,
+"stake":4.5,
+"fee":0.23,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01DALHOU-HOUASENGUN28-8",
+"price":0.66,
+"contracts":31,
+"stake":20.46,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"10+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01DALHOU-HOUASENGUN28-10",
+"price":0.17,
+"contracts":13,
+"stake":2.21,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01DALHOU-HOUKDURANT7-5",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01DALHOU-HOUKDURANT7-4",
+"price":0.12,
+"contracts":12,
+"stake":1.44,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01DALHOU-HOUKDURANT7-3",
+"price":0.26,
+"contracts":14,
+"stake":3.64,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"14+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01DALHOU-HOUASENGUN28-14",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01DALHOU-HOUKDURANT7-4",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01DALHOU-HOUKDURANT7-30",
+"price":0.12,
+"contracts":12,
+"stake":1.44,
+"fee":0.09,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01DALHOU-HOUASENGUN28-3",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01DALHOU-HOUASENGUN28-30",
+"price":0.16,
+"contracts":13,
+"stake":2.08,
+"fee":0.13,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01DALHOU-HOUASENGUN28-4",
+"price":0.95,
+"contracts":215,
+"stake":204.25,
+"fee":0.72,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"12+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01DALHOU-HOUASENGUN28-12",
+"price":0.2,
+"contracts":13,
+"stake":2.6,
+"fee":0.15,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Kevin Durant",
+"prop":"2+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01DALHOU-HOUKDURANT7-2",
+"price":0.87,
+"contracts":82,
+"stake":71.34,
+"fee":0.65,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T00:58:19.637498+00:00",
+"start_pt":"2027-01-01 17:30",
+"league":"NBA",
+"game":"DAL @ HOU",
+"player":"Alperen Sengun",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01DALHOU-HOUASENGUN28-6",
+"price":0.85,
+"contracts":71,
+"stake":60.35,
+"fee":0.64,
 "status":"open"
 }
 ]
