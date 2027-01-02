@@ -1,6 +1,6 @@
 # Injury news vs line moves
 
-Updated 2027-01-01 22:56 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2027-01-01 23:55 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
@@ -1380,6 +1380,3 @@ Updated 2027-01-01 22:56 PT. Status changes in the last 48h for star prop player
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 3+ threes | over ↑ | 21% | 17% | -4 | game started |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 2+ threes | over ↑ | 44% | 39% | -5 | game started |
 | 12-31 00:30 | LAC @ CLE | Darius Garland (LAC, prop): Day-To-Day → Out | Aaron Gordon 1+ threes | over ↑ | 76% | 71% | -5 | game started |
-| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 3+ goals | over ↓ | 2% | 2% | +0 | game started |
-| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 2+ goals | over ↓ | 9% | 8% | -1 | game started |
-| 12-30 23:10 | MTL @ TB | Jake Guentzel (TB, prop): Active → Day-To-Day | Jake Guentzel 1+ goals | over ↓ | 41% | 36% | -5 | game started |
