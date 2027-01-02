@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2027-01-02 02:39 PT.
+Updated 2027-01-02 03:37 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -107,9 +107,3 @@ Updated 2027-01-02 02:39 PT.
 | 12-31 04:21 | DEN @ MIN | Nikola Jokić | 3+ threes | 12h → 6h | 29.0 → 25.0 | -4.0 | 20.4 | Market moving toward model (edge shrinking) |
 | 12-31 04:21 | DEN @ MIN | Rudy Gobert | 10+ points | 12h → 6h | 79.0 → 70.0 | -9.0 | 70.9 | Market moving toward model (edge shrinking) |
 | 12-31 04:21 | DEN @ MIN | Jamal Murray | 20+ points | 12h → 6h | 84.0 → 78.0 | -6.0 | 73.1 | Market moving toward model (edge shrinking) |
-| 12-31 03:23 | STL @ VGK | Mitch Marner | 1+ assists | 12h → 6h | 61.0 → 57.0 | -4.0 | 59.2 | Market moving away from model (edge growing) |
-| 12-31 03:23 | LAC @ CLE | Donovan Mitchell | 1+ threes | 12h → 6h | 97.0 → 93.0 | -4.0 | 92.8 | Market moving toward model (edge shrinking) |
-| 12-31 03:23 | LAC @ CLE | Donovan Mitchell | 2+ threes | 12h → 6h | 81.0 → 76.0 | -5.0 | 77.3 | Market moving toward model (edge shrinking) |
-| 12-31 03:23 | LAC @ CLE | James Harden | 1+ threes | 12h → 6h | 97.0 → 93.0 | -4.0 | 93.9 | Market moving toward model (edge shrinking) |
-| 12-31 03:23 | LAC @ CLE | James Harden | 2+ threes | 12h → 6h | 79.0 → 75.0 | -4.0 | 79.7 | Market moving away from model (edge growing) |
-| 12-31 03:23 | ORL @ IND | Ivica Zubac | 2+ assists | 12h → 6h | 63.0 → 59.0 | -4.0 | 58.2 | Market moving toward model (edge shrinking) |
