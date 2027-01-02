@@ -1,23 +1,108 @@
 # Injury news vs line moves
 
-Updated 2027-01-02 01:41 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2027-01-02 02:39 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 110+ receiving yards | over ↓ | 6% | 6% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 100+ receiving yards | over ↓ | 7% | 7% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 90+ receiving yards | over ↓ | 10% | 10% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 80+ receiving yards | over ↓ | 15% | 15% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 70+ receiving yards | over ↓ | 22% | 22% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 60+ receiving yards | over ↓ | 32% | 32% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 50+ receiving yards | over ↓ | 43% | 43% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 40+ receiving yards | over ↓ | 52% | 52% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 30+ receiving yards | over ↓ | 69% | 69% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 25+ receiving yards | over ↓ | 75% | 75% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 20+ receiving yards | over ↓ | 82% | 82% | +0 | just seen |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 15+ receiving yards | over ↓ | 89% | 89% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 25+ points | over ↑ | 12% | 12% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 20+ points | over ↑ | 33% | 33% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 15+ points | over ↑ | 60% | 60% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 10+ points | over ↑ | 86% | 86% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 25+ points | over ↓ | 9% | 9% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 20+ points | over ↓ | 24% | 24% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 15+ points | over ↓ | 50% | 50% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 10+ points | over ↓ | 80% | 80% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 30+ points | over ↓ | 11% | 11% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 25+ points | over ↓ | 27% | 27% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 20+ points | over ↓ | 53% | 53% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 15+ points | over ↓ | 79% | 79% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 5+ points | over ↓ | 86% | 86% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 20+ points | over ↓ | 7% | 7% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 15+ points | over ↓ | 20% | 20% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 10+ points | over ↓ | 53% | 53% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 35+ points | over ↓ | 15% | 15% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 30+ points | over ↓ | 31% | 31% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 25+ points | over ↓ | 57% | 57% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 20+ points | over ↓ | 78% | 78% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 8+ rebounds | over ↓ | 4% | 4% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 8+ rebounds | over ↑ | 19% | 19% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 6+ rebounds | over ↑ | 43% | 43% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 4+ rebounds | over ↑ | 74% | 74% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 2+ rebounds | over ↑ | 96% | 96% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 8+ rebounds | over ↓ | 7% | 7% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 6+ rebounds | over ↓ | 19% | 19% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ rebounds | over ↓ | 50% | 50% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ rebounds | over ↓ | 86% | 86% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 18+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 16+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 14+ rebounds | over ↓ | 46% | 46% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 12+ rebounds | over ↓ | 65% | 65% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 10+ rebounds | over ↓ | 81% | 81% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 8+ rebounds | over ↓ | 42% | 42% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 6+ rebounds | over ↓ | 69% | 69% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 4+ rebounds | over ↓ | 89% | 89% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 12+ rebounds | over ↓ | 10% | 10% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 10+ rebounds | over ↓ | 23% | 23% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 6+ rebounds | over ↓ | 12% | 12% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ rebounds | over ↓ | 39% | 39% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ rebounds | over ↓ | 80% | 80% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 6+ assists | over ↑ | 5% | 5% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 4+ assists | over ↑ | 19% | 19% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 2+ assists | over ↑ | 61% | 61% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 6+ assists | over ↓ | 14% | 14% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ assists | over ↓ | 43% | 43% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ assists | over ↓ | 82% | 82% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 8+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 6+ assists | over ↓ | 23% | 23% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 4+ assists | over ↓ | 55% | 55% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 2+ assists | over ↓ | 88% | 88% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 8+ assists | over ↓ | 20% | 20% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 6+ assists | over ↓ | 46% | 46% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 4+ assists | over ↓ | 76% | 76% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 2+ assists | over ↓ | 95% | 95% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 8+ assists | over ↓ | 32% | 32% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 6+ assists | over ↓ | 61% | 61% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ assists | over ↓ | 86% | 86% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 10+ assists | over ↓ | 13% | 13% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 5+ threes | over ↑ | 12% | 12% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 4+ threes | over ↑ | 23% | 23% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 3+ threes | over ↑ | 44% | 44% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 2+ threes | over ↑ | 69% | 69% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 1+ threes | over ↑ | 90% | 90% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 5+ threes | over ↓ | 12% | 12% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ threes | over ↓ | 25% | 25% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 3+ threes | over ↓ | 45% | 45% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ threes | over ↓ | 70% | 70% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 1+ threes | over ↓ | 90% | 90% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 4+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 3+ threes | over ↓ | 22% | 22% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 2+ threes | over ↓ | 48% | 48% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 1+ threes | over ↓ | 78% | 78% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 4+ threes | over ↓ | 13% | 13% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 3+ threes | over ↓ | 28% | 28% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 2+ threes | over ↓ | 53% | 53% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 1+ threes | over ↓ | 81% | 81% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 5+ threes | over ↓ | 9% | 9% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ threes | over ↓ | 20% | 20% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 3+ threes | over ↓ | 38% | 38% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ threes | over ↓ | 64% | 64% | +0 | just seen |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 1+ threes | over ↓ | 88% | 88% | +0 | just seen |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 110+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 100+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 90+ receiving yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 80+ receiving yards | over ↓ | 15% | 15% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 70+ receiving yards | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 60+ receiving yards | over ↓ | 32% | 32% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 50+ receiving yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 40+ receiving yards | over ↓ | 52% | 52% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 30+ receiving yards | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 25+ receiving yards | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 20+ receiving yards | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 15+ receiving yards | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
 | 01-01 16:58 | DAL @ HOU | Daniel Gafford (DAL, regular 13%): Day-To-Day → Out | Zaccharie Risacher 20+ points | over ↑ | 13% | 13% | +0 | game started |
 | 01-01 16:58 | DAL @ HOU | Daniel Gafford (DAL, regular 13%): Day-To-Day → Out | Zaccharie Risacher 15+ points | over ↑ | 36% | 36% | +0 | game started |
 | 01-01 16:58 | DAL @ HOU | Daniel Gafford (DAL, regular 13%): Day-To-Day → Out | Zaccharie Risacher 10+ points | over ↑ | 67% | 67% | +0 | game started |

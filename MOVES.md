@@ -1,5 +1,5 @@
 # Line moves (last 48h)
-Updated 2027-01-02 01:41 PT.
+Updated 2027-01-02 02:39 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
@@ -113,9 +113,3 @@ Updated 2027-01-02 01:41 PT.
 | 12-31 03:23 | LAC @ CLE | James Harden | 1+ threes | 12h → 6h | 97.0 → 93.0 | -4.0 | 93.9 | Market moving toward model (edge shrinking) |
 | 12-31 03:23 | LAC @ CLE | James Harden | 2+ threes | 12h → 6h | 79.0 → 75.0 | -4.0 | 79.7 | Market moving away from model (edge growing) |
 | 12-31 03:23 | ORL @ IND | Ivica Zubac | 2+ assists | 12h → 6h | 63.0 → 59.0 | -4.0 | 58.2 | Market moving toward model (edge shrinking) |
-| 12-31 02:26 | CAR @ DET | Andrei Svechnikov | 1+ goals | 12h → 6h | 37.0 → 33.0 | -4.0 | 32.7 | Market moving toward model (edge shrinking) |
-| 12-31 02:26 | CAR @ DET | Nikolaj Ehlers | 1+ goals | 12h → 6h | 29.0 → 25.0 | -4.0 | 23.8 | Market moving toward model (edge shrinking) |
-| 12-31 02:26 | CAR @ DET | Alex DeBrincat | 1+ goals | 12h → 6h | 37.0 → 32.0 | -5.0 | 32.3 | Market moving toward model (edge shrinking) |
-| 12-31 02:26 | CAR @ DET | Lucas Raymond | 1+ goals | 12h → 6h | 34.0 → 28.0 | -6.0 | 28.7 | Market moving toward model (edge shrinking) |
-| 12-31 02:26 | PIT @ OTT | Tim Stutzle | 1+ goals | 12h → 6h | 43.0 → 39.0 | -4.0 | 40.0 | Market moving toward model (edge shrinking) |
-| 12-31 02:26 | WSH @ CBJ | Luca Del Bel Belluz | 1+ goals | 12h → 6h | 25.0 → 20.0 | -5.0 | 23.7 | Market moving away from model (edge growing) |
