@@ -1,37 +1,189 @@
 # Injury news vs line moves
 
-Updated 2027-01-02 04:12 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
+Updated 2027-01-02 05:26 PT. Status changes in the last 48h for star prop players and their teams' regulars, with how far the Kalshi line has moved since the news was first seen.
 
 **NOT PRICED YET** = 30+ min after the news, the line moved less than 3 points the expected way. These have not been backtested (no historical injury timestamps). Judge them on their live record.
 
 | Seen (PT) | Game | News | Prop affected | Expected | Kalshi at news | Now | Move | Read |
 |---|---|---|---|---|---|---|---|---|
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 30+ points | over ↓ | 14% | 14% | +0 | just seen |
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 25+ points | over ↓ | 32% | 32% | +0 | just seen |
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 20+ points | over ↓ | 59% | 59% | +0 | just seen |
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 15+ points | over ↓ | 83% | 83% | +0 | just seen |
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 8+ rebounds | over ↓ | 23% | 23% | +0 | just seen |
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 6+ rebounds | over ↓ | 47% | 47% | +0 | just seen |
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 4+ rebounds | over ↓ | 77% | 77% | +0 | just seen |
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 2+ rebounds | over ↓ | 95% | 95% | +0 | just seen |
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 6+ assists | over ↓ | 12% | 12% | +0 | just seen |
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 4+ assists | over ↓ | 36% | 36% | +0 | just seen |
-| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 2+ assists | over ↓ | 80% | 80% | +0 | just seen |
-| 01-02 04:12 | TOR @ SJ | Jake McCabe (TOR, prop): Active → Day-To-Day | Jake McCabe 1+ goals | over ↓ | 5% | 5% | +0 | just seen |
-| 01-02 04:12 | BUF @ TB | Jack Quinn (BUF, prop): Active → Day-To-Day | Jack Quinn 3+ goals | over ↓ | 2% | 2% | +0 | just seen |
-| 01-02 04:12 | BUF @ TB | Jack Quinn (BUF, prop): Active → Day-To-Day | Jack Quinn 2+ goals | over ↓ | 6% | 6% | +0 | just seen |
-| 01-02 04:12 | BUF @ TB | Jack Quinn (BUF, prop): Active → Day-To-Day | Jack Quinn 1+ goals | over ↓ | 33% | 33% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 25+ points | over ↓ | 10% | 10% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 20+ points | over ↓ | 21% | 21% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 15+ points | over ↓ | 46% | 46% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 10+ points | over ↓ | 75% | 75% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 20+ points | over ↓ | 14% | 14% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 15+ points | over ↓ | 35% | 35% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 10+ points | over ↓ | 69% | 69% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 40+ points | over ↑ | 11% | 11% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 35+ points | over ↑ | 27% | 27% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 30+ points | over ↑ | 46% | 46% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 25+ points | over ↑ | 70% | 70% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 20+ points | over ↑ | 87% | 87% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 8+ rebounds | over ↓ | 19% | 19% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 6+ rebounds | over ↓ | 40% | 40% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 4+ rebounds | over ↓ | 73% | 73% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 2+ rebounds | over ↓ | 94% | 94% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 12+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 10+ rebounds | over ↓ | 30% | 30% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 8+ rebounds | over ↓ | 49% | 49% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 6+ rebounds | over ↓ | 73% | 73% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 4+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 8+ rebounds | over ↑ | 43% | 43% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 6+ rebounds | over ↑ | 71% | 71% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 4+ rebounds | over ↑ | 90% | 90% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 10+ rebounds | over ↑ | 21% | 21% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 8+ assists | over ↑ | 62% | 62% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 6+ assists | over ↑ | 84% | 84% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 4+ assists | over ↑ | 96% | 96% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 12+ assists | over ↑ | 18% | 18% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 10+ assists | over ↑ | 37% | 37% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 5+ threes | over ↓ | 6% | 6% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 4+ threes | over ↓ | 11% | 11% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 3+ threes | over ↓ | 27% | 27% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 2+ threes | over ↓ | 47% | 47% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Zaccharie Risacher 1+ threes | over ↓ | 78% | 78% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 4+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 3+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 2+ threes | over ↓ | 11% | 11% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Morez Johnson Jr. 1+ threes | over ↓ | 38% | 38% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 5+ threes | over ↑ | 6% | 6% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 4+ threes | over ↑ | 13% | 13% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 3+ threes | over ↑ | 28% | 28% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 2+ threes | over ↑ | 50% | 50% | +0 | just seen |
+| 01-02 05:26 | DAL @ ATL | Cooper Flagg (DAL, prop): Out → Day-To-Day | Cooper Flagg 1+ threes | over ↑ | 81% | 81% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 45+ points | over ↓ | 14% | 14% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 20+ points | over ↑ | 9% | 9% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 15+ points | over ↑ | 30% | 30% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 10+ points | over ↑ | 68% | 68% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 20+ points | over ↓ | 10% | 10% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 15+ points | over ↓ | 29% | 29% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 10+ points | over ↓ | 61% | 61% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 5+ points | over ↓ | 56% | 56% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 15+ points | over ↓ | 4% | 4% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 10+ points | over ↓ | 18% | 18% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 40+ points | over ↓ | 32% | 32% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 35+ points | over ↓ | 51% | 51% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 30+ points | over ↓ | 72% | 72% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 25+ points | over ↓ | 88% | 88% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 5+ points | over ↓ | 74% | 74% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 15+ points | over ↓ | 10% | 10% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 10+ points | over ↓ | 35% | 35% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 35+ points | over ↓ | 11% | 11% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 30+ points | over ↓ | 26% | 26% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 25+ points | over ↓ | 49% | 49% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 20+ points | over ↓ | 74% | 74% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 15+ points | over ↓ | 91% | 91% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 8+ rebounds | over ↑ | 84% | 84% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 16+ rebounds | over ↑ | 14% | 14% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 14+ rebounds | over ↑ | 28% | 28% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 12+ rebounds | over ↑ | 45% | 45% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 10+ rebounds | over ↑ | 67% | 67% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 6+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 4+ rebounds | over ↓ | 37% | 37% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 2+ rebounds | over ↓ | 78% | 78% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 6+ rebounds | over ↓ | 8% | 8% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 4+ rebounds | over ↓ | 28% | 28% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 2+ rebounds | over ↓ | 71% | 71% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 8+ rebounds | over ↓ | 36% | 36% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 6+ rebounds | over ↓ | 65% | 65% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 4+ rebounds | over ↓ | 88% | 88% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 10+ rebounds | over ↓ | 16% | 16% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 8+ rebounds | over ↓ | 11% | 11% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 6+ rebounds | over ↓ | 29% | 29% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 4+ rebounds | over ↓ | 61% | 61% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 2+ rebounds | over ↓ | 91% | 91% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 8+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 6+ rebounds | over ↓ | 26% | 26% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 4+ rebounds | over ↓ | 61% | 61% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 2+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 6+ assists | over ↑ | 3% | 3% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 4+ assists | over ↑ | 15% | 15% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Walker Kessler 2+ assists | over ↑ | 55% | 55% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 6+ assists | over ↓ | 7% | 7% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 4+ assists | over ↓ | 28% | 28% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 2+ assists | over ↓ | 72% | 72% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 4+ assists | over ↓ | 5% | 5% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 2+ assists | over ↓ | 36% | 36% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 8+ assists | over ↓ | 52% | 52% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 6+ assists | over ↓ | 77% | 77% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 4+ assists | over ↓ | 94% | 94% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 12+ assists | over ↓ | 11% | 11% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 10+ assists | over ↓ | 27% | 27% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 6+ assists | over ↓ | 2% | 2% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 4+ assists | over ↓ | 12% | 12% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 2+ assists | over ↓ | 52% | 52% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 8+ assists | over ↓ | 22% | 22% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 6+ assists | over ↓ | 51% | 51% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 4+ assists | over ↓ | 79% | 79% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 2+ assists | over ↓ | 98% | 98% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 5+ threes | over ↓ | 4% | 4% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 4+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 3+ threes | over ↓ | 23% | 23% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 2+ threes | over ↓ | 48% | 48% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Quentin Grimes 1+ threes | over ↓ | 78% | 78% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 5+ threes | over ↓ | 2% | 2% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 4+ threes | over ↓ | 5% | 5% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 3+ threes | over ↓ | 13% | 13% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 2+ threes | over ↓ | 33% | 33% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Matisse Thybulle 1+ threes | over ↓ | 68% | 68% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 7+ threes | over ↓ | 16% | 16% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 6+ threes | over ↓ | 30% | 30% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 5+ threes | over ↓ | 45% | 45% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 4+ threes | over ↓ | 64% | 64% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Luka Dončić 3+ threes | over ↓ | 81% | 81% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 4+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 3+ threes | over ↓ | 10% | 10% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 2+ threes | over ↓ | 27% | 27% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Jake LaRavia 1+ threes | over ↓ | 61% | 61% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 5+ threes | over ↓ | 9% | 9% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 4+ threes | over ↓ | 21% | 21% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 3+ threes | over ↓ | 39% | 39% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 2+ threes | over ↓ | 65% | 65% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Walker Kessler (LAL, prop): Out → Day-To-Day | Austin Reaves 1+ threes | over ↓ | 88% | 88% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 20+ points | over ↓ | 10% | 10% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 15+ points | over ↓ | 30% | 30% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 10+ points | over ↓ | 63% | 63% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 12+ rebounds | over ↓ | 9% | 9% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 8+ rebounds | over ↓ | 41% | 41% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 6+ rebounds | over ↓ | 69% | 69% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 4+ rebounds | over ↓ | 90% | 90% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 10+ rebounds | over ↓ | 22% | 22% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 8+ assists | over ↓ | 62% | 62% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 6+ assists | over ↓ | 84% | 84% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 4+ assists | over ↓ | 96% | 96% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 12+ assists | over ↓ | 17% | 17% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 10+ assists | over ↓ | 35% | 35% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 5+ threes | over ↓ | 3% | 3% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 4+ threes | over ↓ | 7% | 7% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 3+ threes | over ↓ | 18% | 18% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 2+ threes | over ↓ | 41% | 41% | +0 | just seen |
+| 01-02 05:26 | LAL @ CHI | Josh Giddey (CHI, prop): Active → Day-To-Day | Josh Giddey 1+ threes | over ↓ | 75% | 75% | +0 | just seen |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 30+ points | over ↓ | 14% | 13% | -1 | **NOT PRICED YET** |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 25+ points | over ↓ | 32% | 31% | -1 | **NOT PRICED YET** |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 20+ points | over ↓ | 59% | 58% | -1 | **NOT PRICED YET** |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 15+ points | over ↓ | 83% | 83% | +0 | **NOT PRICED YET** |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 8+ rebounds | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 6+ rebounds | over ↓ | 47% | 45% | -2 | **NOT PRICED YET** |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 4+ rebounds | over ↓ | 77% | 75% | -2 | **NOT PRICED YET** |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 2+ rebounds | over ↓ | 95% | 95% | +0 | **NOT PRICED YET** |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 6+ assists | over ↓ | 12% | 11% | -1 | **NOT PRICED YET** |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 4+ assists | over ↓ | 36% | 36% | +0 | **NOT PRICED YET** |
+| 01-02 04:12 | MIA @ NO | Zion Williamson (NO, prop): Active → Day-To-Day | Zion Williamson 2+ assists | over ↓ | 80% | 78% | -2 | **NOT PRICED YET** |
+| 01-02 04:12 | TOR @ SJ | Jake McCabe (TOR, prop): Active → Day-To-Day | Jake McCabe 1+ goals | over ↓ | 5% | 5% | +0 | **NOT PRICED YET** |
+| 01-02 04:12 | BUF @ TB | Jack Quinn (BUF, prop): Active → Day-To-Day | Jack Quinn 3+ goals | over ↓ | 2% | 2% | +0 | **NOT PRICED YET** |
+| 01-02 04:12 | BUF @ TB | Jack Quinn (BUF, prop): Active → Day-To-Day | Jack Quinn 2+ goals | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
+| 01-02 04:12 | BUF @ TB | Jack Quinn (BUF, prop): Active → Day-To-Day | Jack Quinn 1+ goals | over ↓ | 33% | 30% | -3 | priced in |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 25+ points | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 20+ points | over ↑ | 33% | 33% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 15+ points | over ↑ | 60% | 61% | +1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 20+ points | over ↑ | 33% | 32% | -1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 15+ points | over ↑ | 60% | 60% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 10+ points | over ↑ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 25+ points | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 20+ points | over ↓ | 24% | 23% | -1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 20+ points | over ↓ | 24% | 24% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 15+ points | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 10+ points | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 30+ points | over ↓ | 11% | 11% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 25+ points | over ↓ | 27% | 27% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 20+ points | over ↓ | 53% | 56% | +3 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 20+ points | over ↓ | 53% | 57% | +4 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 15+ points | over ↓ | 79% | 79% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 5+ points | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 20+ points | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
@@ -43,10 +195,10 @@ Updated 2027-01-02 04:12 PT. Status changes in the last 48h for star prop player
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 20+ points | over ↓ | 78% | 79% | +1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 8+ rebounds | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 8+ rebounds | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 6+ rebounds | over ↑ | 43% | 41% | -2 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 6+ rebounds | over ↑ | 43% | 43% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 4+ rebounds | over ↑ | 74% | 74% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 2+ rebounds | over ↑ | 96% | 96% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 8+ rebounds | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 8+ rebounds | over ↓ | 7% | 6% | -1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 6+ rebounds | over ↓ | 19% | 19% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ rebounds | over ↓ | 50% | 50% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ rebounds | over ↓ | 86% | 86% | +0 | **NOT PRICED YET** |
@@ -56,56 +208,56 @@ Updated 2027-01-02 04:12 PT. Status changes in the last 48h for star prop player
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 12+ rebounds | over ↓ | 65% | 66% | +1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 10+ rebounds | over ↓ | 81% | 82% | +1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 8+ rebounds | over ↓ | 42% | 42% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 6+ rebounds | over ↓ | 69% | 68% | -1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 6+ rebounds | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 4+ rebounds | over ↓ | 89% | 89% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 12+ rebounds | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 10+ rebounds | over ↓ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 6+ rebounds | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ rebounds | over ↓ | 39% | 39% | +0 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ rebounds | over ↓ | 39% | 38% | -1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ rebounds | over ↓ | 80% | 80% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 6+ assists | over ↑ | 5% | 4% | -1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 4+ assists | over ↑ | 19% | 19% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 2+ assists | over ↑ | 61% | 62% | +1 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 6+ assists | over ↓ | 14% | 15% | +1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 6+ assists | over ↓ | 14% | 14% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ assists | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ assists | over ↓ | 82% | 82% | +0 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ assists | over ↓ | 82% | 83% | +1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 8+ assists | over ↓ | 7% | 8% | +1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 6+ assists | over ↓ | 23% | 22% | -1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 4+ assists | over ↓ | 55% | 55% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 2+ assists | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 8+ assists | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 6+ assists | over ↓ | 46% | 46% | +0 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 6+ assists | over ↓ | 46% | 45% | -1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 4+ assists | over ↓ | 76% | 76% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 2+ assists | over ↓ | 95% | 96% | +1 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 8+ assists | over ↓ | 32% | 33% | +1 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 6+ assists | over ↓ | 61% | 62% | +1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 8+ assists | over ↓ | 32% | 36% | +4 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 6+ assists | over ↓ | 61% | 64% | +3 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ assists | over ↓ | 86% | 87% | +1 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 10+ assists | over ↓ | 13% | 14% | +1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 10+ assists | over ↓ | 13% | 15% | +2 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 5+ threes | over ↑ | 12% | 12% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 4+ threes | over ↑ | 23% | 23% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 3+ threes | over ↑ | 44% | 44% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 2+ threes | over ↑ | 69% | 69% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | OG Anunoby 1+ threes | over ↑ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 5+ threes | over ↓ | 12% | 12% | +0 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 5+ threes | over ↓ | 12% | 13% | +1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 4+ threes | over ↓ | 25% | 26% | +1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 3+ threes | over ↓ | 45% | 46% | +1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 2+ threes | over ↓ | 70% | 70% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Mikal Bridges 1+ threes | over ↓ | 90% | 90% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 5+ threes | over ↓ | 4% | 4% | +0 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 5+ threes | over ↓ | 4% | 5% | +1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 4+ threes | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 3+ threes | over ↓ | 22% | 22% | +0 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 3+ threes | over ↓ | 22% | 23% | +1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 2+ threes | over ↓ | 48% | 48% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Karl-Anthony Towns 1+ threes | over ↓ | 78% | 78% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 5+ threes | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 4+ threes | over ↓ | 13% | 13% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 3+ threes | over ↓ | 28% | 29% | +1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 5+ threes | over ↓ | 6% | 5% | -1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 4+ threes | over ↓ | 13% | 12% | -1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 3+ threes | over ↓ | 28% | 27% | -1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 2+ threes | over ↓ | 53% | 53% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Josh Hart 1+ threes | over ↓ | 81% | 81% | +0 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 5+ threes | over ↓ | 9% | 9% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ threes | over ↓ | 20% | 20% | +0 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 4+ threes | over ↓ | 20% | 19% | -1 | **NOT PRICED YET** |
 | 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 3+ threes | over ↓ | 38% | 38% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ threes | over ↓ | 64% | 64% | +0 | **NOT PRICED YET** |
-| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 1+ threes | over ↓ | 88% | 87% | -1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 2+ threes | over ↓ | 64% | 63% | -1 | **NOT PRICED YET** |
+| 01-02 02:39 | NY @ DEN | OG Anunoby (NY, prop): Out → Day-To-Day | Jalen Brunson 1+ threes | over ↓ | 88% | 88% | +0 | **NOT PRICED YET** |
 | 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 110+ receiving yards | over ↓ | 6% | 6% | +0 | **NOT PRICED YET** |
 | 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 100+ receiving yards | over ↓ | 7% | 7% | +0 | **NOT PRICED YET** |
 | 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 90+ receiving yards | over ↓ | 10% | 10% | +0 | **NOT PRICED YET** |
@@ -115,7 +267,7 @@ Updated 2027-01-02 04:12 PT. Status changes in the last 48h for star prop player
 | 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 50+ receiving yards | over ↓ | 43% | 43% | +0 | **NOT PRICED YET** |
 | 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 40+ receiving yards | over ↓ | 52% | 53% | +1 | **NOT PRICED YET** |
 | 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 30+ receiving yards | over ↓ | 69% | 69% | +0 | **NOT PRICED YET** |
-| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 25+ receiving yards | over ↓ | 75% | 75% | +0 | **NOT PRICED YET** |
+| 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 25+ receiving yards | over ↓ | 75% | 74% | -1 | **NOT PRICED YET** |
 | 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 20+ receiving yards | over ↓ | 82% | 80% | -2 | **NOT PRICED YET** |
 | 01-02 01:41 | WSH @ JAX | Stefon Diggs (WSH, prop): Active → Questionable | Stefon Diggs 15+ receiving yards | over ↓ | 89% | 88% | -1 | **NOT PRICED YET** |
 | 01-01 16:58 | DAL @ HOU | Daniel Gafford (DAL, regular 13%): Day-To-Day → Out | Zaccharie Risacher 20+ points | over ↑ | 13% | 13% | +0 | game started |

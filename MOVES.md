@@ -1,8 +1,10 @@
 # Line moves (last 48h)
-Updated 2027-01-02 04:12 PT.
+Updated 2027-01-02 05:26 PT.
 
 | When (PT) | Game | Player | Prop | From → to | Implied % | Move | Model now | Read |
 |---|---|---|---|---|---|---|---|---|
+| 01-02 05:26 | NY @ DEN | Jalen Brunson | 8+ assists | 12h → 6h | 32.0 → 36.0 | +4.0 | 31.8 | Market moving away from model (edge growing) |
+| 01-02 05:26 | NY @ DEN | Karl-Anthony Towns | 20+ points | 12h → 6h | 53.0 → 57.0 | +4.0 | 58.9 | Market moving toward model (edge shrinking) |
 | 01-01 15:38 | PHI @ MIL | Joel Embiid | 4+ assists | 3h → 1h | 45.0 → 52.0 | +7.0 | 53.5 | Market moving toward model (edge shrinking) |
 | 01-01 15:38 | PHI @ MIL | Joel Embiid | 6+ assists | 3h → 1h | 17.0 → 21.0 | +4.0 | 24.7 | Market moving toward model (edge shrinking) |
 | 01-01 15:38 | PHI @ MIL | Tyrese Maxey | 6+ assists | 3h → 1h | 39.0 → 44.0 | +5.0 | 43.0 | Market moving toward model (edge shrinking) |
@@ -103,7 +105,3 @@ Updated 2027-01-02 04:12 PT.
 | 12-31 05:39 | SA @ CHA | Victor Wembanyama | 20+ points | 6h → 3h | 99.0 → 86.0 | -13.0 | 88.4 | Market moving toward model (edge shrinking) |
 | 12-31 05:39 | SA @ CHA | Victor Wembanyama | 25+ points | 6h → 3h | 82.0 → 70.0 | -12.0 | 73.1 | Market moving toward model (edge shrinking) |
 | 12-31 05:39 | SA @ CHA | Victor Wembanyama | 30+ points | 6h → 3h | 68.0 → 45.0 | -23.0 | 49.0 | Market moving toward model (edge shrinking) |
-| 12-31 04:21 | DEN @ MIN | Jamal Murray | 4+ threes | 12h → 6h | 38.0 → 34.0 | -4.0 | 35.9 | Market moving toward model (edge shrinking) |
-| 12-31 04:21 | DEN @ MIN | Nikola Jokić | 3+ threes | 12h → 6h | 29.0 → 25.0 | -4.0 | 20.4 | Market moving toward model (edge shrinking) |
-| 12-31 04:21 | DEN @ MIN | Rudy Gobert | 10+ points | 12h → 6h | 79.0 → 70.0 | -9.0 | 70.9 | Market moving toward model (edge shrinking) |
-| 12-31 04:21 | DEN @ MIN | Jamal Murray | 20+ points | 12h → 6h | 84.0 → 78.0 | -6.0 | 73.1 | Market moving toward model (edge shrinking) |
