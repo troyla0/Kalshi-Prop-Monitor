@@ -340398,7 +340398,10 @@
 "contracts":27,
 "stake":16.2,
 "fee":0.46,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-16.66,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340414,7 +340417,10 @@
 "contracts":54,
 "stake":43.2,
 "fee":0.61,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-43.81,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340430,7 +340436,10 @@
 "contracts":45,
 "stake":34.2,
 "fee":0.58,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-34.78,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340446,7 +340455,10 @@
 "contracts":18,
 "stake":7.56,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.87,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340462,7 +340474,10 @@
 "contracts":16,
 "stake":5.28,
 "fee":0.25,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.53,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340478,7 +340493,10 @@
 "contracts":24,
 "stake":13.2,
 "fee":0.42,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-13.62,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340494,7 +340512,10 @@
 "contracts":29,
 "stake":18.27,
 "fee":0.48,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-18.75,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340510,7 +340531,10 @@
 "contracts":23,
 "stake":12.42,
 "fee":0.4,
-"status":"open"
+"status":"won",
+"payout":23.0,
+"pnl":10.18,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340526,7 +340550,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340542,7 +340569,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340558,7 +340588,10 @@
 "contracts":18,
 "stake":7.38,
 "fee":0.31,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-7.69,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340574,7 +340607,10 @@
 "contracts":22,
 "stake":11.44,
 "fee":0.39,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-11.83,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340590,7 +340626,10 @@
 "contracts":12,
 "stake":1.08,
 "fee":0.07,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.15,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340606,7 +340645,10 @@
 "contracts":41,
 "stake":30.34,
 "fee":0.56,
-"status":"open"
+"status":"won",
+"payout":41.0,
+"pnl":10.1,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340622,7 +340664,10 @@
 "contracts":51,
 "stake":40.29,
 "fee":0.6,
-"status":"open"
+"status":"won",
+"payout":51.0,
+"pnl":10.11,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340638,7 +340683,10 @@
 "contracts":17,
 "stake":6.46,
 "fee":0.29,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-6.75,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340654,7 +340702,10 @@
 "contracts":71,
 "stake":60.35,
 "fee":0.64,
-"status":"open"
+"status":"won",
+"payout":71.0,
+"pnl":10.01,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340670,7 +340721,10 @@
 "contracts":43,
 "stake":32.25,
 "fee":0.57,
-"status":"open"
+"status":"won",
+"payout":43.0,
+"pnl":10.18,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340686,7 +340740,10 @@
 "contracts":16,
 "stake":5.6,
 "fee":0.26,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.86,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340702,7 +340759,10 @@
 "contracts":13,
 "stake":2.6,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.75,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340718,7 +340778,10 @@
 "contracts":13,
 "stake":2.47,
 "fee":0.15,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.62,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340734,7 +340797,10 @@
 "contracts":16,
 "stake":5.44,
 "fee":0.26,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-5.7,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340750,7 +340816,10 @@
 "contracts":107,
 "stake":96.3,
 "fee":0.68,
-"status":"open"
+"status":"won",
+"payout":107.0,
+"pnl":10.02,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340766,7 +340835,10 @@
 "contracts":13,
 "stake":2.21,
 "fee":0.13,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-2.34,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340782,7 +340854,10 @@
 "contracts":119,
 "stake":108.29,
 "fee":0.69,
-"status":"open"
+"status":"won",
+"payout":119.0,
+"pnl":10.02,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340798,7 +340873,10 @@
 "contracts":15,
 "stake":4.65,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.88,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340814,7 +340892,10 @@
 "contracts":77,
 "stake":66.22,
 "fee":0.65,
-"status":"open"
+"status":"won",
+"payout":77.0,
+"pnl":10.13,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340830,7 +340911,10 @@
 "contracts":11,
 "stake":0.88,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.94,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340846,7 +340930,10 @@
 "contracts":98,
 "stake":87.22,
 "fee":0.68,
-"status":"open"
+"status":"won",
+"payout":98.0,
+"pnl":10.1,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340862,7 +340949,10 @@
 "contracts":11,
 "stake":0.77,
 "fee":0.06,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.83,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340878,7 +340968,10 @@
 "contracts":179,
 "stake":168.26,
 "fee":0.71,
-"status":"open"
+"status":"won",
+"payout":179.0,
+"pnl":10.03,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340894,7 +340987,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340910,7 +341006,10 @@
 "contracts":15,
 "stake":4.65,
 "fee":0.23,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-4.88,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340926,7 +341025,10 @@
 "contracts":11,
 "stake":0.44,
 "fee":0.03,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-0.47,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340942,7 +341044,10 @@
 "contracts":12,
 "stake":1.56,
 "fee":0.1,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-1.66,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NBA_YES",
@@ -340958,7 +341063,10 @@
 "contracts":33,
 "stake":22.44,
 "fee":0.51,
-"status":"open"
+"status":"lost",
+"payout":0.0,
+"pnl":-22.95,
+"settled":"2027-01-02T01:57:22.552582+00:00"
 },
 {
 "strategy":"NHL_YES",
@@ -344446,6 +344554,310 @@
 "contracts":71,
 "stake":60.35,
 "fee":0.64,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"6+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-6",
+"price":0.76,
+"contracts":45,
+"stake":34.2,
+"fee":0.58,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"12+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-12",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"4+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-4",
+"price":0.92,
+"contracts":134,
+"stake":123.28,
+"fee":0.7,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"6+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01BOSUTA-UTAKGEORGE3-6",
+"price":0.2,
+"contracts":13,
+"stake":2.6,
+"fee":0.15,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"10+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-10",
+"price":0.26,
+"contracts":14,
+"stake":3.64,
+"fee":0.19,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"15+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-15",
+"price":0.74,
+"contracts":41,
+"stake":30.34,
+"fee":0.56,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"4+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01BOSUTA-UTAKGEORGE3-4",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"4+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01BOSUTA-UTAKGEORGE3-4",
+"price":0.21,
+"contracts":13,
+"stake":2.73,
+"fee":0.16,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"5+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01BOSUTA-UTAKGEORGE3-5",
+"price":0.1,
+"contracts":12,
+"stake":1.2,
+"fee":0.08,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"1+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01BOSUTA-UTAKGEORGE3-1",
+"price":0.87,
+"contracts":82,
+"stake":71.34,
+"fee":0.65,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"25+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-25",
+"price":0.22,
+"contracts":14,
+"stake":3.08,
+"fee":0.17,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"10+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-10",
+"price":0.9,
+"contracts":107,
+"stake":96.3,
+"fee":0.68,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"8+ assists",
+"series":"KXNBAAST",
+"ticker":"KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8",
+"price":0.51,
+"contracts":22,
+"stake":11.22,
+"fee":0.39,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"8+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01BOSUTA-UTAKGEORGE3-8",
+"price":0.05,
+"contracts":11,
+"stake":0.55,
+"fee":0.04,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"2+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01BOSUTA-UTAKGEORGE3-2",
+"price":0.64,
+"contracts":30,
+"stake":19.2,
+"fee":0.49,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"2+ rebounds",
+"series":"KXNBAREB",
+"ticker":"KXNBAREB-27JAN01BOSUTA-UTAKGEORGE3-2",
+"price":0.86,
+"contracts":77,
+"stake":66.22,
+"fee":0.65,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"20+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-20",
+"price":0.45,
+"contracts":19,
+"stake":8.55,
+"fee":0.33,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"3+ threes",
+"series":"KXNBA3PT",
+"ticker":"KXNBA3PT-27JAN01BOSUTA-UTAKGEORGE3-3",
+"price":0.41,
+"contracts":18,
+"stake":7.38,
+"fee":0.31,
+"status":"open"
+},
+{
+"strategy":"NBA_YES",
+"placed":"2027-01-02T01:57:22.552582+00:00",
+"start_pt":"2027-01-01 18:30",
+"league":"NBA",
+"game":"BOS @ UTAH",
+"player":"Keyonte George",
+"prop":"30+ points",
+"series":"KXNBAPTS",
+"ticker":"KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-30",
+"price":0.09,
+"contracts":12,
+"stake":1.08,
+"fee":0.07,
 "status":"open"
 }
 ]
