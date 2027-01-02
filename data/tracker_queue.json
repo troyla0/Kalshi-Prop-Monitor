@@ -20190,12 +20190,15 @@
    "Pending",
    "",
    "",
-   "Kalshi API monitor (SAFEST), 12h before start (game Jan 1 6:30 PM PT). YES ask 90\u00a2 (implied 90%); model 90.0%; this side hit in 14 of last 15 games. Edge +0.0 pts. Sportsbooks agree: 90.2% no-vig across 6 books (+0.2 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.2 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only).",
+   "Kalshi API monitor (SAFEST), 12h before start (game Jan 1 6:30 PM PT). YES ask 90\u00a2 (implied 90%); model 90.0%; this side hit in 14 of last 15 games. Edge +0.0 pts. Sportsbooks agree: 90.2% no-vig across 6 books (+0.2 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.2 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only). Price at game time: 91\u00a2 (+1\u00a2 vs pick).",
    "INDOOR",
    "https://kalshi.com/markets/kxnbapts#KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-10-YES"
   ],
   "book_pct": 90.2,
-  "books": 6
+  "books": 6,
+  "close_tries": 1,
+  "close_c": 91,
+  "clv": 1
  },
  {
   "key": "KXNBAREB-27JAN01SASWAS-SASVWEMBANYAMA1-8|YES",
