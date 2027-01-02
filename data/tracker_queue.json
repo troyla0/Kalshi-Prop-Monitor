@@ -20181,7 +20181,7 @@
   "kind": "SAFEST",
   "start_pt": "2027-01-01 18:30",
   "added": "2027-01-01T13:58:03.509678+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "01/01/2027",
    "NBA",
@@ -20199,8 +20199,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "14",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Jan 1 6:30 PM PT). YES ask 90\u00a2 (implied 90%); model 90.0%; this side hit in 14 of last 15 games. Edge +0.0 pts. Sportsbooks agree: 90.2% no-vig across 6 books (+0.2 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.2 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only). Price at game time: 91\u00a2 (+1\u00a2 vs pick).",
    "INDOOR",
@@ -20210,7 +20210,10 @@
   "books": 6,
   "close_tries": 1,
   "close_c": 91,
-  "clv": 1
+  "clv": 1,
+  "settled": "2027-01-02T05:45:01.546460+00:00",
+  "actual_tries": 1,
+  "actual": 14.0
  },
  {
   "key": "KXNBAREB-27JAN01SASWAS-SASVWEMBANYAMA1-8|YES",
@@ -20293,5 +20296,40 @@
   "settled": "2027-01-02T04:49:47.966418+00:00",
   "actual_tries": 1,
   "actual": 6.0
+ },
+ {
+  "key": "KXNBAAST-27JAN02CLECHA-CLEJHARDEN1-4|YES",
+  "ticker": "KXNBAAST-27JAN02CLECHA-CLEJHARDEN1-4",
+  "side": "YES",
+  "kind": "SAFEST",
+  "start_pt": "2027-01-02 10:00",
+  "added": "2027-01-02T05:45:01.546460+00:00",
+  "result": "Pending",
+  "row": [
+   "01/02/2027",
+   "NBA",
+   "CLE @ CHA",
+   "Assists",
+   "James Harden 4+ Assists",
+   "Over",
+   "-733",
+   "Kalshi API",
+   "Book-Backed",
+   "",
+   "1",
+   "Not Placed",
+   "Kalshi",
+   "",
+   "",
+   "",
+   "Pending",
+   "",
+   "",
+   "Kalshi API monitor (SAFEST), 12h before start (game Jan 2 10:00 AM PT). YES ask 88\u00a2 (implied 88%); model 89.3%; this side hit in 15 of last 15 games. Edge +1.3 pts. Sportsbooks agree: 89.1% no-vig across 3 books (+1.1 pts vs Kalshi). Safest bet in the game. Stake 1.5u ($15) sized by edge (books +1.1 pts vs price): 16 contracts, $14.08 + $0.12 fee, wins $1.80. Auto-added; not placed. Role: steady (tracked only).",
+   "INDOOR",
+   "https://kalshi.com/markets/kxnbaast#KXNBAAST-27JAN02CLECHA-CLEJHARDEN1-4-YES"
+  ],
+  "book_pct": 89.1,
+  "books": 3
  }
 ]
