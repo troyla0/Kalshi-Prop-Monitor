@@ -20017,7 +20017,7 @@
   "kind": "SAFEST",
   "start_pt": "2027-01-01 16:30",
   "added": "2027-01-01T11:45:29.983059+00:00",
-  "result": "Pending",
+  "result": "Win",
   "row": [
    "01/01/2027",
    "NBA",
@@ -20035,8 +20035,8 @@
    "",
    "",
    "",
-   "Pending",
-   "",
+   "Win",
+   "20",
    "",
    "Kalshi API monitor (SAFEST), 12h before start (game Jan 1 4:30 PM PT). YES ask 90\u00a2 (implied 90%); model 90.1%; this side hit in 14 of last 15 games. Edge +0.1 pts. Sportsbooks agree: 90.7% no-vig across 5 books (+0.7 pts vs Kalshi). Safest bet in the game. Stake 1u ($10) sized by edge (books +0.7 pts vs price): 11 contracts, $9.90 + $0.07 fee, wins $1.03. Auto-added; not placed. Role: steady (tracked only). Price at game time: 92\u00a2 (+2\u00a2 vs pick).",
    "INDOOR",
@@ -20046,7 +20046,10 @@
   "books": 5,
   "close_tries": 1,
   "close_c": 92,
-  "clv": 2
+  "clv": 2,
+  "settled": "2027-01-02T03:49:35.541055+00:00",
+  "actual_tries": 1,
+  "actual": 20.0
  },
  {
   "key": "KXNBAREB-27JAN01PHIMIL-MILKWARE9-6|YES",
